@@ -13,8 +13,8 @@ avec Claude (agents + MCP).
 
 | Étape | Amont → aval | Où |
 |---|---|---|
-| 1. Sources | StatCan (WDS), Eurostat (JSON-stat), US Census (EITS), Banque mondiale | `mcp-market-intel/connecteurs/` |
-| 2. Accès | Serveur MCP « market-intel-data » : 10 outils (séries, concordance SCIAN/NAICS/NACE, ajout de segment, questions en français) | `mcp-market-intel/server.py` |
+| 1. Sources | StatCan (WDS), Eurostat (JSON-stat), US Census (EITS), IBGE Brésil, ONU Comtrade, Banque mondiale | `mcp-market-intel/connecteurs/` |
+| 2. Accès | Serveur MCP « market-intel-data » : 11 outils (séries, concordance SCIAN/NAICS/NACE/CITI, ajout de segment, commerce mondial par produit, questions en français) | `mcp-market-intel/server.py` |
 | 3. Structure | Taxonomie secteur › marché › vertical › segment ; géographie ISO 3166 pays › province › ville | `*/fiche-marche.json`, `mcp-market-intel/pays.json` |
 | 4. Fiches de marché | Un dossier par marché : indicateurs, segments, acteurs, signaux, historique, formation, pistes | `distribution-electrique-canada/`, `solaire-stockage-canada/`, `pates-papier-canada/` |
 | 5. Assemblage | Fusion des fiches en jeux de données du dashboard | `agent/assembler.py` → `_dashboard/` |
@@ -39,6 +39,10 @@ Les données américaines exigent une clé gratuite US Census dans la variable `
 - **SOL** : solaire et stockage, Canada
 - **PAP** : pâtes et papier, Canada vs Finlande, Suède, Allemagne, France (SCIAN 322, 3222)
 
+**Marchés émergents** : la CITI (ONU) sert de pivot. Le Brésil a sa production par industrie (IBGE) ; tous les pays
+(Chine, Inde, Indonésie, Chili, Mexique...) ont le commerce par produit (ONU Comtrade, codes SH) et le macro (Banque mondiale).
+Ex. : `commerce_mondial(4703, BR, X)` montre que la Chine achète 45 % de la pâte kraft brésilienne.
+
 Les pistes d'action sont des analyses générées par IA à valider ; les chiffres viennent des sources citées.
 
 ---
@@ -46,9 +50,10 @@ Les pistes d'action sont des analyses générées par IA à valider ; les chiffr
 ## English
 
 A market-intelligence app that runs **upstream to downstream**: it pulls data from official statistics
-agencies (Statistics Canada, Eurostat, US Census, World Bank) through an MCP server, structures it by market
+agencies (Statistics Canada, Eurostat, US Census, IBGE Brazil, UN Comtrade, World Bank) through an MCP server, structures it by market
 (sector › market › vertical › segment, ISO 3166 geography), and turns it into a **training** dashboard for new
 hires and **prescriptive action items** backed by evidence. Segments can be added on demand and are linked to
-NAICS/SCIAN (North America) and NACE (EU) codes, so comparisons work across countries.
+NAICS/SCIAN (North America), NACE (EU) and ISIC (UN, the pivot for emerging markets in Asia and Latin America)
+codes, so comparisons work across countries.
 
 Built by Jérôme Potvin ([Sigma Analytics](https://einsteindata.github.io/jeromepotvin/sigma.html)) with Claude.

@@ -19,13 +19,16 @@ Repli : un concept sans source nationale pour un pays est servi par la Banque mo
 | eurostat | Eurostat | UE 27 + AELE, régions NUTS | non | testé en direct (France, Allemagne, Espagne) |
 | census_us | US Census Bureau | États-Unis (commerce de gros et de détail mensuels) | oui, gratuite (variable CENSUS_API_KEY) | testé en direct |
 | banque_mondiale | Banque mondiale | ~200 pays (annuel) | non | testé en direct (certaines séries s'arrêtent en 2021) |
+| comtrade | ONU Comtrade (API publique preview) | ~200 pays, commerce par produit (SH), annuel, $US | non | testé en direct (Brésil, Chine, Chili, Inde, Mexique) |
+| ibge | IBGE (Brésil) | Brésil et États (CNAE 2.0), mensuel | non | testé en direct (PIM-PF, agrégat 8888) |
 
 ## Les 10 outils exposés à Claude
 | Outil | Ce qu'il fait |
 |---|---|
 | sources_disponibles | Agences branchées et fiches pays |
 | marches_disponibles | Marchés, concepts et couverture géographique |
-| chercher_tableaux(mots, source) | Trouver un tableau chez StatCan, Eurostat, Banque mondiale ou Census |
+| chercher_tableaux(mots, source) | Trouver un tableau chez StatCan, Eurostat, Banque mondiale, Census, IBGE, ou un code SH chez Comtrade |
+| commerce_mondial(sh, pays, flux) | À qui un pays vend (X) ou de qui il achète (M) un produit : total et principaux partenaires (ONU Comtrade) |
 | metadonnees_tableau(ref, source) | Dimensions et membres d'un tableau |
 | serie(source, spec, code_geo) | Une série brute |
 | indicateurs_marche(marche, geo) | Séries officielles d'un marché pour une géo de n'importe quel pays |
@@ -57,3 +60,7 @@ Une fois le serveur installé dans Claude Desktop, pose ta question en français
 4. Redémarrer Claude et demander : « avec market-intel-data, compare la production solaire du Canada et de la France ».
 
 Coût : aucun. Toutes ces API sont gratuites ; le serveur tourne sur ton poste.
+
+## Marchés émergents (Asie, Amérique du Sud)
+
+La CITI (classification de l'ONU) sert de pivot : chaque préfixe de classifications.json porte maintenant son code CITI, et chaque concept de commerce porte son code SH. Exemple : SCIAN 32211 → CITI 1701 → SH 4703 (pâte kraft). Pour le Brésil, l'IBGE donne la production par industrie (CNAE, dérivée de la CITI) ; pour les autres pays, Comtrade donne le commerce par produit et la Banque mondiale le macro. Hôtes à autoriser : comtradeapi.un.org, servicodados.ibge.gov.br.

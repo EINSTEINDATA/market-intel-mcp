@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Format v2, multi-pays. Un CONCEPT est générique (ex. production_solaire) ; chaque SERIE dit comment l'obtenir dans un pays donné (connecteur + paramètres + correspondance géo app -> code de la source). geo = \"ISO2\" : tout code pays à 2 lettres est accepté tel quel. statut « à valider » = format connu mais pas encore testé en direct.",
+ "_lisez_moi": "Format v2, multi-pays. Un CONCEPT est générique (ex. production_solaire) ; chaque SERIE dit comment l'obtenir dans un pays donné (connecteur + paramètres + correspondance géo app -> code de la source). geo = \"ISO2\" : tout code pays à 2 lettres est accepté tel quel. statut « à valider » = format connu mais pas encore testé en direct. Commerce par produit (SH) : connecteur comtrade, tout pays ISO2, valeurs annuelles en $US.",
  "concepts": {
   "ventes_grossistes_elec": {
    "libelle": "Ventes des grossistes en matériel électrique",
@@ -100,7 +100,8 @@
    "classification": {
     "scian": "322",
     "naics": "322",
-    "nace": "C17"
+    "nace": "C17",
+    "citi": "170"
    }
   },
   "ventes_papier_transforme": {
@@ -134,6 +135,58 @@
     "scian": "322211",
     "naics": "32221",
     "nace": "C172"
+   }
+  },
+  "exportations_pate_kraft": {
+   "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "32211",
+    "naics": "32211",
+    "nace": "C1711",
+    "citi": "1701",
+    "sh": "4703"
+   }
+  },
+  "exportations_papier_carton": {
+   "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "322",
+    "naics": "322",
+    "nace": "C17",
+    "citi": "170",
+    "sh": "48"
+   }
+  },
+  "importations_cables": {
+   "libelle": "Importations de fils et câbles électriques (SH 8544)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "3359",
+    "naics": "3359",
+    "nace": "C273",
+    "citi": "2732",
+    "sh": "8544"
+   }
+  },
+  "importations_modules_pv": {
+   "libelle": "Importations de modules photovoltaïques (SH 854143)",
+   "marches": [
+    "SOL"
+   ],
+   "classification": {
+    "scian": "334413",
+    "naics": "334413",
+    "nace": "C2611",
+    "citi": "2610",
+    "sh": "854143"
    }
   }
  },
@@ -465,6 +518,66 @@
    "indicateur": "NY.GDP.MKTP.KD.ZG",
    "unite": "%",
    "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "exportations_pate_kraft",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "4703",
+   "flux": "X",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "exportations_papier_carton",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "48",
+   "flux": "X",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_cables",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "8544",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_modules_pv",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "854143",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "production_papier_indice",
+   "pays": "BR",
+   "connecteur": "ibge",
+   "agregat": 8888,
+   "variable": 12606,
+   "classification": "544[129324]",
+   "unite": "indice",
+   "libelle_local": "Production physique, CNAE 17 (indice 2022 = 100)",
+   "geo": {
+    "BR": "BR",
+    "BR-SP": "BR-SP",
+    "BR-PR": "BR-PR",
+    "BR-MG": "BR-MG",
+    "BR-BA": "BR-BA",
+    "BR-RS": "BR-RS",
+    "BR-SC": "BR-SC"
+   },
    "statut": "testé"
   }
  ],

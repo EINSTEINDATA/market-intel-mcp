@@ -67,7 +67,7 @@ def marches_disponibles() -> dict:
     return out
 
 def chercher_tableaux(mots: str, source: str = "statcan", max_resultats: int = 15) -> list:
-    """Cherche un tableau par mots du titre dans une source (statcan, eurostat, banque_mondiale, census_us)."""
+    """Cherche un tableau par mots du titre dans une source (statcan, eurostat, banque_mondiale, census_us, comtrade = codes SH, ibge)."""
     return _connecteur(source).chercher(mots, max_resultats)
 
 def metadonnees_tableau(ref: str, source: str = "statcan") -> dict:
@@ -124,7 +124,7 @@ def concordance(scian: str) -> dict:
     else:
         naics, q_us = scian[:5], "exacte jusqu'à 5 chiffres"
     q_eu = e["qualite"] if len(scian) <= len(pref) else "large (le code européen regroupe plus d'activités)"
-    return {"scian": scian, "naics": naics, "nace": e["nace"], "secteur": e["nom"], "prefixe_utilise": pref,
+    return {"scian": scian, "naics": naics, "nace": e["nace"], "citi": e.get("citi"), "secteur": e["nom"], "prefixe_utilise": pref,
             "qualite_us": q_us, "qualite_europe": q_eu}
 
 def _membre_scian(pid, pos, scian):
@@ -244,6 +244,12 @@ def lire_donnees(marche: str, type_donnees: str = "indicateurs", filtre: str = "
             return lignes[:60]
     raise ValueError(f"marché inconnu : {marche}")
 
+def commerce_mondial(sh: str, pays: str, flux: str = "X", annee: int = None, n: int = 10) -> dict:
+    """Commerce international d'un produit (code SH, ex. 4703 pâte kraft, 8544 câbles, 854143 modules solaires)
+    pour n'importe quel pays (ISO2 : BR, CN, IN, CL, ID...) : total et principaux partenaires.
+    flux X = à qui le pays vend, M = de qui il achète. Source ONU Comtrade, valeurs en $US. Sert au développement de marché."""
+    return CONNECTEURS["comtrade"].partenaires(str(sh), pays, flux.upper(), annee, n)
+
 def questions_types() -> list:
     """Exemples de questions auxquelles l'app sait répondre, avec les outils à utiliser."""
     return [
@@ -255,10 +261,12 @@ def questions_types() -> list:
      {"question": "Explique-moi ce marché comme à un nouvel employé.", "outils": "lire_donnees(<marché>, formation)"},
      {"question": "Quel est le code NAICS et NACE des boîtes en carton ondulé ?", "outils": "concordance(322211)"},
      {"question": "Ajoute le segment « papiers tissu » au marché PAP.", "outils": "ajouter_segment(PAP, Papiers tissu, 322291, ecrire=True)"},
+     {"question": "À qui le Brésil vend-il sa pâte kraft ?", "outils": "commerce_mondial(4703, BR, X)"},
+     {"question": "Compare la production de papier du Brésil et du Canada.", "outils": "indicateurs_marche(PAP, BR) et indicateurs_marche(PAP, CA)"},
      {"question": "Qu'est-ce qui a changé depuis la dernière mise à jour ?", "outils": "lire_donnees(<marché>, historique)"},
      {"question": "Quel indicateur suivre pour savoir si la piste X se confirme ?", "outils": "lire_donnees(<marché>, pistes, X) champ suivi, puis indicateurs_marche"}]
 
-OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, lire_donnees, questions_types)
+OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, lire_donnees, commerce_mondial, questions_types)
 
 def _serveur():
     try:
@@ -266,7 +274,7 @@ def _serveur():
     except ImportError:
         from mcp.server.fastmcp import FastMCP as S       # SDK mcp 1.x
     app = S("market-intel-data", instructions=(
-        "Données officielles (Statistique Canada, Eurostat, US Census, Banque mondiale) pour l'app market intel. "
+        "Données officielles (Statistique Canada, Eurostat, US Census, IBGE Brésil, ONU Comtrade, Banque mondiale) pour l'app market intel. "
         "Commence par sources_disponibles ou marches_disponibles, puis indicateurs_marche(marche, geo). "
         "Pour répondre à une question en langage naturel sur un marché, lis les données avec lire_donnees "
         "et cite toujours la source (URL) de chaque chiffre. Les pistes sont des analyses à valider, pas des faits."))
