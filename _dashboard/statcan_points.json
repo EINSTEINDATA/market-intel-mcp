@@ -1,0 +1,6106 @@
+[
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 4394565.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 4772074.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 4045546.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 3774612.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 3748654.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 3657465.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 4727221.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 4676085.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 4676878.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 5222437.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 5154427.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 4862319.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 5183315.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 5425932.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 3976571.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 4143498.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 4008796.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 3874360.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 7003513.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 4535023.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 4751959.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 10774483.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 5151722.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 4961533.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 4665185.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 5466580.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 8679554.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 6682252.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 6887750.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 5732615.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 6386600.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 9540694.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 8143739.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 8300361.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 9310497.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 8008231.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 8035618.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 7647716.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 9481819.0
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2013",
+  "valeur": 2.32581356612762
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2014",
+  "valeur": 2.87346675579731
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2015",
+  "valeur": 0.64997101491096
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2016",
+  "valeur": 1.03855091989323
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2017",
+  "valeur": 3.03383491841392
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2018",
+  "valeur": 2.74296341402246
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2019",
+  "valeur": 1.90843193887251
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": -5.03823342794087
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 5.95052804984759
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 4.69541985045903
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 1.95308552199025
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2.04626605401701
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 1.74268536175708
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 826621.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 921863.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 792903.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 587430.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 733739.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 729121.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 858130.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 822350.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 837929.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 899222.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 734162.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 890127.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 877396.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 931231.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 552348.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 486054.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 538450.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 415111.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 815002.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 1049684.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 788361.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 1436048.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 1053107.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 1075341.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 747537.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 869112.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 2194965.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 1432406.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 1221706.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 1442243.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 1599262.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 1820441.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 2361852.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 2040851.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 2432893.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 1691656.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 1760279.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 1957673.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 1765137.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 1981795.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 2229761.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 1790019.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 1779893.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 1623967.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 1618910.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 2288316.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 2252123.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 2262054.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 2554179.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 2678750.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 2354586.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 2546489.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 2227168.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 1664610.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 1908380.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 2219744.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 983736.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 2414769.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 2143184.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 2118030.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 6963244.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 2218330.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 1594022.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 1769148.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 2886303.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 2958933.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 2102972.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 2591594.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 2121271.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 2303478.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 2573042.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 2697172.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 2877925.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 3117984.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 2824755.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 2873297.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 2798828.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 3889594.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-10",
+  "valeur": 474473.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-11",
+  "valeur": 325714.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-12",
+  "valeur": 179146.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-01",
+  "valeur": 287580.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-02",
+  "valeur": 201470.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-03",
+  "valeur": 284139.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-04",
+  "valeur": 460159.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-05",
+  "valeur": 273132.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-06",
+  "valeur": 892714.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-07",
+  "valeur": 665915.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-08",
+  "valeur": 429549.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-09",
+  "valeur": 379586.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-10",
+  "valeur": 525862.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-10",
+  "valeur": 973526.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-11",
+  "valeur": 656564.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-12",
+  "valeur": 463029.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-01",
+  "valeur": 626190.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-02",
+  "valeur": 631912.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-03",
+  "valeur": 661664.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-04",
+  "valeur": 1076923.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-05",
+  "valeur": 776601.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-06",
+  "valeur": 999539.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-07",
+  "valeur": 663565.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-08",
+  "valeur": 724696.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-09",
+  "valeur": 716643.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-10",
+  "valeur": 921688.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-10",
+  "valeur": 146586.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-11",
+  "valeur": 81634.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-12",
+  "valeur": 160124.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-01",
+  "valeur": 109084.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-02",
+  "valeur": 31852.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-03",
+  "valeur": 96964.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-04",
+  "valeur": 58549.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-05",
+  "valeur": 34826.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-06",
+  "valeur": 41208.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-07",
+  "valeur": 138143.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-08",
+  "valeur": 40423.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-09",
+  "valeur": 58913.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-10",
+  "valeur": 47609.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-10",
+  "valeur": 201191.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-11",
+  "valeur": 165380.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-12",
+  "valeur": 267699.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-01",
+  "valeur": 386941.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-02",
+  "valeur": 165083.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-03",
+  "valeur": 225182.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-04",
+  "valeur": 334094.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-05",
+  "valeur": 259319.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-06",
+  "valeur": 309615.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-07",
+  "valeur": 257055.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-08",
+  "valeur": 145976.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-09",
+  "valeur": 293568.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-10",
+  "valeur": 113214.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-10",
+  "valeur": 1258430.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-11",
+  "valeur": 942453.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-12",
+  "valeur": 1029984.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-01",
+  "valeur": 1618579.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-02",
+  "valeur": 441821.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-03",
+  "valeur": 1514085.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-04",
+  "valeur": 1067283.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-05",
+  "valeur": 746218.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-06",
+  "valeur": 5523478.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-07",
+  "valeur": 1019686.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-08",
+  "valeur": 779444.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-09",
+  "valeur": 932016.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-10",
+  "valeur": 909193.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-10",
+  "valeur": 1099580.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-11",
+  "valeur": 707306.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-12",
+  "valeur": 1372268.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-01",
+  "valeur": 1101035.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-02",
+  "valeur": 1344138.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-03",
+  "valeur": 1338225.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-04",
+  "valeur": 1290061.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-05",
+  "valeur": 1233349.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-06",
+  "valeur": 1358713.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-07",
+  "valeur": 1358354.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-08",
+  "valeur": 996068.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-09",
+  "valeur": 1095566.0
+ },
+ {
+  "marche": "DME",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-10",
+  "valeur": 1827673.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2025-10",
+  "valeur": 87565.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2025-11",
+  "valeur": 80153.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2025-12",
+  "valeur": 87304.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-01",
+  "valeur": 82894.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-02",
+  "valeur": 84828.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-03",
+  "valeur": 95982.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-04",
+  "valeur": 93025.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-05",
+  "valeur": 102886.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-06",
+  "valeur": 109925.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-07",
+  "valeur": 104146.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-08",
+  "valeur": 108528.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-09",
+  "valeur": 121877.0
+ },
+ {
+  "marche": "DME",
+  "id": "ventes_grossistes_elec",
+  "geo": "US",
+  "periode": "2026-10",
+  "valeur": 125575.0
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2013",
+  "valeur": 2.11783009443471
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2014",
+  "valeur": 2.52381981757846
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2015",
+  "valeur": 2.94555045227337
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2016",
+  "valeur": 1.81945147909089
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2017",
+  "valeur": 2.45762230126449
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2018",
+  "valeur": 2.96650506701943
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2019",
+  "valeur": 2.58382533052225
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": -2.081375977796
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 6.15202247867526
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 2.52421385073222
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 2.93436322440155
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 2.79318715363841
+ },
+ {
+  "marche": "DME",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 2.16138195623856
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2013",
+  "valeur": 2.32581356612762
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2014",
+  "valeur": 2.87346675579731
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2015",
+  "valeur": 0.64997101491096
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2016",
+  "valeur": 1.03855091989323
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2017",
+  "valeur": 3.03383491841392
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2018",
+  "valeur": 2.74296341402246
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2019",
+  "valeur": 1.90843193887251
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": -5.03823342794087
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 5.95052804984759
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 4.69541985045903
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 1.95308552199025
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2.04626605401701
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 1.74268536175708
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 2396214.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 2530998.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 2351654.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 2268575.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 2304393.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 2266520.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 2520334.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 2501827.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 2519283.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 2619114.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 2651331.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 2599735.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 2586912.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 609146.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 666102.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 662248.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 641095.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 638944.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 622837.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 665581.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 579682.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 581167.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 595931.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 667933.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 659490.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 618909.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 1228739.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 1273063.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 1142049.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 1083087.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 1137443.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 1100320.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 1241698.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 1235017.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 1242638.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 1301265.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 1287457.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 1234423.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 1267551.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 588128.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 619968.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 564348.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 523496.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 535443.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 540858.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 593351.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 600012.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 589823.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 632673.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 620138.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 601566.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 602448.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 439643.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 459055.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 413283.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 384114.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 396597.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 396030.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 438766.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 441323.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 434996.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 461651.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 450697.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 446294.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 449663.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 829451.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 845769.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 779186.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 794368.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 759419.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 752850.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 850711.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 930482.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 927997.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 953470.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 901163.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 933886.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 959400.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 387039.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 399299.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 363021.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 358073.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 340326.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 343374.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 394160.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 376243.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 378376.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 395391.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 377022.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 383209.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 394971.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 180914.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 188601.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 170729.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 154461.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 160220.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 163913.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 180180.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 177595.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 176067.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 184923.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 179619.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 181986.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 181806.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 105450.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 109791.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 94603.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 86402.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 89409.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 96278.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 104864.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 103282.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 104223.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 110085.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 105075.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 111237.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 111424.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 758534.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 791281.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 747113.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 678652.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 694125.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 680411.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 771421.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 767780.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 784463.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 822202.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 845667.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 783817.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 793224.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 115944.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 117924.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 127748.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 100303.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 98349.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 90979.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 103336.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 91324.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 94173.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 114166.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 111001.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 106698.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 584916.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 605395.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 548799.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 514674.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 545297.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 528735.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 596739.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 606013.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 622948.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 644876.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 652039.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 600062.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 614142.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 260400.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 274596.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 254357.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 236798.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 238480.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 246100.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 264599.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 275668.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 273731.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 296564.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 296092.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 275462.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 269130.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 197952.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 205010.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 190734.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 176566.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 181835.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 180382.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 198524.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 204230.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 202778.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 212767.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 213376.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 202048.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 198314.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2025-09",
+  "valeur": 287463.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 348875.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 324389.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 309041.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 350462.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 346815.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 355706.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2025-09",
+  "valeur": 159059.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 210731.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 195552.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 192030.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 219306.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 204580.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 205034.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 179258.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 169098.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 144078.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2025-09",
+  "valeur": 60336.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 64863.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 58000.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 48693.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 49235.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 55578.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 57920.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 48475.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 44731.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 35382.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 38622.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2025-09",
+  "valeur": 44834.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 48475.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 44731.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 35382.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 38622.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 31881.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 44528.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 44367.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2025-09",
+  "valeur": 191201.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2025-10",
+  "valeur": 187487.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 202861.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 195596.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 176025.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 182747.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 192963.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 169762.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 176820.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 164057.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2025-09",
+  "valeur": 44810.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2025-10",
+  "valeur": 49152.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 42859.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 44475.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 41845.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 40349.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 45051.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2026-04",
+  "valeur": 45773.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2026-05",
+  "valeur": 43025.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2026-06",
+  "valeur": 49537.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 33426.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 28876.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 34178.0
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2013",
+  "valeur": -0.979741024949618
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2014",
+  "valeur": -0.4780684247837
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2015",
+  "valeur": 0.466503766322674
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2016",
+  "valeur": 2.57193414898754
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2017",
+  "valeur": 3.30337003591039
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2018",
+  "valeur": 1.19297759742292
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2019",
+  "valeur": 1.34973845741737
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2020",
+  "valeur": -2.49103605535707
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2021",
+  "valeur": 2.67634641498897
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2022",
+  "valeur": 0.763041912763526
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2023",
+  "valeur": -1.28973484453397
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2024",
+  "valeur": 0.374566568538427
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FI",
+  "periode": "2025",
+  "valeur": 0.173444509584499
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2025-10",
+  "valeur": 82.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2025-11",
+  "valeur": 88.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2025-12",
+  "valeur": 76.6
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-01",
+  "valeur": 90.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-02",
+  "valeur": 84.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-03",
+  "valeur": 99.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-04",
+  "valeur": 92.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-05",
+  "valeur": 93.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-06",
+  "valeur": 89.2
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-07",
+  "valeur": 91.8
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-08",
+  "valeur": 92.8
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-09",
+  "valeur": 85.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FI",
+  "periode": "2026-10",
+  "valeur": 85.6
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2013",
+  "valeur": 1.13766671801426
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2014",
+  "valeur": 2.29577238758284
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2015",
+  "valeur": 4.38824673608589
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2016",
+  "valeur": 2.13117914731151
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2017",
+  "valeur": 1.88282184966646
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2018",
+  "valeur": 1.7702553546772
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2019",
+  "valeur": 2.60823012869524
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2020",
+  "valeur": -1.93379704032216
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2021",
+  "valeur": 5.2258643028773
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2022",
+  "valeur": 1.25543620445816
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2023",
+  "valeur": -0.204061304891439
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2024",
+  "valeur": 1.01779633304398
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "SE",
+  "periode": "2025",
+  "valeur": 1.54316373266217
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2025-10",
+  "valeur": 94.6
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2025-11",
+  "valeur": 89.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2025-12",
+  "valeur": 85.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-01",
+  "valeur": 84.6
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-02",
+  "valeur": 84.7
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-03",
+  "valeur": 97.5
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-04",
+  "valeur": 89.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-05",
+  "valeur": 88.1
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-06",
+  "valeur": 97.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-07",
+  "valeur": 82.0
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-08",
+  "valeur": 83.6
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-09",
+  "valeur": 92.5
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2013",
+  "valeur": 0.396995583779145
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2014",
+  "valeur": 2.18018602168017
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2015",
+  "valeur": 1.66300602334775
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2016",
+  "valeur": 2.22222216259371
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2017",
+  "valeur": 2.797906720551
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2018",
+  "valeur": 1.13569604599849
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2019",
+  "valeur": 0.977734697038784
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2020",
+  "valeur": -4.13191443239947
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2021",
+  "valeur": 3.90999994204108
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2022",
+  "valeur": 1.8092581243061
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2023",
+  "valeur": -0.869647578573321
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2024",
+  "valeur": -0.495851897260366
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2025",
+  "valeur": 0.239578342117881
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2025-10",
+  "valeur": 85.2
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2025-11",
+  "valeur": 78.7
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2025-12",
+  "valeur": 68.0
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-01",
+  "valeur": 78.8
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-02",
+  "valeur": 78.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-03",
+  "valeur": 85.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-04",
+  "valeur": 80.0
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-05",
+  "valeur": 74.4
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-06",
+  "valeur": 81.6
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-07",
+  "valeur": 83.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-08",
+  "valeur": 74.1
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-09",
+  "valeur": 80.6
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "DE",
+  "periode": "2026-10",
+  "valeur": 83.4
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2025-10",
+  "valeur": 86.8
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2025-11",
+  "valeur": 81.5
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2025-12",
+  "valeur": 69.6
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-01",
+  "valeur": 79.3
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-02",
+  "valeur": 78.6
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-03",
+  "valeur": 86.4
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-04",
+  "valeur": 80.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-05",
+  "valeur": 73.5
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-06",
+  "valeur": 82.1
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-07",
+  "valeur": 83.9
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-08",
+  "valeur": 75.8
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-09",
+  "valeur": 82.4
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "DE",
+  "periode": "2026-10",
+  "valeur": 84.9
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2013",
+  "valeur": 0.781756446231
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2014",
+  "valeur": 0.997832947295251
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2015",
+  "valeur": 1.06675474783462
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2016",
+  "valeur": 0.860031075424033
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2017",
+  "valeur": 2.08361485997399
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2018",
+  "valeur": 1.64590872395887
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2019",
+  "valeur": 2.02744646419237
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2020",
+  "valeur": -7.44064589948231
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2021",
+  "valeur": 6.88233783360239
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2022",
+  "valeur": 2.71676264185913
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2023",
+  "valeur": 1.43921494437743
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2024",
+  "valeur": 1.19046798275883
+ },
+ {
+  "marche": "PAP",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2025",
+  "valeur": 0.840949955479587
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2025-10",
+  "valeur": 94.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2025-11",
+  "valeur": 83.9
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2025-12",
+  "valeur": 80.2
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-01",
+  "valeur": 90.0
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-02",
+  "valeur": 85.9
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-03",
+  "valeur": 92.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-04",
+  "valeur": 93.8
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-05",
+  "valeur": 83.5
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-06",
+  "valeur": 93.8
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-07",
+  "valeur": 92.0
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-08",
+  "valeur": 72.3
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-09",
+  "valeur": 89.1
+ },
+ {
+  "marche": "PAP",
+  "id": "production_papier_indice",
+  "geo": "FR",
+  "periode": "2026-10",
+  "valeur": 90.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2025-10",
+  "valeur": 97.2
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2025-11",
+  "valeur": 84.7
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2025-12",
+  "valeur": 82.7
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-01",
+  "valeur": 92.1
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-02",
+  "valeur": 87.8
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-03",
+  "valeur": 96.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-04",
+  "valeur": 98.2
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-05",
+  "valeur": 85.2
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-06",
+  "valeur": 100.5
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-07",
+  "valeur": 96.6
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-08",
+  "valeur": 72.8
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-09",
+  "valeur": 93.2
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-10",
+  "valeur": 92.8
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2013",
+  "valeur": 2.32581356612762
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2014",
+  "valeur": 2.87346675579731
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2015",
+  "valeur": 0.64997101491096
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2016",
+  "valeur": 1.03855091989323
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2017",
+  "valeur": 3.03383491841392
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2018",
+  "valeur": 2.74296341402246
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2019",
+  "valeur": 1.90843193887251
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": -5.03823342794087
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 5.95052804984759
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 4.69541985045903
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 1.95308552199025
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2.04626605401701
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 1.74268536175708
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 611146.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 465306.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 205424.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 137813.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 188486.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 358801.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 472081.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 596972.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 725111.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 679821.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 840003.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 678611.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 548695.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 44426249.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 46241161.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 51227055.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 61823506.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 65228043.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 57639379.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 58217637.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 50168920.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 49014122.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 48860754.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 54205473.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 51588454.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 47904291.0
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2009",
+  "valeur": 62.9637388659713
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2010",
+  "valeur": 61.2394556876236
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2011",
+  "valeur": 62.4604027184521
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2012",
+  "valeur": 63.6371552837649
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2013",
+  "valeur": 64.0759575040385
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2014",
+  "valeur": 63.1954620280532
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2015",
+  "valeur": 64.1242644713459
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2016",
+  "valeur": 64.9753767870051
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2017",
+  "valeur": 66.5646304151468
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2018",
+  "valeur": 65.9483864114063
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2019",
+  "valeur": 65.8791259309204
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": 67.0564578594512
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 67.0163805768966
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 1502.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 775.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 299.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 325.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 418.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 893.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 1258.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 1301.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 1557.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 1386.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 1833.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 1311.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 1240.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 12644916.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 13613738.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 16085565.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 19749363.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 20930674.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 19426566.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 19433938.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 14851632.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 13088506.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 13047124.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 13920689.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 13704497.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 12386232.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 239056.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 198922.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 80988.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 58818.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 64631.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 140400.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 173078.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 203269.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 273335.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 268383.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 275622.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 236174.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 216862.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2025-09",
+  "valeur": 12641618.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 12861893.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 13225530.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 15684120.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 16442498.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 14234269.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 15002844.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 13556494.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 13828906.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 14439024.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 16027215.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 14648612.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 13639760.0
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2013",
+  "valeur": 0.781756446231
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2014",
+  "valeur": 0.997832947295251
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2015",
+  "valeur": 1.06675474783462
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2016",
+  "valeur": 0.860031075424033
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2017",
+  "valeur": 2.08361485997399
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2018",
+  "valeur": 1.64590872395887
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2019",
+  "valeur": 2.02744646419237
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2020",
+  "valeur": -7.44064589948231
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2021",
+  "valeur": 6.88233783360239
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2022",
+  "valeur": 2.71676264185913
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2023",
+  "valeur": 1.43921494437743
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2024",
+  "valeur": 1.19046798275883
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2025",
+  "valeur": 0.840949955479587
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2025-10",
+  "valeur": 2575.375
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2025-11",
+  "valeur": 1556.412
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2025-12",
+  "valeur": 1112.333
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-01",
+  "valeur": 1267.221
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-02",
+  "valeur": 1710.309
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-03",
+  "valeur": 3532.05
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-04",
+  "valeur": 4048.374
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-05",
+  "valeur": 4715.035
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-06",
+  "valeur": 5271.688
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-07",
+  "valeur": 5695.918
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-08",
+  "valeur": 4958.701
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-09",
+  "valeur": 4353.23
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "FR",
+  "periode": "2026-10",
+  "valeur": 2653.756
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2025-10",
+  "valeur": 44962.148
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2025-11",
+  "valeur": 50545.809
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2025-12",
+  "valeur": 56979.768
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-01",
+  "valeur": 57928.957
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-02",
+  "valeur": 50352.466
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-03",
+  "valeur": 51358.561
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-04",
+  "valeur": 44148.558
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-05",
+  "valeur": 43848.586
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-06",
+  "valeur": 42685.842
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-07",
+  "valeur": 44638.722
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-08",
+  "valeur": 40212.943
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-09",
+  "valeur": 37788.785
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "FR",
+  "periode": "2026-10",
+  "valeur": 41156.94
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2009",
+  "valeur": 13.9254447917153
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2010",
+  "valeur": 14.5810478721629
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2011",
+  "valeur": 12.408786699139
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2012",
+  "valeur": 15.7352836483431
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2013",
+  "valeur": 17.9488061402425
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2014",
+  "valeur": 17.4237595181707
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2015",
+  "valeur": 16.6908471384698
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2016",
+  "valeur": 18.394994482204
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2017",
+  "valeur": 17.4033928476067
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2018",
+  "valeur": 20.4232134519788
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2019",
+  "valeur": 20.6322385509945
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2020",
+  "valeur": 24.3619634665485
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "FR",
+  "periode": "2021",
+  "valeur": 22.8074034074034
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2013",
+  "valeur": 0.396995583779145
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2014",
+  "valeur": 2.18018602168017
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2015",
+  "valeur": 1.66300602334775
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2016",
+  "valeur": 2.22222216259371
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2017",
+  "valeur": 2.797906720551
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2018",
+  "valeur": 1.13569604599849
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2019",
+  "valeur": 0.977734697038784
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2020",
+  "valeur": -4.13191443239947
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2021",
+  "valeur": 3.90999994204108
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2022",
+  "valeur": 1.8092581243061
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2023",
+  "valeur": -0.869647578573321
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2024",
+  "valeur": -0.495851897260366
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2025",
+  "valeur": 0.239578342117881
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2025-10",
+  "valeur": 4712.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2025-11",
+  "valeur": 2910.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2025-12",
+  "valeur": 1940.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-01",
+  "valeur": 1993.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-02",
+  "valeur": 3022.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-03",
+  "valeur": 8746.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-04",
+  "valeur": 11530.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-05",
+  "valeur": 12939.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-06",
+  "valeur": 13234.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-07",
+  "valeur": 14233.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-08",
+  "valeur": 13390.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-09",
+  "valeur": 10473.0
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2025-10",
+  "valeur": 40384.684
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2025-11",
+  "valeur": 38098.854
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2025-12",
+  "valeur": 38678.781
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-01",
+  "valeur": 45089.447
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-02",
+  "valeur": 41090.062
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-03",
+  "valeur": 40987.31
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-04",
+  "valeur": 37490.219
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-05",
+  "valeur": 35888.679
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-06",
+  "valeur": 35895.822
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-07",
+  "valeur": 39404.847
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-08",
+  "valeur": 38525.103
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-09",
+  "valeur": 38543.139
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2009",
+  "valeur": 17.0317317412975
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2010",
+  "valeur": 17.6238311852413
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2011",
+  "valeur": 21.1830252657297
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2012",
+  "valeur": 23.7360619053531
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2013",
+  "valeur": 24.7569676577929
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2014",
+  "valeur": 26.8208650442971
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2015",
+  "valeur": 30.0329009777745
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2016",
+  "valeur": 30.0192636163635
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2017",
+  "valeur": 34.0095116739047
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2018",
+  "valeur": 35.6372215317549
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2019",
+  "valeur": 40.577541904412
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2020",
+  "valeur": 44.8396245103934
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "DE",
+  "periode": "2021",
+  "valeur": 39.832111961348
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2013",
+  "valeur": -1.42732224757626
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2014",
+  "valeur": 1.52048593647231
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2015",
+  "valeur": 4.06086672473866
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2016",
+  "valeur": 2.91515598595787
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2017",
+  "valeur": 2.89604207865007
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2018",
+  "valeur": 2.39541124478878
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2019",
+  "valeur": 1.96117850841711
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2020",
+  "valeur": -10.9400706350371
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2021",
+  "valeur": 6.68314420473001
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2022",
+  "valeur": 6.37031712129601
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2023",
+  "valeur": 2.46085796805582
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2024",
+  "valeur": 3.45525405630191
+ },
+ {
+  "marche": "SOL",
+  "id": "croissance_pib",
+  "geo": "ES",
+  "periode": "2025",
+  "valeur": 2.82495400578509
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2025-10",
+  "valeur": 4039.164
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2025-11",
+  "valeur": 3117.269
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2025-12",
+  "valeur": 2251.491
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-01",
+  "valeur": 2293.331
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-02",
+  "valeur": 2581.316
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-03",
+  "valeur": 4291.297
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-04",
+  "valeur": 5055.25
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-05",
+  "valeur": 6229.364
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-06",
+  "valeur": 7143.239
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-07",
+  "valeur": 7730.045
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-08",
+  "valeur": 7363.436
+ },
+ {
+  "marche": "SOL",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-09",
+  "valeur": 6291.876
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2025-10",
+  "valeur": 22485.855
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2025-11",
+  "valeur": 23028.209
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2025-12",
+  "valeur": 23687.884
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-01",
+  "valeur": 25914.35
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-02",
+  "valeur": 22217.934
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-03",
+  "valeur": 23650.451
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-04",
+  "valeur": 21096.926
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-05",
+  "valeur": 22578.929
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-06",
+  "valeur": 24864.35
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-07",
+  "valeur": 27717.438
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-08",
+  "valeur": 25925.533
+ },
+ {
+  "marche": "SOL",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-09",
+  "valeur": 24539.78
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2009",
+  "valeur": 26.077998778087
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2010",
+  "valeur": 33.4905995151346
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2011",
+  "valeur": 30.5731384019575
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2012",
+  "valeur": 30.4410803944105
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2013",
+  "valeur": 40.4694798533773
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2014",
+  "valeur": 40.9223064477361
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2015",
+  "valeur": 35.7115563292288
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2016",
+  "valeur": 39.3497749034651
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2017",
+  "valeur": 32.8920740155082
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2018",
+  "valeur": 38.7586900441607
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2019",
+  "valeur": 37.7724998810643
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2020",
+  "valeur": 44.5277230391878
+ },
+ {
+  "marche": "SOL",
+  "id": "part_renouvelable_elec",
+  "geo": "ES",
+  "periode": "2021",
+  "valeur": 47.0149136749395
+ }
+]

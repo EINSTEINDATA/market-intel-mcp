@@ -1,0 +1,54 @@
+# Market Intel MCP : de la source officielle à la décision
+
+*English below.*
+
+Une app de market intelligence qui va **de l'amont à l'aval** : elle tire les données de sources
+statistiques officielles, les structure par marché, puis les transforme en tableau de bord de
+**formation** (un nouvel employé apprend son marché) et en **pistes d'action** prescriptives.
+
+Projet réalisé par Jérôme Potvin ([Sigma Analytique](https://einsteindata.github.io/jeromepotvin/sigma.html))
+avec Claude (agents + MCP).
+
+## Le flux
+
+| Étape | Amont → aval | Où |
+|---|---|---|
+| 1. Sources | StatCan (WDS), Eurostat (JSON-stat), US Census (EITS), Banque mondiale | `mcp-market-intel/connecteurs/` |
+| 2. Accès | Serveur MCP « market-intel-data » : 10 outils (séries, concordance SCIAN/NAICS/NACE, ajout de segment, questions en français) | `mcp-market-intel/server.py` |
+| 3. Structure | Taxonomie secteur › marché › vertical › segment ; géographie ISO 3166 pays › province › ville | `*/fiche-marche.json`, `mcp-market-intel/pays.json` |
+| 4. Fiches de marché | Un dossier par marché : indicateurs, segments, acteurs, signaux, historique, formation, pistes | `distribution-electrique-canada/`, `solaire-stockage-canada/`, `pates-papier-canada/` |
+| 5. Assemblage | Fusion des fiches en jeux de données du dashboard | `agent/assembler.py` → `_dashboard/` |
+| 6. Usages | Formation (modules, glossaire, quiz), pistes d'action avec preuves, comparaisons entre pays (base 100) | dashboard |
+
+Mise à jour **à la demande** (procédure : `agent/procedure-maj-hebdo.md`). Feuille de route en 7 phases et
+journal de construction : `feuille-de-route/index.html`.
+
+## Essayer
+
+```bash
+pip install mcp
+python mcp-market-intel/server.py --test                       # teste les sources en direct
+python mcp-market-intel/server.py --segment PAP "boîtes" 322211 # ajoute un segment relié au SCIAN
+```
+Les données américaines exigent une clé gratuite US Census dans la variable `CENSUS_API_KEY`
+(jamais dans le dépôt). Installation dans Claude Desktop : `_installation/INSTALLER.md`.
+
+## Marchés inclus
+
+- **DME** : grossistes en matériel électrique, Canada (SCIAN 4161)
+- **SOL** : solaire et stockage, Canada
+- **PAP** : pâtes et papier, Canada vs Finlande, Suède, Allemagne, France (SCIAN 322, 3222)
+
+Les pistes d'action sont des analyses générées par IA à valider ; les chiffres viennent des sources citées.
+
+---
+
+## English
+
+A market-intelligence app that runs **upstream to downstream**: it pulls data from official statistics
+agencies (Statistics Canada, Eurostat, US Census, World Bank) through an MCP server, structures it by market
+(sector › market › vertical › segment, ISO 3166 geography), and turns it into a **training** dashboard for new
+hires and **prescriptive action items** backed by evidence. Segments can be added on demand and are linked to
+NAICS/SCIAN (North America) and NACE (EU) codes, so comparisons work across countries.
+
+Built by Jérôme Potvin ([Sigma Analytics](https://einsteindata.github.io/jeromepotvin/sigma.html)) with Claude.

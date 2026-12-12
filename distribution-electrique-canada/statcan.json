@@ -1,0 +1,1344 @@
+[
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "ventes_grossistes_elec",
+  "libelle": "Ventes des grossistes en matériel électrique",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "4161",
+   "naics": "4236",
+   "nace": "G4669"
+  },
+  "periode": "2026-09",
+  "valeur": 5183315.0,
+  "var_12_mois_pct": 17.9,
+  "var_unite": "%",
+  "ref": "20100074:1.20.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 4394565.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 4772074.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 4045546.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 3774612.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 3748654.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 3657465.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 4727221.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 4676085.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 4676878.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 5222437.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 5154427.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 4862319.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 5183315.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 5466580.0,
+  "var_12_mois_pct": 0.7,
+  "var_unite": "%",
+  "ref": "34100292:1.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 5425932.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 3976571.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 4143498.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 4008796.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 3874360.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 7003513.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 4535023.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 4751959.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 10774483.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 5151722.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 4961533.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 4665185.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 5466580.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 9481819.0,
+  "var_12_mois_pct": 9.2,
+  "var_unite": "%",
+  "ref": "34100292:1.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 8679554.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 6682252.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 6887750.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 5732615.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 6386600.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 9540694.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 8143739.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 8300361.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 9310497.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 8008231.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 8035618.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 7647716.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 9481819.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 1.74268536175708,
+  "var_12_mois_pct": -0.3,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:CA",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 2.32581356612762
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.87346675579731
+   },
+   {
+    "periode": "2015",
+    "valeur": 0.64997101491096
+   },
+   {
+    "periode": "2016",
+    "valeur": 1.03855091989323
+   },
+   {
+    "periode": "2017",
+    "valeur": 3.03383491841392
+   },
+   {
+    "periode": "2018",
+    "valeur": 2.74296341402246
+   },
+   {
+    "periode": "2019",
+    "valeur": 1.90843193887251
+   },
+   {
+    "periode": "2020",
+    "valeur": -5.03823342794087
+   },
+   {
+    "periode": "2021",
+    "valeur": 5.95052804984759
+   },
+   {
+    "periode": "2022",
+    "valeur": 4.69541985045903
+   },
+   {
+    "periode": "2023",
+    "valeur": 1.95308552199025
+   },
+   {
+    "periode": "2024",
+    "valeur": 2.04626605401701
+   },
+   {
+    "periode": "2025",
+    "valeur": 1.74268536175708
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "ventes_grossistes_elec",
+  "libelle": "Ventes des grossistes en matériel électrique",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "4161",
+   "naics": "4236",
+   "nace": "G4669"
+  },
+  "periode": "2026-09",
+  "valeur": 877396.0,
+  "var_12_mois_pct": 6.1,
+  "var_unite": "%",
+  "ref": "20100074:6.20.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 826621.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 921863.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 792903.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 587430.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 733739.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 729121.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 858130.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 822350.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 837929.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 899222.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 734162.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 890127.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 877396.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 869112.0,
+  "var_12_mois_pct": -6.7,
+  "var_unite": "%",
+  "ref": "34100292:6.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 931231.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 552348.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 486054.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 538450.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 415111.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 815002.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 1049684.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 788361.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 1436048.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 1053107.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 1075341.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 747537.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 869112.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 1765137.0,
+  "var_12_mois_pct": -19.6,
+  "var_unite": "%",
+  "ref": "34100292:6.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 2194965.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 1432406.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1221706.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 1442243.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 1599262.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 1820441.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 2361852.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 2040851.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 2432893.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 1691656.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 1760279.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 1957673.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 1765137.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "ventes_grossistes_elec",
+  "libelle": "Ventes des grossistes en matériel électrique",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "4161",
+   "naics": "4236",
+   "nace": "G4669"
+  },
+  "periode": "2026-09",
+  "valeur": 2546489.0,
+  "var_12_mois_pct": 28.5,
+  "var_unite": "%",
+  "ref": "20100074:7.20.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 1981795.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 2229761.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 1790019.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1779893.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 1623967.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 1618910.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 2288316.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 2252123.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 2262054.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 2554179.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 2678750.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 2354586.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 2546489.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 2886303.0,
+  "var_12_mois_pct": 29.6,
+  "var_unite": "%",
+  "ref": "34100292:7.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 2227168.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 1664610.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1908380.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 2219744.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 983736.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 2414769.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 2143184.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 2118030.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 6963244.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 2218330.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 1594022.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 1769148.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 2886303.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 3889594.0,
+  "var_12_mois_pct": 31.5,
+  "var_unite": "%",
+  "ref": "34100292:7.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 2958933.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 2102972.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 2591594.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 2121271.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 2303478.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 2573042.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 2697172.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 2877925.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 3117984.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 2824755.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 2873297.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 2798828.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 3889594.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC-MTL",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 525862.0,
+  "var_12_mois_pct": 10.8,
+  "var_unite": "%",
+  "ref": "34100292:24.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 474473.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 325714.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 179146.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 287580.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 201470.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 284139.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 460159.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 273132.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 892714.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 665915.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 429549.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 379586.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 525862.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC-MTL",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 921688.0,
+  "var_12_mois_pct": -5.3,
+  "var_unite": "%",
+  "ref": "34100292:24.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 973526.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 656564.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 463029.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 626190.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 631912.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 661664.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 1076923.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 776601.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 999539.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 663565.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 724696.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 716643.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 921688.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC-QUE",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 47609.0,
+  "var_12_mois_pct": -67.5,
+  "var_unite": "%",
+  "ref": "34100292:26.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 146586.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 81634.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 160124.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 109084.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 31852.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 96964.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 58549.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 34826.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 41208.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 138143.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 40423.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 58913.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 47609.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC-QUE",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 113214.0,
+  "var_12_mois_pct": -43.7,
+  "var_unite": "%",
+  "ref": "34100292:26.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 201191.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 165380.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 267699.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 386941.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 165083.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 225182.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 334094.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 259319.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 309615.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 257055.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 145976.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 293568.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 113214.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON-TOR",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 909193.0,
+  "var_12_mois_pct": -27.8,
+  "var_unite": "%",
+  "ref": "34100292:45.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 1258430.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 942453.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1029984.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 1618579.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 441821.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 1514085.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 1067283.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 746218.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 5523478.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 1019686.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 779444.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 932016.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 909193.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON-TOR",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 1827673.0,
+  "var_12_mois_pct": 66.2,
+  "var_unite": "%",
+  "ref": "34100292:45.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 1099580.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 707306.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1372268.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 1101035.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 1344138.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 1338225.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 1290061.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 1233349.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 1358713.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 1358354.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 996068.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 1095566.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 1827673.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "ventes_grossistes_elec",
+  "libelle": "Ventes des grossistes en appareils et produits électriques et électroniques (NAICS 4236, plus large : inclut l'électronique)",
+  "unite": "M$US",
+  "connecteur": "census_us",
+  "agence": "US Census Bureau",
+  "classification": {
+   "scian": "4161",
+   "naics": "4236",
+   "nace": "G4669"
+  },
+  "periode": "2026-10",
+  "valeur": 125575.0,
+  "var_12_mois_pct": 43.4,
+  "var_unite": "%",
+  "ref": "mwts:US",
+  "source": "https://www.census.gov/wholesale/index.html",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 87565.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 80153.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 87304.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 82894.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 84828.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 95982.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 93025.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 102886.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 109925.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 104146.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 108528.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 121877.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 125575.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 2.16138195623856,
+  "var_12_mois_pct": -0.6,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:US",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 2.11783009443471
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.52381981757846
+   },
+   {
+    "periode": "2015",
+    "valeur": 2.94555045227337
+   },
+   {
+    "periode": "2016",
+    "valeur": 1.81945147909089
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.45762230126449
+   },
+   {
+    "periode": "2018",
+    "valeur": 2.96650506701943
+   },
+   {
+    "periode": "2019",
+    "valeur": 2.58382533052225
+   },
+   {
+    "periode": "2020",
+    "valeur": -2.081375977796
+   },
+   {
+    "periode": "2021",
+    "valeur": 6.15202247867526
+   },
+   {
+    "periode": "2022",
+    "valeur": 2.52421385073222
+   },
+   {
+    "periode": "2023",
+    "valeur": 2.93436322440155
+   },
+   {
+    "periode": "2024",
+    "valeur": 2.79318715363841
+   },
+   {
+    "periode": "2025",
+    "valeur": 2.16138195623856
+   }
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "_lisez_moi": "Fiche pays : qui publie les chiffres, avec quelle classification et quel découpage géo. Le connecteur indique quel module de connecteurs/ parle à cette agence. « * » = repli pour tout pays sans agence branchée.",
+  "CA": {"nom": "Canada", "agence": "Statistique Canada", "connecteur": "statcan", "classification": "SCIAN", "geo": ["pays", "province (ISO CA-QC)", "RMR (CA-QC-MTL)"], "devise": "CAD"},
+  "US": {"nom": "États-Unis", "agence": "US Census Bureau", "connecteur": "census_us", "classification": "NAICS", "geo": ["pays", "État (US-NY)", "MSA"], "devise": "USD"},
+  "FR": {"nom": "France", "agence": "Eurostat (et INSEE)", "connecteur": "eurostat", "classification": "NACE (NAF)", "geo": ["pays", "région NUTS 1/2 (FR1, FR10)", "aire urbaine"], "devise": "EUR"},
+  "DE": {"nom": "Allemagne", "agence": "Eurostat (et Destatis)", "connecteur": "eurostat", "classification": "NACE (WZ)", "geo": ["pays", "Land NUTS 1", "NUTS 3"], "devise": "EUR"},
+  "ES": {"nom": "Espagne", "agence": "Eurostat (et INE)", "connecteur": "eurostat", "classification": "NACE (CNAE)", "geo": ["pays", "communauté NUTS 2", "province NUTS 3"], "devise": "EUR"},
+  "*":  {"nom": "Tout autre pays", "agence": "Banque mondiale", "connecteur": "banque_mondiale", "classification": "CITI (pivot)", "geo": ["pays (ISO 3166 alpha-2)"], "devise": "USD"}
+}

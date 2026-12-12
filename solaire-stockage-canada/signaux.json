@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-12-10",
+  "type": "Prix",
+  "signal": "BNEF : le coût des systèmes de stockage ne baisse que de 9 % en 2026, et les blocs-batteries nord-américains augmentent de 16 % à cause des tarifs douaniers",
+  "impact": "Les projets solaire + stockage et les soumissions aux appels d'offres coûtent plus cher",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA",
+  "force": "normal",
+  "source": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-08-28",
+  "type": "Politique",
+  "signal": "Tarifs américains de 50 % ; Ottawa réitère l'objectif de doubler le réseau avec de l'énergie propre",
+  "impact": "Pousse les plans nationaux de renouvelables et de transmission, mais rend les prévisions plus incertaines",
+  "code": "ENR.SOL",
+  "geo": "CA",
+  "force": "fort",
+  "source": "https://pv-magazine-usa.com/2026/08/28/canadas-solar-sector-sees-growing-momentum-across-differing-provincial-markets/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-08-28",
+  "type": "Politique",
+  "signal": "La Colombie-Britannique remplace la mesure nette par un tarif fixe de 0,10 $/kWh ; le Québec offre 1 000 $/kW",
+  "impact": "Le résidentiel se fragmente selon la province ; les systèmes couplés au stockage sont favorisés",
+  "code": "ENR.SOL.RES",
+  "geo": "CA",
+  "force": "normal",
+  "source": "https://pv-magazine-usa.com/2026/08/28/canadas-solar-sector-sees-growing-momentum-across-differing-provincial-markets/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-07-04",
+  "type": "Politique",
+  "signal": "RNCan investit 26 M$ dans 17 projets en Alberta et en Saskatchewan, dont du solaire et du stockage autochtones",
+  "impact": "Prépare un pipeline de projets autochtones dans l'Ouest (surtout des études)",
+  "code": "ENR.SOL.SPU",
+  "geo": "CA-AB",
+  "force": "normal",
+  "source": "https://www.canada.ca/en/natural-resources-canada/news/2026/07/backgrounder-canada-invests-in-clean-energy-in-alberta-and-saskatchewan.html",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-06-23",
+  "type": "Projet",
+  "signal": "Neoen remporte 200 MW / 1 600 MWh de stockage près de Dryden (LT2), avec la Première Nation Eagle Lake",
+  "impact": "Le partenariat autochtone devient la norme pour les grands projets de stockage",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "normal",
+  "source": "https://www.energy-storage.news/neoen-awarded-capacity-contract-for-1600mwh-ontario-bess-through-lt2-procurement/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-06-19",
+  "type": "Appel d'offres",
+  "signal": "L'IESO attribue 640 MW de stockage (LT2, contrats de 20 ans)",
+  "impact": "Prix en baisse de 36 % ; l'Ontario vise plus de 3 500 MW de stockage d'ici 2030",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "fort",
+  "source": "https://ieso.ca/Sector-Participants/IESO-News/2026/06/June-18---Long-Term-2-Capacity-Stream-Results-Announced",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-04-15",
+  "type": "Appel d'offres",
+  "signal": "Premier appel d'offres solaire d'Hydro-Québec : 60 offres pour 481 MW",
+  "impact": "L'offre dépasse la cible de 300 MW ; 40 % des projets ont un partenaire municipal ou autochtone",
+  "code": "ENR.SOL.SPU",
+  "geo": "CA-QC",
+  "force": "fort",
+  "source": "https://news.hydroquebec.com/news/press-releases/all-quebec/hydro-quebec-first-solar-farm-tender-call-projects-received-totalling-nearly-500.html",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-03-25",
+  "type": "Fusion-acquisition",
+  "signal": "Brookfield et La Caisse vont racheter Boralex pour environ 9 G$ CA",
+  "impact": "Le plus grand développeur de stockage canadien passe sous contrôle privé",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-QC",
+  "force": "fort",
+  "source": "https://www.ess-news.com/2026/03/25/brookfield-la-caisse-acquiring-canadas-biggest-bess-developer-in-6-5-billion-deal/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-02-13",
+  "type": "Politique",
+  "signal": "Ottawa consulte sur une exigence de contenu canadien pour les crédits d'impôt en technologies propres",
+  "impact": "Pourrait avantager les fabricants canadiens et changer les coûts des projets",
+  "code": "ENR.SOL",
+  "geo": "CA",
+  "force": "normal",
+  "source": "https://www.canada.ca/en/department-finance/news/2026/02/government-launches-consultations-on-potential-domestic-content-requirement-for-clean-technology-and-clean-electricity-investment-tax-credits.html",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-12"
+ }
+]

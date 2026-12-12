@@ -1,0 +1,119 @@
+[
+ {
+  "segment": "Industriel",
+  "tendance": "En hausse",
+  "detail": "Demande renforcée, centres de données en tête",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
+  "code": "ENR.DME.IND",
+  "geo": "CA",
+  "marche": "DME"
+ },
+ {
+  "segment": "Commercial",
+  "tendance": "Stable",
+  "detail": "Demande stable selon la majorité des répondants",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
+  "code": "ENR.DME.COM",
+  "geo": "CA",
+  "marche": "DME"
+ },
+ {
+  "segment": "Institutionnel",
+  "tendance": "Stable",
+  "detail": "Stable au T3, mais permis institutionnels en recul (-171 M$ en sept.)",
+  "source": "https://electricalindustry.ca/latest-articles/multi-family-construction-intentions-sept-26/",
+  "code": "ENR.DME.INS",
+  "geo": "CA",
+  "marche": "DME"
+ },
+ {
+  "segment": "Résidentiel",
+  "tendance": "En baisse",
+  "detail": "Faiblesse persistante, permis multifamiliaux -529 M$ en sept.",
+  "source": "https://electricalindustry.ca/latest-articles/multi-family-construction-intentions-sept-26/",
+  "code": "ENR.DME.RES",
+  "geo": "CA",
+  "marche": "DME"
+ },
+ {
+  "segment": "Emballage et carton",
+  "tendance": "En hausse",
+  "detail": "Le commerce électronique continue de soutenir le carton d'emballage (conteneurboard), mais la croissance ralentit par rapport aux années récentes.",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.EMB"
+ },
+ {
+  "segment": "Papiers tissu",
+  "tendance": "En hausse",
+  "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne.",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.HYG"
+ },
+ {
+  "segment": "Impression et papier journal",
+  "tendance": "En baisse",
+  "detail": "Le Canada reste premier producteur de papier journal mais la production tend vers zéro; le papier graphique recule depuis les années 2000.",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.IMP"
+ },
+ {
+  "segment": "Export de pâte vers la Chine",
+  "tendance": "En baisse",
+  "detail": "Valeur des exportations de pâte de la C.-B. en baisse de 10 % en 2025 en raison d'une demande plus faible en Chine; prix NBSK net Chine à 645 $ US/t au T3 2026 (-6,5 % sur un an).",
+  "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.EXP"
+ },
+ {
+  "segment": "Transformation (boîtes, contenants, tubes et mandrins)",
+  "tendance": "En hausse",
+  "detail": "Les transformateurs vendent environ 14,6 G$ sur 12 mois (la moitié de l'industrie du papier), en hausse de 3,2 % sur un an en septembre ; les contenants en carton font 7,0 G$ (+2,4 %).",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.EMB.TRA"
+ },
+ {
+  "segment": "Résidentiel",
+  "tendance": "En hausse",
+  "detail": "Accélération en 2025 : le programme Maisons plus vertes a soutenu plus de 50 000 foyers (environ 500 MW) avant de prendre fin en octobre 2025. Hydro-Québec offre 1 000 $/kW depuis avril.",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "code": "ENR.SOL.RES",
+  "marche": "SOL",
+  "geo": "CA"
+ },
+ {
+  "segment": "Commercial",
+  "tendance": "En hausse",
+  "detail": "2025, année charnière pour le derrière-le-compteur. L'Alberta compte environ 100 MW installés derrière le compteur.",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "code": "ENR.SOL.COM",
+  "marche": "SOL",
+  "geo": "CA"
+ },
+ {
+  "segment": "Industriel",
+  "tendance": "En hausse",
+  "detail": "Excellente année pour les grosses batteries industrielles, mais le coût et les délais de raccordement freinent. Aucun chiffre isolé n'est publié.",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "code": "ENR.SOL.IND",
+  "marche": "SOL",
+  "geo": "CA"
+ },
+ {
+  "segment": "Services publics",
+  "tendance": "En hausse",
+  "detail": "Seulement 57 MW de grands parcs ajoutés en 2025, mais environ 750 MW en construction et des appels d'offres dans 9 provinces, dont Hydro-Québec (300 MW).",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "code": "ENR.SOL.SPU",
+  "marche": "SOL",
+  "geo": "CA"
+ }
+]

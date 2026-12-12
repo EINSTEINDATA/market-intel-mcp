@@ -1,0 +1,72 @@
+[
+ {
+  "priorite": 1,
+  "type": "Croissance",
+  "piste": "Bâtir une offre dédiée aux centres de données en Ontario et au Québec",
+  "pourquoi": "Les centres de données tirent la demande industrielle, l'Ontario publie un cadre pour ces projets et les ventes des grossistes ontariens sont en forte hausse.",
+  "preuves": "Sondage ÉFC T3 (industriel en hausse, centres de données en tête) ; cadre ontarien (7 déc. 2026) ; StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.)",
+  "action": "Équipe projets dédiée (distribution d'énergie, câbles, datacom), entente avec 2 ou 3 entrepreneurs spécialisés, stock de transformateurs et appareillage à long délai.",
+  "suivi": "Permis non résidentiels Ontario ; projets de plus de 500 M$ dans les signaux",
+  "code": "ENR.DME.CDD.PWR",
+  "geo": "CA-ON",
+  "horizon": "6-18 mois",
+  "marche": "DME",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 1,
+  "type": "Défense",
+  "piste": "Protéger les comptes industriels face à l'arrivée des fabricants dans la distribution",
+  "pourquoi": "WEG prend le contrôle de V. J. Pamensky : un fabricant peut maintenant vendre directement aux mines, au pétrole et au manufacturier.",
+  "preuves": "Signal fort du 9 déc. 2026 (WEG, 120,2 M$) ; consolidation continue (Rexel, Sonepar, Wesco)",
+  "action": "Repérer les comptes moteurs et automatisation à risque, proposer services (inventaire en consignation, réparation, formation), sécuriser les ententes de marques concurrentes.",
+  "suivi": "Nouveaux signaux d'acquisition ; part des ventes du segment AUT",
+  "code": "ENR.DME.IND.AUT",
+  "geo": "CA",
+  "horizon": "0-6 mois",
+  "marche": "DME",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 2,
+  "type": "Développement de marché",
+  "piste": "Prioriser le non résidentiel à Montréal plutôt que le résidentiel au Québec",
+  "pourquoi": "Au Québec, le résidentiel recule nettement alors que le non résidentiel montréalais progresse.",
+  "preuves": "StatCan (oct.) : permis résidentiels Québec -19,6 %, Montréal non résidentiel +10,8 % sur 12 mois. À confirmer sur 3 mois : un mois isolé est volatil.",
+  "action": "Réaffecter du temps de représentants vers les entrepreneurs commerciaux et institutionnels de Montréal ; suivre les appels d'offres publics.",
+  "suivi": "Permis non résidentiels CA-QC-MTL chaque mois",
+  "code": "ENR.DME.COM",
+  "geo": "CA-QC-MTL",
+  "horizon": "3-12 mois",
+  "marche": "DME",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 2,
+  "type": "Croissance",
+  "piste": "Se positionner sur l'électrification et le réseau (services publics)",
+  "pourquoi": "La demande d'électricité pourrait plus que doubler en 25 ans, ce qui entraîne des investissements massifs en réseau.",
+  "preuves": "Signal du 28 nov. 2025 (demande d'électricité) ; appels d'offres Hydro-Québec (marché SOL)",
+  "action": "Offre services publics (câble moyenne tension, appareillage), qualification fournisseur auprès d'Hydro-Québec et des distributeurs ontariens.",
+  "suivi": "Appels d'offres des services publics dans les signaux",
+  "code": "ENR.DME.SPU.PWR",
+  "geo": "CA",
+  "horizon": "12-36 mois",
+  "marche": "DME",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 3,
+  "type": "Risque",
+  "piste": "Prévoir la hausse des coûts des matériaux et des tarifs douaniers",
+  "pourquoi": "L'indice NEMA baisse et les répondants citent l'inflation des matériaux et les tarifs.",
+  "preuves": "NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026)",
+  "action": "Clauses d'ajustement de prix sur les soumissions longues, achats anticipés sur les familles exposées (cuivre, acier), sources de rechange.",
+  "suivi": "Indice NEMA ; prix du cuivre",
+  "code": "ENR.DME.CAB",
+  "geo": "CA",
+  "horizon": "0-6 mois",
+  "marche": "DME",
+  "statut": "Analyse Claude à valider"
+ }
+]

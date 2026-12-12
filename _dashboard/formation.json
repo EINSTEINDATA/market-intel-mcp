@@ -1,0 +1,518 @@
+[
+ {
+  "type": "module",
+  "ordre": 1,
+  "titre": "Ce que fait un grossiste en matériel électrique",
+  "duree_min": 5,
+  "contenu": "Le grossiste achète en volume auprès des fabricants (Schneider, Eaton, ABB, Siemens, Southwire…) et revend aux entrepreneurs électriciens, aux industriels, aux institutions et aux services publics. Sa valeur : stock disponible près du chantier, crédit, livraison rapide, conseil technique et logistique de projet.",
+  "a_retenir": "Le client principal est l'entrepreneur électricien, pas le consommateur. On gagne sur la disponibilité, le service et la relation, pas seulement sur le prix.",
+  "section": "intro",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "La taille du marché et son rythme",
+  "duree_min": 4,
+  "contenu": "Le marché canadien pèse environ 30,5 G$, en croissance moyenne de 2,6 % par an depuis 2021, soit un marché mûr qui suit la construction et l'investissement industriel. Les ventes mensuelles de StatCan (catégorie qui inclut aussi plomberie et CVC) donnent le pouls à court terme.",
+  "a_retenir": "Croissance lente en moyenne, mais forte selon le vertical et la région : c'est là que se jouent les ventes.",
+  "section": "kpis",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Qui achète : les 7 verticaux",
+  "duree_min": 5,
+  "contenu": "Résidentiel, commercial, institutionnel, industriel et manufacturier, centres de données, ressources (mines, pétrole et gaz), services publics. Aujourd'hui l'industriel et les centres de données tirent la demande ; le résidentiel recule avec le multifamilial.",
+  "a_retenir": "Chaque vertical a ses produits, ses cycles et ses décideurs : apprends à reconnaître dans quel vertical se trouve chaque client.",
+  "section": "segments",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "Ce qu'on vend : les 7 segments de produits",
+  "duree_min": 4,
+  "contenu": "Distribution d'énergie (disjoncteurs, panneaux, transformateurs), fils et câbles, éclairage et contrôles, automatisation et moteurs, datacom et sécurité, renouvelables et recharge VE, outils et fournitures. Les fils et câbles suivent le prix du cuivre ; l'automatisation suit l'investissement industriel.",
+  "a_retenir": "Le code segment (PWR, CAB, LUM, AUT, DAT, REN, OUT) relie chaque fait du dashboard à une famille de produits.",
+  "section": "segments",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 5,
+  "titre": "Les grands joueurs et la consolidation",
+  "duree_min": 6,
+  "contenu": "Quatre groupes internationaux dominent : Sonepar (Lumen, Gescan…), Rexel (Westburne, Nedco), Wesco (EECOL) et CED (Guillevin), plus Graybar. Ils achètent les indépendants régionaux depuis des années (Robertson, Independent Electric Supply, Electro-Mag). Nouveau : des fabricants entrent dans la distribution (WEG achète 51 % de V. J. Pamensky).",
+  "a_retenir": "Chaque acquisition change qui sert quels clients : surveille les signaux « Fort ».",
+  "section": "acteurs",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 6,
+  "titre": "Lire les indicateurs avancés",
+  "duree_min": 5,
+  "contenu": "Les permis de bâtir annoncent les chantiers de 6 à 18 mois à l'avance. Le sondage trimestriel d'ÉFC et l'indice NEMA mesurent la confiance des fabricants et distributeurs. Les ventes des grossistes (StatCan) confirment ce qui se passe réellement. Un mois isolé est bruité : regarde la tendance sur 3 mois et la comparaison avec l'an dernier.",
+  "a_retenir": "Permis = demain, confiance = humeur, ventes = aujourd'hui.",
+  "section": "statcan",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 7,
+  "titre": "Les géographies qui comptent",
+  "duree_min": 4,
+  "contenu": "L'Ontario est le plus gros marché et le plus dynamique en ce moment (ventes des grossistes +28,5 % sur un an en septembre). Le Québec croît plus lentement (+6,1 %) ; Montréal tient grâce au non résidentiel. Les grands projets (centres de données, réseau d'Hydro-Québec) concentrent la demande dans quelques régions.",
+  "a_retenir": "Toujours situer un client : pays, province, ville. Les codes CA-QC-MTL du dashboard font ce travail.",
+  "section": "statcan",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Grossiste-distributeur",
+  "definition": "Intermédiaire qui achète aux fabricants et revend aux entrepreneurs et aux industriels, avec stock, crédit et livraison.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Entrepreneur électricien",
+  "definition": "Client principal du grossiste : il installe le matériel sur les chantiers et choisit souvent la marque.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Spécification (spec)",
+  "definition": "Choix des produits inscrit par l'ingénieur dans les plans d'un projet ; être « spécifié » donne un grand avantage.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Vertical",
+  "definition": "Type de client qui achète (ex. centres de données, institutionnel).",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Segment",
+  "definition": "Famille de produits vendus (ex. fils et câbles, automatisation).",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "SCIAN 41611",
+  "definition": "Code de classification des grossistes-marchands de matériel électrique au Canada (NAICS 423610 aux États-Unis).",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Permis de bâtir",
+  "definition": "Autorisation de construire publiée chaque mois par StatCan ; indicateur avancé de la demande.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Solde d'opinion",
+  "definition": "Part des répondants qui prévoient une hausse moins la part qui prévoit une baisse.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Non désaisonnalisé",
+  "definition": "Donnée brute, influencée par la saison ; on la compare donc au même mois de l'an dernier.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Consolidation",
+  "definition": "Rachat des distributeurs indépendants par les grands groupes, qui réduit le nombre de joueurs.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 1,
+  "question": "Qui est le client principal d'un grossiste en matériel électrique ?",
+  "choix": [
+   "Le consommateur",
+   "L'entrepreneur électricien",
+   "Le fabricant"
+  ],
+  "bonne": 1,
+  "explication": "L'entrepreneur achète et installe ; c'est lui que le grossiste sert au quotidien.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 2,
+  "question": "Quel indicateur annonce la demande de 6 à 18 mois à l'avance ?",
+  "choix": [
+   "Les ventes des grossistes",
+   "Les permis de bâtir",
+   "Le prix du cuivre"
+  ],
+  "bonne": 1,
+  "explication": "Un permis précède le chantier, donc l'achat de matériel.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "À quel groupe appartient la bannière Westburne ?",
+  "choix": [
+   "Sonepar",
+   "Rexel",
+   "Wesco"
+  ],
+  "bonne": 1,
+  "explication": "Rexel Canada exploite Westburne et Nedco.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 4,
+  "question": "Quel vertical tire la demande industrielle en ce moment ?",
+  "choix": [
+   "Les centres de données",
+   "Le résidentiel",
+   "Le commerce de détail"
+  ],
+  "bonne": 0,
+  "explication": "Les répondants ÉFC citent les centres de données en tête.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 5,
+  "question": "Pourquoi compare-t-on une série StatCan au même mois de l'an dernier ?",
+  "choix": [
+   "Parce qu'elle est non désaisonnalisée",
+   "Parce que StatCan l'exige",
+   "Pour gonfler la croissance"
+  ],
+  "bonne": 0,
+  "explication": "Sans désaisonnalisation, comparer deux mois qui se suivent mélange la saison et la tendance.",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 1,
+  "titre": "De l'arbre au carton : la chaîne de valeur",
+  "duree_min": 5,
+  "contenu": "Les copeaux et le bois rond des scieries deviennent de la pâte (kraft, mécanique ou fluff). La pâte est vendue telle quelle (pâte commerciale, surtout exportée) ou transformée sur place en papier journal, papiers d'impression, carton-caisse, carton plat ou papiers tissu. Les transformateurs en font ensuite des boîtes, des sacs ou des rouleaux. Les transformateurs (SCIAN 3222) achètent ce papier et ce carton pour fabriquer boîtes, contenants, sacs, tubes et mandrins.",
+  "a_retenir": "La pâte dépend des scieries pour sa fibre : quand le bois d'œuvre ralentit, les copeaux se raréfient et coûtent plus cher.",
+  "section": "intro",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "La taille du marché et son poids régional",
+  "duree_min": 4,
+  "contenu": "L'industrie du papier (SCIAN 322) vend environ 29,7 G$ par an au Canada selon StatCan. Le Québec en fait environ le tiers (10,4 G$) et compte près de la moitié des usines de pâte, papier et carton. La Colombie-Britannique est le cœur de la pâte kraft de résineux exportée.",
+  "a_retenir": "Québec = papier, carton et tissu ; Colombie-Britannique = pâte d'exportation.",
+  "section": "kpis",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Qui achète : les 6 verticaux",
+  "duree_min": 5,
+  "contenu": "Transformateurs d'emballage (boîtes, sacs), fabricants de papiers tissu et d'hygiène, imprimeurs et éditeurs, commerce de détail et en ligne, agroalimentaire, et acheteurs étrangers de pâte (Chine d'abord). L'emballage et le tissu progressent ; l'impression et le papier journal reculent depuis des années.",
+  "a_retenir": "Le commerce en ligne et l'hygiène tirent la demande ; le papier graphique est un marché en déclin structurel.",
+  "section": "segments",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "Ce qu'on vend : les 7 segments",
+  "duree_min": 4,
+  "contenu": "Pâte kraft blanchie de résineux (NBSK, la référence mondiale de prix), pâte de feuillus et fluff, papier journal, papiers d'impression et d'écriture, carton-caisse et carton plat, papiers tissu, papiers spécialisés et bioproduits.",
+  "a_retenir": "Le prix de la NBSK en Chine est le thermomètre du secteur : surveille-le chaque trimestre.",
+  "section": "kpis",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 5,
+  "titre": "Les grands joueurs",
+  "duree_min": 6,
+  "contenu": "Domtar (ex-Paper Excellence, qui a absorbé Resolute) est le plus gros. Kruger et Cascades, deux familles québécoises, misent sur le tissu et l'emballage. Mercer, Canfor et Atlas (ex-usines de West Fraser) font de la pâte en Colombie-Britannique et en Alberta. Irving domine au Nouveau-Brunswick.",
+  "a_retenir": "La propriété change vite (rachats, recapitalisations) : vérifie toujours qui possède l'usine aujourd'hui.",
+  "section": "acteurs",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 6,
+  "titre": "Pourquoi les usines ferment",
+  "duree_min": 5,
+  "contenu": "Depuis 2022, 4,7 Mt de capacité de pâte de résineux ont fermé au Canada : Crofton (2025), Northwood et Howe Sound (2026). Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
+  "a_retenir": "Une fermeture de scierie peut annoncer une fermeture de papetière quelques mois plus tard.",
+  "section": "signaux",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 7,
+  "titre": "Lire les indicateurs et se comparer",
+  "duree_min": 4,
+  "contenu": "Les ventes mensuelles de StatCan donnent le pouls par province. L'indice de production d'Eurostat permet de comparer le Canada à la Finlande et à la Suède, ses grands concurrents nordiques. Un mois isolé est bruité : compare au même mois l'an dernier et regarde la tendance.",
+  "a_retenir": "Ventes StatCan = santé de l'industrie ; prix NBSK = rentabilité ; Finlande et Suède = concurrence directe.",
+  "section": "comparer",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "NBSK",
+  "definition": "Northern Bleached Softwood Kraft : pâte kraft blanchie de résineux du Nord, la référence mondiale de prix.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Pâte commerciale",
+  "definition": "Pâte vendue à d'autres papetiers plutôt que transformée dans la même usine.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "BCTMP",
+  "definition": "Pâte chimico-thermomécanique blanchie, faite surtout de feuillus (ex. Meadow Lake).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Carton-caisse",
+  "definition": "Carton ondulé des boîtes d'expédition (containerboard).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Fibre",
+  "definition": "Bois, copeaux ou papier recyclé qui sert à faire la pâte ; premier poste de coût.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Arrêt indéfini",
+  "definition": "Usine arrêtée sans date de reprise, mais pas fermée définitivement (ex. Howe Sound).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Droits compensateurs",
+  "definition": "Taxes américaines sur le bois d'œuvre canadien, qui fragilisent les scieries et donc l'approvisionnement en copeaux.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "SCIAN 322",
+  "definition": "Fabrication du papier au Canada (NAICS 322 aux États-Unis, NACE 17 en Europe).",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 1,
+  "question": "Quel prix sert de thermomètre au secteur ?",
+  "choix": [
+   "Le papier journal à New York",
+   "La pâte NBSK en Chine",
+   "Le carton en Europe"
+  ],
+  "bonne": 1,
+  "explication": "La NBSK est la référence mondiale ; la Chine est le plus grand acheteur.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 2,
+  "question": "Pourquoi une fermeture de scierie inquiète-t-elle une papetière ?",
+  "choix": [
+   "Elle perd des clients",
+   "Elle perd sa fibre (copeaux)",
+   "Elle perd ses employés"
+  ],
+  "bonne": 1,
+  "explication": "Les papetières utilisent les copeaux des scieries ; moins de sciage = fibre rare et chère.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "Quels segments progressent ?",
+  "choix": [
+   "Impression et papier journal",
+   "Emballage et tissu",
+   "Tous"
+  ],
+  "bonne": 1,
+  "explication": "Le commerce en ligne et l'hygiène soutiennent l'emballage et le tissu.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 4,
+  "question": "Quelle entreprise a absorbé Resolute ?",
+  "choix": [
+   "Kruger",
+   "Cascades",
+   "Domtar (ex-Paper Excellence)"
+  ],
+  "bonne": 2,
+  "explication": "Paper Excellence a acheté Resolute puis pris le nom de Domtar en 2024.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 5,
+  "question": "Quelle province fait environ le tiers des ventes du papier ?",
+  "choix": [
+   "Québec",
+   "Ontario",
+   "Colombie-Britannique"
+  ],
+  "bonne": 0,
+  "explication": "Environ 10,4 G$ sur 29,7 G$ selon StatCan.",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 8,
+  "titre": "Les transformateurs : boîtes, contenants, tubes",
+  "duree_min": 4,
+  "contenu": "La moitié de l'industrie du papier est de la transformation : environ 14,6 G$ de ventes sur 12 mois, dont 7,0 G$ de contenants en carton. L'Ontario en fait près de la moitié, le Québec environ le tiers. Les joueurs vont des grands intégrés (Cascades) aux spécialistes régionaux comme Northrich à Granby (tubes, mandrins et cornières en carton recyclé). Ces transformateurs sont des clients des usines de carton et, de plus en plus, s'intègrent en amont (Northrich a acheté une usine de papier au Vermont).",
+  "a_retenir": "La transformation suit la demande d'emballage, plus stable que la pâte : c'est le côté en croissance du marché.",
+  "section": "segments",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Transformateur",
+  "definition": "Entreprise qui transforme le papier et le carton en produits finis : boîtes, contenants, sacs, tubes, mandrins (SCIAN 3222).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Mandrin",
+  "definition": "Tube de carton autour duquel on enroule le papier, le tissu, les rubans ou les films.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 6,
+  "question": "Quelle part des ventes de l'industrie du papier vient de la transformation ?",
+  "choix": [
+   "Environ 10 %",
+   "Environ la moitié",
+   "Presque tout"
+  ],
+  "bonne": 1,
+  "explication": "Environ 14,6 G$ sur 29,7 G$ selon StatCan.",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 1,
+  "titre": "La chaîne de valeur du solaire et du stockage",
+  "duree_min": 5,
+  "contenu": "Fabricants de modules, onduleurs et batteries ; développeurs et producteurs indépendants (Boralex, Innergex) ; intégrateurs et installateurs ; acheteurs : services publics (Hydro-Québec), opérateurs de réseau (IESO), entreprises et ménages.",
+  "a_retenir": "Les grands volumes passent par les appels d'offres des services publics ; le résidentiel dépend des programmes d'aide.",
+  "section": "intro",
+  "marche": "SOL"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "Où en est le Canada",
+  "duree_min": 4,
+  "contenu": "Environ 5 400 MW de solaire et près de 1 GW de stockage installés. Le solaire reste petit à l'échelle du pays : le Québec produit très peu de solaire, l'Ontario et l'Alberta mènent. La prévision vise 26 GW de solaire en 2035.",
+  "a_retenir": "Petit marché aujourd'hui, croissance forte attendue, portée par les appels d'offres.",
+  "section": "kpis",
+  "marche": "SOL"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Comment se gagnent les grands projets",
+  "duree_min": 5,
+  "contenu": "Appels d'offres publics : LT2 de l'IESO en Ontario (640 MW de stockage, contrats de 20 ans), premier appel solaire d'Hydro-Québec (481 MW offerts). Les partenariats avec les Premières Nations sont souvent un critère.",
+  "a_retenir": "Suivre le calendrier des appels d'offres, c'est suivre le marché.",
+  "section": "signaux",
+  "marche": "SOL"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "Les risques à surveiller",
+  "duree_min": 4,
+  "contenu": "Tarifs américains et contenu canadien exigé pour les crédits d'impôt ; coût des batteries qui ne baisse presque plus en Amérique du Nord ; délais de raccordement au réseau.",
+  "a_retenir": "La politique commerciale peut changer la rentabilité d'un projet du jour au lendemain.",
+  "section": "signaux",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "MW et MWh",
+  "definition": "MW = puissance (capacité installée) ; MWh = énergie produite ou stockée sur une durée.",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "LT2",
+  "definition": "Deuxième appel d'offres de long terme de l'IESO (Ontario) pour de nouvelles capacités.",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "Derrière le compteur",
+  "definition": "Installation chez le client (maison, usine), qui réduit sa facture plutôt que de vendre au réseau.",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "Mesurage net",
+  "definition": "Crédit accordé pour l'électricité renvoyée au réseau ; en voie d'être remplacé par des tarifs fixes en Colombie-Britannique.",
+  "marche": "SOL"
+ },
+ {
+  "type": "quiz",
+  "ordre": 1,
+  "question": "Quel organisme a attribué 640 MW de stockage en 2026 ?",
+  "choix": [
+   "Hydro-Québec",
+   "L'IESO",
+   "RNCan"
+  ],
+  "bonne": 1,
+  "explication": "L'IESO (Ontario), par l'appel d'offres LT2.",
+  "marche": "SOL"
+ },
+ {
+  "type": "quiz",
+  "ordre": 2,
+  "question": "Que mesure un MWh ?",
+  "choix": [
+   "Une puissance",
+   "Une énergie",
+   "Un prix"
+  ],
+  "bonne": 1,
+  "explication": "Le MW est une puissance ; le MWh, une énergie sur une durée.",
+  "marche": "SOL"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "Quel risque touche le coût des batteries en Amérique du Nord ?",
+  "choix": [
+   "Les tarifs douaniers",
+   "La météo",
+   "Le taux de change seulement"
+  ],
+  "bonne": 0,
+  "explication": "BNEF note +16 % sur les blocs-batteries nord-américains à cause des tarifs.",
+  "marche": "SOL"
+ }
+]

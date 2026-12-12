@@ -1,0 +1,38 @@
+[
+ {
+  "segment": "Résidentiel",
+  "tendance": "En hausse",
+  "detail": "Accélération en 2025 : le programme Maisons plus vertes a soutenu plus de 50 000 foyers (environ 500 MW) avant de prendre fin en octobre 2025. Hydro-Québec offre 1 000 $/kW depuis avril.",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "code": "ENR.SOL.RES",
+  "marche": "SOL",
+  "geo": "CA"
+ },
+ {
+  "segment": "Commercial",
+  "tendance": "En hausse",
+  "detail": "2025, année charnière pour le derrière-le-compteur. L'Alberta compte environ 100 MW installés derrière le compteur.",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "code": "ENR.SOL.COM",
+  "marche": "SOL",
+  "geo": "CA"
+ },
+ {
+  "segment": "Industriel",
+  "tendance": "En hausse",
+  "detail": "Excellente année pour les grosses batteries industrielles, mais le coût et les délais de raccordement freinent. Aucun chiffre isolé n'est publié.",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "code": "ENR.SOL.IND",
+  "marche": "SOL",
+  "geo": "CA"
+ },
+ {
+  "segment": "Services publics",
+  "tendance": "En hausse",
+  "detail": "Seulement 57 MW de grands parcs ajoutés en 2025, mais environ 750 MW en construction et des appels d'offres dans 9 provinces, dont Hydro-Québec (300 MW).",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "code": "ENR.SOL.SPU",
+  "marche": "SOL",
+  "geo": "CA"
+ }
+]

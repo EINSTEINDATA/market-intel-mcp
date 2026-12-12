@@ -1,0 +1,88 @@
+{
+ "secteur": {
+  "code": "ENR",
+  "nom": "Énergie et électricité"
+ },
+ "marche": {
+  "code": "DME",
+  "nom": "Distribution de matériel électrique",
+  "codes": {
+   "CA": "SCIAN 41611",
+   "US": "NAICS 423610",
+   "UE": "NACE 46.69 (plus large)",
+   "ONU": "CITI 4659"
+  }
+ },
+ "geo": {
+  "pays": [
+   "CA"
+  ],
+  "regions": [
+   "CA-QC",
+   "CA-ON",
+   "CA-AB",
+   "CA-BC"
+  ],
+  "villes": [
+   "CA-QC-MTL",
+   "CA-QC-QUE",
+   "CA-ON-TOR",
+   "CA-ON-OTT"
+  ]
+ },
+ "verticaux": {
+  "RES": "Résidentiel",
+  "COM": "Commercial",
+  "INS": "Institutionnel",
+  "IND": "Industriel et manufacturier",
+  "CDD": "Centres de données",
+  "RSC": "Ressources (mines, pétrole et gaz)",
+  "SPU": "Services publics"
+ },
+ "segments": {
+  "PWR": "Distribution d'énergie",
+  "CAB": "Fils et câbles",
+  "LUM": "Éclairage et contrôles",
+  "AUT": "Automatisation et moteurs",
+  "DAT": "Datacom et sécurité",
+  "REN": "Renouvelables et recharge VE",
+  "OUT": "Outils et fournitures"
+ },
+ "sources": {
+  "indicateurs": [
+   "ibisworld.com (taille)",
+   "electrofed.com (sondage trimestriel EFC)",
+   "statcan.gc.ca / electricalindustry.ca (permis de bâtir mensuels)",
+   "inside.lighting ou nema.org (EBCI mensuel)"
+  ],
+  "actualite": [
+   "electricalindustry.ca",
+   "canadianelectricalwholesaler.ca",
+   "mdm.com",
+   "electricalmarketing.com"
+  ]
+ },
+ "mots_cles": [
+  "Sonepar",
+  "Lumen",
+  "Gescan",
+  "Rexel",
+  "Westburne",
+  "Nedco",
+  "Wesco",
+  "EECOL",
+  "Guillevin",
+  "Graybar",
+  "acquisition",
+  "distributeur électrique Canada",
+  "centre de données Québec",
+  "Hydro-Québec appel d'offres"
+ ],
+ "signal_fort": [
+  "acquisition ou fusion d'un distributeur canadien",
+  "variation de plus de 5 % d'un indicateur",
+  "fermeture ou ouverture de plus de 5 succursales",
+  "grand projet de plus de 500 M$ (centre de données, usine, réseau)"
+ ],
+ "frequence": "hebdo, lundi"
+}

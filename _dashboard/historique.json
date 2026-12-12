@@ -1,0 +1,182 @@
+[
+ {
+  "date_maj": "2026-12-12",
+  "id": "taille",
+  "valeur": 30.5,
+  "variation": -0.1,
+  "periode": "2026",
+  "source": "https://www.ibisworld.com/canada/market-size/electrical-equipment-wholesaling/937/",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "cagr",
+  "valeur": 2.6,
+  "variation": null,
+  "periode": "2021-2026",
+  "source": "https://www.ibisworld.com/canada/market-size/electrical-equipment-wholesaling/937/",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "confiance",
+  "valeur": 49,
+  "variation": 9,
+  "periode": "T3 2026",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "permis",
+  "valeur": 12.9,
+  "variation": -4.1,
+  "periode": "Sept. 2026",
+  "source": "https://electricalindustry.ca/latest-articles/multi-family-construction-intentions-sept-26/",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "ebci",
+  "valeur": 55.3,
+  "variation": -3.0,
+  "periode": "Nov. 2026",
+  "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "perspectives2027",
+  "valeur": 82,
+  "variation": null,
+  "periode": "T3 2026",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "ventes_322_12m",
+  "valeur": 29.7,
+  "variation": 8.0,
+  "periode": "oct. 2025 à sept. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "nbsk_chine_net",
+  "valeur": 645,
+  "variation": -6.5,
+  "periode": "T3 2026",
+  "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "exports_pate_canada",
+  "valeur": 6.8,
+  "variation": -9.3,
+  "periode": "2025",
+  "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "capacite_pate_resineux_fermee",
+  "valeur": 4.7,
+  "variation": null,
+  "periode": "2022-2026",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "nbsk_realisation_mercer",
+  "valeur": 671,
+  "variation": -8,
+  "periode": "T3 2026",
+  "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "etablissements_322_quebec",
+  "valeur": 178,
+  "variation": null,
+  "periode": "déc. 2024",
+  "source": "https://formabois.ca/app/uploads/2026/01/26197-Diagnostic-sous-sectoriel-PP-rapport-final.pdf",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "emploi_secteur_forestier",
+  "valeur": 194040,
+  "variation": null,
+  "periode": "déc. 2024",
+  "source": "https://www.fpac.ca/posts/fpac-launches-new-economic-impact-dashboard-showcasing-real-time-value-of-canadas-forest-products-sector",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-13",
+  "id": "ventes_3222_12m",
+  "valeur": 14.6,
+  "variation": 3.2,
+  "periode": "oct. 2025 à sept. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "solaire_cumule_mw",
+  "valeur": 5400,
+  "variation": null,
+  "periode": "fin 2025",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "stockage_installe_mw",
+  "valeur": 1000,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "part_renouvelable_demande",
+  "valeur": 9.7,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "solaire_prevision_2035",
+  "valeur": 26,
+  "variation": null,
+  "periode": "2026-2035",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "solaire_ajout_utility_2025",
+  "valeur": 57,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-12",
+  "id": "stockage_ajout_2025",
+  "valeur": 510,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "date": "2026-12-09",
+  "type": "Fusion-acquisition",
+  "signal": "WEG acquiert 51 % de V. J. Pamensky pour 120,2 M$ CA",
+  "impact": "Un fabricant entre dans la distribution (mines, pétrole, manufacturier)",
+  "source": "https://particle.news/story/weg-agrees-to-buy-51-of-longtime-canadian-distributor-for-cad-1202-million",
+  "code": "ENR.DME",
+  "geo": "CA",
+  "ajoute_le": "2026-12-12",
+  "force": "fort",
+  "marche": "DME"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "Construction",
+  "signal": "Permis de bâtir de septembre : -4,1 % à 12,9 G$",
+  "impact": "Résidentiel multifamilial en recul, industriel en hausse en Ontario",
+  "source": "https://electricalindustry.ca/latest-articles/multi-family-construction-intentions-sept-26/",
+  "code": "ENR.DME.*",
+  "geo": "CA",
+  "ajoute_le": "2026-12-12",
+  "force": "normal",
+  "marche": "DME"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "Politique",
+  "signal": "L'Ontario publie un cadre pour les centres de données",
+  "impact": "Pipeline de projets à forte intensité électrique",
+  "source": "https://electricalindustry.ca/latest-articles/pembina-ontario-data-centre-framework-points-canadian-policy-in-a-constructive-direction/",
+  "code": "ENR.DME.CDD",
+  "geo": "CA-ON",
+  "ajoute_le": "2026-12-12",
+  "force": "normal",
+  "marche": "DME"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "Confiance",
+  "signal": "Indice NEMA : 55,3 (actuel) et 63,2 (6 mois), en baisse",
+  "impact": "Inflation des matériaux et tarifs douaniers inquiètent",
+  "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
+  "code": "ENR.DME",
+  "geo": "US+CA",
+  "ajoute_le": "2026-12-12",
+  "force": "normal",
+  "marche": "DME"
+ },
+ {
+  "date": "2026-07-14",
+  "type": "Confiance",
+  "signal": "Sondage EFC T3 : solde +49, 82 % voient 2027 en hausse",
+  "impact": "Croissance modérée portée par les centres de données",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
+  "code": "ENR.DME",
+  "geo": "CA",
+  "ajoute_le": "2026-12-12",
+  "force": "normal",
+  "marche": "DME"
+ },
+ {
+  "date": "2026-05-12",
+  "type": "Fusion-acquisition",
+  "signal": "Le PDG de Rexel prévoit d'autres acquisitions",
+  "impact": "La consolidation continue en Amérique du Nord",
+  "source": "https://www.bloomberg.com/news/articles/2026-05-12/rexel-ceo-sees-more-deals-in-wake-of-revere-acquistion-in-us",
+  "code": "ENR.DME",
+  "geo": "US",
+  "ajoute_le": "2026-12-12",
+  "force": "normal",
+  "marche": "DME"
+ },
+ {
+  "date": "2025-11-28",
+  "type": "Demande",
+  "signal": "La demande d'électricité pourrait plus que doubler en 25 ans",
+  "impact": "Investissements massifs en réseau et électrification",
+  "source": "https://electricalindustry.ca/latest-articles/shifting-economic-landscape-efc-forecast-webinar/",
+  "code": "ENR.*",
+  "geo": "CA",
+  "ajoute_le": "2026-12-12",
+  "force": "normal",
+  "marche": "DME"
+ },
+ {
+  "date": "2024-07-11",
+  "type": "Fusion-acquisition",
+  "signal": "Sonepar achète Robertson Electric ; EECOL achète Independent Electric Supply",
+  "impact": "Les indépendants ontariens sont absorbés par les grands groupes",
+  "source": "https://www.electricalmarketing.com/mergers-acquisition-data/article/55125187/sonepar-and-eecol-wesco-acquire-large-canadian-independent-distributors",
+  "code": "ENR.DME",
+  "geo": "CA-ON",
+  "ajoute_le": "2026-12-12",
+  "force": "normal",
+  "marche": "DME"
+ }
+]

@@ -1,0 +1,220 @@
+[
+ {
+  "type": "module",
+  "ordre": 1,
+  "titre": "De l'arbre au carton : la chaîne de valeur",
+  "duree_min": 5,
+  "contenu": "Les copeaux et le bois rond des scieries deviennent de la pâte (kraft, mécanique ou fluff). La pâte est vendue telle quelle (pâte commerciale, surtout exportée) ou transformée sur place en papier journal, papiers d'impression, carton-caisse, carton plat ou papiers tissu. Les transformateurs en font ensuite des boîtes, des sacs ou des rouleaux. Les transformateurs (SCIAN 3222) achètent ce papier et ce carton pour fabriquer boîtes, contenants, sacs, tubes et mandrins.",
+  "a_retenir": "La pâte dépend des scieries pour sa fibre : quand le bois d'œuvre ralentit, les copeaux se raréfient et coûtent plus cher.",
+  "section": "intro",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "La taille du marché et son poids régional",
+  "duree_min": 4,
+  "contenu": "L'industrie du papier (SCIAN 322) vend environ 29,7 G$ par an au Canada selon StatCan. Le Québec en fait environ le tiers (10,4 G$) et compte près de la moitié des usines de pâte, papier et carton. La Colombie-Britannique est le cœur de la pâte kraft de résineux exportée.",
+  "a_retenir": "Québec = papier, carton et tissu ; Colombie-Britannique = pâte d'exportation.",
+  "section": "kpis",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Qui achète : les 6 verticaux",
+  "duree_min": 5,
+  "contenu": "Transformateurs d'emballage (boîtes, sacs), fabricants de papiers tissu et d'hygiène, imprimeurs et éditeurs, commerce de détail et en ligne, agroalimentaire, et acheteurs étrangers de pâte (Chine d'abord). L'emballage et le tissu progressent ; l'impression et le papier journal reculent depuis des années.",
+  "a_retenir": "Le commerce en ligne et l'hygiène tirent la demande ; le papier graphique est un marché en déclin structurel.",
+  "section": "segments",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "Ce qu'on vend : les 7 segments",
+  "duree_min": 4,
+  "contenu": "Pâte kraft blanchie de résineux (NBSK, la référence mondiale de prix), pâte de feuillus et fluff, papier journal, papiers d'impression et d'écriture, carton-caisse et carton plat, papiers tissu, papiers spécialisés et bioproduits.",
+  "a_retenir": "Le prix de la NBSK en Chine est le thermomètre du secteur : surveille-le chaque trimestre.",
+  "section": "kpis",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 5,
+  "titre": "Les grands joueurs",
+  "duree_min": 6,
+  "contenu": "Domtar (ex-Paper Excellence, qui a absorbé Resolute) est le plus gros. Kruger et Cascades, deux familles québécoises, misent sur le tissu et l'emballage. Mercer, Canfor et Atlas (ex-usines de West Fraser) font de la pâte en Colombie-Britannique et en Alberta. Irving domine au Nouveau-Brunswick.",
+  "a_retenir": "La propriété change vite (rachats, recapitalisations) : vérifie toujours qui possède l'usine aujourd'hui.",
+  "section": "acteurs",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 6,
+  "titre": "Pourquoi les usines ferment",
+  "duree_min": 5,
+  "contenu": "Depuis 2022, 4,7 Mt de capacité de pâte de résineux ont fermé au Canada : Crofton (2025), Northwood et Howe Sound (2026). Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
+  "a_retenir": "Une fermeture de scierie peut annoncer une fermeture de papetière quelques mois plus tard.",
+  "section": "signaux",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 7,
+  "titre": "Lire les indicateurs et se comparer",
+  "duree_min": 4,
+  "contenu": "Les ventes mensuelles de StatCan donnent le pouls par province. L'indice de production d'Eurostat permet de comparer le Canada à la Finlande et à la Suède, ses grands concurrents nordiques. Un mois isolé est bruité : compare au même mois l'an dernier et regarde la tendance.",
+  "a_retenir": "Ventes StatCan = santé de l'industrie ; prix NBSK = rentabilité ; Finlande et Suède = concurrence directe.",
+  "section": "comparer",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "NBSK",
+  "definition": "Northern Bleached Softwood Kraft : pâte kraft blanchie de résineux du Nord, la référence mondiale de prix.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Pâte commerciale",
+  "definition": "Pâte vendue à d'autres papetiers plutôt que transformée dans la même usine.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "BCTMP",
+  "definition": "Pâte chimico-thermomécanique blanchie, faite surtout de feuillus (ex. Meadow Lake).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Carton-caisse",
+  "definition": "Carton ondulé des boîtes d'expédition (containerboard).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Fibre",
+  "definition": "Bois, copeaux ou papier recyclé qui sert à faire la pâte ; premier poste de coût.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Arrêt indéfini",
+  "definition": "Usine arrêtée sans date de reprise, mais pas fermée définitivement (ex. Howe Sound).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Droits compensateurs",
+  "definition": "Taxes américaines sur le bois d'œuvre canadien, qui fragilisent les scieries et donc l'approvisionnement en copeaux.",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "SCIAN 322",
+  "definition": "Fabrication du papier au Canada (NAICS 322 aux États-Unis, NACE 17 en Europe).",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 1,
+  "question": "Quel prix sert de thermomètre au secteur ?",
+  "choix": [
+   "Le papier journal à New York",
+   "La pâte NBSK en Chine",
+   "Le carton en Europe"
+  ],
+  "bonne": 1,
+  "explication": "La NBSK est la référence mondiale ; la Chine est le plus grand acheteur.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 2,
+  "question": "Pourquoi une fermeture de scierie inquiète-t-elle une papetière ?",
+  "choix": [
+   "Elle perd des clients",
+   "Elle perd sa fibre (copeaux)",
+   "Elle perd ses employés"
+  ],
+  "bonne": 1,
+  "explication": "Les papetières utilisent les copeaux des scieries ; moins de sciage = fibre rare et chère.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "Quels segments progressent ?",
+  "choix": [
+   "Impression et papier journal",
+   "Emballage et tissu",
+   "Tous"
+  ],
+  "bonne": 1,
+  "explication": "Le commerce en ligne et l'hygiène soutiennent l'emballage et le tissu.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 4,
+  "question": "Quelle entreprise a absorbé Resolute ?",
+  "choix": [
+   "Kruger",
+   "Cascades",
+   "Domtar (ex-Paper Excellence)"
+  ],
+  "bonne": 2,
+  "explication": "Paper Excellence a acheté Resolute puis pris le nom de Domtar en 2024.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 5,
+  "question": "Quelle province fait environ le tiers des ventes du papier ?",
+  "choix": [
+   "Québec",
+   "Ontario",
+   "Colombie-Britannique"
+  ],
+  "bonne": 0,
+  "explication": "Environ 10,4 G$ sur 29,7 G$ selon StatCan.",
+  "marche": "PAP"
+ },
+ {
+  "type": "module",
+  "ordre": 8,
+  "titre": "Les transformateurs : boîtes, contenants, tubes",
+  "duree_min": 4,
+  "contenu": "La moitié de l'industrie du papier est de la transformation : environ 14,6 G$ de ventes sur 12 mois, dont 7,0 G$ de contenants en carton. L'Ontario en fait près de la moitié, le Québec environ le tiers. Les joueurs vont des grands intégrés (Cascades) aux spécialistes régionaux comme Northrich à Granby (tubes, mandrins et cornières en carton recyclé). Ces transformateurs sont des clients des usines de carton et, de plus en plus, s'intègrent en amont (Northrich a acheté une usine de papier au Vermont).",
+  "a_retenir": "La transformation suit la demande d'emballage, plus stable que la pâte : c'est le côté en croissance du marché.",
+  "section": "segments",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Transformateur",
+  "definition": "Entreprise qui transforme le papier et le carton en produits finis : boîtes, contenants, sacs, tubes, mandrins (SCIAN 3222).",
+  "marche": "PAP"
+ },
+ {
+  "type": "terme",
+  "terme": "Mandrin",
+  "definition": "Tube de carton autour duquel on enroule le papier, le tissu, les rubans ou les films.",
+  "marche": "PAP"
+ },
+ {
+  "type": "quiz",
+  "ordre": 6,
+  "question": "Quelle part des ventes de l'industrie du papier vient de la transformation ?",
+  "choix": [
+   "Environ 10 %",
+   "Environ la moitié",
+   "Presque tout"
+  ],
+  "bonne": 1,
+  "explication": "Environ 14,6 G$ sur 29,7 G$ selon StatCan.",
+  "marche": "PAP"
+ }
+]

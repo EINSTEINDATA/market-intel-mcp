@@ -1,0 +1,98 @@
+[
+ {
+  "date": "2026-12-08",
+  "type": "Acquisition",
+  "signal": "BMI Group a signé une entente pour acquérir Meadow Lake Mechanical Pulp (pâte BCTMP, Saskatchewan, environ 450 000 t/an) de Domtar; clôture prévue au T1 2027.",
+  "impact": "Domtar sort du marché de la BCTMP et se recentre, tandis que l'usine passe à un acheteur canadien qui promet de maintenir l'exploitation et l'effectif.",
+  "geo": "CA-SK",
+  "force": "fort",
+  "source": "https://www.woodbusiness.ca/bmi-agrees-to-acquire-meadow-lake-pulp-mill-from-domtar/",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP.NBK"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "Investissement",
+  "signal": "TPI a présenté son plan de redémarrage de l'usine de pâte de Témiscaming (Québec), après la fermeture de l'usine RYAM.",
+  "impact": "Un redémarrage éventuel redonnerait de la capacité de pâte au Québec, mais le plan reste à concrétiser.",
+  "geo": "CA-QC",
+  "force": "fort",
+  "source": "https://www.pulpandpapercanada.com/tpi-shares-plan-to-restart-temiscaming-pulp-mill/",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP"
+ },
+ {
+  "date": "2026-10-19",
+  "type": "Commerce",
+  "signal": "Le Federal Register a publié les résultats finaux de la révision administrative des droits compensateurs sur le bois d'oeuvre canadien (période 2024).",
+  "impact": "Les droits américains sur les produits forestiers restent élevés, ce qui pèse sur les scieries et sur l'offre de copeaux pour la pâte.",
+  "geo": "CA",
+  "force": "fort",
+  "source": "https://www.federalregister.gov/documents/2026/10/19/2026-21286/certain-softwood-lumber-products-from-canada-final-results-of-countervailing-duty-administrative",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP.EXP"
+ },
+ {
+  "date": "2026-09-09",
+  "type": "Commerce",
+  "signal": "Selon Metissue, la pâte kraft blanchie de résineux (SH 4703.21) ne figure pas dans la liste de surtaxes canadiennes du 8 septembre, dans la guerre tarifaire Canada-États-Unis sur le papier hygiénique et la pâte.",
+  "impact": "Les flux de pâte NBSK sont épargnés par les contre-mesures canadiennes, mais la chaîne tissu reste exposée aux tarifs.",
+  "geo": "CA",
+  "force": "fort",
+  "source": "https://www.metissue.com/news/tariffs-hit-the-tissue-aisle-us-canada-tariff-war",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP.EXP"
+ },
+ {
+  "date": "2026-08-20",
+  "type": "Fermeture",
+  "signal": "Domtar a annoncé l'arrêt indéfini de l'usine de pâte de Howe Sound et de l'usine de broyage Bayview Fibre (Port Mellon, C.-B.), environ 400 salariés touchés.",
+  "impact": "Retrait de capacité de pâte en C.-B. sur fond de demande asiatique en baisse, de prix faibles et de fibre rare.",
+  "geo": "CA-BC",
+  "force": "fort",
+  "source": "https://www.lesaffaires.com/secteurs/manufacturier/domtar-va-fermer-son-usine-de-pate-a-papier-de-howe-sound-en-colombie-britannique/",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP.NBK"
+ },
+ {
+  "date": "2026-07-14",
+  "type": "Fermeture",
+  "signal": "Canfor a annoncé la fermeture définitive de l'usine de pâte Northwood à Prince George (environ 300 emplois, 300 000 t/an de NBSK), prévue en fin de T4 2026.",
+  "impact": "Retire environ 300 000 t de NBSK du marché, au moment où la surcapacité mondiale pèse sur les prix.",
+  "geo": "CA-BC",
+  "force": "fort",
+  "source": "https://www.pulpandpapercanada.com/canfor-announces-northwood-pulp-mill-closure-cofi-and-forestry-minister-respond/",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP.NBK"
+ },
+ {
+  "date": "2026-03-10",
+  "type": "Fermeture",
+  "signal": "Le Charlevoisien rapporte que plusieurs inquiétudes planent sur l'usine Domtar de Clermont, sans qu'aucune fermeture soit annoncée officiellement.",
+  "impact": "Risque de fermeture ou de ralentissement pour une usine de papier du Québec, à surveiller.",
+  "geo": "CA-QC",
+  "force": "normal",
+  "source": "https://www.lecharlevoisien.com/2026/03/10/domtar-clermont-des-reponses-aux-inquietudes/",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP.NBK"
+ },
+ {
+  "date": "2026-01-23",
+  "type": "Prix",
+  "signal": "Fastmarkets prévoit que la baisse de production canadienne de bois d'oeuvre (environ 1 milliard de pmp) raréfiera les copeaux résiduels, un indicateur de hausses de prix du NBSK.",
+  "impact": "Le coût et la disponibilité de la fibre restent le principal risque pour les producteurs de pâte canadiens en 2026.",
+  "geo": "CA",
+  "force": "normal",
+  "source": "https://www.fastmarkets.com/insights/critical-pulp-industry-insights-2026-outlook-and-supply-trends/",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-12",
+  "code": "FOR.PAP"
+ }
+]

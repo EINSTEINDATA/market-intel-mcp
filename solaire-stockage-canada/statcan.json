@@ -1,0 +1,1454 @@
+[
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 1.74268536175708,
+  "var_12_mois_pct": -0.3,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:CA",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 2.32581356612762
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.87346675579731
+   },
+   {
+    "periode": "2015",
+    "valeur": 0.64997101491096
+   },
+   {
+    "periode": "2016",
+    "valeur": 1.03855091989323
+   },
+   {
+    "periode": "2017",
+    "valeur": 3.03383491841392
+   },
+   {
+    "periode": "2018",
+    "valeur": 2.74296341402246
+   },
+   {
+    "periode": "2019",
+    "valeur": 1.90843193887251
+   },
+   {
+    "periode": "2020",
+    "valeur": -5.03823342794087
+   },
+   {
+    "periode": "2021",
+    "valeur": 5.95052804984759
+   },
+   {
+    "periode": "2022",
+    "valeur": 4.69541985045903
+   },
+   {
+    "periode": "2023",
+    "valeur": 1.95308552199025
+   },
+   {
+    "periode": "2024",
+    "valeur": 2.04626605401701
+   },
+   {
+    "periode": "2025",
+    "valeur": 1.74268536175708
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "production_solaire",
+  "libelle": "Production d'électricité solaire",
+  "unite": "MWh",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "221119",
+   "naics": "221114",
+   "nace": "D3511"
+  },
+  "periode": "2026-09",
+  "valeur": 548695.0,
+  "var_12_mois_pct": -10.2,
+  "var_unite": "%",
+  "ref": "25100015:1.1.9.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 611146.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 465306.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 205424.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 137813.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 188486.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 358801.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 472081.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 596972.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 725111.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 679821.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 840003.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 678611.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 548695.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "production_totale",
+  "libelle": "Production d'électricité totale",
+  "unite": "MWh",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-09",
+  "valeur": 47904291.0,
+  "var_12_mois_pct": 7.8,
+  "var_unite": "%",
+  "ref": "25100015:1.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 44426249.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 46241161.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 51227055.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 61823506.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 65228043.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 57639379.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 58217637.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 50168920.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 49014122.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 48860754.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 54205473.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 51588454.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 47904291.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "part_renouvelable_elec",
+  "libelle": "Part renouvelable de la production d'électricité",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2021",
+  "valeur": 67.0163805768966,
+  "var_12_mois_pct": -0.0,
+  "var_unite": "pts",
+  "ref": "EG.ELC.RNEW.ZS:CA",
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=CA",
+  "points": [
+   {
+    "periode": "2009",
+    "valeur": 62.9637388659713
+   },
+   {
+    "periode": "2010",
+    "valeur": 61.2394556876236
+   },
+   {
+    "periode": "2011",
+    "valeur": 62.4604027184521
+   },
+   {
+    "periode": "2012",
+    "valeur": 63.6371552837649
+   },
+   {
+    "periode": "2013",
+    "valeur": 64.0759575040385
+   },
+   {
+    "periode": "2014",
+    "valeur": 63.1954620280532
+   },
+   {
+    "periode": "2015",
+    "valeur": 64.1242644713459
+   },
+   {
+    "periode": "2016",
+    "valeur": 64.9753767870051
+   },
+   {
+    "periode": "2017",
+    "valeur": 66.5646304151468
+   },
+   {
+    "periode": "2018",
+    "valeur": 65.9483864114063
+   },
+   {
+    "periode": "2019",
+    "valeur": 65.8791259309204
+   },
+   {
+    "periode": "2020",
+    "valeur": 67.0564578594512
+   },
+   {
+    "periode": "2021",
+    "valeur": 67.0163805768966
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "production_solaire",
+  "libelle": "Production d'électricité solaire",
+  "unite": "MWh",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "221119",
+   "naics": "221114",
+   "nace": "D3511"
+  },
+  "periode": "2026-09",
+  "valeur": 1240.0,
+  "var_12_mois_pct": -17.4,
+  "var_unite": "%",
+  "ref": "25100015:6.1.9.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 1502.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 775.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 299.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 325.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 418.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 893.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 1258.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 1301.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 1557.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 1386.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 1833.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 1311.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 1240.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "production_totale",
+  "libelle": "Production d'électricité totale",
+  "unite": "MWh",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-09",
+  "valeur": 12386232.0,
+  "var_12_mois_pct": -2.0,
+  "var_unite": "%",
+  "ref": "25100015:6.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 12644916.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 13613738.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 16085565.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 19749363.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 20930674.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 19426566.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 19433938.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 14851632.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 13088506.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 13047124.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 13920689.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 13704497.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 12386232.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "production_solaire",
+  "libelle": "Production d'électricité solaire",
+  "unite": "MWh",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "221119",
+   "naics": "221114",
+   "nace": "D3511"
+  },
+  "periode": "2026-09",
+  "valeur": 216862.0,
+  "var_12_mois_pct": -9.3,
+  "var_unite": "%",
+  "ref": "25100015:7.1.9.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 239056.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 198922.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 80988.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 58818.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 64631.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 140400.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 173078.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 203269.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 273335.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 268383.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 275622.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 236174.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 216862.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "production_totale",
+  "libelle": "Production d'électricité totale",
+  "unite": "MWh",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-09",
+  "valeur": 13639760.0,
+  "var_12_mois_pct": 7.9,
+  "var_unite": "%",
+  "ref": "25100015:7.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 12641618.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 12861893.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 13225530.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 15684120.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 16442498.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 14234269.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 15002844.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 13556494.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 13828906.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 14439024.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 16027215.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 14648612.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 13639760.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.840949955479587,
+  "var_12_mois_pct": -0.3,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:FR",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 0.781756446231
+   },
+   {
+    "periode": "2014",
+    "valeur": 0.997832947295251
+   },
+   {
+    "periode": "2015",
+    "valeur": 1.06675474783462
+   },
+   {
+    "periode": "2016",
+    "valeur": 0.860031075424033
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.08361485997399
+   },
+   {
+    "periode": "2018",
+    "valeur": 1.64590872395887
+   },
+   {
+    "periode": "2019",
+    "valeur": 2.02744646419237
+   },
+   {
+    "periode": "2020",
+    "valeur": -7.44064589948231
+   },
+   {
+    "periode": "2021",
+    "valeur": 6.88233783360239
+   },
+   {
+    "periode": "2022",
+    "valeur": 2.71676264185913
+   },
+   {
+    "periode": "2023",
+    "valeur": 1.43921494437743
+   },
+   {
+    "periode": "2024",
+    "valeur": 1.19046798275883
+   },
+   {
+    "periode": "2025",
+    "valeur": 0.840949955479587
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "production_solaire",
+  "libelle": "Production d'électricité solaire",
+  "unite": "GWh",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "221119",
+   "naics": "221114",
+   "nace": "D3511"
+  },
+  "periode": "2026-10",
+  "valeur": 2653.756,
+  "var_12_mois_pct": 3.0,
+  "var_unite": "%",
+  "ref": "nrg_cb_pem:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 2575.375
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 1556.412
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1112.333
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 1267.221
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 1710.309
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 3532.05
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 4048.374
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 4715.035
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 5271.688
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 5695.918
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 4958.701
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 4353.23
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 2653.756
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "production_totale",
+  "libelle": "Production d'électricité totale",
+  "unite": "GWh",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-10",
+  "valeur": 41156.94,
+  "var_12_mois_pct": -8.5,
+  "var_unite": "%",
+  "ref": "nrg_cb_pem:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 44962.148
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 50545.809
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 56979.768
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 57928.957
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 50352.466
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 51358.561
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 44148.558
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 43848.586
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 42685.842
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 44638.722
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 40212.943
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 37788.785
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 41156.94
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "part_renouvelable_elec",
+  "libelle": "Part renouvelable de la production d'électricité",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2021",
+  "valeur": 22.8074034074034,
+  "var_12_mois_pct": -1.6,
+  "var_unite": "pts",
+  "ref": "EG.ELC.RNEW.ZS:FR",
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=FR",
+  "points": [
+   {
+    "periode": "2009",
+    "valeur": 13.9254447917153
+   },
+   {
+    "periode": "2010",
+    "valeur": 14.5810478721629
+   },
+   {
+    "periode": "2011",
+    "valeur": 12.408786699139
+   },
+   {
+    "periode": "2012",
+    "valeur": 15.7352836483431
+   },
+   {
+    "periode": "2013",
+    "valeur": 17.9488061402425
+   },
+   {
+    "periode": "2014",
+    "valeur": 17.4237595181707
+   },
+   {
+    "periode": "2015",
+    "valeur": 16.6908471384698
+   },
+   {
+    "periode": "2016",
+    "valeur": 18.394994482204
+   },
+   {
+    "periode": "2017",
+    "valeur": 17.4033928476067
+   },
+   {
+    "periode": "2018",
+    "valeur": 20.4232134519788
+   },
+   {
+    "periode": "2019",
+    "valeur": 20.6322385509945
+   },
+   {
+    "periode": "2020",
+    "valeur": 24.3619634665485
+   },
+   {
+    "periode": "2021",
+    "valeur": 22.8074034074034
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.239578342117881,
+  "var_12_mois_pct": 0.7,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:DE",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 0.396995583779145
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.18018602168017
+   },
+   {
+    "periode": "2015",
+    "valeur": 1.66300602334775
+   },
+   {
+    "periode": "2016",
+    "valeur": 2.22222216259371
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.797906720551
+   },
+   {
+    "periode": "2018",
+    "valeur": 1.13569604599849
+   },
+   {
+    "periode": "2019",
+    "valeur": 0.977734697038784
+   },
+   {
+    "periode": "2020",
+    "valeur": -4.13191443239947
+   },
+   {
+    "periode": "2021",
+    "valeur": 3.90999994204108
+   },
+   {
+    "periode": "2022",
+    "valeur": 1.8092581243061
+   },
+   {
+    "periode": "2023",
+    "valeur": -0.869647578573321
+   },
+   {
+    "periode": "2024",
+    "valeur": -0.495851897260366
+   },
+   {
+    "periode": "2025",
+    "valeur": 0.239578342117881
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "production_solaire",
+  "libelle": "Production d'électricité solaire",
+  "unite": "GWh",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "221119",
+   "naics": "221114",
+   "nace": "D3511"
+  },
+  "periode": "2026-09",
+  "valeur": 10473.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "nrg_cb_pem:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 4712.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 2910.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1940.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 1993.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 3022.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 8746.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 11530.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 12939.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 13234.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 14233.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 13390.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 10473.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "production_totale",
+  "libelle": "Production d'électricité totale",
+  "unite": "GWh",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-09",
+  "valeur": 38543.139,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "nrg_cb_pem:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 40384.684
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 38098.854
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 38678.781
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 45089.447
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 41090.062
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 40987.31
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 37490.219
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 35888.679
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 35895.822
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 39404.847
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 38525.103
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 38543.139
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "part_renouvelable_elec",
+  "libelle": "Part renouvelable de la production d'électricité",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2021",
+  "valeur": 39.832111961348,
+  "var_12_mois_pct": -5.0,
+  "var_unite": "pts",
+  "ref": "EG.ELC.RNEW.ZS:DE",
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=DE",
+  "points": [
+   {
+    "periode": "2009",
+    "valeur": 17.0317317412975
+   },
+   {
+    "periode": "2010",
+    "valeur": 17.6238311852413
+   },
+   {
+    "periode": "2011",
+    "valeur": 21.1830252657297
+   },
+   {
+    "periode": "2012",
+    "valeur": 23.7360619053531
+   },
+   {
+    "periode": "2013",
+    "valeur": 24.7569676577929
+   },
+   {
+    "periode": "2014",
+    "valeur": 26.8208650442971
+   },
+   {
+    "periode": "2015",
+    "valeur": 30.0329009777745
+   },
+   {
+    "periode": "2016",
+    "valeur": 30.0192636163635
+   },
+   {
+    "periode": "2017",
+    "valeur": 34.0095116739047
+   },
+   {
+    "periode": "2018",
+    "valeur": 35.6372215317549
+   },
+   {
+    "periode": "2019",
+    "valeur": 40.577541904412
+   },
+   {
+    "periode": "2020",
+    "valeur": 44.8396245103934
+   },
+   {
+    "periode": "2021",
+    "valeur": 39.832111961348
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 2.82495400578509,
+  "var_12_mois_pct": -0.6,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:ES",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=ES",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": -1.42732224757626
+   },
+   {
+    "periode": "2014",
+    "valeur": 1.52048593647231
+   },
+   {
+    "periode": "2015",
+    "valeur": 4.06086672473866
+   },
+   {
+    "periode": "2016",
+    "valeur": 2.91515598595787
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.89604207865007
+   },
+   {
+    "periode": "2018",
+    "valeur": 2.39541124478878
+   },
+   {
+    "periode": "2019",
+    "valeur": 1.96117850841711
+   },
+   {
+    "periode": "2020",
+    "valeur": -10.9400706350371
+   },
+   {
+    "periode": "2021",
+    "valeur": 6.68314420473001
+   },
+   {
+    "periode": "2022",
+    "valeur": 6.37031712129601
+   },
+   {
+    "periode": "2023",
+    "valeur": 2.46085796805582
+   },
+   {
+    "periode": "2024",
+    "valeur": 3.45525405630191
+   },
+   {
+    "periode": "2025",
+    "valeur": 2.82495400578509
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "production_solaire",
+  "libelle": "Production d'électricité solaire",
+  "unite": "GWh",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "221119",
+   "naics": "221114",
+   "nace": "D3511"
+  },
+  "periode": "2026-09",
+  "valeur": 6291.876,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "nrg_cb_pem:ES",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 4039.164
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 3117.269
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 2251.491
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 2293.331
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 2581.316
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 4291.297
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 5055.25
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 6229.364
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 7143.239
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 7730.045
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 7363.436
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 6291.876
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "production_totale",
+  "libelle": "Production d'électricité totale",
+  "unite": "GWh",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-09",
+  "valeur": 24539.78,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "nrg_cb_pem:ES",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 22485.855
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 23028.209
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 23687.884
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 25914.35
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 22217.934
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 23650.451
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 21096.926
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 22578.929
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 24864.35
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 27717.438
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 25925.533
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 24539.78
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "part_renouvelable_elec",
+  "libelle": "Part renouvelable de la production d'électricité",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2021",
+  "valeur": 47.0149136749395,
+  "var_12_mois_pct": 2.5,
+  "var_unite": "pts",
+  "ref": "EG.ELC.RNEW.ZS:ES",
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=ES",
+  "points": [
+   {
+    "periode": "2009",
+    "valeur": 26.077998778087
+   },
+   {
+    "periode": "2010",
+    "valeur": 33.4905995151346
+   },
+   {
+    "periode": "2011",
+    "valeur": 30.5731384019575
+   },
+   {
+    "periode": "2012",
+    "valeur": 30.4410803944105
+   },
+   {
+    "periode": "2013",
+    "valeur": 40.4694798533773
+   },
+   {
+    "periode": "2014",
+    "valeur": 40.9223064477361
+   },
+   {
+    "periode": "2015",
+    "valeur": 35.7115563292288
+   },
+   {
+    "periode": "2016",
+    "valeur": 39.3497749034651
+   },
+   {
+    "periode": "2017",
+    "valeur": 32.8920740155082
+   },
+   {
+    "periode": "2018",
+    "valeur": 38.7586900441607
+   },
+   {
+    "periode": "2019",
+    "valeur": 37.7724998810643
+   },
+   {
+    "periode": "2020",
+    "valeur": 44.5277230391878
+   },
+   {
+    "periode": "2021",
+    "valeur": 47.0149136749395
+   }
+  ]
+ }
+]

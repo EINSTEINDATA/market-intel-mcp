@@ -1,0 +1,47 @@
+[
+ {
+  "segment": "Emballage et carton",
+  "tendance": "En hausse",
+  "detail": "Le commerce électronique continue de soutenir le carton d'emballage (conteneurboard), mais la croissance ralentit par rapport aux années récentes.",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.EMB"
+ },
+ {
+  "segment": "Papiers tissu",
+  "tendance": "En hausse",
+  "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne.",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.HYG"
+ },
+ {
+  "segment": "Impression et papier journal",
+  "tendance": "En baisse",
+  "detail": "Le Canada reste premier producteur de papier journal mais la production tend vers zéro; le papier graphique recule depuis les années 2000.",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.IMP"
+ },
+ {
+  "segment": "Export de pâte vers la Chine",
+  "tendance": "En baisse",
+  "detail": "Valeur des exportations de pâte de la C.-B. en baisse de 10 % en 2025 en raison d'une demande plus faible en Chine; prix NBSK net Chine à 645 $ US/t au T3 2026 (-6,5 % sur un an).",
+  "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.EXP"
+ },
+ {
+  "segment": "Transformation (boîtes, contenants, tubes et mandrins)",
+  "tendance": "En hausse",
+  "detail": "Les transformateurs vendent environ 14,6 G$ sur 12 mois (la moitié de l'industrie du papier), en hausse de 3,2 % sur un an en septembre ; les contenants en carton font 7,0 G$ (+2,4 %).",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "marche": "PAP",
+  "geo": "CA",
+  "code": "FOR.PAP.EMB.TRA"
+ }
+]

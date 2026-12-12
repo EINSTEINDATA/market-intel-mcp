@@ -1,0 +1,34 @@
+"""Assembleur : fusionne les dossiers de chaque marché en fichiers communs pour le dashboard.
+Usage : python3 -I assembler.py   (écrit dans /mnt/project-files/market-intel/_dashboard/)"""
+import json, os
+BASE = '/mnt/project-files/market-intel/'
+OUT = BASE + '_dashboard/'
+TYPES = ['indicateurs', 'confiance', 'segments', 'acteurs', 'signaux', 'historique', 'statcan', 'formation', 'pistes']
+os.makedirs(OUT, exist_ok=True)
+merged = {t: [] for t in TYPES}
+marches = []
+for d in sorted(os.listdir(BASE)):
+    p = os.path.join(BASE, d)
+    if d.startswith(('_', '.')) or d == 'agent' or d == 'feuille-de-route' or not os.path.isdir(p):
+        continue
+    if not os.path.exists(os.path.join(p, 'marche.json')):
+        continue
+    m = json.load(open(os.path.join(p, 'marche.json')))
+    m['dossier'] = d
+    marches.append(m)
+    for t in TYPES:
+        f = os.path.join(p, t + '.json')
+        if os.path.exists(f):
+            for r in json.load(open(f)):
+                r.setdefault('marche', m['code'])
+                merged[t].append(r)
+# Séries StatCan (phase 4) : on sépare la dernière valeur (tableau) et l'historique (graphique)
+points = []
+for r in merged['statcan']:
+    for p in r.pop('points', []):
+        points.append({'marche': r['marche'], 'id': r['id'], 'geo': r['geo'], 'periode': p['periode'], 'valeur': p['valeur']})
+json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(marches, open(OUT + 'marches.json', 'w'), ensure_ascii=False, indent=1)
+for t in TYPES:
+    json.dump(merged[t], open(OUT + t + '.json', 'w'), ensure_ascii=False, indent=1)
+print({'marches': [m['code'] for m in marches], **{t: len(v) for t, v in merged.items()}})

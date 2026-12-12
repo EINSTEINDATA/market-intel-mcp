@@ -1,0 +1,110 @@
+{
+ "secteur": {
+  "code": "FOR",
+  "nom": "Produits forestiers"
+ },
+ "marche": {
+  "code": "PAP",
+  "nom": "Pâtes et papier",
+  "codes": {
+   "CA": "SCIAN 322 (3221 usines de pâte, papier et carton ; 3222 transformation)",
+   "US": "NAICS 322",
+   "UE": "NACE 17",
+   "ONU": "CITI 17"
+  }
+ },
+ "geo": {
+  "pays": [
+   "CA"
+  ],
+  "regions": [
+   "CA-QC",
+   "CA-ON",
+   "CA-BC",
+   "CA-NB",
+   "CA-AB"
+  ],
+  "villes": [
+   "CA-QC-SAG",
+   "CA-QC-TR"
+  ],
+  "comparables": [
+   "FI",
+   "SE",
+   "US",
+   "BR"
+  ]
+ },
+ "verticaux": {
+  "EMB": "Transformateurs d'emballage (boîtes, sacs)",
+  "HYG": "Fabricants de papiers tissu et d'hygiène",
+  "IMP": "Imprimeurs, éditeurs et journaux",
+  "COM": "Commerce de détail et commerce en ligne",
+  "AGR": "Agroalimentaire",
+  "EXP": "Acheteurs étrangers de pâte (Chine, États-Unis, Europe)"
+ },
+ "segments": {
+  "NBK": "Pâte kraft blanchie de résineux (NBSK)",
+  "HWK": "Pâte de feuillus et pâte fluff",
+  "JRN": "Papier journal",
+  "IEC": "Papiers d'impression et d'écriture",
+  "CCA": "Carton-caisse et carton plat",
+  "TIS": "Papiers tissu",
+  "SPE": "Papiers spécialisés et bioproduits",
+  "TRA": "Produits transformés : boîtes, contenants, tubes et mandrins, sacs (SCIAN 3222)"
+ },
+ "sources": {
+  "indicateurs": [
+   "statcan.gc.ca (ventes manufacturières SCIAN 322, exportations)",
+   "fpac.ca / apfc.ca",
+   "fastmarkets.com / resourcewise.com (prix NBSK)",
+   "Eurostat (production C17, Finlande et Suède)"
+  ],
+  "actualite": [
+   "pulpandpapercanada.com",
+   "fastmarkets.com",
+   "lesaffaires.com",
+   "ledevoir.com",
+   "fordaq.com",
+   "fisheries / ressources naturelles : rncan.gc.ca"
+  ]
+ },
+ "mots_cles": [
+  "Domtar",
+  "Paper Excellence",
+  "Resolute",
+  "Kruger",
+  "Cascades",
+  "Mercer",
+  "West Fraser",
+  "Canfor Pulp",
+  "Catalyst",
+  "Irving Pulp",
+  "fermeture usine papier",
+  "NBSK prix",
+  "droits compensateurs bois",
+  "papeterie Québec",
+  "Northrich",
+  "Smurfit Westrock",
+  "carton ondulé",
+  "boîtes en carton",
+  "mandrins tubes carton"
+ ],
+ "signal_fort": [
+  "fermeture, ouverture ou conversion d'une usine",
+  "acquisition ou fusion d'un producteur",
+  "variation de plus de 10 % du prix de la pâte NBSK",
+  "mesure commerciale (droits, tarifs) touchant les produits forestiers",
+  "variation de plus de 5 % d'un indicateur officiel"
+ ],
+ "frequence": "à la demande",
+ "segments_classes": {
+  "seg_boites_en_carton_ondule": {
+   "nom": "Boîtes en carton ondulé",
+   "scian": "322211",
+   "naics": "32221",
+   "nace": "C172",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  }
+ }
+}

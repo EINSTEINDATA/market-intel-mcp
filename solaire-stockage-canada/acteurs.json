@@ -1,0 +1,52 @@
+[
+ {
+  "groupe": "Boralex",
+  "bannieres": "Développeur et propriétaire (éolien, solaire, stockage), Québec",
+  "presence": "Batterie de Hagersville en Ontario (300 MW / 1 200 MWh), portefeuille de 8,2 GW en développement",
+  "fait_recent": "Rachat par Brookfield (70 %) et La Caisse (30 %) pour environ 9 G$ CA annoncé en mars 2026. Clôture visée au T4 2026, non vérifiée.",
+  "source": "https://www.ess-news.com/2026/03/25/brookfield-la-caisse-acquiring-canadas-biggest-bess-developer-in-6-5-billion-deal/",
+  "marche": "SOL",
+  "geo": "CA",
+  "code": "ENR.SOL"
+ },
+ {
+  "groupe": "Innergex (La Caisse)",
+  "bannieres": "Producteur indépendant d'énergie renouvelable, Québec",
+  "presence": "Non vérifié",
+  "fait_recent": "Privatisation par La Caisse finalisée en juillet 2025",
+  "source": "https://www.newswire.ca/news-releases/la-caisse-finalizes-the-acquisition-of-innergex-and-mobilizes-a-group-of-investors-to-support-its-long-term-growth-859057124.html",
+  "marche": "SOL",
+  "geo": "CA",
+  "code": "ENR.SOL"
+ },
+ {
+  "groupe": "Canadian Solar (e-STORAGE)",
+  "bannieres": "Fabricant de modules, intégrateur de stockage, développeur (Recurrent Energy)",
+  "presence": "Fournisseur des projets Elora et Hedley en Ontario (420 MW / 2 122 MWh)",
+  "fait_recent": "Contrats de 20 ans avec Aypa Power (octobre 2025), mise en service en 2027",
+  "source": "https://www.ess-news.com/2025/10/01/aypa-power-selects-canadian-solars-e-storage-for-2-12-gwh-of-battery-storage-in-canada/",
+  "marche": "SOL",
+  "geo": "CA",
+  "code": "ENR.SOL"
+ },
+ {
+  "groupe": "Hydro-Québec",
+  "bannieres": "Service public acheteur",
+  "presence": "Premier appel d'offres solaire : 300 MW au maximum, en parcs de 25 MW au plus",
+  "fait_recent": "60 offres reçues pour 481 MW (avril 2026), résultats attendus au T1 2027",
+  "source": "https://news.hydroquebec.com/news/press-releases/all-quebec/hydro-quebec-first-solar-farm-tender-call-projects-received-totalling-nearly-500.html",
+  "marche": "SOL",
+  "geo": "CA",
+  "code": "ENR.SOL"
+ },
+ {
+  "groupe": "IESO (Ontario)",
+  "bannieres": "Opérateur du réseau, acheteur de capacité",
+  "presence": "Plus de 3 500 MW de stockage sous contrat d'ici 2030",
+  "fait_recent": "LT2 : 640 MW de stockage attribués en juin 2026, à un prix 36 % plus bas que le LT1 accéléré",
+  "source": "https://ieso.ca/Sector-Participants/IESO-News/2026/06/June-18---Long-Term-2-Capacity-Stream-Results-Announced",
+  "marche": "SOL",
+  "geo": "CA",
+  "code": "ENR.SOL"
+ }
+]

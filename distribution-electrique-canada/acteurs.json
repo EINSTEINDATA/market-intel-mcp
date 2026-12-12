@@ -1,0 +1,62 @@
+[
+ {
+  "groupe": "Sonepar Canada",
+  "bannieres": "Lumen, Gescan, Texcan, Dixon, Robertson, Electrozad",
+  "presence": "100+ succursales, 8 provinces",
+  "fait_recent": "Achat de Robertson Electric (19 succ., 400 empl.) en 2024 et d'Electrozad",
+  "source": "https://www.soneparcanada.com/about-us/",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
+ },
+ {
+  "groupe": "Rexel Canada",
+  "bannieres": "Westburne, Nedco, Rexel Atlantic",
+  "presence": "National (chiffre non vérifié)",
+  "fait_recent": "Le PDG de Rexel annonce d'autres acquisitions (mai 2026)",
+  "source": "https://www.bloomberg.com/news/articles/2026-05-12/rexel-ceo-sees-more-deals-in-wake-of-revere-acquistion-in-us",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
+ },
+ {
+  "groupe": "Wesco (EECOL)",
+  "bannieres": "EECOL Electric",
+  "presence": "64 emplacements",
+  "fait_recent": "Achat d'Independent Electric Supply (Toronto) en 2024",
+  "source": "https://www.electricalmarketing.com/mergers-acquisition-data/article/55125187/sonepar-and-eecol-wesco-acquire-large-canadian-independent-distributors",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
+ },
+ {
+  "groupe": "CED",
+  "bannieres": "Guillevin",
+  "presence": "National (chiffre non vérifié)",
+  "fait_recent": "Expansion dans l'Atlantique (McLoughlan Supplies)",
+  "source": "https://electricalmarketing.com/news/industry/article/21171468/guillevin-expands-presence-in-atlantic-canada-with-purchase-of-mcloughlan-supplies-ltd",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
+ },
+ {
+  "groupe": "Graybar Canada",
+  "bannieres": "Graybar, Electro-Mag",
+  "presence": "Non vérifié",
+  "fait_recent": "Achat d'Electro-Mag (Québec) en 2021",
+  "source": "https://www.electricalmarketing.com/mergers-acquisition-data/article/55125187/sonepar-and-eecol-wesco-acquire-large-canadian-independent-distributors",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
+ },
+ {
+  "groupe": "WEG (V. J. Pamensky)",
+  "bannieres": "V. J. Pamensky",
+  "presence": "Toronto, Montréal, Edmonton, Winnipeg, Vancouver",
+  "fait_recent": "WEG achète 51 % pour 120,2 M$ CA (CA de 185,5 M$)",
+  "source": "https://particle.news/story/weg-agrees-to-buy-51-of-longtime-canadian-distributor-for-cad-1202-million",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
+ }
+]

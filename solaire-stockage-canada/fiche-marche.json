@@ -1,0 +1,70 @@
+{
+ "secteur": {
+  "code": "ENR",
+  "nom": "Énergie et électricité"
+ },
+ "marche": {
+  "code": "SOL",
+  "nom": "Solaire et stockage",
+  "codes": {
+   "CA": "SCIAN 221119 (production) et 23713x (construction), à préciser",
+   "ONU": "CITI 3510 (production d'électricité)"
+  }
+ },
+ "geo": {
+  "pays": [
+   "CA"
+  ],
+  "regions": [
+   "CA-QC",
+   "CA-ON",
+   "CA-AB",
+   "CA-SK",
+   "CA-BC"
+  ],
+  "villes": []
+ },
+ "verticaux": {
+  "RES": "Résidentiel",
+  "COM": "Commercial",
+  "IND": "Industriel",
+  "SPU": "Services publics et grands parcs"
+ },
+ "segments": {
+  "PAN": "Panneaux",
+  "OND": "Onduleurs",
+  "BAT": "Stockage par batteries",
+  "INS": "Installation et construction"
+ },
+ "sources": {
+  "indicateurs": [
+   "renewablesassociation.ca (CanREA)",
+   "cer-rec.gc.ca",
+   "statcan.gc.ca",
+   "ieso.ca"
+  ],
+  "actualite": [
+   "pv-magazine-usa.com",
+   "energy-storage.news",
+   "ess-news.com",
+   "news.hydroquebec.com",
+   "ieso.ca"
+  ]
+ },
+ "mots_cles": [
+  "solaire Canada",
+  "stockage batteries Ontario",
+  "IESO LT2",
+  "Hydro-Québec appel d'offres solaire",
+  "CanREA",
+  "Boralex",
+  "Canadian Solar",
+  "Neoen Canada"
+ ],
+ "signal_fort": [
+  "contrat ou projet de plus de 500 M$ ou de plus de 300 MW",
+  "fusion-acquisition",
+  "changement de politique fédérale ou provinciale majeur"
+ ],
+ "frequence": "à la demande"
+}

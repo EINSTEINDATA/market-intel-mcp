@@ -1,0 +1,58 @@
+[
+ {
+  "priorite": 1,
+  "type": "Croissance",
+  "piste": "Se préparer aux résultats de l'appel d'offres solaire d'Hydro-Québec",
+  "pourquoi": "60 offres pour 481 MW, résultats attendus au T1 2027 : les lauréats achèteront rapidement équipement et services.",
+  "preuves": "Signal fort du 15 avr. 2026 ; acteurs Hydro-Québec",
+  "action": "Lister les soumissionnaires, préparer offres d'approvisionnement et de services aux lauréats.",
+  "suivi": "Annonce des lauréats",
+  "code": "ENR.SOL.SPU",
+  "geo": "CA-QC",
+  "horizon": "0-6 mois",
+  "marche": "SOL",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 1,
+  "type": "Croissance",
+  "piste": "Viser le stockage à grande échelle en Ontario",
+  "pourquoi": "640 MW attribués avec des contrats de 20 ans, à un prix plus bas que le tour précédent : le marché du stockage s'industrialise.",
+  "preuves": "Signal fort du 19 juin 2026 ; Neoen 200 MW / 1 600 MWh à Dryden",
+  "action": "Partenariats avec les lauréats LT2 et les Premières Nations partenaires.",
+  "suivi": "Prochains appels de l'IESO",
+  "code": "ENR.SOL.SPU",
+  "geo": "CA-ON",
+  "horizon": "6-24 mois",
+  "marche": "SOL",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 2,
+  "type": "Risque",
+  "piste": "Sécuriser la chaîne d'approvisionnement face aux tarifs et au contenu canadien",
+  "pourquoi": "Tarifs américains de 50 %, consultation sur le contenu canadien et blocs-batteries plus chers.",
+  "preuves": "Signaux du 28 août, du 13 févr. et du 10 déc. 2026",
+  "action": "Qualifier des fournisseurs canadiens ou hors États-Unis ; clauses de prix.",
+  "suivi": "Décision d'Ottawa sur le contenu canadien",
+  "code": "ENR.SOL",
+  "geo": "CA",
+  "horizon": "0-12 mois",
+  "marche": "SOL",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 3,
+  "type": "Développement de marché",
+  "piste": "Surveiller la propriété des producteurs après le rachat de Boralex",
+  "pourquoi": "Brookfield et La Caisse rachètent Boralex (environ 9 G$) : les politiques d'achat peuvent changer.",
+  "preuves": "Signal fort du 25 mars 2026",
+  "action": "Cartographier les nouveaux décideurs et revoir les comptes clés.",
+  "suivi": "Clôture de la transaction",
+  "code": "ENR.SOL",
+  "geo": "CA",
+  "horizon": "6-12 mois",
+  "marche": "SOL",
+  "statut": "Analyse Claude à valider"
+ }
+]

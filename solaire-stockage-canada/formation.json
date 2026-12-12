@@ -1,0 +1,105 @@
+[
+ {
+  "type": "module",
+  "ordre": 1,
+  "titre": "La chaîne de valeur du solaire et du stockage",
+  "duree_min": 5,
+  "contenu": "Fabricants de modules, onduleurs et batteries ; développeurs et producteurs indépendants (Boralex, Innergex) ; intégrateurs et installateurs ; acheteurs : services publics (Hydro-Québec), opérateurs de réseau (IESO), entreprises et ménages.",
+  "a_retenir": "Les grands volumes passent par les appels d'offres des services publics ; le résidentiel dépend des programmes d'aide.",
+  "section": "intro",
+  "marche": "SOL"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "Où en est le Canada",
+  "duree_min": 4,
+  "contenu": "Environ 5 400 MW de solaire et près de 1 GW de stockage installés. Le solaire reste petit à l'échelle du pays : le Québec produit très peu de solaire, l'Ontario et l'Alberta mènent. La prévision vise 26 GW de solaire en 2035.",
+  "a_retenir": "Petit marché aujourd'hui, croissance forte attendue, portée par les appels d'offres.",
+  "section": "kpis",
+  "marche": "SOL"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Comment se gagnent les grands projets",
+  "duree_min": 5,
+  "contenu": "Appels d'offres publics : LT2 de l'IESO en Ontario (640 MW de stockage, contrats de 20 ans), premier appel solaire d'Hydro-Québec (481 MW offerts). Les partenariats avec les Premières Nations sont souvent un critère.",
+  "a_retenir": "Suivre le calendrier des appels d'offres, c'est suivre le marché.",
+  "section": "signaux",
+  "marche": "SOL"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "Les risques à surveiller",
+  "duree_min": 4,
+  "contenu": "Tarifs américains et contenu canadien exigé pour les crédits d'impôt ; coût des batteries qui ne baisse presque plus en Amérique du Nord ; délais de raccordement au réseau.",
+  "a_retenir": "La politique commerciale peut changer la rentabilité d'un projet du jour au lendemain.",
+  "section": "signaux",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "MW et MWh",
+  "definition": "MW = puissance (capacité installée) ; MWh = énergie produite ou stockée sur une durée.",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "LT2",
+  "definition": "Deuxième appel d'offres de long terme de l'IESO (Ontario) pour de nouvelles capacités.",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "Derrière le compteur",
+  "definition": "Installation chez le client (maison, usine), qui réduit sa facture plutôt que de vendre au réseau.",
+  "marche": "SOL"
+ },
+ {
+  "type": "terme",
+  "terme": "Mesurage net",
+  "definition": "Crédit accordé pour l'électricité renvoyée au réseau ; en voie d'être remplacé par des tarifs fixes en Colombie-Britannique.",
+  "marche": "SOL"
+ },
+ {
+  "type": "quiz",
+  "ordre": 1,
+  "question": "Quel organisme a attribué 640 MW de stockage en 2026 ?",
+  "choix": [
+   "Hydro-Québec",
+   "L'IESO",
+   "RNCan"
+  ],
+  "bonne": 1,
+  "explication": "L'IESO (Ontario), par l'appel d'offres LT2.",
+  "marche": "SOL"
+ },
+ {
+  "type": "quiz",
+  "ordre": 2,
+  "question": "Que mesure un MWh ?",
+  "choix": [
+   "Une puissance",
+   "Une énergie",
+   "Un prix"
+  ],
+  "bonne": 1,
+  "explication": "Le MW est une puissance ; le MWh, une énergie sur une durée.",
+  "marche": "SOL"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "Quel risque touche le coût des batteries en Amérique du Nord ?",
+  "choix": [
+   "Les tarifs douaniers",
+   "La météo",
+   "Le taux de change seulement"
+  ],
+  "bonne": 0,
+  "explication": "BNEF note +16 % sur les blocs-batteries nord-américains à cause des tarifs.",
+  "marche": "SOL"
+ }
+]

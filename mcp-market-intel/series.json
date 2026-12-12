@@ -1,0 +1,503 @@
+{
+ "_lisez_moi": "Format v2, multi-pays. Un CONCEPT est générique (ex. production_solaire) ; chaque SERIE dit comment l'obtenir dans un pays donné (connecteur + paramètres + correspondance géo app -> code de la source). geo = \"ISO2\" : tout code pays à 2 lettres est accepté tel quel. statut « à valider » = format connu mais pas encore testé en direct.",
+ "concepts": {
+  "ventes_grossistes_elec": {
+   "libelle": "Ventes des grossistes en matériel électrique",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "4161",
+    "naics": "4236",
+    "nace": "G4669"
+   }
+  },
+  "permis_non_residentiels": {
+   "libelle": "Valeur des permis de bâtir non résidentiels",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "2362",
+    "naics": "2362",
+    "nace": "F41"
+   }
+  },
+  "permis_residentiels": {
+   "libelle": "Valeur des permis de bâtir résidentiels",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "2361",
+    "naics": "2361",
+    "nace": "F41"
+   }
+  },
+  "croissance_pib": {
+   "libelle": "Croissance du PIB réel (contexte)",
+   "marches": [
+    "DME",
+    "SOL",
+    "PAP"
+   ]
+  },
+  "production_solaire": {
+   "libelle": "Production d'électricité solaire",
+   "marches": [
+    "SOL"
+   ],
+   "classification": {
+    "scian": "221119",
+    "naics": "221114",
+    "nace": "D3511"
+   }
+  },
+  "production_totale": {
+   "libelle": "Production d'électricité totale",
+   "marches": [
+    "SOL"
+   ],
+   "classification": {
+    "scian": "2211",
+    "naics": "2211",
+    "nace": "D351"
+   }
+  },
+  "part_renouvelable_elec": {
+   "libelle": "Part renouvelable de la production d'électricité",
+   "marches": [
+    "SOL"
+   ]
+  },
+  "ventes_fabrication_papier": {
+   "libelle": "Ventes de l'industrie du papier (SCIAN 322)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "322",
+    "naics": "322",
+    "nace": "C17"
+   }
+  },
+  "ventes_usines_pate": {
+   "libelle": "Ventes des usines de pâte (SCIAN 32211)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "32211",
+    "naics": "32211",
+    "nace": "C1711"
+   }
+  },
+  "production_papier_indice": {
+   "libelle": "Production de papier et produits en papier (indice 2021 = 100)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "322",
+    "naics": "322",
+    "nace": "C17"
+   }
+  },
+  "ventes_papier_transforme": {
+   "libelle": "Ventes des transformateurs de papier et carton (SCIAN 3222)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "3222",
+    "naics": "3222",
+    "nace": "C172"
+   }
+  },
+  "ventes_contenants_carton": {
+   "libelle": "Ventes des fabricants de contenants en carton (SCIAN 32221)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "32221",
+    "naics": "32221",
+    "nace": "C1721"
+   }
+  },
+  "seg_boites_en_carton_ondule": {
+   "libelle": "Boîtes en carton ondulé",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "322211",
+    "naics": "32221",
+    "nace": "C172"
+   }
+  }
+ },
+ "series": [
+  {
+   "concept": "ventes_grossistes_elec",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 20100074,
+   "coord_modele": "{g}.20.1.0.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 6,
+    "CA-ON": 7
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_grossistes_elec",
+   "pays": "US",
+   "connecteur": "census_us",
+   "dataset": "mwts",
+   "filtres": {
+    "category_code": "4236",
+    "data_type_code": "SM",
+    "seasonally_adj": "no",
+    "time_slot_id": "0"
+   },
+   "unite": "M$US",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "libelle_local": "Ventes des grossistes en appareils et produits électriques et électroniques (NAICS 4236, plus large : inclut l'électronique)"
+  },
+  {
+   "concept": "permis_non_residentiels",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 34100292,
+   "coord_modele": "{g}.33.1.1.1.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 6,
+    "CA-ON": 7,
+    "CA-QC-MTL": 24,
+    "CA-QC-QUE": 26,
+    "CA-ON-TOR": 45
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "permis_residentiels",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 34100292,
+   "coord_modele": "{g}.4.1.1.1.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 6,
+    "CA-ON": 7,
+    "CA-QC-MTL": 24,
+    "CA-QC-QUE": 26,
+    "CA-ON-TOR": 45
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "production_solaire",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 25100015,
+   "coord_modele": "{g}.1.9.0.0.0.0.0.0.0",
+   "unite": "MWh",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 6,
+    "CA-ON": 7
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "production_solaire",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "nrg_cb_pem",
+   "filtres": {
+    "siec": "RA420",
+    "unit": "GWH",
+    "freq": "M"
+   },
+   "unite": "GWh",
+   "geo": {
+    "FR": "FR",
+    "DE": "DE",
+    "ES": "ES",
+    "IT": "IT"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "production_totale",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 25100015,
+   "coord_modele": "{g}.1.1.0.0.0.0.0.0.0",
+   "unite": "MWh",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 6,
+    "CA-ON": 7
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "production_totale",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "nrg_cb_pem",
+   "filtres": {
+    "siec": "TOTAL",
+    "unit": "GWH",
+    "freq": "M"
+   },
+   "unite": "GWh",
+   "geo": {
+    "FR": "FR",
+    "DE": "DE",
+    "ES": "ES",
+    "IT": "IT"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_fabrication_papier",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "{g}.1.1.104.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_fabrication_papier",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.104.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10,
+    "CA-NB": 4,
+    "CA-AB": 9
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_usines_pate",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "{g}.1.1.106.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_usines_pate",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.106.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10,
+    "CA-NB": 4,
+    "CA-AB": 9
+   },
+   "statut": "testé (certaines provinces confidentielles)"
+  },
+  {
+   "concept": "production_papier_indice",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "nace_r2": "C17",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M"
+   },
+   "unite": "indice",
+   "geo": {
+    "FI": "FI",
+    "SE": "SE",
+    "DE": "DE",
+    "FR": "FR"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_papier_transforme",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "{g}.1.1.111.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_papier_transforme",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.111.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10,
+    "CA-NB": 4,
+    "CA-AB": 9
+   },
+   "statut": "testé (certaines provinces confidentielles)"
+  },
+  {
+   "concept": "ventes_contenants_carton",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "{g}.1.1.112.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ventes_contenants_carton",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.112.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10,
+    "CA-NB": 4,
+    "CA-AB": 9
+   },
+   "statut": "testé (certaines provinces confidentielles)"
+  },
+  {
+   "concept": "seg_boites_en_carton_ondule",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.113.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_boites_en_carton_ondule",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.113.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10,
+    "CA-AB": 9
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_boites_en_carton_ondule",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C172"
+   },
+   "unite": "indice",
+   "geo": {
+    "FR": "FR",
+    "DE": "DE"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "part_renouvelable_elec",
+   "pays": "*",
+   "connecteur": "banque_mondiale",
+   "indicateur": "EG.ELC.RNEW.ZS",
+   "unite": "%",
+   "geo": "ISO2",
+   "statut": "testé (dernière donnée 2021)"
+  },
+  {
+   "concept": "croissance_pib",
+   "pays": "*",
+   "connecteur": "banque_mondiale",
+   "indicateur": "NY.GDP.MKTP.KD.ZG",
+   "unite": "%",
+   "geo": "ISO2",
+   "statut": "testé"
+  }
+ ],
+ "export": {
+  "_note": "Géographies rafraîchies par « server.py --export » pour le dashboard.",
+  "DME": [
+   "CA",
+   "CA-QC",
+   "CA-ON",
+   "CA-QC-MTL",
+   "CA-QC-QUE",
+   "CA-ON-TOR",
+   "US"
+  ],
+  "SOL": [
+   "CA",
+   "CA-QC",
+   "CA-ON",
+   "FR",
+   "DE",
+   "ES"
+  ],
+  "PAP": [
+   "CA",
+   "CA-QC",
+   "CA-ON",
+   "CA-BC",
+   "CA-NB",
+   "CA-AB",
+   "FI",
+   "SE",
+   "DE",
+   "FR"
+  ]
+ }
+}

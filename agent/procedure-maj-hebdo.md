@@ -1,0 +1,41 @@
+# Procédure de mise à jour hebdomadaire (phase 2)
+
+Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « mise à jour » (ou « mets le dashboard à jour ») dans le fil du dashboard ou le chat du projet. La tâche planifiée hebdo (trig_01Cc9Vy1oMby6muj9TxSEJKM) existe mais est désactivée ; la réactiver seulement si JAY le demande. Répondre en français.
+
+## Où sont les choses
+- Données d'un marché : `/mnt/project-files/market-intel/<dossier>/` avec `marche.json` (titre, résumé), `fiche-marche.json` et les fichiers standard. Marchés actuels : `distribution-electrique-canada/` (DME), `solaire-stockage-canada/` (SOL).
+- Assembleur : `agent/assembler.py` fusionne tous les dossiers dans `_dashboard/` (un fichier par type + `marches.json` + `statcan.json` et `statcan_points.json`). Le dashboard lit seulement `_dashboard/`.
+- Fiche du marché (verticaux, segments, géo, sources, mots-clés, règles de signal fort) : `fiche-marche.json` dans ce dossier.
+- Dashboard : artifact de type Data, slug `a434b154-1cf6-4500-a8ab-c13fca888bee` (https://claude.ai/artifact/MH4H2uEzh42Pwjcdmx2iof). Datasets `datasets/<id>` pointant vers des fichiers `/_blob/...`.
+- Document de structure : https://claude.ai/artifact/Nku5axUyEjzicEd7msVbm5
+
+## Étapes
+0. Si JAY nomme un marché, ne traiter que celui-là ; sinon tous. Pour chaque marché, lancer 3 sous-agents en parallèle (chiffres, concurrents, actualité) avec la fiche du marché, puis fusionner leurs résultats (étapes 2 à 5).
+1. Lire `fiche-marche.json` et les fichiers JSON actuels.
+2. **Indicateurs** : pour chaque ligne de `indicateurs.json`, chercher la publication la plus récente à la source listée (Firecrawl ou recherche web). Si une nouvelle valeur existe, mettre à jour `valeur`, `variation`, `comparaison`, `periode`, `source`. Ne jamais inventer : sans nouvelle donnée, laisser tel quel. Ajouter une ligne par indicateur à `historique.json` avec `date_maj` = date du jour (même si la valeur n'a pas changé).
+3. **Confiance EFC** : si un nouveau sondage trimestriel est publié, ajouter le trimestre à `confiance.json`.
+4. **Signaux** : chercher les nouvelles des 7 derniers jours avec les mots-clés et les sources de la fiche. Pour chaque nouvelle pertinente et vérifiée, ajouter une ligne à `signaux.json` avec `date`, `type`, `signal`, `impact`, `source` (URL), `code` (taxonomie, ex. ENR.DME.CDD), `geo` (ISO, ex. CA-QC ou CA-QC-MTL), `ajoute_le` (date du jour) et `force` (`fort` si une règle `signal_fort` s'applique, sinon `normal`). Dédoublonner par URL et par sujet. Garder au plus 40 signaux (retirer les plus anciens).
+5. **Segments et acteurs** : mettre à jour seulement si un signal le justifie (ex. acquisition = nouveau fait récent pour l'acteur).
+5b. **Séries officielles StatCan (phase 4)** : lancer `cd /mnt/project-files/market-intel && python3 -I mcp-market-intel/server.py --export .` (écrit `statcan.json` dans chaque dossier marché ; gratuit, pas de recherche web). Les séries sont définies dans `mcp-market-intel/series.json`. Nouveau mois publié = le signaler dans le compte rendu.
+6. Mettre à jour `resume` dans `marche.json` si les chiffres ont changé. Lancer `python3 -I agent/assembler.py`, puis téléverser les fichiers de `_dashboard/` (`upload_asset`) et mettre à jour chaque dataset concerné (`db_write` op `update`, avec `ifVersion` lu juste avant) : nouveau `source.url` et `updated: {at: <heure UTC actuelle>, by: "Agent hebdo"}`.
+6b. **Formation et pistes (usages 1 et 2)** : si un chiffre cité dans `formation.json` a changé, le corriger. Relire `pistes.json` : retirer une piste que les nouvelles données contredisent, en ajouter une si un signal fort l'appelle, toujours avec ses preuves. Signaler ces changements dans le compte rendu.
+7. Lire `data/users/<id>/check` et `runs` du dashboard s'ils existent et corriger une erreur évidente.
+8. **Compte rendu dans le fil** (court, moins de 80 mots) : ce qui a changé (ancienne et nouvelle valeur), nombre de nouveaux signaux, et en tête tout signal `fort` (c'est l'alerte). Si rien n'a changé, le dire en une phrase.
+
+## Règles
+- Chaque chiffre a une URL source. Aucune estimation présentée comme un fait.
+- Ne pas modifier la structure (niveaux, codes) sans l'accord de JAY.
+- Si une source est inaccessible, le noter dans le compte rendu et continuer.
+
+## Ajouter un nouveau marché
+1. Créer `/mnt/project-files/market-intel/<dossier>/` avec `marche.json` et `fiche-marche.json` (copier un exemple ; code marché de 3 lettres).
+2. Faire valider par JAY les verticaux et les segments proposés.
+3. Lancer les 3 sous-agents, écrire les fichiers standard (chaque ligne avec `marche`), choisir 4 indicateurs `carte` 1 à 4.
+4. Lancer l'assembleur, téléverser, mettre à jour les datasets. Le marché apparaît dans le menu.
+5. Ajouter ses séries StatCan dans `mcp-market-intel/series.json` (trouver le tableau avec l'outil `chercher_tableaux`, la coordonnée avec `metadonnees_tableau`), puis `server.py --export .`.
+
+## Ajouter un segment au besoin (demande de JAY)
+1. Trouver le code SCIAN du segment (outil `concordance` pour vérifier NAICS et NACE).
+2. `python3 -I mcp-market-intel/server.py --segment <MARCHÉ> "<nom>" <SCIAN>` pour voir les séries trouvées, puis la même commande avec `ecrire`.
+3. Si le préfixe SCIAN manque, l'ajouter dans `mcp-market-intel/classifications.json` (préfixe → NAICS, NACE, qualité).
+4. `server.py --export .`, assembleur, téléversement, mise à jour des datasets statcan et statcan_points. Ajouter au besoin une ligne de segments.json, un acteur, un module de formation et une piste.

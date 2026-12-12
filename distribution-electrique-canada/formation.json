@@ -1,0 +1,197 @@
+[
+ {
+  "type": "module",
+  "ordre": 1,
+  "titre": "Ce que fait un grossiste en matériel électrique",
+  "duree_min": 5,
+  "contenu": "Le grossiste achète en volume auprès des fabricants (Schneider, Eaton, ABB, Siemens, Southwire…) et revend aux entrepreneurs électriciens, aux industriels, aux institutions et aux services publics. Sa valeur : stock disponible près du chantier, crédit, livraison rapide, conseil technique et logistique de projet.",
+  "a_retenir": "Le client principal est l'entrepreneur électricien, pas le consommateur. On gagne sur la disponibilité, le service et la relation, pas seulement sur le prix.",
+  "section": "intro",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "La taille du marché et son rythme",
+  "duree_min": 4,
+  "contenu": "Le marché canadien pèse environ 30,5 G$, en croissance moyenne de 2,6 % par an depuis 2021, soit un marché mûr qui suit la construction et l'investissement industriel. Les ventes mensuelles de StatCan (catégorie qui inclut aussi plomberie et CVC) donnent le pouls à court terme.",
+  "a_retenir": "Croissance lente en moyenne, mais forte selon le vertical et la région : c'est là que se jouent les ventes.",
+  "section": "kpis",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Qui achète : les 7 verticaux",
+  "duree_min": 5,
+  "contenu": "Résidentiel, commercial, institutionnel, industriel et manufacturier, centres de données, ressources (mines, pétrole et gaz), services publics. Aujourd'hui l'industriel et les centres de données tirent la demande ; le résidentiel recule avec le multifamilial.",
+  "a_retenir": "Chaque vertical a ses produits, ses cycles et ses décideurs : apprends à reconnaître dans quel vertical se trouve chaque client.",
+  "section": "segments",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "Ce qu'on vend : les 7 segments de produits",
+  "duree_min": 4,
+  "contenu": "Distribution d'énergie (disjoncteurs, panneaux, transformateurs), fils et câbles, éclairage et contrôles, automatisation et moteurs, datacom et sécurité, renouvelables et recharge VE, outils et fournitures. Les fils et câbles suivent le prix du cuivre ; l'automatisation suit l'investissement industriel.",
+  "a_retenir": "Le code segment (PWR, CAB, LUM, AUT, DAT, REN, OUT) relie chaque fait du dashboard à une famille de produits.",
+  "section": "segments",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 5,
+  "titre": "Les grands joueurs et la consolidation",
+  "duree_min": 6,
+  "contenu": "Quatre groupes internationaux dominent : Sonepar (Lumen, Gescan…), Rexel (Westburne, Nedco), Wesco (EECOL) et CED (Guillevin), plus Graybar. Ils achètent les indépendants régionaux depuis des années (Robertson, Independent Electric Supply, Electro-Mag). Nouveau : des fabricants entrent dans la distribution (WEG achète 51 % de V. J. Pamensky).",
+  "a_retenir": "Chaque acquisition change qui sert quels clients : surveille les signaux « Fort ».",
+  "section": "acteurs",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 6,
+  "titre": "Lire les indicateurs avancés",
+  "duree_min": 5,
+  "contenu": "Les permis de bâtir annoncent les chantiers de 6 à 18 mois à l'avance. Le sondage trimestriel d'ÉFC et l'indice NEMA mesurent la confiance des fabricants et distributeurs. Les ventes des grossistes (StatCan) confirment ce qui se passe réellement. Un mois isolé est bruité : regarde la tendance sur 3 mois et la comparaison avec l'an dernier.",
+  "a_retenir": "Permis = demain, confiance = humeur, ventes = aujourd'hui.",
+  "section": "statcan",
+  "marche": "DME"
+ },
+ {
+  "type": "module",
+  "ordre": 7,
+  "titre": "Les géographies qui comptent",
+  "duree_min": 4,
+  "contenu": "L'Ontario est le plus gros marché et le plus dynamique en ce moment (ventes des grossistes +28,5 % sur un an en septembre). Le Québec croît plus lentement (+6,1 %) ; Montréal tient grâce au non résidentiel. Les grands projets (centres de données, réseau d'Hydro-Québec) concentrent la demande dans quelques régions.",
+  "a_retenir": "Toujours situer un client : pays, province, ville. Les codes CA-QC-MTL du dashboard font ce travail.",
+  "section": "statcan",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Grossiste-distributeur",
+  "definition": "Intermédiaire qui achète aux fabricants et revend aux entrepreneurs et aux industriels, avec stock, crédit et livraison.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Entrepreneur électricien",
+  "definition": "Client principal du grossiste : il installe le matériel sur les chantiers et choisit souvent la marque.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Spécification (spec)",
+  "definition": "Choix des produits inscrit par l'ingénieur dans les plans d'un projet ; être « spécifié » donne un grand avantage.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Vertical",
+  "definition": "Type de client qui achète (ex. centres de données, institutionnel).",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Segment",
+  "definition": "Famille de produits vendus (ex. fils et câbles, automatisation).",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "SCIAN 41611",
+  "definition": "Code de classification des grossistes-marchands de matériel électrique au Canada (NAICS 423610 aux États-Unis).",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Permis de bâtir",
+  "definition": "Autorisation de construire publiée chaque mois par StatCan ; indicateur avancé de la demande.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Solde d'opinion",
+  "definition": "Part des répondants qui prévoient une hausse moins la part qui prévoit une baisse.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Non désaisonnalisé",
+  "definition": "Donnée brute, influencée par la saison ; on la compare donc au même mois de l'an dernier.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Consolidation",
+  "definition": "Rachat des distributeurs indépendants par les grands groupes, qui réduit le nombre de joueurs.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 1,
+  "question": "Qui est le client principal d'un grossiste en matériel électrique ?",
+  "choix": [
+   "Le consommateur",
+   "L'entrepreneur électricien",
+   "Le fabricant"
+  ],
+  "bonne": 1,
+  "explication": "L'entrepreneur achète et installe ; c'est lui que le grossiste sert au quotidien.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 2,
+  "question": "Quel indicateur annonce la demande de 6 à 18 mois à l'avance ?",
+  "choix": [
+   "Les ventes des grossistes",
+   "Les permis de bâtir",
+   "Le prix du cuivre"
+  ],
+  "bonne": 1,
+  "explication": "Un permis précède le chantier, donc l'achat de matériel.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "À quel groupe appartient la bannière Westburne ?",
+  "choix": [
+   "Sonepar",
+   "Rexel",
+   "Wesco"
+  ],
+  "bonne": 1,
+  "explication": "Rexel Canada exploite Westburne et Nedco.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 4,
+  "question": "Quel vertical tire la demande industrielle en ce moment ?",
+  "choix": [
+   "Les centres de données",
+   "Le résidentiel",
+   "Le commerce de détail"
+  ],
+  "bonne": 0,
+  "explication": "Les répondants ÉFC citent les centres de données en tête.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 5,
+  "question": "Pourquoi compare-t-on une série StatCan au même mois de l'an dernier ?",
+  "choix": [
+   "Parce qu'elle est non désaisonnalisée",
+   "Parce que StatCan l'exige",
+   "Pour gonfler la croissance"
+  ],
+  "bonne": 0,
+  "explication": "Sans désaisonnalisation, comparer deux mois qui se suivent mélange la saison et la tendance.",
+  "marche": "DME"
+ }
+]

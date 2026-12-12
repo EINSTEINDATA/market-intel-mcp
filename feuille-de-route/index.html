@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App market intel : structure et feuille de route</title>
+<meta name="claude:search" content="Architecture d'une application de veille de marché : une taxonomie en quatre niveaux (secteur, marché, vertical, segment), un workflow en couloirs (swimlanes) qui montre qui fait quoi entre l'utilisateur, les agents IA, les sources MCP et le tableau de bord, une séparation entre noyau commun et fiche de configuration par marché pour l'adapter à tout secteur, et une feuille de route en sept phases. Style rapport annuel, blanc, noir et vermillon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5c5653,#b3a8a2);--line:light-dark(#dedad7,#3a2f2a);--acc:light-dark(#ff4a1c,#ff6a43);--panel:light-dark(#f6f4f2,#1c1512);--on-acc:#120d0b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+h3{font-size:22px;margin-bottom:4px}
+p{margin:0 0 12px;max-width:70ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}
+nav{border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:20px;padding:12px 0;font-size:14px;white-space:nowrap}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+@media(min-width:900px){nav{position:sticky;top:0;background:var(--bg);z-index:2}}
+html{scroll-padding-top:72px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.hero-txt{padding:40px 20px 32px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px}
+@media(min-width:900px){.hero-txt{padding:56px 40px 40px max(20px,calc((100vw - 1240px)/2 + 20px))}}
+.lede{font-size:18px;max-width:46ch}
+.todo{border-left:3px solid var(--acc);padding:4px 0 4px 12px;color:var(--mute);font-size:15px}
+.stack4{background:var(--acc);color:var(--on-acc);padding:32px 20px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+@media(min-width:900px){.stack4{padding:48px}}
+.lvl{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:baseline;border-top:2px solid rgba(18,13,11,.85);padding-top:10px}
+.lvl b{font-family:"Sofia Sans Condensed",sans-serif;font-size:44px;line-height:1}
+.lvl strong{font-family:"Sofia Sans Condensed",sans-serif;font-size:26px;display:block;line-height:1.1}
+.lvl span{font-size:15px}
+.lvl:nth-child(2){margin-left:4%}.lvl:nth-child(3){margin-left:8%}.lvl:nth-child(4){margin-left:12%}
+.dims{font-size:14px;margin-top:8px;border-top:1px dashed rgba(18,13,11,.6);padding-top:10px}
+
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);margin-bottom:24px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);padding:8px 10px;border-bottom:2px solid var(--ink)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600}
+code{font-size:13px;background:var(--panel);padding:1px 6px;border-radius:4px}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;margin-top:32px}
+.card{background:var(--panel);border-radius:6px;padding:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:4px 12px;font-size:14px}
+.chip.on{background:var(--acc);color:var(--on-acc);border-color:var(--acc);font-weight:600}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row:last-child{border-bottom:0}
+.up{color:#1a8a4a}.down{color:var(--acc)}.flat{color:var(--mute)}
+.path{margin-top:28px;font-size:15px}
+.path .seg{display:inline-block;background:var(--ink);color:var(--bg);padding:6px 12px;margin:0 2px 6px 0;font-weight:600;border-radius:3px}
+.path .seg.a{background:var(--acc);color:var(--on-acc)}
+
+figure{margin:24px 0 0}
+figure .scroll{border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+svg.swim{display:block;width:100%;min-width:980px;height:auto;color:var(--ink);font-family:"Instrument Sans",sans-serif}
+figcaption{color:var(--mute);font-size:14px;margin-top:10px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:26px;height:0;border-top:2px solid var(--ink);vertical-align:middle;margin-right:6px}
+.legend i.d{border-top-style:dashed}
+.legend em{font-style:normal;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:12px;padding:1px 6px;border-radius:3px;margin-right:6px}
+
+.phases{display:flex;flex-direction:column;gap:0;margin-top:24px}
+.ph{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.ph-n{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;font-size:48px;line-height:1;color:var(--line)}
+.ph.done .ph-n,.ph.next .ph-n{color:var(--acc)}
+.ph-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px 24px}
+.ph-body h3{grid-column:1/-1}
+.ph-body div{font-size:15px}
+.ph-body small{display:block;color:var(--mute);font-size:13px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:3px;margin-left:8px;vertical-align:4px;font-family:"Instrument Sans",sans-serif}
+.tag.done{background:var(--ink);color:var(--bg)}.tag.next{background:var(--acc);color:var(--on-acc)}
+.bar{grid-column:1/-1;height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.bar span{display:block;height:100%;background:var(--acc)}
+footer{padding:28px 0 48px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:400}.stack td:empty{display:none}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-txt">
+    <h1>Une structure en 4 niveaux et 6 phases pour passer d'un dashboard à une plateforme de veille</h1>
+    <p class="lede">Chaque marché suivi entre dans la même grille : secteur, marché, vertical, segment. Les agents, les sources et les dashboards s'appuient tous sur cette grille, ce qui permet d'ajouter un nouveau marché sans tout refaire.</p>
+    <p class="todo">À décider par toi : valider la liste des verticaux et des segments, puis donner le feu vert à la phase 2 (automatisation).</p>
+  </div>
+  <div class="stack4" role="img" aria-label="Les quatre niveaux de la taxonomie, du plus large au plus fin, avec l'exemple de la distribution électrique au Canada">
+    <div class="lvl"><b>1</b><div><strong>Secteur</strong><span>Énergie et électricité</span></div></div>
+    <div class="lvl"><b>2</b><div><strong>Marché</strong><span>Distribution de matériel électrique (SCIAN 41611)</span></div></div>
+    <div class="lvl"><b>3</b><div><strong>Vertical</strong><span>À qui on vend : centres de données, industriel, résidentiel…</span></div></div>
+    <div class="lvl"><b>4</b><div><strong>Segment</strong><span>Ce qu'on vend : distribution d'énergie, câbles, éclairage…</span></div></div>
+    <div class="dims">Filtres appliqués à tous les niveaux : géographie (pays › région › ville, adaptée à chaque pays) · période · acteur</div>
+  </div>
+</header>
+
+<nav><div class="wrap scroll">
+  <a href="#taxonomie">Taxonomie</a><a href="#exemple">Exemple appliqué</a><a href="#adaptable">Adaptable à tout marché</a><a href="#workflow">Workflow en couloirs</a><a href="#journal">Journal de construction</a><a href="#phases">Les 6 phases</a>
+</div></nav>
+
+<main>
+<section id="taxonomie"><div class="wrap">
+  <h2>Chaque niveau répond à une seule question</h2>
+  <p class="sub">La règle : un niveau ne mélange jamais deux logiques. Le marché dit quelle industrie on étudie, le vertical dit qui achète, le segment dit quoi.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Niveau</th><th>Question</th><th>Règle de classement</th><th>Exemple</th><th>Code</th><th>Indicateurs typiques</th></tr></thead>
+    <tbody id="lvl-rows"></tbody>
+  </table>
+  </div>
+  <h3 style="margin-top:36px">La géographie : pays › région › ville, valable dans tous les pays</h3>
+  <p class="sub">Une hiérarchie à part, croisée avec les 4 niveaux. Les niveaux portent des noms génériques, et chaque pays dit ce qu'ils veulent dire chez lui (province au Canada, état aux États-Unis, région en France, Land en Allemagne). Chaque fait est rattaché au niveau le plus fin disponible et s'additionne vers le haut : un projet à Montréal compte aussi pour le Québec et pour le Canada.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Niveau</th><th>Code</th><th>Exemples</th><th>Données typiquement disponibles</th><th>Usage dans l'app</th></tr></thead>
+    <tbody id="geo-rows"></tbody>
+  </table>
+  </div>
+  <p class="sub" style="margin-top:12px">Pour la ville, on suit la zone métropolitaine définie par l'agence statistique du pays plutôt que la municipalité : c'est l'échelle où les données existent. Pour comparer des villes entre pays, on ajoute la correspondance avec les « aires urbaines fonctionnelles » de l'OCDE, qui utilisent la même définition partout.</p>
+  <h3 style="margin-top:36px">Une fiche pays, comme il y a une fiche marché</h3>
+  <p class="sub">Chaque pays a sa propre découpe géographique, sa propre classification des industries et sa propre agence statistique. Plutôt que de forcer le modèle canadien partout, l'app garde une fiche par pays et un pivot international pour comparer.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Pays</th><th>Région (admin 1)</th><th>Découpe fine (admin 2, optionnelle)</th><th>Ville (zone métropolitaine)</th><th>Classification des industries</th><th>Agence statistique</th></tr></thead>
+    <tbody id="ctry-rows"></tbody>
+  </table>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Le pivot pour comparer entre pays</h3>
+      <div id="pivot"></div>
+    </div>
+    <div class="card">
+      <h3>Exemple : un même marché, trois codes</h3>
+      <div id="ex-codes"></div>
+      <p class="sub" style="margin:10px 0 0">Les codes nationaux ne se recoupent pas toujours parfaitement. La fiche marché garde la correspondance validée et une note quand elle est approximative.</p>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Marchés suivis (Énergie et électricité, puis Produits forestiers)</h3>
+      <p class="sub" style="margin:0">Les marchés en couleur sont actifs. Les autres partagent les mêmes verticaux, donc ils se brancheront facilement.</p>
+      <div class="chips" id="markets"></div>
+    </div>
+    <div class="card">
+      <h3>Dimensions transversales</h3>
+      <div id="dims"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="exemple"><div class="wrap">
+  <h2>Appliqué à la distribution électrique au Canada</h2>
+  <p class="sub">Les verticaux viennent des segments utilisés par Électro-Fédération Canada, avec les centres de données à part parce que c'est le moteur de croissance cité partout. La tendance indiquée vient du dashboard v1 (sondage EFC T3 2026, permis de bâtir de septembre 2026).</p>
+  <div class="grid2" style="margin-top:0">
+    <div class="card">
+      <h3>7 verticaux (qui achète)</h3>
+      <div id="verts"></div>
+    </div>
+    <div class="card">
+      <h3>7 segments (ce qu'on vend)</h3>
+      <div id="segs"></div>
+    </div>
+  </div>
+  <div class="path">
+    <p>Un code complet situe n'importe quel chiffre ou signal dans la grille :</p>
+    <span class="seg">ENR</span><span class="seg">DME</span><span class="seg a">CDD</span><span class="seg a">PWR</span><span class="seg">CA</span><span class="seg">QC</span><span class="seg">MTL</span>
+    <p style="margin-top:6px">= distribution d'énergie (panneaux, disjoncteurs, transformateurs) vendue aux centres de données par les distributeurs de matériel électrique, dans la région de Montréal (Canada › Québec › Montréal). Un signal comme « nouveau campus de données à Beauharnois » serait étiqueté avec ce code et remonterait dans les bonnes cases du dashboard.</p>
+  </div>
+</div></section>
+
+<section id="adaptable"><div class="wrap">
+  <h2>Un noyau fixe, une fiche par marché : n'importe quel marché se branche</h2>
+  <p class="sub">La distribution électrique n'est qu'une instance. L'app sépare ce qui est commun à tous les marchés (le noyau) de ce qui est propre à chacun (une fiche de configuration). Ajouter un marché, c'est remplir une fiche, pas recoder l'app.</p>
+  <div class="grid2" style="margin-top:0">
+    <div class="card">
+      <h3>Le noyau (ne change jamais)</h3>
+      <div id="core"></div>
+    </div>
+    <div class="card">
+      <h3>La fiche marché (change à chaque marché)</h3>
+      <div id="conf"></div>
+    </div>
+  </div>
+  <h3 style="margin-top:36px">La même grille, appliquée à des marchés très différents</h3>
+  <p class="sub">Exemples pour montrer que les 4 niveaux tiennent hors de l'électricité. Les listes sont des propositions de départ, à valider marché par marché.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Secteur › marché</th><th>Verticaux (qui achète)</th><th>Segments (ce qu'on vend)</th><th>Sources prioritaires</th><th>Indicateur propre</th></tr></thead>
+    <tbody id="mk-rows"></tbody>
+  </table>
+  </div>
+  <div class="grid2">
+    <div>
+      <h3>Ajouter un marché en 5 étapes</h3>
+      <div id="steps"></div>
+    </div>
+    <div>
+      <h3>À quoi ressemble une fiche</h3>
+      <pre class="card" style="font-size:13px;line-height:1.5;margin:10px 0 0;overflow-x:auto"><code style="background:none;padding:0" id="cfg"></code></pre>
+      <button type="button" id="cp" style="margin-top:10px;min-height:44px;padding:0 16px;font:inherit;font-weight:600;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px;cursor:pointer">Copier la fiche</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="workflow"><div class="wrap">
+  <h2>Qui fait quoi, de ton clic au rapport client</h2>
+  <p class="sub">Six couloirs, un par acteur. Chaque étape porte la phase où elle apparaît : en phase 1, seules les étapes P1 existent (et c'est moi qui fais la recherche à la main).</p>
+  <figure>
+    <div class="scroll">
+    <svg class="swim" viewBox="0 0 1200 600" role="img" aria-label="Workflow en couloirs : JAY choisit un marché ou une tâche planifiée se déclenche, l'orchestrateur résout la taxonomie, trois sous-agents collectent via les sources MCP, l'orchestrateur vérifie et source les faits, la base garde l'historique, puis le dashboard, les alertes et le rapport client sont générés, et JAY peut poser des questions en retour.">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+      </defs>
+      <g id="lanes"></g>
+      <g id="edges" fill="none" stroke="currentColor" stroke-width="1.6"></g>
+      <g id="nodes"></g>
+    </svg>
+    </div>
+    <figcaption>Flèche pleine : flux principal. Flèche pointillée : déclencheur ou boucle de question. Les trois sous-agents (chiffres, concurrents, actualité) tournent en même temps à partir de la phase 3.</figcaption>
+  </figure>
+  <h3 id="journal" style="margin-top:40px">Journal de construction : ce qui existe déjà, étape par étape</h3>
+  <p class="sub">Mis à jour à chaque étape bâtie. Pour chaque brique : ce qu'elle fait, l'outil utilisé, pourquoi ce choix, et où la trouver.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Étape</th><th>Ce qu'elle fait</th><th>Outil</th><th>Pourquoi ce choix</th><th>Où la trouver</th><th>Phase</th></tr></thead>
+    <tbody id="log-rows"></tbody>
+  </table>
+  </div>
+  <div class="legend"><span><i></i>Flux principal</span><span><i class="d"></i>Déclencheur ou boucle</span><span><em>P2</em>Phase où l'étape apparaît</span></div>
+</div></section>
+
+<section id="phases"><div class="wrap">
+  <h2>Sept phases au service de deux usages : former et prescrire</h2>
+  <p class="sub">Usage 1 : qu'un nouvel employé connaisse son marché. Usage 2 : dégager des tendances prescriptives pour l'analyse stratégique et le développement de marchés. Les phases 1 à 4 bâtissent la base de données fiable qui sert les deux ; une phase est terminée quand son critère de fin est atteint, pas quand le code existe.</p>
+  <div class="phases" id="ph"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Document de travail du 12 décembre 2026 · lié au dashboard v1 « Market intel : distribution électrique Canada ».</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const levels=[
+ ['1. Secteur','Dans quel grand domaine ?','Regroupement libre de marchés qui partagent des clients','Énergie et électricité','ENR','Aucun, sert de menu'],
+ ['2. Marché','Quelle industrie étudie-t-on ?','Code SCIAN (une industrie = un marché)','Distribution de matériel électrique, SCIAN 41611','DME','Taille, croissance, confiance, acteurs, fusions'],
+ ['3. Vertical','Qui achète ?','Marché final du client','Centres de données','CDD','Permis, investissements, carnets de projets'],
+ ['4. Segment','Qu\'est-ce qui est vendu ?','Famille de produits ou solutions','Distribution d\'énergie','PWR','Prix, délais, part des ventes, lancements']
+];
+$('lvl-rows').innerHTML=levels.map(r=>'<tr>'+r.map((c,i)=>'<td>'+(i===4?'<code>'+esc(c)+'</code>':esc(c))+'</td>').join('')+'</tr>').join('');
+
+const markets=[['Distribution de matériel électrique',1],['Réseaux de distribution d\'électricité'],['Solaire et stockage',1],['Recharge de véhicules électriques'],['CVC et thermopompes'],['Automatisation industrielle'],['Produits forestiers › Pâtes et papier',1]];
+$('markets').innerHTML=markets.map(m=>'<span class="chip'+(m[1]?' on':'')+'">'+esc(m[0])+(m[1]?' · actif':'')+'</span>').join('');
+
+const dims=[['Géographie','Pays › province ou état › ville (ex. CA › QC › MTL), voir ci-dessous'],['Période','Mois, trimestre, année, avec historique gardé à chaque mise à jour'],['Acteur','Distributeur, fabricant, client, gouvernement'],['Type de signal','Fusion, prix, projet, politique, confiance, emploi']];
+$('dims').innerHTML=dims.map(d=>'<div class="row"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>').join('');
+
+const T={up:['↑ En hausse','up'],flat:['→ Stable','flat'],down:['↓ En baisse','down'],na:['À mesurer','flat']};
+const verts=[['RES','Résidentiel','down'],['COM','Commercial','flat'],['INS','Institutionnel','flat'],['IND','Industriel et manufacturier','up'],['CDD','Centres de données','up'],['RSC','Ressources (mines, pétrole et gaz)','na'],['SPU','Services publics (utilities)','na']];
+$('verts').innerHTML=verts.map(v=>'<div class="row"><span><code>'+v[0]+'</code> '+esc(v[1])+'</span><span class="'+T[v[2]][1]+'">'+T[v[2]][0]+'</span></div>').join('');
+
+const segs=[['PWR','Distribution d\'énergie','panneaux, disjoncteurs, transformateurs'],['CAB','Fils et câbles','prix du cuivre, délais'],['LUM','Éclairage et contrôles','DEL, gestion du bâtiment'],['AUT','Automatisation et moteurs','variateurs, automates'],['DAT','Datacom et sécurité','réseau, contrôle d\'accès'],['REN','Renouvelables et recharge VE','solaire, bornes, stockage'],['OUT','Outils et fournitures','consommables, MRO']];
+$('segs').innerHTML=segs.map(s=>'<div class="row"><span><code>'+s[0]+'</code> '+esc(s[1])+'</span><span class="flat">'+esc(s[2])+'</span></div>').join('');
+
+const geo=[['1. Pays','CA, US, FR (ISO 3166-1)','Canada, États-Unis, France','Taille de marché, rapports sectoriels, sondages nationaux (EFC, NEMA)','Vue d\'ensemble et comparaison entre pays'],['2. Région (admin 1)','CA-QC, US-TX, FR-IDF (ISO 3166-2)','Province, état, région, Land','Statistiques régionales, permis de bâtir, régies, programmes locaux','Où la demande bouge, politiques locales'],['3. Ville (RMR)','CA-QC-MTL','Montréal, Québec, Toronto, Calgary','Permis municipaux, grands projets, offres d\'emploi, succursales des concurrents','Ciblage commercial, carte des projets et des succursales']];
+$('geo-rows').innerHTML=geo.map(r=>'<tr>'+r.map((c,i)=>'<td>'+(i===1?'<code>'+esc(c)+'</code>':esc(c))+'</td>').join('')+'</tr>').join('');
+const ctry=[
+ ['Canada','13 provinces et territoires','Divisions de recensement','RMR (ex. Montréal)','SCIAN Canada','Statistique Canada'],
+ ['États-Unis','50 états + DC','Comtés','MSA (ex. Houston)','NAICS','Census Bureau, BLS'],
+ ['Mexique','32 entités fédératives','Municipios','Zonas metropolitanas','SCIAN México','INEGI'],
+ ['France','18 régions','101 départements','Aires d\'attraction des villes','NAF (déclinaison de NACE)','INSEE'],
+ ['Allemagne','16 Länder','Kreise','Régions métropolitaines','WZ (déclinaison de NACE)','Destatis'],
+ ['Royaume-Uni','4 nations, régions ITL1','Autorités locales','City regions','UK SIC','ONS']
+];
+$('ctry-rows').innerHTML=ctry.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('');
+const pivot=[['Industrie','CITI/ISIC de l\'ONU : chaque code national y est rattaché'],['Géographie','ISO 3166 pour pays et régions, aires urbaines OCDE pour les villes'],['Monnaie','Montant d\'origine gardé + conversion en une devise de référence à date fixe'],['Langue','Libellés traduits, codes identiques'],['Comparabilité','Chaque chiffre porte une note : exact, approximatif ou non comparable']];
+$('pivot').innerHTML=pivot.map(d=>'<div class="row"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>').join('');
+const exc=[['Canada','SCIAN 41611 : grossistes en matériel électrique'],['États-Unis','NAICS 423610 : grossistes en appareillage et fournitures électriques'],['Union européenne','NACE 46.69 : inclut le commerce de gros de matériel électrique (catégorie plus large)'],['Pivot ONU','CITI 4659 (rév. 4)']];
+$('ex-codes').innerHTML=exc.map(d=>'<div class="row"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>').join('');
+/* adaptable */
+const core=[['4 niveaux','Secteur › marché › vertical › segment'],['4 dimensions','Géographie, période, acteur, type de signal'],['Indicateurs génériques','Taille, croissance, sentiment, acteurs, fusions, prix, signaux'],['Workflow et agents','Les mêmes couloirs et sous-agents pour tous'],['Format des données','Mêmes fichiers (indicateurs, acteurs, signaux…) et mêmes codes'],['Gabarit de dashboard','Mêmes sections, remplies selon la fiche']];
+$('core').innerHTML=core.map(d=>'<div class="row"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>').join('');
+const conf=[['Identité','Nom, code par pays (SCIAN, NAICS, NACE…) et pivot CITI, pays, régions et villes suivis'],['Verticaux','La liste « qui achète » propre au marché'],['Segments','La liste « ce qu\'on vend »'],['Sources','Associations, StatCan, rapports, sites à surveiller'],['Mots-clés de veille','Noms d\'acteurs, produits, termes de l\'industrie'],['Indicateurs propres','1 à 3 chiffres qui n\'existent que dans ce marché']];
+$('conf').innerHTML=conf.map(d=>'<div class="row"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>').join('');
+const mk=[
+ ['Énergie › Distribution de matériel électrique (actif)','Résidentiel, commercial, institutionnel, industriel, centres de données, ressources, services publics','Distribution d\'énergie, câbles, éclairage, automatisation, datacom, renouvelables, outils','EFC, StatCan, IBISWorld, presse spécialisée','Solde d\'opinion EFC'],
+ ['Énergie › Solaire et stockage','Résidentiel, commercial, industriel, services publics','Panneaux, onduleurs, batteries, installation','Associations solaires, régies de l\'énergie, programmes de subvention','Capacité installée (MW)'],
+ ['Santé › Dispositifs médicaux','Hôpitaux, cliniques, soins à domicile, laboratoires','Diagnostic, imagerie, consommables, équipement chirurgical','Santé Canada (homologations), appels d\'offres publics','Nouvelles homologations'],
+ ['Technologie › Logiciels RH (SaaS)','PME, grandes entreprises, secteur public','Paie, recrutement, gestion des talents, planification','Offres d\'emploi, levées de fonds, avis clients','Offres d\'emploi des éditeurs'],
+ ['Alimentation › Transformation alimentaire','Épiceries, restauration, exportation, institutions','Viandes, laitiers, boulangerie, prêts-à-manger','StatCan, MAPAQ, Agriculture Canada','Prix des intrants agricoles']
+];
+$('mk-rows').innerHTML=mk.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('');
+const steps=[['1. Nommer','Tu choisis un secteur, un marché et les pays. L\'agent trouve les codes de chaque pays.'],['2. Proposer','L\'agent propose verticaux, segments et sources à partir de la recherche.'],['3. Valider','Tu ajustes la fiche (c\'est la seule étape humaine obligatoire).'],['4. Collecter','Les sous-agents remplissent les fichiers standard avec les codes.'],['5. Générer','Le gabarit produit le dashboard. Le marché rejoint la mise à jour hebdo.']];
+$('steps').innerHTML=steps.map(s=>'<div class="row"><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>').join('');
+const cfg={code:'DME',secteur:'ENR',nom:'Distribution de matériel électrique',codes:{CA:'SCIAN 41611',US:'NAICS 423610',UE:'NACE 46.69',ONU:'CITI 4659'},geo:{pays:['CA'],provinces:['QC','ON'],villes:['CA-QC-MTL','CA-QC-QUE','CA-ON-TOR']},verticaux:{RES:'Résidentiel',COM:'Commercial',IND:'Industriel',CDD:'Centres de données'},segments:{PWR:'Distribution d\'énergie',CAB:'Fils et câbles',LUM:'Éclairage'},sources:['electrofed.com','statcan.gc.ca','electricalindustry.ca'],mots_cles:['Sonepar','Rexel','Wesco','Guillevin','acquisition'],indicateurs_propres:['solde_opinion_efc'],frequence:'hebdo'};
+$('cfg').textContent=JSON.stringify(cfg,null,2);
+$('cp').addEventListener('click',()=>{navigator.clipboard.writeText($('cfg').textContent).then(()=>{$('cp').textContent='Copié'},()=>{$('cp').textContent='Copie impossible, sélectionne le texte'})});
+
+const log=[
+ ['1. Déclencher','Tu écris « mise à jour » dans le fil du dashboard. Une tâche planifiée hebdo existe aussi, désactivée pour économiser.','Message dans le fil + tâche planifiée Claude','À la demande, les tokens ne sont dépensés que quand tu le décides','Fil « Construire l\'app market intelligence »','P2'],
+ ['2. Cadrer','Lit la fiche du marché : verticaux, segments, géographie, sources, mots-clés, règles de signal fort.','Fichier fiche-marche.json','La configuration est séparée du code : un nouveau marché = une nouvelle fiche','market-intel/distribution-electrique-canada/','P2'],
+ ['3. Collecter','Cherche les chiffres et les nouvelles de la semaine, puis lit les pages sources.','Recherche web + Firecrawl (lecture de pages et de PDF)','Firecrawl lit aussi les PDF et les pages complexes, ce qu\'une simple recherche ne fait pas','Appelé par l\'agent','P1'],
+ ['4. Vérifier et coder','Garde seulement ce qui a une source, dédoublonne, ajoute le code taxonomique, la géographie et la force du signal.','Agent Claude qui suit une procédure écrite','Une procédure en français est lisible et modifiable par toi, sans programmation','agent/procedure-maj-hebdo.md','P2'],
+ ['5. Stocker','Écrit les fichiers standard et ajoute une ligne d\'historique par indicateur à chaque passage.','Fichiers JSON dans les fichiers du projet','Format simple, lisible et réutilisable par n\'importe quel outil (Airtable, n8n, Python…)','indicateurs, signaux, acteurs, segments, confiance, historique.json','P2'],
+ ['6. Produire','Republie les données dans le dashboard. Les calculs (solde d\'opinion, écarts) se font dans le dashboard, à partir des données.','Dashboard Claude (type Data) avec jeux de données et calculs','Chaque chiffre affiché montre sa source et peut être vérifié','Dashboard « Market intel : distribution électrique Canada »','P1'],
+ ['3b. Collecter en parallèle','Trois sous-agents travaillent en même temps sur un marché : chiffres, concurrents, actualité. Chacun rend un JSON sourcé.','Sous-agents Claude (modèle plus léger)','Trois fois plus rapide, et chaque agent reste concentré sur une seule question, ce qui réduit les erreurs','Lancés par l\'agent principal','P3'],
+ ['5b. Assembler','Fusionne les dossiers de tous les marchés en un seul jeu de fichiers.','Script Python (assembler.py)','Chaque marché vit dans son dossier ; le dashboard lit un seul jeu de fichiers, peu importe le nombre de marchés','agent/assembler.py et _dashboard/','P3'],
+ ['6b. Choisir le marché','Un menu en haut du dashboard filtre toutes les sections sur le marché choisi. Les cartes, le titre et le résumé viennent des données.','Filtre du dashboard + fichier marches.json','Un seul dashboard sert tous les marchés : ajouter un marché ne demande aucun changement de page','Menu « Marché » du dashboard','P3'],
+ ['3c. Interroger les sources officielles','Ton propre serveur MCP parle directement à l\'API de Statistique Canada : il cherche un tableau, lit ses dimensions et tire les 13 derniers mois d\'une série, avec la variation sur 12 mois.','Serveur MCP « market-intel-data » (Python, paquet mcp, 5 outils)','Un MCP transforme une source en outils que n\'importe quel Claude peut appeler. Chiffre officiel, gratuit, sans recherche web ni jetons de lecture de pages','mcp-market-intel/server.py','P4'],
+ ['3d. Relier marché et séries','Un fichier dit quelle série StatCan sert quel marché et à quel niveau géo (CA, CA-QC, CA-QC-MTL…). Le serveur l\'applique sans changer de code.','Fichier series.json','Même principe que la fiche marché : on ajoute une série ou un marché en éditant un fichier, pas le programme','mcp-market-intel/series.json','P4'],
+ ['3e. Brancher un autre pays','Le serveur passe en 3 couches : un connecteur par agence (Statistique Canada, Eurostat, US Census, Banque mondiale), une fiche par pays (classification, découpage géo) et des concepts génériques (ex. production solaire) reliés à une série par pays. Sans source nationale, la Banque mondiale sert de repli.','connecteurs/*.py + pays.json + series.json (format v2)','Même principe que noyau + fiche : ajouter un pays = une fiche (et un petit connecteur au besoin) ; ajouter un marché = éditer un fichier, sans toucher au code','mcp-market-intel/','P4'],
+ ['6c. Afficher les séries officielles','Une section du dashboard montre chaque série par géographie : dernier mois, variation sur 12 mois et petite courbe de 13 mois, avec le lien StatCan.','Dashboard (jeux statcan et statcan_points)','On voit côte à côte les signaux du web et la tendance officielle, ce qui permet de vérifier l\'un par l\'autre','Dashboard, section StatCan','P4'],
+ ['8. Former','Transforme les données du marché en parcours pour un nouvel employé : modules dans l\'ordre, « à retenir », glossaire et quiz avec score. Chaque module renvoie à la section du dashboard où voir les chiffres.','Fichier formation.json par marché + section Formation du dashboard','Usage 1 de l\'app : apprendre son marché en moins d\'une heure, à partir des mêmes données que l\'analyse, donc toujours à jour','<dossier marché>/formation.json','P5'],
+ ['9. Prescrire','Propose des pistes d\'action classées par priorité (croissance, défense, développement, risque), chacune avec ses preuves, l\'action à faire et l\'indicateur à suivre.','Fichier pistes.json par marché, rédigé par Claude à partir des signaux et des séries officielles','Usage 2 : passer du constat à la décision. Les preuves rendent chaque piste vérifiable ; elle reste à valider par l\'équipe','<dossier marché>/pistes.json','P6'],
+ ['10. Comparer','Met côte à côte toutes les géographies couvertes (pays, provinces, villes) pour un indicateur officiel choisi : barres de variation sur un an, avec en une phrase la plus forte et la plus faible progression.','Section Comparer du dashboard (menu d\'indicateur + graphique)','Usage 2 : le développement de marchés commence par savoir où la demande accélère. Les données viennent du serveur MCP, donc toute géo ajoutée apparaît sans changer la page','Dashboard, section Comparer','P6'],
+ ['11. Ajouter un marché','Monte un nouveau marché (pâtes et papier) avec le seul gabarit : fiche du marché, 3 collecteurs en parallèle, séries officielles ajoutées dans series.json (StatCan + Eurostat pour la Finlande et la Suède), formation et pistes. Aucune ligne de code de la page n\'a changé.','Gabarit + sous-agents + serveur MCP + assembleur','Preuve que l\'app est adaptable : un 3e secteur (produits forestiers) branché en moins de 10 minutes (chronométré)','pates-papier-canada/','P3'],
+ ['12. Ajouter un segment','Tu donnes un nom et un code SCIAN ; le serveur trouve le code NAICS (États-Unis) et NACE (Europe), cherche les séries StatCan (Canada, provinces) et Eurostat, les teste et les ajoute au marché.','Outil MCP ajouter_segment + table classifications.json','Les segments restent reliés aux bases officielles structurées, donc comparables entre pays ; plus besoin de chercher les tableaux à la main','mcp-market-intel/classifications.json','P4'],
+ ['13. Comparer entre pays','Regroupe les indicateurs qui ont le même code d\'industrie (ex. SCIAN 322 au Canada = NACE C17 en Europe) et trace leur tendance sur une base 100 commune.','Section Comparer du dashboard (graphique indexé)','On compare des tendances, pas des niveaux : la valeur canadienne et le volume européen deviennent comparables','Dashboard, section Comparer','P6'],
+ ['14. Questionner','Tu poses une question en français ; Claude choisit les outils du serveur (lire_donnees, indicateurs_marche, concordance) et répond en citant ses sources.','Serveur MCP dans Claude Desktop (outils lire_donnees et questions_types)','Le dashboard ne peut pas appeler Claude (limite de son type) : le serveur MCP devient le moteur de questions, sans coût hors de ton abonnement','Claude Desktop ou ce fil','P6'],
+ ['7. Alerter','Envoie un compte rendu court dans le fil, avec en tête les signaux forts (acquisition, variation de plus de 5 %…).','Message dans le fil + badge « Fort » au dashboard','L\'alerte arrive là où tu travailles déjà, sans outil de plus','Fil du projet','P2']
+];
+$('log-rows').innerHTML=log.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('');
+/* swimlane */
+const NS='http://www.w3.org/2000/svg';
+const lanes=['JAY','Orchestrateur (agent principal)','Sous-agents','Sources MCP','Données et historique','Livrables'];
+const L0=40,LH=92,LX=170;
+const cy=i=>L0+i*LH+LH/2;
+const cx=c=>LX+60+(c-1)*128;
+let g='';
+lanes.forEach((n,i)=>{
+  const y=L0+i*LH;
+  g+='<rect x="0" y="'+y+'" width="1200" height="'+LH+'" fill="currentColor" fill-opacity="'+(i%2?0.035:0)+'"/>';
+  g+='<line x1="0" x2="1200" y1="'+y+'" y2="'+y+'" stroke="currentColor" stroke-opacity=".18"/>';
+  const words=n.split(' (');
+  g+='<text x="14" y="'+(y+LH/2-(words[1]?4:-4))+'" font-size="14" font-weight="600" fill="currentColor">'+esc(words[0])+'</text>';
+  if(words[1])g+='<text x="14" y="'+(y+LH/2+14)+'" font-size="12" fill="currentColor" fill-opacity=".6">('+esc(words[1])+'</text>';
+});
+g+='<line x1="'+(LX-8)+'" x2="'+(LX-8)+'" y1="'+L0+'" y2="'+(L0+6*LH)+'" stroke="currentColor" stroke-opacity=".3"/>';
+g+='<text x="14" y="24" font-size="12" fill="currentColor" fill-opacity=".6">Couloir</text>';
+['Déclencher','Cadrer','Collecter','Interroger','Vérifier','Stocker','Produire','Utiliser'].forEach((s,c)=>{g+='<text x="'+cx(c+1)+'" y="24" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity=".6">'+(c+1)+'. '+s+'</text>'});
+$('lanes').innerHTML=g;
+
+const N={
+ s1:[1,0,'Choisit un marché','ou un vertical','P1'],
+ tr:[1,1,'Tâche planifiée','chaque lundi','P2'],
+ s2:[2,1,'Résout la taxonomie','marché › verticaux › segments','P3'],
+ s3:[3,2,'3 agents en parallèle','chiffres · concurrents · actualité','P3'],
+ s4:[4,3,'Web, StatCan,','Airtable, rapports','P4'],
+ s5:[5,1,'Vérifie et source','dédoublonne, code chaque fait','P2'],
+ s6:[6,4,'Enregistre','séries + historique','P2'],
+ s7:[7,5,'Génère le dashboard','et les alertes','P1'],
+ s8:[8,0,'Lit, compare,','pose des questions','P5'],
+ s9:[8,5,'Rapport client','PDF de marque','P6']
+};
+const BW=118,BH=58;
+let nd='';
+for(const k in N){
+  const [c,l,a,b,p]=N[k],x=cx(c),y=cy(l);
+  nd+='<rect x="'+(x-BW/2)+'" y="'+(y-BH/2)+'" width="'+BW+'" height="'+BH+'" rx="5" fill="var(--bg)" stroke="currentColor" stroke-width="1.4"/>';
+  nd+='<text x="'+x+'" y="'+(y-3)+'" font-size="12.5" font-weight="600" text-anchor="middle" fill="currentColor">'+esc(a)+'</text>';
+  nd+='<text x="'+x+'" y="'+(y+13)+'" font-size="10.5" text-anchor="middle" fill="currentColor" fill-opacity=".7">'+esc(b)+'</text>';
+  nd+='<rect x="'+(x+BW/2-26)+'" y="'+(y-BH/2-9)+'" width="26" height="17" rx="3" fill="var(--acc)"/>';
+  nd+='<text x="'+(x+BW/2-13)+'" y="'+(y-BH/2+3.5)+'" font-size="10.5" font-weight="700" text-anchor="middle" fill="#120d0b">'+p+'</text>';
+}
+$('nodes').innerHTML=nd;
+
+const R=k=>cx(N[k][0])+BW/2, Lf=k=>cx(N[k][0])-BW/2, Y=k=>cy(N[k][1]), X=k=>cx(N[k][0]), T2=k=>cy(N[k][1])-BH/2, B=k=>cy(N[k][1])+BH/2;
+const E=[
+ ['M'+R('s1')+','+Y('s1')+' H'+X('s2')+' V'+T2('s2'),'marché choisi',R('s1')+8,Y('s1')-7,0],
+ ['M'+R('tr')+','+Y('tr')+' H'+Lf('s2'),'',0,0,1],
+ ['M'+R('s2')+','+Y('s2')+' H'+X('s3')+' V'+T2('s3'),'plan de collecte',R('s2')+6,Y('s2')-7,0],
+ ['M'+R('s3')+','+Y('s3')+' H'+X('s4')+' V'+T2('s4'),'requêtes MCP',R('s3')+6,Y('s3')-7,0],
+ ['M'+R('s4')+','+Y('s4')+' H'+(X('s5')-20)+' V'+B('s5'),'données brutes',R('s4')+6,Y('s4')-7,0],
+ ['M'+R('s5')+','+Y('s5')+' H'+X('s6')+' V'+T2('s6'),'faits sourcés',R('s5')+6,Y('s5')-7,0],
+ ['M'+R('s6')+','+Y('s6')+' H'+X('s7')+' V'+T2('s7'),'séries à jour',R('s6')+6,Y('s6')-7,0],
+ ['M'+R('s7')+','+Y('s7')+' H'+Lf('s9'),'export',R('s7')+4,Y('s7')-7,0],
+ ['M'+X('s7')+','+T2('s7')+' V'+(Y('s8')+12)+' H'+Lf('s8'),'dashboard + alerte',X('s7')+6,Y('s8')+28,0],
+ ['M'+(X('s8')+20)+','+B('s8')+' V'+(Y('s5')-38)+' H'+(X('s5')+20)+' V'+T2('s5'),'question en langage naturel',X('s6')-40,Y('s5')-44,1]
+];
+let ed='',lb='';
+E.forEach(([d,t,tx,ty,dash])=>{
+  ed+='<path d="'+d+'" marker-end="url(#ar)"'+(dash?' stroke-dasharray="5 4"':'')+'/>';
+  if(t)lb+='<text x="'+tx+'" y="'+ty+'" font-size="11" fill="currentColor" fill-opacity=".75">'+esc(t)+'</text>';
+});
+$('edges').innerHTML=ed;
+$('nodes').insertAdjacentHTML('beforeend',lb);
+
+/* phases */
+const ph=[
+ ['Fondation','done','Un dashboard sourcé pour un marché, données compilées à la main.','Dashboard v1 distribution électrique','Structurer une veille sourcée','Fait le 12 déc. 2026',100],
+ ['Automatisation','done','Tâche planifiée hebdo, vérification et code taxonomique de chaque fait, historique, alertes sur signaux forts.','Dashboard qui se met à jour seul + alerte courriel','Agents planifiés et pipelines de données','En place, à la demande ; validée après 4 mises à jour sans intervention',100],
+ ['Multi-marchés','done','Menu secteur › marché › vertical, gabarit commun, 3 sous-agents en parallèle.','2e marché (ex. solaire et stockage) généré avec le même gabarit','Orchestration multi-agents','3 marchés en ligne avec le même gabarit (DME, SOL, PAP) ; le 3e monté en moins de 10 minutes',100],
+ ['MCP et données propres','next','Ton serveur MCP branché sur StatCan, ta base Airtable et tes rapports.','Serveur MCP « market-intel-data » + séries officielles','Bâtir un serveur MCP','Serveur multi-pays (4 connecteurs, 10 outils), segments reliés au SCIAN, NAICS et NACE, 72 séries en direct dont les États-Unis (US Census) ; reste Airtable et tes rapports',85],
+ ['Formation (usage 1)','next','Parcours nouvel employé par marché : modules courts, glossaire, quiz, liens vers les chiffres du dashboard.','Section Formation du dashboard (DME : 7 modules, 10 termes, 5 questions ; SOL : 4 modules)','Concevoir un parcours d\'apprentissage avec l\'IA','Un nouvel employé réussit le quiz à 80 % après le parcours',40],
+ ['Prescriptif et développement (usage 2)','next','Pistes d\'action liées à leurs preuves, comparaisons entre pays et marchés, scénarios, questions en langage naturel.','Section Pistes d\'action + comparaisons multi-pays','Analyse stratégique augmentée par l\'IA','L\'équipe retient au moins 3 pistes par trimestre et les suit',60],
+ ['Produit et vitrine','','Rapport client de marque, étude de cas, démo publique, offre de consultation.','Rapport PDF + étude de cas dans le playbook','Transformer une démo en revenu','Premier rapport livré à un client ou prospect',0]
+];
+$('ph').innerHTML=ph.map((p,i)=>'<div class="ph '+p[1]+'"><div class="ph-n">'+(i+1)+'</div><div class="ph-body"><h3>'+esc(p[0])+(p[1]==='done'?'<span class="tag done">Fait</span>':p[1]==='next'?'<span class="tag next">En cours</span>':'')+'</h3>'+
+ '<div><small>Ce qui s\'ajoute</small>'+esc(p[2])+'</div><div><small>Livrable</small>'+esc(p[3])+'</div><div><small>Compétence</small>'+esc(p[4])+'</div><div><small>Critère de fin</small>'+esc(p[5])+'</div>'+
+ '<div class="bar" aria-hidden="true"><span style="width:'+p[6]+'%"></span></div></div></div>').join('');
+}
+</script>
+</body>
+</html>
