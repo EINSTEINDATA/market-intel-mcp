@@ -70,5 +70,77 @@
   "periode": "2025",
   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841581&Reporters=124",
   "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "mises_chantier",
+  "valeur": 21059,
+  "variation": 6.3,
+  "periode": "Oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "ventes_fabrication",
+  "valeur": 790.4,
+  "variation": 15.4,
+  "periode": "Oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "tp_residentielles",
+  "valeur": 18093,
+  "variation": -31.4,
+  "periode": "Cumul T3 2026",
+  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
+  "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "tarif_hq",
+  "valeur": 3.0,
+  "variation": null,
+  "periode": "1er avril 2026",
+  "source": "https://www.regie-energie.qc.ca/storage/app/media/la-regie/publications-documentations-conference-colloques/communiques-de-presse/2026/20260407-cp-tarifs-electricite-hq-la-regie-fait-le-point.pdf",
+  "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "parc_tp",
+  "valeur": 1335000,
+  "variation": null,
+  "periode": "2023",
+  "source": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-heat-pump-market-has-grown-nearly-sixfold-since-2000.html",
+  "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "tp_subventionnees",
+  "valeur": 286778,
+  "variation": null,
+  "periode": "Mars 2026",
+  "source": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/heat-pumps-uptake-glance-0.html",
+  "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "import_radiateurs",
+  "valeur": 153.6,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851629&Reporters=124",
+  "marche": "CVC"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "import_tp",
+  "valeur": 302.1,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841581&Reporters=124",
+  "marche": "CVC"
  }
 ]

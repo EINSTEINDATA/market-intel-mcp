@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-11",
+  "type": "Prévision",
+  "signal": "L'AESO prévoit que le gaz couvrira l'essentiel de la hausse de la demande des centres de données en Alberta ; le solaire et le stockage atteindraient chacun environ 3 GW en 2050 (scénario de référence)",
+  "impact": "Croissance plus lente du solaire et du stockage en Alberta que dans l'Est ; marché de l'Ouest à surveiller",
+  "code": "ENR.SOL.SPU",
+  "geo": "CA-AB",
+  "force": "normal",
+  "source": "https://pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "Projet",
+  "signal": "Neoen Canada propose une batterie de 344 conteneurs près de Port Elgin (comté de Bruce), à 50/50 avec la Nation ojibway de Saugeen ; forte opposition locale, décision de zonage attendue en février 2027",
+  "impact": "L'acceptabilité locale devient un risque de calendrier pour les projets de stockage ontariens (mise en service visée fin 2028 ou début 2029)",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "normal",
+  "source": "https://www.ctvnews.ca/london/article/clock-ticks-down-for-decision-on-bruce-countys-first-large-scale-battery-energy-storage-project/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
   "date": "2026-12-10",
   "type": "Prix",
   "signal": "BNEF : le coût des systèmes de stockage ne baisse que de 9 % en 2026, et les blocs-batteries nord-américains augmentent de 16 % à cause des tarifs douaniers",
@@ -10,6 +34,42 @@
   "source": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
   "marche": "SOL",
   "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Résultats",
+  "signal": "Canadian Solar : carnet de commandes e-STORAGE de 3,1 G$ US et livraisons de batteries en hausse de 29 % (3,6 GWh) au T3 2026, mais perte nette de 321 M$ US et manque de liquidités chez Recurrent Energy",
+  "impact": "Le fournisseur des projets ontariens reste solide en stockage, mais sa filiale de développement est fragilisée : surveiller les ventes d'actifs",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA",
+  "force": "normal",
+  "source": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Fabrication",
+  "signal": "L'usine NextStar de Windsor fabrique des batteries pour le stockage d'énergie plutôt que pour les véhicules électriques ; Ottawa devrait verser beaucoup moins que les subventions prévues",
+  "impact": "Une offre de cellules de stockage fabriquées au Canada pourrait émerger, utile face aux exigences de contenu canadien",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "normal",
+  "source": "https://www.autonews.com/ev/batteries/anc-canada-nextstar-powerco-battery-subsidies-1207/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "Projet",
+  "signal": "Des voisins perdent leur contestation judiciaire contre un projet de batterie approuvé par la Ville d'Ottawa (ouest rural d'Ottawa)",
+  "impact": "Les recours contre les projets de stockage appuyés par la province deviennent difficiles ; réduit le risque juridique une fois le permis municipal obtenu",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "normal",
+  "source": "https://www.cbc.ca/news/canada/ottawa/marchurst-south-march-battery-energy-storage-system-9.7451353",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
  },
  {
   "date": "2026-08-28",

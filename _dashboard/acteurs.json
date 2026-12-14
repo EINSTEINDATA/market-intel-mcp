@@ -110,11 +110,21 @@
   "marche": "DME"
  },
  {
+  "groupe": "City Electric Supply (CES)",
+  "bannieres": "CES",
+  "presence": "86 succursales, 7 provinces",
+  "fait_recent": "35 ans au Canada (déc. 2026), première succursale à Mississauga en 1991",
+  "source": "https://www.canadianelectricalwholesaler.ca/ces-celebrates-35-years-canada/",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
+ },
+ {
   "groupe": "Domtar (ex-Paper Excellence Group; propriétaire Jackson Wijaya)",
   "bannieres": "Producteur intégré pâtes, papiers, emballage, tissu et bois d'oeuvre. Regroupe Domtar Corporation (acquise 2021), Resolute Forest Products (acquise 2023) et l'ancien Paper Excellence (ex-Catalyst Paper selon une source secondaire non vérifiée) sous la marque Domtar depuis oct. 2024. Sites cités : Howe Sound (Port Mellon, C.-B.), Dolbeau (QC), scierie des Outardes (QC).",
   "presence": "Environ 14 000 employés, plus de 60 sites en Amérique du Nord, capacité annuelle de 9,1 Mt de pâte, papier, emballage et tissu (siège à Fort Mill, SC). Nombre d'usines au Canada : Non vérifié.",
-  "fait_recent": "20 août 2026 : mise à l'arrêt indéfinie de l'usine Howe Sound et de Bayview Fibre (Port Mellon, C.-B.), soit environ 380 000 t/an de NBSK retirées et environ 400 emplois touchés. Scierie des Outardes (QC) fermée indéfiniment le 20 nov. 2026 (2e fois dans l'année). Réduction temporaire de 150 M pmp de bois d'oeuvre au T1 2026.",
-  "source": "https://www.domtar.com/press_releases/pr-howe-sound-indefinitely-idled/",
+  "fait_recent": "8 déc. 2026 : entente de vente de l'usine Meadow Lake (BCTMP, Sask., environ 450 000 t/an) à BMI Group, clôture prévue au T1 2027 ; Domtar sort de la BCTMP. 1er oct. 2026 : redémarrage annoncé de Howe Sound (Port Mellon, C.-B.) après entente avec la province, sous réserve de ratification syndicale (arrêt indéfini annoncé le 20 août). Scierie des Outardes (QC) fermée indéfiniment le 20 nov. 2026.",
+  "source": "https://www.pulpandpapercanada.com/bmi-agrees-to-acquire-meadow-lake-pulp-mill-from-domtar/",
   "geo": "CA",
   "marche": "PAP",
   "code": "FOR.PAP"
@@ -193,8 +203,8 @@
   "groupe": "Boralex",
   "bannieres": "Développeur et propriétaire (éolien, solaire, stockage), Québec",
   "presence": "Batterie de Hagersville en Ontario (300 MW / 1 200 MWh), portefeuille de 8,2 GW en développement",
-  "fait_recent": "Rachat par Brookfield (70 %) et La Caisse (30 %) pour environ 9 G$ CA annoncé en mars 2026. Clôture visée au T4 2026, non vérifiée.",
-  "source": "https://www.ess-news.com/2026/03/25/brookfield-la-caisse-acquiring-canadas-biggest-bess-developer-in-6-5-billion-deal/",
+  "fait_recent": "Rachat par Brookfield (70 %) et La Caisse (30 %) conclu le 14 août 2026 (37,25 $ par action) ; Boralex est retirée de la Bourse de Toronto et continue d'opérer de façon indépendante.",
+  "source": "https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex",
   "marche": "SOL",
   "geo": "CA",
   "code": "ENR.SOL"
@@ -213,8 +223,8 @@
   "groupe": "Canadian Solar (e-STORAGE)",
   "bannieres": "Fabricant de modules, intégrateur de stockage, développeur (Recurrent Energy)",
   "presence": "Fournisseur des projets Elora et Hedley en Ontario (420 MW / 2 122 MWh)",
-  "fait_recent": "Contrats de 20 ans avec Aypa Power (octobre 2025), mise en service en 2027",
-  "source": "https://www.ess-news.com/2025/10/01/aypa-power-selects-canadian-solars-e-storage-for-2-12-gwh-of-battery-storage-in-canada/",
+  "fait_recent": "T3 2026 : carnet e-STORAGE de 3,1 G$ US, livraisons de stockage +29 % (3,6 GWh), mais perte nette de 321 M$ US et manque de liquidités chez Recurrent Energy (déc. 2026). Contrats Aypa Power (Elora, Hedley) en Ontario, mise en service en 2027.",
+  "source": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
   "marche": "SOL",
   "geo": "CA",
   "code": "ENR.SOL"

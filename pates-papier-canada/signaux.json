@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-11",
+  "type": "Acquisition",
+  "signal": "Arbec (Québec) a signé une lettre d'intention avec AV Group NB pour évaluer l'achat de l'usine de pâte de Nackawic (N.-B.), arrêtée début nov. 2026 (plus de 300 travailleurs). Ni vente ni redémarrage annoncés ; décision d'achat attendue d'ici le T2 2027.",
+  "impact": "Possible repreneur québécois pour une usine de pâte kraft (dissoute pour rayonne) ; le produit futur et l'approvisionnement en fibre restent inconnus (évaluation AFRY, terres de 43 100 ha en vente, offres dues le 17 déc.).",
+  "source": "https://www.pulpapernews.com/20261214/18490/arbec-eyes-idled-nackawic-mill-restart-not-table-yet",
+  "code": "FOR.PAP",
+  "geo": "CA-NB",
+  "force": "normal",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Investissement",
+  "signal": "La Presse canadienne recense au moins neuf usines, de la C.-B. au N.-B., fermées ou suspendues sans date de reprise en 2026 ; Témiscaming (RYAM) est à l'arrêt depuis le 3 oct., revue stratégique attendue début 2027 ; Bioveld North (BMI) étudie un redémarrage pâte et papiers spécialisés à Espanola (Ont.).",
+  "impact": "Les usines fermées attirent des repreneurs (bioproduits, biocarbone, énergie), appuyés par 6,5 G$ fédéraux sur six ans pour transformer la foresterie, dont 4 G$ pour de nouvelles usines et la modernisation.",
+  "source": "https://toronto.citynews.ca/2026/12/09/from-rust-to-riches-the-race-to-revive-canadas-closed-mills-and-save-forestry-towns/",
+  "code": "FOR.PAP.SPE",
+  "geo": "CA",
+  "force": "normal",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-14"
+ },
+ {
   "date": "2026-12-08",
   "type": "Acquisition",
   "signal": "BMI Group a signé une entente pour acquérir Meadow Lake Mechanical Pulp (pâte BCTMP, Saskatchewan, environ 450 000 t/an) de Domtar; clôture prévue au T1 2027.",

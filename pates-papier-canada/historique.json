@@ -70,5 +70,77 @@
   "periode": "oct. 2025 à sept. 2026",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "ventes_322_12m",
+  "valeur": 29.7,
+  "variation": 0.6,
+  "periode": "nov. 2025 à oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "nbsk_chine_net",
+  "valeur": 645,
+  "variation": -6.5,
+  "periode": "T3 2026",
+  "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "exports_pate_canada",
+  "valeur": 6.8,
+  "variation": -9.3,
+  "periode": "2025",
+  "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "capacite_pate_resineux_fermee",
+  "valeur": 4.7,
+  "variation": null,
+  "periode": "2022 à mai 2026",
+  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "nbsk_realisation_mercer",
+  "valeur": 671,
+  "variation": -8,
+  "periode": "T3 2026",
+  "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "etablissements_322_quebec",
+  "valeur": 178,
+  "variation": null,
+  "periode": "déc. 2024",
+  "source": "https://formabois.ca/app/uploads/2026/01/26197-Diagnostic-sous-sectoriel-PP-rapport-final.pdf",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "emploi_secteur_forestier",
+  "valeur": 194040,
+  "variation": null,
+  "periode": "déc. 2024",
+  "source": "https://www.fpac.ca/posts/fpac-launches-new-economic-impact-dashboard-showcasing-real-time-value-of-canadas-forest-products-sector",
+  "marche": "PAP"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "ventes_3222_12m",
+  "valeur": 14.6,
+  "variation": 0.3,
+  "periode": "nov. 2025 à oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "marche": "PAP"
  }
 ]

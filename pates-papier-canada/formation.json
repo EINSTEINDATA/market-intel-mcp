@@ -54,7 +54,7 @@
   "ordre": 6,
   "titre": "Pourquoi les usines ferment",
   "duree_min": 5,
-  "contenu": "Depuis 2022, 4,7 Mt de capacité de pâte de résineux ont fermé au Canada : Crofton (2025), Northwood et Howe Sound (2026). Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
+  "contenu": "Selon TTO BMA (mai 2026), l'offre de pâte de résineux a reculé de 4,7 Mt depuis 2022 (dont Crofton, 2025). Depuis, Northwood a fermé (juil. 2026) ; Howe Sound, arrêtée en août, a vu son redémarrage annoncé en octobre avec l'aide de la province. Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
   "a_retenir": "Une fermeture de scierie peut annoncer une fermeture de papetière quelques mois plus tard.",
   "section": "signaux",
   "marche": "PAP"
@@ -102,7 +102,7 @@
  {
   "type": "terme",
   "terme": "Arrêt indéfini",
-  "definition": "Usine arrêtée sans date de reprise, mais pas fermée définitivement (ex. Howe Sound).",
+  "definition": "Usine arrêtée sans date de reprise, mais pas fermée définitivement (ex. Nackawic, N.-B., depuis nov. 2026).",
   "marche": "PAP"
  },
  {

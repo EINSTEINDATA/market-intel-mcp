@@ -3,8 +3,8 @@
   "groupe": "Boralex",
   "bannieres": "Développeur et propriétaire (éolien, solaire, stockage), Québec",
   "presence": "Batterie de Hagersville en Ontario (300 MW / 1 200 MWh), portefeuille de 8,2 GW en développement",
-  "fait_recent": "Rachat par Brookfield (70 %) et La Caisse (30 %) pour environ 9 G$ CA annoncé en mars 2026. Clôture visée au T4 2026, non vérifiée.",
-  "source": "https://www.ess-news.com/2026/03/25/brookfield-la-caisse-acquiring-canadas-biggest-bess-developer-in-6-5-billion-deal/",
+  "fait_recent": "Rachat par Brookfield (70 %) et La Caisse (30 %) conclu le 14 août 2026 (37,25 $ par action) ; Boralex est retirée de la Bourse de Toronto et continue d'opérer de façon indépendante.",
+  "source": "https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex",
   "marche": "SOL",
   "geo": "CA",
   "code": "ENR.SOL"
@@ -23,8 +23,8 @@
   "groupe": "Canadian Solar (e-STORAGE)",
   "bannieres": "Fabricant de modules, intégrateur de stockage, développeur (Recurrent Energy)",
   "presence": "Fournisseur des projets Elora et Hedley en Ontario (420 MW / 2 122 MWh)",
-  "fait_recent": "Contrats de 20 ans avec Aypa Power (octobre 2025), mise en service en 2027",
-  "source": "https://www.ess-news.com/2025/10/01/aypa-power-selects-canadian-solars-e-storage-for-2-12-gwh-of-battery-storage-in-canada/",
+  "fait_recent": "T3 2026 : carnet e-STORAGE de 3,1 G$ US, livraisons de stockage +29 % (3,6 GWh), mais perte nette de 321 M$ US et manque de liquidités chez Recurrent Energy (déc. 2026). Contrats Aypa Power (Elora, Hedley) en Ontario, mise en service en 2027.",
+  "source": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
   "marche": "SOL",
   "geo": "CA",
   "code": "ENR.SOL"

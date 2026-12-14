@@ -58,5 +58,15 @@
   "geo": "CA",
   "code": "ENR.DME",
   "marche": "DME"
+ },
+ {
+  "groupe": "City Electric Supply (CES)",
+  "bannieres": "CES",
+  "presence": "86 succursales, 7 provinces",
+  "fait_recent": "35 ans au Canada (déc. 2026), première succursale à Mississauga en 1991",
+  "source": "https://www.canadianelectricalwholesaler.ca/ces-celebrates-35-years-canada/",
+  "geo": "CA",
+  "code": "ENR.DME",
+  "marche": "DME"
  }
 ]

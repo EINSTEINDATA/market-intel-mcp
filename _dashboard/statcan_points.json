@@ -3,13 +3,6 @@
   "marche": "CVC",
   "id": "seg_fabrication_cvac",
   "geo": "CA",
-  "periode": "2025-09",
-  "valeur": 624454.0
- },
- {
-  "marche": "CVC",
-  "id": "seg_fabrication_cvac",
-  "geo": "CA",
   "periode": "2025-10",
   "valeur": 684974.0
  },
@@ -81,21 +74,21 @@
   "id": "seg_fabrication_cvac",
   "geo": "CA",
   "periode": "2026-08",
-  "valeur": 619364.0
+  "valeur": 619290.0
  },
  {
   "marche": "CVC",
   "id": "seg_fabrication_cvac",
   "geo": "CA",
   "periode": "2026-09",
-  "valeur": 697274.0
+  "valeur": 667702.0
  },
  {
   "marche": "CVC",
   "id": "seg_fabrication_cvac",
-  "geo": "CA-QC",
-  "periode": "2025-09",
-  "valeur": 185272.0
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 790391.0
  },
  {
   "marche": "CVC",
@@ -179,7 +172,14 @@
   "id": "seg_fabrication_cvac",
   "geo": "CA-QC",
   "periode": "2026-09",
-  "valeur": 206612.0
+  "valeur": 177255.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 230764.0
  },
  {
   "marche": "CVC",
@@ -2187,13 +2187,6 @@
   "marche": "PAP",
   "id": "ventes_fabrication_papier",
   "geo": "CA",
-  "periode": "2025-09",
-  "valeur": 2396214.0
- },
- {
-  "marche": "PAP",
-  "id": "ventes_fabrication_papier",
-  "geo": "CA",
   "periode": "2025-10",
   "valeur": 2530998.0
  },
@@ -2265,21 +2258,21 @@
   "id": "ventes_fabrication_papier",
   "geo": "CA",
   "periode": "2026-08",
-  "valeur": 2599735.0
+  "valeur": 2600877.0
  },
  {
   "marche": "PAP",
   "id": "ventes_fabrication_papier",
   "geo": "CA",
   "periode": "2026-09",
-  "valeur": 2586912.0
+  "valeur": 2597823.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_usines_pate",
+  "id": "ventes_fabrication_papier",
   "geo": "CA",
-  "periode": "2025-09",
-  "valeur": 609146.0
+  "periode": "2026-10",
+  "valeur": 2546547.0
  },
  {
   "marche": "PAP",
@@ -2356,21 +2349,21 @@
   "id": "ventes_usines_pate",
   "geo": "CA",
   "periode": "2026-08",
-  "valeur": 659490.0
+  "valeur": 659217.0
  },
  {
   "marche": "PAP",
   "id": "ventes_usines_pate",
   "geo": "CA",
   "periode": "2026-09",
-  "valeur": 618909.0
+  "valeur": 629335.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_papier_transforme",
+  "id": "ventes_usines_pate",
   "geo": "CA",
-  "periode": "2025-09",
-  "valeur": 1228739.0
+  "periode": "2026-10",
+  "valeur": 572568.0
  },
  {
   "marche": "PAP",
@@ -2447,21 +2440,21 @@
   "id": "ventes_papier_transforme",
   "geo": "CA",
   "periode": "2026-08",
-  "valeur": 1234423.0
+  "valeur": 1231559.0
  },
  {
   "marche": "PAP",
   "id": "ventes_papier_transforme",
   "geo": "CA",
   "periode": "2026-09",
-  "valeur": 1267551.0
+  "valeur": 1269390.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_contenants_carton",
+  "id": "ventes_papier_transforme",
   "geo": "CA",
-  "periode": "2025-09",
-  "valeur": 588128.0
+  "periode": "2026-10",
+  "valeur": 1276865.0
  },
  {
   "marche": "PAP",
@@ -2538,21 +2531,21 @@
   "id": "ventes_contenants_carton",
   "geo": "CA",
   "periode": "2026-08",
-  "valeur": 601566.0
+  "valeur": 600154.0
  },
  {
   "marche": "PAP",
   "id": "ventes_contenants_carton",
   "geo": "CA",
   "periode": "2026-09",
-  "valeur": 602448.0
+  "valeur": 605552.0
  },
  {
   "marche": "PAP",
-  "id": "seg_boites_en_carton_ondule",
+  "id": "ventes_contenants_carton",
   "geo": "CA",
-  "periode": "2025-09",
-  "valeur": 439643.0
+  "periode": "2026-10",
+  "valeur": 619220.0
  },
  {
   "marche": "PAP",
@@ -2636,14 +2629,14 @@
   "id": "seg_boites_en_carton_ondule",
   "geo": "CA",
   "periode": "2026-09",
-  "valeur": 449663.0
+  "valeur": 451910.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_fabrication_papier",
-  "geo": "CA-QC",
-  "periode": "2025-09",
-  "valeur": 829451.0
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 458899.0
  },
  {
   "marche": "PAP",
@@ -2720,21 +2713,21 @@
   "id": "ventes_fabrication_papier",
   "geo": "CA-QC",
   "periode": "2026-08",
-  "valeur": 933886.0
+  "valeur": 938043.0
  },
  {
   "marche": "PAP",
   "id": "ventes_fabrication_papier",
   "geo": "CA-QC",
   "periode": "2026-09",
-  "valeur": 959400.0
+  "valeur": 956593.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_papier_transforme",
+  "id": "ventes_fabrication_papier",
   "geo": "CA-QC",
-  "periode": "2025-09",
-  "valeur": 387039.0
+  "periode": "2026-10",
+  "valeur": 909016.0
  },
  {
   "marche": "PAP",
@@ -2811,21 +2804,21 @@
   "id": "ventes_papier_transforme",
   "geo": "CA-QC",
   "periode": "2026-08",
-  "valeur": 383209.0
+  "valeur": 383435.0
  },
  {
   "marche": "PAP",
   "id": "ventes_papier_transforme",
   "geo": "CA-QC",
   "periode": "2026-09",
-  "valeur": 394971.0
+  "valeur": 394005.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_contenants_carton",
+  "id": "ventes_papier_transforme",
   "geo": "CA-QC",
-  "periode": "2025-09",
-  "valeur": 180914.0
+  "periode": "2026-10",
+  "valeur": 392677.0
  },
  {
   "marche": "PAP",
@@ -2909,14 +2902,14 @@
   "id": "ventes_contenants_carton",
   "geo": "CA-QC",
   "periode": "2026-09",
-  "valeur": 181806.0
+  "valeur": 182147.0
  },
  {
   "marche": "PAP",
-  "id": "seg_boites_en_carton_ondule",
+  "id": "ventes_contenants_carton",
   "geo": "CA-QC",
-  "periode": "2025-09",
-  "valeur": 105450.0
+  "periode": "2026-10",
+  "valeur": 184030.0
  },
  {
   "marche": "PAP",
@@ -3000,14 +2993,14 @@
   "id": "seg_boites_en_carton_ondule",
   "geo": "CA-QC",
   "periode": "2026-09",
-  "valeur": 111424.0
+  "valeur": 111823.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_fabrication_papier",
-  "geo": "CA-ON",
-  "periode": "2025-09",
-  "valeur": 758534.0
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 111796.0
  },
  {
   "marche": "PAP",
@@ -3084,14 +3077,21 @@
   "id": "ventes_fabrication_papier",
   "geo": "CA-ON",
   "periode": "2026-08",
-  "valeur": 783817.0
+  "valeur": 780734.0
  },
  {
   "marche": "PAP",
   "id": "ventes_fabrication_papier",
   "geo": "CA-ON",
   "periode": "2026-09",
-  "valeur": 793224.0
+  "valeur": 796761.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 812983.0
  },
  {
   "marche": "PAP",
@@ -3175,14 +3175,14 @@
   "id": "ventes_usines_pate",
   "geo": "CA-ON",
   "periode": "2026-09",
-  "valeur": 106698.0
+  "valeur": 107384.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_papier_transforme",
+  "id": "ventes_usines_pate",
   "geo": "CA-ON",
-  "periode": "2025-09",
-  "valeur": 584916.0
+  "periode": "2026-10",
+  "valeur": 91473.0
  },
  {
   "marche": "PAP",
@@ -3259,21 +3259,21 @@
   "id": "ventes_papier_transforme",
   "geo": "CA-ON",
   "periode": "2026-08",
-  "valeur": 600062.0
+  "valeur": 596979.0
  },
  {
   "marche": "PAP",
   "id": "ventes_papier_transforme",
   "geo": "CA-ON",
   "periode": "2026-09",
-  "valeur": 614142.0
+  "valeur": 616994.0
  },
  {
   "marche": "PAP",
-  "id": "ventes_contenants_carton",
+  "id": "ventes_papier_transforme",
   "geo": "CA-ON",
-  "periode": "2025-09",
-  "valeur": 260400.0
+  "periode": "2026-10",
+  "valeur": 624581.0
  },
  {
   "marche": "PAP",
@@ -3350,21 +3350,21 @@
   "id": "ventes_contenants_carton",
   "geo": "CA-ON",
   "periode": "2026-08",
-  "valeur": 275462.0
+  "valeur": 274059.0
  },
  {
   "marche": "PAP",
   "id": "ventes_contenants_carton",
   "geo": "CA-ON",
   "periode": "2026-09",
-  "valeur": 269130.0
+  "valeur": 272055.0
  },
  {
   "marche": "PAP",
-  "id": "seg_boites_en_carton_ondule",
+  "id": "ventes_contenants_carton",
   "geo": "CA-ON",
-  "periode": "2025-09",
-  "valeur": 197952.0
+  "periode": "2026-10",
+  "valeur": 285638.0
  },
  {
   "marche": "PAP",
@@ -3448,7 +3448,14 @@
   "id": "seg_boites_en_carton_ondule",
   "geo": "CA-ON",
   "periode": "2026-09",
-  "valeur": 198314.0
+  "valeur": 200320.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 210606.0
  },
  {
   "marche": "PAP",
@@ -3498,6 +3505,13 @@
   "geo": "CA-BC",
   "periode": "2026-03",
   "valeur": 355706.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 267704.0
  },
  {
   "marche": "PAP",
@@ -3567,7 +3581,14 @@
   "id": "ventes_usines_pate",
   "geo": "CA-BC",
   "periode": "2026-09",
-  "valeur": 144078.0
+  "valeur": 149888.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_usines_pate",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 112584.0
  },
  {
   "marche": "PAP",
@@ -3620,6 +3641,13 @@
  },
  {
   "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 65941.0
+ },
+ {
+  "marche": "PAP",
   "id": "ventes_contenants_carton",
   "geo": "CA-BC",
   "periode": "2025-10",
@@ -3645,6 +3673,13 @@
   "geo": "CA-BC",
   "periode": "2026-06",
   "valeur": 38622.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_contenants_carton",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 47885.0
  },
  {
   "marche": "PAP",
@@ -3700,7 +3735,14 @@
   "id": "seg_boites_en_carton_ondule",
   "geo": "CA-BC",
   "periode": "2026-09",
-  "valeur": 44367.0
+  "valeur": 44227.0
+ },
+ {
+  "marche": "PAP",
+  "id": "seg_boites_en_carton_ondule",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 47885.0
  },
  {
   "marche": "PAP",
@@ -3753,6 +3795,13 @@
  },
  {
   "marche": "PAP",
+  "id": "ventes_fabrication_papier",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 216335.0
+ },
+ {
+  "marche": "PAP",
   "id": "ventes_usines_pate",
   "geo": "CA-AB",
   "periode": "2026-07",
@@ -3763,14 +3812,14 @@
   "id": "ventes_usines_pate",
   "geo": "CA-AB",
   "periode": "2026-08",
-  "valeur": 176820.0
+  "valeur": 176855.0
  },
  {
   "marche": "PAP",
   "id": "ventes_usines_pate",
   "geo": "CA-AB",
   "periode": "2026-09",
-  "valeur": 164057.0
+  "valeur": 163978.0
  },
  {
   "marche": "PAP",
@@ -3841,6 +3890,13 @@
   "geo": "CA-AB",
   "periode": "2026-06",
   "valeur": 49537.0
+ },
+ {
+  "marche": "PAP",
+  "id": "ventes_papier_transforme",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 53272.0
  },
  {
   "marche": "PAP",

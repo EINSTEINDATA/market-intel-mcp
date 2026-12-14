@@ -52,5 +52,59 @@
   "periode": "T3 2026",
   "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
   "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "taille",
+  "valeur": 30.5,
+  "variation": -0.1,
+  "periode": "2026",
+  "source": "https://www.ibisworld.com/canada/market-size/electrical-equipment-wholesaling/937/",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "cagr",
+  "valeur": 2.6,
+  "variation": null,
+  "periode": "2021-2026",
+  "source": "https://www.ibisworld.com/canada/market-size/electrical-equipment-wholesaling/937/",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "confiance",
+  "valeur": 33,
+  "variation": -16,
+  "periode": "T4 2026",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "permis",
+  "valeur": 13.6,
+  "variation": 9.0,
+  "periode": "Oct. 2026",
+  "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "ebci",
+  "valeur": 55.3,
+  "variation": -3.0,
+  "periode": "Nov. 2026",
+  "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
+  "marche": "DME"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "perspectives2027",
+  "valeur": 79,
+  "variation": null,
+  "periode": "T4 2026",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
+  "marche": "DME"
  }
 ]

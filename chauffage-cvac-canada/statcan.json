@@ -13,17 +13,13 @@
    "naics": "3334",
    "nace": "C28"
   },
-  "periode": "2026-09",
-  "valeur": 697274.0,
-  "var_12_mois_pct": 11.7,
+  "periode": "2026-10",
+  "valeur": 790391.0,
+  "var_12_mois_pct": 15.4,
   "var_unite": "%",
   "ref": "16100047:1.1.1.243.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 624454.0
-   },
    {
     "periode": "2025-10",
     "valeur": 684974.0
@@ -66,11 +62,15 @@
    },
    {
     "periode": "2026-08",
-    "valeur": 619364.0
+    "valeur": 619290.0
    },
    {
     "periode": "2026-09",
-    "valeur": 697274.0
+    "valeur": 667702.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 790391.0
    }
   ]
  },
@@ -88,17 +88,13 @@
    "naics": "3334",
    "nace": "C28"
   },
-  "periode": "2026-09",
-  "valeur": 206612.0,
-  "var_12_mois_pct": 11.5,
+  "periode": "2026-10",
+  "valeur": 230764.0,
+  "var_12_mois_pct": 3.6,
   "var_unite": "%",
   "ref": "16100048:5.1.1.243.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 185272.0
-   },
    {
     "periode": "2025-10",
     "valeur": 222793.0
@@ -145,7 +141,11 @@
    },
    {
     "periode": "2026-09",
-    "valeur": 206612.0
+    "valeur": 177255.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 230764.0
    }
   ]
  },

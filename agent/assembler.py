@@ -1,7 +1,7 @@
 """Assembleur : fusionne les dossiers de chaque marché en fichiers communs pour le dashboard.
 Usage : python3 -I assembler.py   (écrit dans /mnt/project-files/market-intel/_dashboard/)"""
 import json, os
-BASE = '/mnt/project-files/market-intel/'
+BASE = os.environ.get('MI_BASE', '/mnt/project-files/market-intel/')  # dans un clone du dépôt : MI_BASE=$PWD/
 OUT = BASE + '_dashboard/'
 TYPES = ['indicateurs', 'confiance', 'segments', 'acteurs', 'signaux', 'historique', 'statcan', 'formation', 'pistes']
 os.makedirs(OUT, exist_ok=True)

@@ -2,8 +2,8 @@
  {
   "segment": "Thermopompes résidentielles",
   "tendance": "En baisse",
-  "detail": "Livraisons -48 % au T1 2026 ; fin des subventions fédérales (Maisons plus vertes, OHPA)",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/1st%20%20Quarter%202026-HRAI(1).pdf",
+  "detail": "Livraisons -31 % en cumul à la fin du T3 2026 (-48 % au T1), mini-splits -23 % ; la nouvelle Remise nationale fédérale (rétroactive au 1er nov. 2026) devrait soutenir 2027",
+  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.RES.MSP",
   "geo": "CA",
   "marche": "CVC"
@@ -11,8 +11,8 @@
  {
   "segment": "Thermopompes commerciales",
   "tendance": "En hausse",
-  "detail": "+162 % au T1 et +67 % au T2 2026",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/2nd%20Quarter%202026-HRAI.pdf",
+  "detail": "+162 % au T1, +67 % au T2 et +68 % en cumul à la fin du T3 2026",
+  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.COM.TPC",
   "geo": "CA",
   "marche": "CVC"
@@ -20,8 +20,8 @@
  {
   "segment": "Fournaises résidentielles",
   "tendance": "En baisse",
-  "detail": "-16 % au T1 et -14 % au T2 2026",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/2nd%20Quarter%202026-HRAI.pdf",
+  "detail": "-6 % en cumul à la fin du T3 2026, mais +9 % au T3 seul",
+  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.RES.FRN",
   "geo": "CA",
   "marche": "CVC"
@@ -47,8 +47,8 @@
  {
   "segment": "Industriel",
   "tendance": "En hausse",
-  "detail": "Demande renforcée, centres de données en tête",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
+  "detail": "Permis industriels +7,7 % en oct. à 1,5 G$ (Ontario +271,6 M$, Québec +119,1 M$)",
+  "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
   "code": "ENR.DME.IND",
   "geo": "CA",
   "marche": "DME"
@@ -56,8 +56,8 @@
  {
   "segment": "Commercial",
   "tendance": "Stable",
-  "detail": "Demande stable selon la majorité des répondants",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
+  "detail": "Demande moins forte qu'au T3 selon les membres ÉFC (sondage T4)",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
   "code": "ENR.DME.COM",
   "geo": "CA",
   "marche": "DME"
@@ -65,8 +65,8 @@
  {
   "segment": "Institutionnel",
   "tendance": "Stable",
-  "detail": "Stable au T3, mais permis institutionnels en recul (-171 M$ en sept.)",
-  "source": "https://electricalindustry.ca/latest-articles/multi-family-construction-intentions-sept-26/",
+  "detail": "Demande stable, mais permis institutionnels -11,0 % en oct. (Québec -113,4 M$, Ontario -94,1 M$)",
+  "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
   "code": "ENR.DME.INS",
   "geo": "CA",
   "marche": "DME"
@@ -74,8 +74,8 @@
  {
   "segment": "Résidentiel",
   "tendance": "En baisse",
-  "detail": "Faiblesse persistante, permis multifamiliaux -529 M$ en sept.",
-  "source": "https://electricalindustry.ca/latest-articles/multi-family-construction-intentions-sept-26/",
+  "detail": "Permis +15,3 % en oct. (multifamilial +1,1 G$), mais logements autorisés sur 12 mois en baisse (297 400 vs 309 900)",
+  "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
   "code": "ENR.DME.RES",
   "geo": "CA",
   "marche": "DME"

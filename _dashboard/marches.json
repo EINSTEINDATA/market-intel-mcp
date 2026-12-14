@@ -5,7 +5,7 @@
   "nom": "Chauffage électrique et CVAC",
   "titre": "Chauffage électrique et CVAC au Canada",
   "geo": "CA",
-  "resume": "La demande de base remonte : les mises en chantier progressent de 6,3 % sur un an (oct. 2026) et les ventes des fabricants CVAC de 11,7 % (sept. 2026). Les thermopompes résidentielles reculent toutefois nettement depuis la fin des subventions fédérales, alors que le commercial et le programme LogisVert au Québec prennent le relais.",
+  "resume": "La demande de base remonte : les mises en chantier progressent de 6,3 % sur un an (oct. 2026) et les ventes des fabricants CVAC de 15,4 % (oct. 2026). Les thermopompes résidentielles reculent toutefois de 31 % en cumul à la fin du T3 2026 après la fin des anciennes subventions fédérales, alors que le commercial (+68 %) et LogisVert au Québec prennent le relais. La nouvelle Remise nationale fédérale (2 000 $ à 10 000 $, rétroactive au 1er nov. 2026) devrait relancer le résidentiel en 2027 ; en C.-B., les remises CleanBC sont en pause.",
   "confiance_titre": "",
   "confiance_note": "",
   "dossier": "chauffage-cvac-canada"
@@ -16,7 +16,7 @@
   "nom": "Distribution de matériel électrique",
   "titre": "Distribution de matériel électrique au Canada",
   "geo": "CA",
-  "resume": "Le marché des grossistes plafonne à 30,5 G$ en 2026, mais le solde d'opinion des membres d'Électro-Fédération Canada remonte à +49 points, porté par les centres de données. Le résidentiel reste le point faible et la consolidation se poursuit.",
+  "resume": "Le marché des grossistes plafonne à 30,5 G$ en 2026 et le solde d'opinion des membres d'Électro-Fédération Canada recule à +33 points au T4 (+49 au T3), même si 79 % prévoient une hausse en 2027 grâce aux centres de données. Les permis de bâtir rebondissent en octobre (+9,0 %, 13,6 G$) ; l'approvisionnement redevient un enjeu et la consolidation se poursuit.",
   "confiance_titre": "Les distributeurs restent optimistes pour leurs ventes",
   "confiance_note": "Part des membres EFC qui prévoient une hausse ou une baisse de leurs ventes annuelles, par sondage trimestriel.",
   "dossier": "distribution-electrique-canada"
@@ -27,7 +27,7 @@
   "nom": "Pâtes et papier",
   "titre": "Pâtes et papier au Canada",
   "geo": "CA",
-  "resume": "L'industrie canadienne du papier vend environ 29,7 G$ par an (StatCan, 12 derniers mois), dont un tiers au Québec. La pâte souffre : le prix NBSK en Chine recule (645 $ US/t, -6,5 %), les exportations de pâte baissent de 9 % et 4,7 Mt de capacité de résineux ont fermé depuis 2022, surtout en Colombie-Britannique. L'emballage et le tissu tiennent, et la transformation (boîtes, contenants, tubes : 14,6 G$, +3,2 %) progresse, l'impression et le papier journal déclinent.",
+  "resume": "L'industrie canadienne du papier vend environ 29,7 G$ par an (StatCan, 12 derniers mois), dont un tiers au Québec. La pâte souffre : le prix NBSK en Chine recule (645 $ US/t, -6,5 %), les exportations de pâte baissent de 9 % et 4,7 Mt de capacité de résineux ont fermé depuis 2022, surtout en Colombie-Britannique. L'emballage et le tissu tiennent, et la transformation (boîtes, contenants, tubes : 14,6 G$, stable sur un an en octobre) se maintient ; l'impression et le papier journal déclinent.",
   "confiance_titre": "",
   "confiance_note": "",
   "dossier": "pates-papier-canada"

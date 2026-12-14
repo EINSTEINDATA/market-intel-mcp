@@ -52,5 +52,59 @@
   "periode": "2025",
   "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
   "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "solaire_cumule_mw",
+  "valeur": 5400,
+  "variation": null,
+  "periode": "fin 2025",
+  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "stockage_installe_mw",
+  "valeur": 1000,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "part_renouvelable_demande",
+  "valeur": 9.7,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "solaire_prevision_2035",
+  "valeur": 26,
+  "variation": null,
+  "periode": "2026-2035",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "solaire_ajout_utility_2025",
+  "valeur": 57,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
+ },
+ {
+  "date_maj": "2026-12-14",
+  "id": "stockage_ajout_2025",
+  "valeur": 510,
+  "variation": null,
+  "periode": "2025",
+  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
+  "marche": "SOL"
  }
 ]

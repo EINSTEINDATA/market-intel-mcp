@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-11",
+  "type": "Marché",
+  "signal": "Permis de bâtir d'oct. 2026 : 13,6 G$ (+9,0 % sur un mois) ; 21 800 logements multifamiliaux et 4 000 unifamiliaux autorisés (+14,5 %), hausse menée par l'Ontario et la C.-B. ; Québec -3,0 %",
+  "impact": "Carnet de construction multirésidentielle en hausse hors Québec : demande future pour le résistif, les contrôles et les VRC ; sur 12 mois, les unités autorisées reculent (297 400 contre 309 900)",
+  "code": "ENR.CVC.MRS",
+  "geo": "CA",
+  "force": "normal",
+  "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-fra.htm",
+  "marche": "CVC",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "Politique",
+  "signal": "C.-B. : pause des nouvelles demandes aux remises CleanBC (Better Homes et Better Buildings) pour le passage du fossile à l'électrique ; le nouveau gouvernement prévoit d'abroger CleanBC",
+  "impact": "Remises provinciales aux thermopompes menacées en C.-B. début 2027 ; les remises BC Hydro (4 000 $) et FortisBC restent ouvertes pour l'instant",
+  "code": "ENR.CVC.RES.MSP",
+  "geo": "CA-BC",
+  "force": "fort",
+  "source": "https://www.biv.com/news/environment/bc-conservatives-pause-cleanbc-building-rebates-13086643",
+  "marche": "CVC",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-10-08",
+  "type": "Politique",
+  "signal": "Ottawa crée la Remise nationale pour thermopompes : 2 G$ pour jusqu'à 820 000 ménages, 2 000 $ (jusqu'à 10 000 $ sous le revenu médian), rétroactive aux installations depuis le 1er nov. 2026 ; portail début 2027, jusqu'en mars 2034",
+  "impact": "Retour d'un appui fédéral aux thermopompes résidentielles, y compris pour remplacer plinthes et fournaises électriques : rebond attendu en 2027 et pression sur le résistif en rénovation",
+  "code": "ENR.CVC.RES.MSP",
+  "geo": "CA",
+  "force": "fort",
+  "source": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits.html",
+  "marche": "CVC",
+  "ajoute_le": "2026-12-14"
+ },
+ {
   "date": "2026-08-12",
   "type": "Marché",
   "signal": "La Régie de l'énergie du Canada : le parc de thermopompes a presque sextuplé depuis 2000 (1,34 M d'unités en 2023) ; le Québec compte pour 36 % des ajouts",
@@ -72,6 +108,54 @@
   "ajoute_le": "2026-12-13"
  },
  {
+  "date": "2026-12-11",
+  "type": "Construction",
+  "signal": "Permis de bâtir d'octobre : +9,0 % à 13,6 G$",
+  "impact": "Rebond porté par le multifamilial (+1,1 G$) ; industriel +7,7 %, institutionnel -11,0 %",
+  "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
+  "code": "ENR.DME.*",
+  "geo": "CA",
+  "force": "fort",
+  "marche": "DME",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "Prix",
+  "signal": "Cuivre à 13 109 $ US/t, -9,6 % sur un mois ; l'action Rexel perd 8,6 %",
+  "impact": "Pression à la baisse sur les prix des fils et câbles et sur la valeur des stocks",
+  "source": "https://www.ideal-investisseur.fr/en/stock-news/rexel-shares-drop-8-5-in-one-month-as-copper-falls-nearly-10/31529.html",
+  "code": "ENR.DME.CAB",
+  "geo": "US+CA",
+  "force": "normal",
+  "marche": "DME",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "Marché",
+  "signal": "City Electric Supply fête 35 ans au Canada : 86 succursales dans 7 provinces",
+  "impact": "Concurrent national en croissance face aux grands groupes",
+  "source": "https://www.canadianelectricalwholesaler.ca/ces-celebrates-35-years-canada/",
+  "code": "ENR.DME",
+  "geo": "CA",
+  "force": "normal",
+  "marche": "DME",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "Fusion-acquisition",
+  "signal": "Blackstone prend le contrôle d'Eckart Supply, distributeur américain indépendant",
+  "impact": "Le capital-investissement accélère la consolidation de la distribution électrique",
+  "source": "https://www.blackstone.com/news/press/blackstone-energy-transition-partners-acquires-a-majority-stake-in-eckart/",
+  "code": "ENR.DME",
+  "geo": "US",
+  "force": "normal",
+  "marche": "DME",
+  "ajoute_le": "2026-12-14"
+ },
+ {
   "date": "2026-12-09",
   "type": "Fusion-acquisition",
   "signal": "WEG acquiert 51 % de V. J. Pamensky pour 120,2 M$ CA",
@@ -82,6 +166,18 @@
   "ajoute_le": "2026-12-12",
   "force": "fort",
   "marche": "DME"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Fusion-acquisition",
+  "signal": "Nexans achète le câblier Viakable pour 4,4 G$ US",
+  "impact": "Un des plus grands fabricants de câbles des Amériques : rapport de force fournisseur en fils et câbles",
+  "source": "https://www.canadianelectricalwholesaler.ca/nexans-to-acquire-viakable/",
+  "code": "ENR.DME.CAB",
+  "geo": "US+CA",
+  "force": "normal",
+  "marche": "DME",
+  "ajoute_le": "2026-12-14"
  },
  {
   "date": "2026-12-07",
@@ -118,6 +214,18 @@
   "ajoute_le": "2026-12-12",
   "force": "normal",
   "marche": "DME"
+ },
+ {
+  "date": "2026-10-19",
+  "type": "Confiance",
+  "signal": "Sondage EFC T4 : solde +33 (vs +49), 79 % voient 2027 en hausse",
+  "impact": "Confiance en repli ; 43 % signalent des problèmes d'approvisionnement (29 % au T3)",
+  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
+  "code": "ENR.DME",
+  "geo": "CA",
+  "force": "fort",
+  "marche": "DME",
+  "ajoute_le": "2026-12-14"
  },
  {
   "date": "2026-07-14",
@@ -166,6 +274,30 @@
   "ajoute_le": "2026-12-12",
   "force": "normal",
   "marche": "DME"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "Acquisition",
+  "signal": "Arbec (Québec) a signé une lettre d'intention avec AV Group NB pour évaluer l'achat de l'usine de pâte de Nackawic (N.-B.), arrêtée début nov. 2026 (plus de 300 travailleurs). Ni vente ni redémarrage annoncés ; décision d'achat attendue d'ici le T2 2027.",
+  "impact": "Possible repreneur québécois pour une usine de pâte kraft (dissoute pour rayonne) ; le produit futur et l'approvisionnement en fibre restent inconnus (évaluation AFRY, terres de 43 100 ha en vente, offres dues le 17 déc.).",
+  "source": "https://www.pulpapernews.com/20261214/18490/arbec-eyes-idled-nackawic-mill-restart-not-table-yet",
+  "code": "FOR.PAP",
+  "geo": "CA-NB",
+  "force": "normal",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Investissement",
+  "signal": "La Presse canadienne recense au moins neuf usines, de la C.-B. au N.-B., fermées ou suspendues sans date de reprise en 2026 ; Témiscaming (RYAM) est à l'arrêt depuis le 3 oct., revue stratégique attendue début 2027 ; Bioveld North (BMI) étudie un redémarrage pâte et papiers spécialisés à Espanola (Ont.).",
+  "impact": "Les usines fermées attirent des repreneurs (bioproduits, biocarbone, énergie), appuyés par 6,5 G$ fédéraux sur six ans pour transformer la foresterie, dont 4 G$ pour de nouvelles usines et la modernisation.",
+  "source": "https://toronto.citynews.ca/2026/12/09/from-rust-to-riches-the-race-to-revive-canadas-closed-mills-and-save-forestry-towns/",
+  "code": "FOR.PAP.SPE",
+  "geo": "CA",
+  "force": "normal",
+  "marche": "PAP",
+  "ajoute_le": "2026-12-14"
  },
  {
   "date": "2026-12-08",
@@ -264,6 +396,30 @@
   "code": "FOR.PAP"
  },
  {
+  "date": "2026-12-11",
+  "type": "Prévision",
+  "signal": "L'AESO prévoit que le gaz couvrira l'essentiel de la hausse de la demande des centres de données en Alberta ; le solaire et le stockage atteindraient chacun environ 3 GW en 2050 (scénario de référence)",
+  "impact": "Croissance plus lente du solaire et du stockage en Alberta que dans l'Est ; marché de l'Ouest à surveiller",
+  "code": "ENR.SOL.SPU",
+  "geo": "CA-AB",
+  "force": "normal",
+  "source": "https://pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "Projet",
+  "signal": "Neoen Canada propose une batterie de 344 conteneurs près de Port Elgin (comté de Bruce), à 50/50 avec la Nation ojibway de Saugeen ; forte opposition locale, décision de zonage attendue en février 2027",
+  "impact": "L'acceptabilité locale devient un risque de calendrier pour les projets de stockage ontariens (mise en service visée fin 2028 ou début 2029)",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "normal",
+  "source": "https://www.ctvnews.ca/london/article/clock-ticks-down-for-decision-on-bruce-countys-first-large-scale-battery-energy-storage-project/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
   "date": "2026-12-10",
   "type": "Prix",
   "signal": "BNEF : le coût des systèmes de stockage ne baisse que de 9 % en 2026, et les blocs-batteries nord-américains augmentent de 16 % à cause des tarifs douaniers",
@@ -274,6 +430,42 @@
   "source": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
   "marche": "SOL",
   "ajoute_le": "2026-12-12"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Résultats",
+  "signal": "Canadian Solar : carnet de commandes e-STORAGE de 3,1 G$ US et livraisons de batteries en hausse de 29 % (3,6 GWh) au T3 2026, mais perte nette de 321 M$ US et manque de liquidités chez Recurrent Energy",
+  "impact": "Le fournisseur des projets ontariens reste solide en stockage, mais sa filiale de développement est fragilisée : surveiller les ventes d'actifs",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA",
+  "force": "normal",
+  "source": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Fabrication",
+  "signal": "L'usine NextStar de Windsor fabrique des batteries pour le stockage d'énergie plutôt que pour les véhicules électriques ; Ottawa devrait verser beaucoup moins que les subventions prévues",
+  "impact": "Une offre de cellules de stockage fabriquées au Canada pourrait émerger, utile face aux exigences de contenu canadien",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "normal",
+  "source": "https://www.autonews.com/ev/batteries/anc-canada-nextstar-powerco-battery-subsidies-1207/",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "Projet",
+  "signal": "Des voisins perdent leur contestation judiciaire contre un projet de batterie approuvé par la Ville d'Ottawa (ouest rural d'Ottawa)",
+  "impact": "Les recours contre les projets de stockage appuyés par la province deviennent difficiles ; réduit le risque juridique une fois le permis municipal obtenu",
+  "code": "ENR.SOL.SPU.BAT",
+  "geo": "CA-ON",
+  "force": "normal",
+  "source": "https://www.cbc.ca/news/canada/ottawa/marchurst-south-march-battery-energy-storage-system-9.7451353",
+  "marche": "SOL",
+  "ajoute_le": "2026-12-14"
  },
  {
   "date": "2026-08-28",
