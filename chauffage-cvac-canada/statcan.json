@@ -1,0 +1,377 @@
+[
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-09",
+  "valeur": 697274.0,
+  "var_12_mois_pct": 11.7,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 624454.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 684974.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 661751.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 617948.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 629425.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 614281.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 659523.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 644413.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 644739.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 651343.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 679295.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 619364.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 697274.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-09",
+  "valeur": 206612.0,
+  "var_12_mois_pct": 11.5,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-09",
+    "valeur": 185272.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 222793.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 181233.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 155984.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 184203.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 202611.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 198976.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 174548.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 190963.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 178548.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 199528.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 185096.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 206612.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 21059.0,
+  "var_12_mois_pct": 6.3,
+  "var_unite": "%",
+  "ref": "34100143:1.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 19806.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 22616.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 20716.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 16475.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 16333.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 16398.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 21389.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 22157.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 20265.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 19600.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 18363.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 19984.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 21059.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 6511.0,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "34100143:7.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 5926.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 6537.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 3975.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 2909.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 2795.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 5505.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 4696.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 5656.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 4763.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 5134.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 3720.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 3893.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 6511.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 4656.0,
+  "var_12_mois_pct": 24.9,
+  "var_unite": "%",
+  "ref": "34100143:12.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 3728.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 5175.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 7547.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 4683.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 4998.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 4062.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 6620.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 5593.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 5344.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 4713.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 3927.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 4054.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 4656.0
+   }
+  ]
+ }
+]

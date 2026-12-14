@@ -1,0 +1,119 @@
+{
+ "secteur": {
+  "code": "ENR",
+  "nom": "Énergie et électricité"
+ },
+ "marche": {
+  "code": "CVC",
+  "nom": "Chauffage électrique et CVAC",
+  "codes": {
+   "CA": "SCIAN 3334 (fabrication) ; 41612 (gros, inclus dans 4161 chez StatCan)",
+   "US": "NAICS 3334 ; 423730",
+   "UE": "NACE C28.25 (plus large)",
+   "SH": "851629 (radiateurs électriques), 841581 (thermopompes réversibles), 841861 (thermopompes)"
+  }
+ },
+ "geo": {
+  "pays": [
+   "CA"
+  ],
+  "regions": [
+   "CA-QC",
+   "CA-ON",
+   "CA-BC",
+   "CA-AB",
+   "CA-NB",
+   "CA-NS"
+  ],
+  "villes": [
+   "CA-QC-MTL",
+   "CA-QC-QUE",
+   "CA-ON-TOR"
+  ]
+ },
+ "verticaux": {
+  "RES": "Résidentiel (unifamilial)",
+  "MRS": "Multirésidentiel",
+  "COM": "Commercial",
+  "INS": "Institutionnel",
+  "IND": "Industriel"
+ },
+ "segments": {
+  "RSI": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+  "CAB": "Câble chauffant (plancher, déglaçage, traçage)",
+  "CTL": "Contrôles et thermostats programmables",
+  "CON": "Maison connectée",
+  "VRC": "VRC / VRE",
+  "CND": "Chauffage de conduit",
+  "APP": "Air d'appoint",
+  "FRN": "Fournaise et chaudière électriques",
+  "MSP": "Thermopompe murale (mini-split)",
+  "TPC": "Thermopompe centrale canalisée"
+ },
+ "familles": {
+  "Résistif": [
+   "RSI",
+   "CAB",
+   "CND",
+   "FRN"
+  ],
+  "Thermopompes": [
+   "MSP",
+   "TPC"
+  ],
+  "Contrôles": [
+   "CTL",
+   "CON"
+  ],
+  "Ventilation": [
+   "VRC",
+   "APP"
+  ]
+ },
+ "sources": {
+  "indicateurs": [
+   "statcan.gc.ca (mises en chantier SCHL 34-10-0143, ventes manufacturières 16-10-0047/48)",
+   "hrai.ca (livraisons trimestrielles CVAC)",
+   "regie-energie.qc.ca (tarifs Hydro-Québec)",
+   "cer-rec.gc.ca et RNCan (parc de thermopompes, programmes)",
+   "comtradeplus.un.org (importations SH 8516, 8415, 8418)"
+  ],
+  "actualite": [
+   "hpacmag.com",
+   "hvacrnews.ca",
+   "canadianelectricalwholesaler.ca",
+   "hydroquebec.com (LogisVert)",
+   "achrnews.com"
+  ]
+ },
+ "mots_cles": [
+  "thermopompe",
+  "heat pump",
+  "chauffage électrique",
+  "plinthe",
+  "convecteur",
+  "LogisVert",
+  "Rénoclimat",
+  "Oil to Heat Pump",
+  "HRAI",
+  "Stelpro",
+  "Dimplex",
+  "Convectair",
+  "Ouellet",
+  "Mitsubishi Electric",
+  "Daikin",
+  "Fujitsu",
+  "Lennox",
+  "Carrier",
+  "biénergie",
+  "interdiction mazout"
+ ],
+ "signal_fort": [
+  "changement ou fin d'un programme de subvention (fédéral ou provincial)",
+  "hausse de tarif d'électricité supérieure à 3 %",
+  "variation de plus de 10 % des livraisons HRAI",
+  "acquisition ou changement de distribution d'un fabricant de chauffage",
+  "nouvelle réglementation sur le chauffage au mazout ou au gaz"
+ ],
+ "frequence": "hebdo, lundi"
+}

@@ -1,5 +1,16 @@
 [
  {
+  "code": "CVC",
+  "secteur": "ENR",
+  "nom": "Chauffage électrique et CVAC",
+  "titre": "Chauffage électrique et CVAC au Canada",
+  "geo": "CA",
+  "resume": "La demande de base remonte : les mises en chantier progressent de 6,3 % sur un an (oct. 2026) et les ventes des fabricants CVAC de 11,7 % (sept. 2026). Les thermopompes résidentielles reculent toutefois nettement depuis la fin des subventions fédérales, alors que le commercial et le programme LogisVert au Québec prennent le relais.",
+  "confiance_titre": "",
+  "confiance_note": "",
+  "dossier": "chauffage-cvac-canada"
+ },
+ {
   "code": "DME",
   "secteur": "ENR",
   "nom": "Distribution de matériel électrique",

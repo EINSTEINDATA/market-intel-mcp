@@ -1,0 +1,47 @@
+[
+ {
+  "segment": "Thermopompes résidentielles",
+  "tendance": "En baisse",
+  "detail": "Livraisons -48 % au T1 2026 ; fin des subventions fédérales (Maisons plus vertes, OHPA)",
+  "source": "https://www.hrai.ca/uploads/userfiles/files/1st%20%20Quarter%202026-HRAI(1).pdf",
+  "code": "ENR.CVC.RES.MSP",
+  "geo": "CA",
+  "marche": "CVC"
+ },
+ {
+  "segment": "Thermopompes commerciales",
+  "tendance": "En hausse",
+  "detail": "+162 % au T1 et +67 % au T2 2026",
+  "source": "https://www.hrai.ca/uploads/userfiles/files/2nd%20Quarter%202026-HRAI.pdf",
+  "code": "ENR.CVC.COM.TPC",
+  "geo": "CA",
+  "marche": "CVC"
+ },
+ {
+  "segment": "Fournaises résidentielles",
+  "tendance": "En baisse",
+  "detail": "-16 % au T1 et -14 % au T2 2026",
+  "source": "https://www.hrai.ca/uploads/userfiles/files/2nd%20Quarter%202026-HRAI.pdf",
+  "code": "ENR.CVC.RES.FRN",
+  "geo": "CA",
+  "marche": "CVC"
+ },
+ {
+  "segment": "Construction neuve (tous segments)",
+  "tendance": "En hausse",
+  "detail": "Mises en chantier +6,3 % sur un an en oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "code": "ENR.CVC.RES",
+  "geo": "CA",
+  "marche": "CVC"
+ },
+ {
+  "segment": "Chauffage résistif",
+  "tendance": "Stable",
+  "detail": "Porté par la construction neuve au Québec ; importations surtout de Chine (57,6 %)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851629&Reporters=124",
+  "code": "ENR.CVC.*.RSI",
+  "geo": "CA-QC",
+  "marche": "CVC"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "groupe": "Stelpro",
+  "bannieres": "Stelpro",
+  "presence": "Siège et usine à Saint-Bruno-de-Montarville (QC)",
+  "fait_recent": "Se présente comme le premier fabricant d'appareils de chauffage électrique en Amérique du Nord",
+  "source": "https://WWW.STELPRO.COM/wp-content/uploads/produits/documents/CAT/STELPRO_Catalogue_electrique_FR.pdf",
+  "geo": "CA-QC",
+  "code": "ENR.CVC.*.RSI",
+  "marche": "CVC"
+ },
+ {
+  "groupe": "Ouellet Canada",
+  "bannieres": "Ouellet",
+  "presence": "Siège à L'Islet (QC)",
+  "fait_recent": "Chauffage électrique standard et sur mesure, câbles chauffants",
+  "source": "https://www.ouellet.com/CMSLibraries/Documents/Litterature/PAM-RESI-F_1.pdf",
+  "geo": "CA-QC",
+  "code": "ENR.CVC.*.RSI",
+  "marche": "CVC"
+ },
+ {
+  "groupe": "Glen Dimplex Americas",
+  "bannieres": "Dimplex, Convectair",
+  "presence": "Amérique du Nord",
+  "fait_recent": "Reprend en direct la distribution électrique canadienne de Convectair et Dimplex (sept. 2024)",
+  "source": "https://glendimplexamericas.com/en-ca/convectair-press-release-2024-06-19",
+  "geo": "CA",
+  "code": "ENR.CVC.*.RSI",
+  "marche": "CVC"
+ },
+ {
+  "groupe": "Fabricants de thermopompes (Asie)",
+  "bannieres": "Mitsubishi Electric, Daikin, Fujitsu, LG, Samsung",
+  "presence": "National",
+  "fait_recent": "La Chine fournit 51,5 % des importations canadiennes de thermopompes réversibles (2025)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841581&Reporters=124",
+  "geo": "CA",
+  "code": "ENR.CVC.*.MSP",
+  "marche": "CVC"
+ },
+ {
+  "groupe": "Fabricants CVAC nord-américains",
+  "bannieres": "Lennox, Carrier, Trane, Goodman (Daikin)",
+  "presence": "National",
+  "fait_recent": "Les États-Unis fournissent 70,4 % des importations de thermopompes SH 841861 (2025)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841861&Reporters=124",
+  "geo": "CA",
+  "code": "ENR.CVC.*.TPC",
+  "marche": "CVC"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "priorite": 1,
+  "type": "Croissance",
+  "piste": "Viser les thermopompes commerciales et institutionnelles",
+  "pourquoi": "Le commercial est la seule catégorie en forte croissance en 2026, alors que le résidentiel recule.",
+  "preuves": "HRAI : thermopompes commerciales +162 % (T1) et +67 % (T2 2026)",
+  "action": "Offre dédiée aux entrepreneurs commerciaux (sélection, soumission, contrôles) et suivi des appels d'offres institutionnels.",
+  "suivi": "Livraisons HRAI chaque trimestre ; permis non résidentiels",
+  "code": "ENR.CVC.COM.TPC",
+  "geo": "CA",
+  "horizon": "3-12 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 1,
+  "type": "Défense",
+  "piste": "Accompagner les ménages québécois dans LogisVert pour compenser la fin des programmes fédéraux",
+  "pourquoi": "Les subventions fédérales sont fermées, mais Québec et Hydro-Québec ajoutent plus de 243 M$ à LogisVert.",
+  "preuves": "OHPA fermé le 31 juil. 2026 ; LogisVert bonifié le 29 juin 2026 ; thermopompes résidentielles -48 % au T1",
+  "action": "Fiches d'admissibilité LogisVert pour les entrepreneurs, offre groupée thermopompe murale + thermostat intelligent, suivi des multilogements.",
+  "suivi": "Annonces LogisVert ; livraisons HRAI résidentielles",
+  "code": "ENR.CVC.RES.MSP",
+  "geo": "CA-QC",
+  "horizon": "0-12 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 2,
+  "type": "Développement de marché",
+  "piste": "Suivre la construction neuve en Ontario pour le résistif et les contrôles",
+  "pourquoi": "Les mises en chantier ontariennes progressent nettement plus vite que la moyenne.",
+  "preuves": "StatCan/SCHL : Ontario +24,9 % sur un an (oct. 2026), Canada +6,3 %. Un mois isolé est volatil : à confirmer sur 3 mois.",
+  "action": "Prioriser les promoteurs multirésidentiels de Toronto et les distributeurs électriques ontariens.",
+  "suivi": "Mises en chantier CA-ON chaque mois",
+  "code": "ENR.CVC.MRS.RSI",
+  "geo": "CA-ON",
+  "horizon": "6-18 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 2,
+  "type": "Croissance",
+  "piste": "Mettre en avant les contrôles et la maison connectée",
+  "pourquoi": "Les tarifs d'électricité augmentent chaque année au Québec, ce qui rend la gestion de la consommation plus rentable.",
+  "preuves": "Régie de l'énergie : +3,0 % (2026), +2,9 % (2027), +2,6 % (2028)",
+  "action": "Argumentaire d'économies par logement, offres groupées appareils + thermostats intelligents.",
+  "suivi": "Tarifs Hydro-Québec ; IPC électricité",
+  "code": "ENR.CVC.RES.CTL",
+  "geo": "CA-QC",
+  "horizon": "6-24 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 3,
+  "type": "Risque",
+  "piste": "Surveiller la concurrence importée dans le résistif",
+  "pourquoi": "Plus de la moitié des radiateurs électriques importés viennent de Chine, souvent vendus au détail.",
+  "preuves": "Comtrade 2025 : SH 851629, 153,6 M$ US, Chine 57,6 %",
+  "action": "Comparer les prix en $/W chez les détaillants (agent de veille n8n) et défendre la valeur : garantie, fabrication locale, service.",
+  "suivi": "Importations SH 851629 chaque année ; relevés de prix hebdomadaires",
+  "code": "ENR.CVC.*.RSI",
+  "geo": "CA",
+  "horizon": "0-12 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider"
+ }
+]

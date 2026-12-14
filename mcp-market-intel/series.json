@@ -26,7 +26,8 @@
   "permis_residentiels": {
    "libelle": "Valeur des permis de bâtir résidentiels",
    "marches": [
-    "DME"
+    "DME",
+    "CVC"
    ],
    "classification": {
     "scian": "2361",
@@ -39,7 +40,8 @@
    "marches": [
     "DME",
     "SOL",
-    "PAP"
+    "PAP",
+    "CVC"
    ]
   },
   "production_solaire": {
@@ -187,6 +189,28 @@
     "nace": "C2611",
     "citi": "2610",
     "sh": "854143"
+   }
+  },
+  "seg_fabrication_cvac": {
+   "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "3334",
+    "naics": "3334",
+    "nace": "C28"
+   }
+  },
+  "mises_en_chantier": {
+   "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "2361",
+    "naics": "2361",
+    "nace": "F41"
    }
   }
  },
@@ -579,6 +603,51 @@
     "BR-SC": "BR-SC"
    },
    "statut": "testé"
+  },
+  {
+   "concept": "seg_fabrication_cvac",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "{g}.1.1.243.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_fabrication_cvac",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.243.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-AB": 9,
+    "CA-BC": 10
+   },
+   "statut": "testé (QC)"
+  },
+  {
+   "concept": "mises_en_chantier",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 34100143,
+   "coord_modele": "{g}.1.1.0.0.0.0.0.0.0",
+   "unite": "logements",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 7,
+    "CA-QC-MTL": 8,
+    "CA-ON": 12,
+    "CA-ON-TOR": 13,
+    "CA-AB": 19,
+    "CA-BC": 20
+   },
+   "statut": "testé"
   }
  ],
  "export": {
@@ -611,6 +680,11 @@
    "SE",
    "DE",
    "FR"
+  ],
+  "CVC": [
+   "CA",
+   "CA-QC",
+   "CA-ON"
   ]
  }
 }

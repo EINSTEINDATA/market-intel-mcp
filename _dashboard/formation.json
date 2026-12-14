@@ -2,6 +2,98 @@
  {
   "type": "module",
   "ordre": 1,
+  "titre": "Les 10 piliers du chauffage électrique et CVAC",
+  "duree_min": 5,
+  "contenu": "Résistif (plinthes, convecteurs), câble chauffant, contrôles programmables, maison connectée, VRC/VRE, chauffage de conduit, air d'appoint, fournaise et chaudière électriques, thermopompe murale, thermopompe centrale. Ils se regroupent en 4 familles qui ont les mêmes moteurs de demande : résistif, thermopompes, contrôles, ventilation.",
+  "a_retenir": "Le résistif suit la construction neuve ; les thermopompes suivent les subventions et le prix de l'énergie.",
+  "section": "intro",
+  "marche": "CVC"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "Les moteurs de la demande",
+  "duree_min": 5,
+  "contenu": "Construction neuve (mises en chantier SCHL), rénovation et remplacement, subventions (LogisVert au Québec, programmes fédéraux), prix de l'électricité, rigueur de l'hiver (degrés-jours de chauffage) et réglementation sur le mazout et le gaz.",
+  "a_retenir": "Surveiller chaque mois les mises en chantier et chaque trimestre les livraisons HRAI.",
+  "section": "kpis",
+  "marche": "CVC"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Où en est le Canada",
+  "duree_min": 4,
+  "contenu": "Environ 1,34 million de thermopompes en 2023, dont 83 % dans des maisons unifamiliales. Le Québec a fait 36 % des ajouts depuis 2000. En 2026, les thermopompes résidentielles reculent fortement après la fin des subventions fédérales, alors que le commercial progresse.",
+  "a_retenir": "Le marché résidentiel des thermopompes dépend fortement des programmes d'aide.",
+  "section": "kpis",
+  "marche": "CVC"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "La chaîne de distribution",
+  "duree_min": 4,
+  "contenu": "Fabricants (Stelpro, Ouellet, Glen Dimplex pour le résistif ; Mitsubishi, Daikin, Fujitsu, Lennox, Carrier pour les thermopompes), distributeurs électriques et CVAC, entrepreneurs électriciens et frigoristes, détaillants (Home Depot, Rona, Canac), puis l'utilisateur final.",
+  "a_retenir": "Le résistif passe surtout par la distribution électrique, les thermopompes par la distribution CVAC.",
+  "section": "acteurs",
+  "marche": "CVC"
+ },
+ {
+  "type": "glossaire",
+  "ordre": 10,
+  "titre": "Biénergie",
+  "contenu": "Thermopompe électrique avec un appoint au gaz naturel, encouragée au Québec par Hydro-Québec et Énergir.",
+  "section": "glossaire",
+  "marche": "CVC"
+ },
+ {
+  "type": "glossaire",
+  "ordre": 11,
+  "titre": "DJC (degrés-jours de chauffage)",
+  "contenu": "Somme des écarts quotidiens entre 18 °C et la température moyenne : mesure la rigueur de l'hiver et explique une partie des ventes saisonnières.",
+  "section": "glossaire",
+  "marche": "CVC"
+ },
+ {
+  "type": "glossaire",
+  "ordre": 12,
+  "titre": "$/W",
+  "contenu": "Prix divisé par la puissance en watts : permet de comparer des appareils résistifs de tailles différentes.",
+  "section": "glossaire",
+  "marche": "CVC"
+ },
+ {
+  "type": "quiz",
+  "ordre": 20,
+  "titre": "Quelle province a fait le plus d'ajouts de thermopompes depuis 2000 ?",
+  "choix": [
+   "Ontario",
+   "Québec",
+   "Colombie-Britannique"
+  ],
+  "reponse": "Québec",
+  "explication": "36 % des ajouts entre 2000 et 2023 (Régie de l'énergie du Canada).",
+  "section": "quiz",
+  "marche": "CVC"
+ },
+ {
+  "type": "quiz",
+  "ordre": 21,
+  "titre": "Comment ont évolué les livraisons de thermopompes résidentielles au T1 2026 ?",
+  "choix": [
+   "+12 %",
+   "-48 %",
+   "Stables"
+  ],
+  "reponse": "-48 %",
+  "explication": "HRAI : 5 230 unités contre 10 013 au T1 2025.",
+  "section": "quiz",
+  "marche": "CVC"
+ },
+ {
+  "type": "module",
+  "ordre": 1,
   "titre": "Ce que fait un grossiste en matériel électrique",
   "duree_min": 5,
   "contenu": "Le grossiste achète en volume auprès des fabricants (Schneider, Eaton, ABB, Siemens, Southwire…) et revend aux entrepreneurs électriciens, aux industriels, aux institutions et aux services publics. Sa valeur : stock disponible près du chantier, crédit, livraison rapide, conseil technique et logistique de projet.",

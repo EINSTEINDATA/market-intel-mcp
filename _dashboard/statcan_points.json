@@ -1,5 +1,460 @@
 [
  {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2025-09",
+  "valeur": 624454.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 684974.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 661751.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 617948.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 629425.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 614281.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 659523.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 644413.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 644739.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 651343.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 679295.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 619364.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 697274.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2025-09",
+  "valeur": 185272.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 222793.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 181233.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 155984.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 184203.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 202611.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 198976.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 174548.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 190963.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 178548.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 199528.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 185096.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 206612.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 19806.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 22616.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 20716.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 16475.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 16333.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 16398.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 21389.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 22157.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 20265.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 19600.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 18363.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 19984.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 21059.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 5926.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 6537.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 3975.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 2909.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 2795.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 5505.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 4696.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 5656.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 4763.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 5134.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 3720.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 3893.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 6511.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 3728.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 5175.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 7547.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 4683.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 4998.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 4062.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 6620.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 5593.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 5344.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 4713.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 3927.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 4054.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 4656.0
+ },
+ {
   "marche": "DME",
   "id": "ventes_grossistes_elec",
   "geo": "CA",

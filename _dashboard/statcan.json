@@ -1,5 +1,110 @@
 [
  {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-09",
+  "valeur": 697274.0,
+  "var_12_mois_pct": 11.7,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701"
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-09",
+  "valeur": 206612.0,
+  "var_12_mois_pct": 11.5,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 21059.0,
+  "var_12_mois_pct": 6.3,
+  "var_unite": "%",
+  "ref": "34100143:1.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301"
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 6511.0,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "34100143:7.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301"
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 4656.0,
+  "var_12_mois_pct": 24.9,
+  "var_unite": "%",
+  "ref": "34100143:12.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301"
+ },
+ {
   "marche": "DME",
   "geo": "CA",
   "pays": "CA",
