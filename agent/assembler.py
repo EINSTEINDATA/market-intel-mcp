@@ -31,6 +31,12 @@ for r in merged['statcan']:
 _spec = importlib.util.spec_from_file_location('fiabilite', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fiabilite.py'))
 fiabilite = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(fiabilite)
 fiabilite.enrichir(merged, points, marches, BASE)
+# Sous-agent prix : $/W, position dans la catégorie, alertes de baisse
+_spec = importlib.util.spec_from_file_location('prix', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'prix.py'))
+prix = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(prix)
+_lignes, _alertes = prix.analyser(BASE, marches)
+merged['signaux'] += _alertes
+json.dump(_lignes, open(OUT + 'prix.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('precision'), open(OUT + 'precision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(marches, open(OUT + 'marches.json', 'w'), ensure_ascii=False, indent=1)
