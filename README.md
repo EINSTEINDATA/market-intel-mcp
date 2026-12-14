@@ -37,7 +37,7 @@ Les données américaines exigent une clé gratuite US Census dans la variable `
 
 - **DME** : grossistes en matériel électrique, Canada (SCIAN 4161)
 - **SOL** : solaire et stockage, Canada
-- **CVC** : chauffage électrique et CVAC, Canada (SCIAN 3334 et 41612 ; 10 piliers produits)
+- **CVC** : chauffage électrique et CVAC, Canada (SCIAN 3334 et 41612 ; 10 segments de produits, les « piliers » de MARKET_APP, et 5 verticaux clients)
 - **PAP** : pâtes et papier, Canada vs Finlande, Suède, Allemagne, France (SCIAN 322, 3222)
 
 **Marchés émergents** : la CITI (ONU) sert de pivot. Le Brésil a sa production par industrie (IBGE) ; tous les pays

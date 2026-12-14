@@ -8,7 +8,7 @@
   "comparaison": "vs oct. 2025",
   "periode": "Oct. 2026",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
-  "code": "ENR.CVC.RES",
+  "code": "ENR.CVC.*",
   "geo": "CA",
   "marche": "CVC",
   "carte": 1,
