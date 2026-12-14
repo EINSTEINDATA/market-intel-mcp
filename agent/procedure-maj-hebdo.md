@@ -7,6 +7,7 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 - Assembleur : `agent/assembler.py` fusionne tous les dossiers dans `_dashboard/` (un fichier par type + `marches.json` + `statcan.json` et `statcan_points.json`). Le dashboard lit seulement `_dashboard/`.
 - Fiche du marché (verticaux, segments, géo, sources, mots-clés, règles de signal fort) : `fiche-marche.json` dans ce dossier.
 - Dashboard : artifact de type Data, slug `a434b154-1cf6-4500-a8ab-c13fca888bee` (https://claude.ai/artifact/MH4H2uEzh42Pwjcdmx2iof). Datasets `datasets/<id>` pointant vers des fichiers `/_blob/...`.
+- App interactive « Market intel » (thème sombre néon) : artifact publié à partir de fichiers, slug `17e609ac-f5af-4652-813d-edfae2d9a00b` (https://claude.ai/artifact/3xAVs3XiEfpwQzC9JXGNbC). Son code est dans `_app/index.html` ; elle lit `data/<fichier>.json`, soit les mêmes 11 fichiers que `_dashboard/`, avec les mêmes noms. Un nouveau marché y apparaît tout seul (couleur attribuée automatiquement).
 - Document de structure : https://claude.ai/artifact/Nku5axUyEjzicEd7msVbm5
 
 ## Étapes
@@ -18,6 +19,7 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 5. **Segments et acteurs** : mettre à jour seulement si un signal le justifie (ex. acquisition = nouveau fait récent pour l'acteur).
 5b. **Séries officielles StatCan (phase 4)** : lancer `cd /mnt/project-files/market-intel && python3 -I mcp-market-intel/server.py --export .` (écrit `statcan.json` dans chaque dossier marché ; gratuit, pas de recherche web). Les séries sont définies dans `mcp-market-intel/series.json`. Nouveau mois publié = le signaler dans le compte rendu.
 6. Mettre à jour `resume` dans `marche.json` si les chiffres ont changé. Lancer `python3 -I agent/assembler.py`, puis téléverser les fichiers de `_dashboard/` (`upload_asset`) et mettre à jour chaque dataset concerné (`db_write` op `update`, avec `ifVersion` lu juste avant) : nouveau `source.url` et `updated: {at: <heure UTC actuelle>, by: "Agent hebdo"}`.
+6a. **Republier l'app interactive** (après l'assembleur, et après 6b si 6b a changé des fichiers) : lire la version actuelle avec `get_artifact` (slug `17e609ac-f5af-4652-813d-edfae2d9a00b`), puis `publish_files` avec ce slug, `base_version` = cette version, `mode: "patch"` et une entrée par fichier de `_dashboard/` : `as: "data/<nom>.json"`, `path:` le chemin absolu du fichier. Ne pas renvoyer `index.html` sauf si `_app/index.html` a changé. Si la publication est refusée pour conflit, relire la version et réessayer une fois.
 6b. **Formation et pistes (usages 1 et 2)** : si un chiffre cité dans `formation.json` a changé, le corriger. Relire `pistes.json` : retirer une piste que les nouvelles données contredisent, en ajouter une si un signal fort l'appelle, toujours avec ses preuves. Signaler ces changements dans le compte rendu.
 7. Lire `data/users/<id>/check` et `runs` du dashboard s'ils existent et corriger une erreur évidente.
 8. **Compte rendu dans le fil** (court, moins de 80 mots) : ce qui a changé (ancienne et nouvelle valeur), nombre de nouveaux signaux, et en tête tout signal `fort` (c'est l'alerte). Si rien n'a changé, le dire en une phrase.
@@ -31,11 +33,11 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 1. Créer `/mnt/project-files/market-intel/<dossier>/` avec `marche.json` et `fiche-marche.json` (copier un exemple ; code marché de 3 lettres).
 2. Faire valider par JAY les verticaux et les segments proposés.
 3. Lancer les 3 sous-agents, écrire les fichiers standard (chaque ligne avec `marche`), choisir 4 indicateurs `carte` 1 à 4.
-4. Lancer l'assembleur, téléverser, mettre à jour les datasets. Le marché apparaît dans le menu.
+4. Lancer l'assembleur, téléverser, mettre à jour les datasets, puis republier l'app interactive (étape 6a). Le marché apparaît dans le menu des deux.
 5. Ajouter ses séries StatCan dans `mcp-market-intel/series.json` (trouver le tableau avec l'outil `chercher_tableaux`, la coordonnée avec `metadonnees_tableau`), puis `server.py --export .`.
 
 ## Ajouter un segment au besoin (demande de JAY)
 1. Trouver le code SCIAN du segment (outil `concordance` pour vérifier NAICS et NACE).
 2. `python3 -I mcp-market-intel/server.py --segment <MARCHÉ> "<nom>" <SCIAN>` pour voir les séries trouvées, puis la même commande avec `ecrire`.
 3. Si le préfixe SCIAN manque, l'ajouter dans `mcp-market-intel/classifications.json` (préfixe → NAICS, NACE, qualité).
-4. `server.py --export .`, assembleur, téléversement, mise à jour des datasets statcan et statcan_points. Ajouter au besoin une ligne de segments.json, un acteur, un module de formation et une piste.
+4. `server.py --export .`, assembleur, téléversement, mise à jour des datasets statcan et statcan_points, republication de l'app (étape 6a). Ajouter au besoin une ligne de segments.json, un acteur, un module de formation et une piste.
