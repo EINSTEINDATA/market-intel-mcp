@@ -4,6 +4,18 @@
   "type": "Croissance",
   "piste": "Viser les thermopompes commerciales et institutionnelles",
   "pourquoi": "Le commercial est la seule catégorie en forte croissance en 2026, alors que le résidentiel recule.",
+  "facteurs": [
+   {
+    "facteur": "Croissance des thermopompes commerciales",
+    "poids": "principal",
+    "preuve": "HRAI : +162 % (T1), +67 % (T2), +68 % cumul T3 2026"
+   },
+   {
+    "facteur": "Recul du résidentiel",
+    "poids": "secondaire",
+    "preuve": "HRAI : thermopompes résidentielles -31 % cumul T3 2026"
+   }
+  ],
   "preuves": "HRAI : thermopompes commerciales +162 % (T1), +67 % (T2) et +68 % en cumul à la fin du T3 2026",
   "action": "Offre dédiée aux entrepreneurs commerciaux (sélection, soumission, contrôles) et suivi des appels d'offres institutionnels.",
   "suivi": "Livraisons HRAI chaque trimestre ; permis non résidentiels",
@@ -18,6 +30,18 @@
   "type": "Défense",
   "piste": "Accompagner les ménages québécois en combinant LogisVert et la nouvelle Remise nationale fédérale",
   "pourquoi": "Les anciens programmes fédéraux sont fermés, mais Ottawa lance une Remise nationale (2 000 $ à 10 000 $, rétroactive au 1er nov. 2026) et Québec a ajouté plus de 243 M$ à LogisVert.",
+  "facteurs": [
+   {
+    "facteur": "Subventions (LogisVert, Remise nationale)",
+    "poids": "principal",
+    "preuve": "LogisVert +243 M$ ; Remise nationale 2 000 à 10 000 $"
+   },
+   {
+    "facteur": "Fin des programmes fédéraux précédents",
+    "poids": "secondaire",
+    "preuve": "OHPA fermé le 31 juil. 2026"
+   }
+  ],
   "preuves": "OHPA fermé le 31 juil. 2026 ; LogisVert bonifié le 29 juin 2026 ; Remise nationale annoncée (canada.ca, oct. 2026) ; thermopompes résidentielles -31 % en cumul T3 2026",
   "action": "Fiches d'admissibilité LogisVert + Remise nationale pour les entrepreneurs (reçus avec numéro AHRI, liste de produits admissibles), offre groupée thermopompe murale + thermostat intelligent, suivi des multilogements.",
   "suivi": "Lancement du portail fédéral (début 2027) ; annonces LogisVert ; livraisons HRAI résidentielles",
@@ -32,6 +56,18 @@
   "type": "Développement de marché",
   "piste": "Suivre la construction neuve en Ontario pour le résistif et les contrôles",
   "pourquoi": "Les mises en chantier ontariennes progressent nettement plus vite que la moyenne.",
+  "facteurs": [
+   {
+    "facteur": "Mises en chantier en Ontario",
+    "poids": "principal",
+    "preuve": "StatCan/SCHL : +24,9 % sur un an (oct. 2026)"
+   },
+   {
+    "facteur": "Volatilité mensuelle",
+    "poids": "secondaire",
+    "preuve": "Un seul mois : à confirmer sur 3 mois"
+   }
+  ],
   "preuves": "StatCan/SCHL : Ontario +24,9 % sur un an (oct. 2026), Canada +6,3 %. Un mois isolé est volatil : à confirmer sur 3 mois.",
   "action": "Prioriser les promoteurs multirésidentiels de Toronto et les distributeurs électriques ontariens.",
   "suivi": "Mises en chantier CA-ON chaque mois",
@@ -46,6 +82,13 @@
   "type": "Croissance",
   "piste": "Mettre en avant les contrôles et la maison connectée",
   "pourquoi": "Les tarifs d'électricité augmentent chaque année au Québec, ce qui rend la gestion de la consommation plus rentable.",
+  "facteurs": [
+   {
+    "facteur": "Hausse des tarifs d'électricité",
+    "poids": "principal",
+    "preuve": "Régie de l'énergie : +3,0 % (2026), +2,9 % (2027), +2,6 % (2028)"
+   }
+  ],
   "preuves": "Régie de l'énergie : +3,0 % (2026), +2,9 % (2027), +2,6 % (2028)",
   "action": "Argumentaire d'économies par logement, offres groupées appareils + thermostats intelligents.",
   "suivi": "Tarifs Hydro-Québec ; IPC électricité",
@@ -60,6 +103,18 @@
   "type": "Risque",
   "piste": "Surveiller la concurrence importée dans le résistif",
   "pourquoi": "Plus de la moitié des radiateurs électriques importés viennent de Chine, souvent vendus au détail.",
+  "facteurs": [
+   {
+    "facteur": "Concurrence des importations",
+    "poids": "principal",
+    "preuve": "Comtrade 2025 : SH 851629, Chine 57,6 %"
+   },
+   {
+    "facteur": "Vente au détail",
+    "poids": "secondaire",
+    "preuve": "Produits importés surtout en grande surface"
+   }
+  ],
   "preuves": "Comtrade 2025 : SH 851629, 153,6 M$ US, Chine 57,6 %",
   "action": "Comparer les prix en $/W chez les détaillants (agent de veille n8n) et défendre la valeur : garantie, fabrication locale, service.",
   "suivi": "Importations SH 851629 chaque année ; relevés de prix hebdomadaires",
@@ -74,6 +129,18 @@
   "type": "Risque",
   "piste": "Anticiper la conversion des plinthes vers les thermopompes financée par Ottawa",
   "pourquoi": "La Remise nationale couvre aussi les ménages chauffés aux plinthes ou à la fournaise électriques, ce qui peut accélérer le remplacement du résistif en rénovation.",
+  "facteurs": [
+   {
+    "facteur": "Remise nationale ouverte aux foyers chauffés à l'électricité",
+    "poids": "principal",
+    "preuve": "canada.ca : 2 G$, jusqu'à 820 000 ménages"
+   },
+   {
+    "facteur": "Substitution thermopompe → résistif",
+    "poids": "secondaire",
+    "preuve": "Chaque thermopompe installée réduit le besoin en plinthes"
+   }
+  ],
   "preuves": "canada.ca : Remise nationale pour thermopompes, 2 G$, jusqu'à 820 000 ménages, admissible aux foyers chauffés à l'électricité (plinthes, fournaise), rétroactive au 1er nov. 2026",
   "action": "Positionner le résistif comme appoint et les contrôles comme complément des thermopompes ; vérifier que les produits du groupe (ex. fournaises électriques, contrôles) s'intègrent aux installations admissibles.",
   "suivi": "Ouverture du portail début 2027 ; livraisons HRAI résidentielles ; ventes de résistif en rénovation",

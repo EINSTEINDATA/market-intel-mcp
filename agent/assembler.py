@@ -1,6 +1,6 @@
 """Assembleur : fusionne les dossiers de chaque marché en fichiers communs pour le dashboard.
 Usage : python3 -I assembler.py   (écrit dans /mnt/project-files/market-intel/_dashboard/)"""
-import json, os
+import json, os, importlib.util
 BASE = os.environ.get('MI_BASE', '/mnt/project-files/market-intel/')  # dans un clone du dépôt : MI_BASE=$PWD/
 OUT = BASE + '_dashboard/'
 TYPES = ['indicateurs', 'confiance', 'segments', 'acteurs', 'signaux', 'historique', 'statcan', 'formation', 'pistes']
@@ -27,6 +27,11 @@ points = []
 for r in merged['statcan']:
     for p in r.pop('points', []):
         points.append({'marche': r['marche'], 'id': r['id'], 'geo': r['geo'], 'periode': p['periode'], 'valeur': p['valeur']})
+# Noyau de fiabilité (principes de confiance) : qualité, fourchettes, précision
+_spec = importlib.util.spec_from_file_location('fiabilite', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fiabilite.py'))
+fiabilite = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(fiabilite)
+fiabilite.enrichir(merged, points, marches, BASE)
+json.dump(merged.pop('precision'), open(OUT + 'precision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(marches, open(OUT + 'marches.json', 'w'), ensure_ascii=False, indent=1)
 for t in TYPES:

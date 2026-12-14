@@ -4,6 +4,18 @@
   "type": "Croissance",
   "piste": "Viser les thermopompes commerciales et institutionnelles",
   "pourquoi": "Le commercial est la seule catégorie en forte croissance en 2026, alors que le résidentiel recule.",
+  "facteurs": [
+   {
+    "facteur": "Croissance des thermopompes commerciales",
+    "poids": "principal",
+    "preuve": "HRAI : +162 % (T1), +67 % (T2), +68 % cumul T3 2026"
+   },
+   {
+    "facteur": "Recul du résidentiel",
+    "poids": "secondaire",
+    "preuve": "HRAI : thermopompes résidentielles -31 % cumul T3 2026"
+   }
+  ],
   "preuves": "HRAI : thermopompes commerciales +162 % (T1), +67 % (T2) et +68 % en cumul à la fin du T3 2026",
   "action": "Offre dédiée aux entrepreneurs commerciaux (sélection, soumission, contrôles) et suivi des appels d'offres institutionnels.",
   "suivi": "Livraisons HRAI chaque trimestre ; permis non résidentiels",
@@ -18,6 +30,18 @@
   "type": "Défense",
   "piste": "Accompagner les ménages québécois en combinant LogisVert et la nouvelle Remise nationale fédérale",
   "pourquoi": "Les anciens programmes fédéraux sont fermés, mais Ottawa lance une Remise nationale (2 000 $ à 10 000 $, rétroactive au 1er nov. 2026) et Québec a ajouté plus de 243 M$ à LogisVert.",
+  "facteurs": [
+   {
+    "facteur": "Subventions (LogisVert, Remise nationale)",
+    "poids": "principal",
+    "preuve": "LogisVert +243 M$ ; Remise nationale 2 000 à 10 000 $"
+   },
+   {
+    "facteur": "Fin des programmes fédéraux précédents",
+    "poids": "secondaire",
+    "preuve": "OHPA fermé le 31 juil. 2026"
+   }
+  ],
   "preuves": "OHPA fermé le 31 juil. 2026 ; LogisVert bonifié le 29 juin 2026 ; Remise nationale annoncée (canada.ca, oct. 2026) ; thermopompes résidentielles -31 % en cumul T3 2026",
   "action": "Fiches d'admissibilité LogisVert + Remise nationale pour les entrepreneurs (reçus avec numéro AHRI, liste de produits admissibles), offre groupée thermopompe murale + thermostat intelligent, suivi des multilogements.",
   "suivi": "Lancement du portail fédéral (début 2027) ; annonces LogisVert ; livraisons HRAI résidentielles",
@@ -32,6 +56,18 @@
   "type": "Développement de marché",
   "piste": "Suivre la construction neuve en Ontario pour le résistif et les contrôles",
   "pourquoi": "Les mises en chantier ontariennes progressent nettement plus vite que la moyenne.",
+  "facteurs": [
+   {
+    "facteur": "Mises en chantier en Ontario",
+    "poids": "principal",
+    "preuve": "StatCan/SCHL : +24,9 % sur un an (oct. 2026)"
+   },
+   {
+    "facteur": "Volatilité mensuelle",
+    "poids": "secondaire",
+    "preuve": "Un seul mois : à confirmer sur 3 mois"
+   }
+  ],
   "preuves": "StatCan/SCHL : Ontario +24,9 % sur un an (oct. 2026), Canada +6,3 %. Un mois isolé est volatil : à confirmer sur 3 mois.",
   "action": "Prioriser les promoteurs multirésidentiels de Toronto et les distributeurs électriques ontariens.",
   "suivi": "Mises en chantier CA-ON chaque mois",
@@ -46,6 +82,13 @@
   "type": "Croissance",
   "piste": "Mettre en avant les contrôles et la maison connectée",
   "pourquoi": "Les tarifs d'électricité augmentent chaque année au Québec, ce qui rend la gestion de la consommation plus rentable.",
+  "facteurs": [
+   {
+    "facteur": "Hausse des tarifs d'électricité",
+    "poids": "principal",
+    "preuve": "Régie de l'énergie : +3,0 % (2026), +2,9 % (2027), +2,6 % (2028)"
+   }
+  ],
   "preuves": "Régie de l'énergie : +3,0 % (2026), +2,9 % (2027), +2,6 % (2028)",
   "action": "Argumentaire d'économies par logement, offres groupées appareils + thermostats intelligents.",
   "suivi": "Tarifs Hydro-Québec ; IPC électricité",
@@ -60,6 +103,18 @@
   "type": "Risque",
   "piste": "Surveiller la concurrence importée dans le résistif",
   "pourquoi": "Plus de la moitié des radiateurs électriques importés viennent de Chine, souvent vendus au détail.",
+  "facteurs": [
+   {
+    "facteur": "Concurrence des importations",
+    "poids": "principal",
+    "preuve": "Comtrade 2025 : SH 851629, Chine 57,6 %"
+   },
+   {
+    "facteur": "Vente au détail",
+    "poids": "secondaire",
+    "preuve": "Produits importés surtout en grande surface"
+   }
+  ],
   "preuves": "Comtrade 2025 : SH 851629, 153,6 M$ US, Chine 57,6 %",
   "action": "Comparer les prix en $/W chez les détaillants (agent de veille n8n) et défendre la valeur : garantie, fabrication locale, service.",
   "suivi": "Importations SH 851629 chaque année ; relevés de prix hebdomadaires",
@@ -74,6 +129,18 @@
   "type": "Risque",
   "piste": "Anticiper la conversion des plinthes vers les thermopompes financée par Ottawa",
   "pourquoi": "La Remise nationale couvre aussi les ménages chauffés aux plinthes ou à la fournaise électriques, ce qui peut accélérer le remplacement du résistif en rénovation.",
+  "facteurs": [
+   {
+    "facteur": "Remise nationale ouverte aux foyers chauffés à l'électricité",
+    "poids": "principal",
+    "preuve": "canada.ca : 2 G$, jusqu'à 820 000 ménages"
+   },
+   {
+    "facteur": "Substitution thermopompe → résistif",
+    "poids": "secondaire",
+    "preuve": "Chaque thermopompe installée réduit le besoin en plinthes"
+   }
+  ],
   "preuves": "canada.ca : Remise nationale pour thermopompes, 2 G$, jusqu'à 820 000 ménages, admissible aux foyers chauffés à l'électricité (plinthes, fournaise), rétroactive au 1er nov. 2026",
   "action": "Positionner le résistif comme appoint et les contrôles comme complément des thermopompes ; vérifier que les produits du groupe (ex. fournaises électriques, contrôles) s'intègrent aux installations admissibles.",
   "suivi": "Ouverture du portail début 2027 ; livraisons HRAI résidentielles ; ventes de résistif en rénovation",
@@ -88,6 +155,23 @@
   "type": "Croissance",
   "piste": "Bâtir une offre dédiée aux centres de données en Ontario et au Québec",
   "pourquoi": "Les centres de données tirent la demande industrielle, l'Ontario publie un cadre pour ces projets et les ventes des grossistes ontariens sont en forte hausse.",
+  "facteurs": [
+   {
+    "facteur": "Demande des centres de données",
+    "poids": "principal",
+    "preuve": "Sondages ÉFC T3 et T4"
+   },
+   {
+    "facteur": "Ventes des grossistes ontariens",
+    "poids": "principal",
+    "preuve": "StatCan : +28,5 % sur 12 mois (sept.)"
+   },
+   {
+    "facteur": "Cadre ontarien pour les projets",
+    "poids": "secondaire",
+    "preuve": "Annonce du 7 déc. 2026"
+   }
+  ],
   "preuves": "Sondages ÉFC T3 et T4 (centres de données principal moteur de la demande) ; cadre ontarien (7 déc. 2026) ; StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.)",
   "action": "Équipe projets dédiée (distribution d'énergie, câbles, datacom), entente avec 2 ou 3 entrepreneurs spécialisés, stock de transformateurs et appareillage à long délai.",
   "suivi": "Permis non résidentiels Ontario ; projets de plus de 500 M$ dans les signaux",
@@ -102,6 +186,18 @@
   "type": "Défense",
   "piste": "Protéger les comptes industriels face à l'arrivée des fabricants dans la distribution",
   "pourquoi": "WEG prend le contrôle de V. J. Pamensky : un fabricant peut maintenant vendre directement aux mines, au pétrole et au manufacturier.",
+  "facteurs": [
+   {
+    "facteur": "Fabricant qui entre dans la distribution",
+    "poids": "principal",
+    "preuve": "WEG achète V. J. Pamensky (9 déc. 2026, 120,2 M$)"
+   },
+   {
+    "facteur": "Consolidation",
+    "poids": "secondaire",
+    "preuve": "Rexel, Sonepar, Wesco"
+   }
+  ],
   "preuves": "Signal fort du 9 déc. 2026 (WEG, 120,2 M$) ; consolidation continue (Rexel, Sonepar, Wesco)",
   "action": "Repérer les comptes moteurs et automatisation à risque, proposer services (inventaire en consignation, réparation, formation), sécuriser les ententes de marques concurrentes.",
   "suivi": "Nouveaux signaux d'acquisition ; part des ventes du segment AUT",
@@ -116,6 +212,23 @@
   "type": "Développement de marché",
   "piste": "Prioriser le non résidentiel à Montréal plutôt que le résidentiel au Québec",
   "pourquoi": "Au Québec, le résidentiel recule nettement alors que le non résidentiel montréalais progresse.",
+  "facteurs": [
+   {
+    "facteur": "Recul du résidentiel au Québec",
+    "poids": "principal",
+    "preuve": "Permis résidentiels Québec -19,6 % (oct.)"
+   },
+   {
+    "facteur": "Hausse du non résidentiel à Montréal",
+    "poids": "principal",
+    "preuve": "+10,8 % sur 12 mois"
+   },
+   {
+    "facteur": "Volatilité mensuelle",
+    "poids": "secondaire",
+    "preuve": "Un seul mois : à confirmer sur 3 mois"
+   }
+  ],
   "preuves": "StatCan (oct.) : permis résidentiels Québec -19,6 %, Montréal non résidentiel +10,8 % sur 12 mois. À confirmer sur 3 mois : un mois isolé est volatil.",
   "action": "Réaffecter du temps de représentants vers les entrepreneurs commerciaux et institutionnels de Montréal ; suivre les appels d'offres publics.",
   "suivi": "Permis non résidentiels CA-QC-MTL chaque mois",
@@ -130,6 +243,18 @@
   "type": "Croissance",
   "piste": "Se positionner sur l'électrification et le réseau (services publics)",
   "pourquoi": "La demande d'électricité pourrait plus que doubler en 25 ans, ce qui entraîne des investissements massifs en réseau.",
+  "facteurs": [
+   {
+    "facteur": "Hausse de la demande d'électricité",
+    "poids": "principal",
+    "preuve": "Signal du 28 nov. 2025"
+   },
+   {
+    "facteur": "Appels d'offres d'Hydro-Québec",
+    "poids": "secondaire",
+    "preuve": "Marché SOL"
+   }
+  ],
   "preuves": "Signal du 28 nov. 2025 (demande d'électricité) ; appels d'offres Hydro-Québec (marché SOL)",
   "action": "Offre services publics (câble moyenne tension, appareillage), qualification fournisseur auprès d'Hydro-Québec et des distributeurs ontariens.",
   "suivi": "Appels d'offres des services publics dans les signaux",
@@ -144,6 +269,23 @@
   "type": "Risque",
   "piste": "Prévoir la hausse des coûts des matériaux et des tarifs douaniers",
   "pourquoi": "L'indice NEMA baisse et les répondants citent l'inflation des matériaux et les tarifs.",
+  "facteurs": [
+   {
+    "facteur": "Perturbations d'approvisionnement",
+    "poids": "principal",
+    "preuve": "ÉFC T4 : 43 % (29 % au T3)"
+   },
+   {
+    "facteur": "Indice NEMA en baisse",
+    "poids": "secondaire",
+    "preuve": "55,3 actuel, 63,2 à 6 mois"
+   },
+   {
+    "facteur": "Cuivre en baisse (effet contraire)",
+    "poids": "secondaire",
+    "preuve": "-9,6 % sur un mois (11 déc. 2026)"
+   }
+  ],
   "preuves": "NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026) ; ÉFC T4 : 43 % signalent des perturbations d'approvisionnement (29 % au T3). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)",
   "action": "Clauses d'ajustement de prix sur les soumissions longues, achats anticipés sur les familles exposées (cuivre, acier), sources de rechange.",
   "suivi": "Indice NEMA ; prix du cuivre",
@@ -158,6 +300,18 @@
   "type": "Croissance",
   "piste": "Suivre la demande d'emballage et de tissu au Québec",
   "pourquoi": "Les ventes du papier au Québec progressent nettement alors que la pâte recule ; l'emballage et le tissu tiennent.",
+  "facteurs": [
+   {
+    "facteur": "Ventes du papier au Québec",
+    "poids": "principal",
+    "preuve": "StatCan : SCIAN 322 Québec +15,7 % (sept. 2026)"
+   },
+   {
+    "facteur": "Investissements dans l'emballage et le tissu",
+    "poids": "secondaire",
+    "preuve": "Kruger : 333 M$ à Trois-Rivières"
+   }
+  ],
   "preuves": "StatCan : ventes SCIAN 322 au Québec +15,7 % sur un an (sept. 2026) ; segments emballage et tissu en hausse ; Kruger investit 333 M$ dans les non-tissés à Trois-Rivières",
   "action": "Cibler les transformateurs d'emballage et les fabricants de tissu (Kruger, Cascades, Irving) : offres d'intrants, de services ou d'équipements liés à ces lignes.",
   "suivi": "Ventes SCIAN 322 au Québec chaque mois",
@@ -172,6 +326,23 @@
   "type": "Risque",
   "piste": "Anticiper d'autres fermetures de pâte en Colombie-Britannique",
   "pourquoi": "Deux usines de pâte fermées en un an (Crofton, Northwood), Howe Sound sauvée seulement avec l'aide de la province, prix NBSK en baisse et fibre rare : la vague n'est sans doute pas finie.",
+  "facteurs": [
+   {
+    "facteur": "Fermetures récentes",
+    "poids": "principal",
+    "preuve": "Northwood (juil. 2026), Crofton (déc. 2025)"
+   },
+   {
+    "facteur": "Prix NBSK en baisse",
+    "poids": "principal",
+    "preuve": "645 $ US/t en Chine (-6,5 %)"
+   },
+   {
+    "facteur": "Ventes des usines de pâte C.-B.",
+    "poids": "secondaire",
+    "preuve": "-9,4 % sur un an"
+   }
+  ],
   "preuves": "Northwood fermée (juil. 2026), Crofton (déc. 2025), Howe Sound arrêtée en août puis redémarrage annoncé le 1er oct. 2026 avec appui provincial ; NBSK Chine 645 $ US/t (-6,5 %) ; ventes des usines de pâte C.-B. -9,4 % sur un an",
   "action": "Réduire l'exposition aux comptes de pâte de la C.-B. (crédit, contrats longs) ; repérer les usines les plus fragiles (Mercer en recapitalisation, Atlas).",
   "suivi": "Prix NBSK trimestriel ; signaux de fermeture ; ventes des usines de pâte C.-B.",
@@ -186,6 +357,18 @@
   "type": "Développement de marché",
   "piste": "Accompagner les repreneurs et les redémarrages",
   "pourquoi": "Les actifs changent de mains : BMI achète Meadow Lake, TPI veut redémarrer Témiscaming, Arbec évalue l'achat de Nackawic (N.-B.). Un repreneur rachète équipements et services.",
+  "facteurs": [
+   {
+    "facteur": "Changements de propriétaires",
+    "poids": "principal",
+    "preuve": "BMI (Meadow Lake), TPI (Témiscaming), Arbec (Nackawic)"
+   },
+   {
+    "facteur": "Aide fédérale à la transformation",
+    "poids": "secondaire",
+    "preuve": "6,5 G$ sur six ans"
+   }
+  ],
   "preuves": "Signaux du 8 déc. 2026 (BMI, Meadow Lake), du 26 nov. 2026 (TPI, Témiscaming) et du 11 déc. 2026 (Arbec, Nackawic) ; au moins neuf usines fermées ou suspendues en 2026 et 6,5 G$ fédéraux sur six ans pour la transformation (La Presse canadienne, 9 déc. 2026)",
   "action": "Contacter les nouveaux propriétaires tôt, avec une offre de remise en état et d'approvisionnement.",
   "suivi": "Clôture de la vente de Meadow Lake (T1 2027) ; décision de redémarrage à Témiscaming (revue RYAM début 2027) ; décision d'Arbec sur Nackawic (d'ici le T2 2027)",
@@ -200,6 +383,18 @@
   "type": "Défense",
   "piste": "Se protéger du risque commercial américain",
   "pourquoi": "Les droits compensateurs sur le bois d'œuvre restent élevés et pèsent sur les scieries, donc sur la fibre des papetières.",
+  "facteurs": [
+   {
+    "facteur": "Droits compensateurs américains",
+    "poids": "principal",
+    "preuve": "Federal Register, 19 oct. 2026"
+   },
+   {
+    "facteur": "Baisse prévue du sciage, donc de la fibre",
+    "poids": "secondaire",
+    "preuve": "Prévision Fastmarkets"
+   }
+  ],
   "preuves": "Résultats finaux des droits compensateurs (Federal Register, 19 oct. 2026) ; prévision Fastmarkets de baisse du sciage",
   "action": "Diversifier les débouchés hors États-Unis et sécuriser l'approvisionnement en fibre (copeaux, recyclé).",
   "suivi": "Décisions américaines sur les produits forestiers",
@@ -214,6 +409,18 @@
   "type": "Développement de marché",
   "piste": "Se comparer aux Nordiques pour situer la compétitivité",
   "pourquoi": "La Finlande et la Suède sont les concurrents directs sur la pâte et le papier ; leur production aide à lire le cycle mondial.",
+  "facteurs": [
+   {
+    "facteur": "Cycle de production nordique",
+    "poids": "principal",
+    "preuve": "Eurostat : Finlande +3,9 % (oct. 2026)"
+   },
+   {
+    "facteur": "Recul en France et en Allemagne",
+    "poids": "secondaire",
+    "preuve": "-4,6 % et -2,1 %"
+   }
+  ],
   "preuves": "Eurostat : production de papier en Finlande +3,9 % sur un an (oct. 2026), France -4,6 %, Allemagne -2,1 %",
   "action": "Suivre la section Comparer et chercher les créneaux où le Canada garde un avantage (fibre longue, tissu, spécialités).",
   "suivi": "Indice de production C17 d'Eurostat",
@@ -228,6 +435,18 @@
   "type": "Développement de marché",
   "piste": "Cibler les transformateurs régionaux qui s'intègrent en amont",
   "pourquoi": "La transformation croît (+3,2 % sur un an) et certains transformateurs achètent leur propre usine de papier pour sécuriser leur fibre, comme Northrich au Vermont.",
+  "facteurs": [
+   {
+    "facteur": "Croissance de la transformation",
+    "poids": "principal",
+    "preuve": "StatCan : SCIAN 3222 +3,2 % (sept. 2026), Ontario +5,0 %"
+   },
+   {
+    "facteur": "Intégration en amont",
+    "poids": "secondaire",
+    "preuve": "Northrich : usine au Vermont"
+   }
+  ],
   "preuves": "StatCan : SCIAN 3222 14,6 G$ sur 12 mois, +3,2 % (sept. 2026) ; Ontario +5,0 % ; Northrich : usine au Vermont et 689 000 $ de DEC pour accroître sa capacité",
   "action": "Repérer les transformateurs moyens du Québec et de l'Ontario (tubes, mandrins, boîtes) ; leur offrir approvisionnement en carton recyclé, équipements ou services de production sur site.",
   "suivi": "Ventes SCIAN 3222 et 32221 en Ontario et au Québec",
@@ -242,6 +461,13 @@
   "type": "Croissance",
   "piste": "Se préparer aux résultats de l'appel d'offres solaire d'Hydro-Québec",
   "pourquoi": "60 offres pour 481 MW, résultats attendus au T1 2027 : les lauréats achèteront rapidement équipement et services.",
+  "facteurs": [
+   {
+    "facteur": "Appel d'offres solaire d'Hydro-Québec",
+    "poids": "principal",
+    "preuve": "60 offres, 481 MW, résultats au T1 2027"
+   }
+  ],
   "preuves": "Signal fort du 15 avr. 2026 ; acteurs Hydro-Québec",
   "action": "Lister les soumissionnaires, préparer offres d'approvisionnement et de services aux lauréats.",
   "suivi": "Annonce des lauréats",
@@ -256,6 +482,18 @@
   "type": "Croissance",
   "piste": "Viser le stockage à grande échelle en Ontario",
   "pourquoi": "640 MW attribués avec des contrats de 20 ans, à un prix plus bas que le tour précédent : le marché du stockage s'industrialise.",
+  "facteurs": [
+   {
+    "facteur": "Contrats de stockage en Ontario",
+    "poids": "principal",
+    "preuve": "640 MW, contrats de 20 ans"
+   },
+   {
+    "facteur": "Baisse des prix",
+    "poids": "secondaire",
+    "preuve": "Prix plus bas que le tour précédent"
+   }
+  ],
   "preuves": "Signal fort du 19 juin 2026 ; Neoen 200 MW / 1 600 MWh à Dryden",
   "action": "Partenariats avec les lauréats LT2 et les Premières Nations partenaires.",
   "suivi": "Prochains appels de l'IESO",
@@ -270,6 +508,23 @@
   "type": "Risque",
   "piste": "Sécuriser la chaîne d'approvisionnement face aux tarifs et au contenu canadien",
   "pourquoi": "Tarifs américains de 50 %, consultation sur le contenu canadien et blocs-batteries plus chers.",
+  "facteurs": [
+   {
+    "facteur": "Tarifs américains de 50 %",
+    "poids": "principal",
+    "preuve": "Signal du 28 août 2026"
+   },
+   {
+    "facteur": "Contenu canadien",
+    "poids": "secondaire",
+    "preuve": "Consultation (13 févr. 2026)"
+   },
+   {
+    "facteur": "Coût des blocs-batteries",
+    "poids": "secondaire",
+    "preuve": "Signal du 10 déc. 2026"
+   }
+  ],
   "preuves": "Signaux du 28 août, du 13 févr. et du 10 déc. 2026",
   "action": "Qualifier des fournisseurs canadiens ou hors États-Unis ; clauses de prix.",
   "suivi": "Décision d'Ottawa sur le contenu canadien",
@@ -284,6 +539,13 @@
   "type": "Développement de marché",
   "piste": "Surveiller la propriété des producteurs après le rachat de Boralex",
   "pourquoi": "Brookfield et La Caisse ont conclu le rachat de Boralex (environ 9 G$) le 14 août 2026 : les politiques d'achat peuvent changer.",
+  "facteurs": [
+   {
+    "facteur": "Changement de propriétaire de Boralex",
+    "poids": "principal",
+    "preuve": "Rachat par Brookfield et La Caisse, clôturé le 14 août 2026"
+   }
+  ],
   "preuves": "Signal fort du 25 mars 2026 ; clôture confirmée par Brookfield le 14 août 2026 (https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex)",
   "action": "Cartographier les nouveaux décideurs et revoir les comptes clés.",
   "suivi": "Nouvelles orientations d'achat de Boralex sous Brookfield et La Caisse",

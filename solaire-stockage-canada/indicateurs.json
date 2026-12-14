@@ -16,7 +16,8 @@
   "note": "environ 5,4 GW au total, dont seulement 57 MW de grands parcs ajoutés en 2025",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  },
  {
   "id": "stockage_installe_mw",
@@ -35,7 +36,8 @@
   "note": "plus que doublé en 2025, dont 502 MW ajoutés en Ontario",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  },
  {
   "id": "part_renouvelable_demande",
@@ -54,7 +56,8 @@
   "note": "prévision CanREA : jusqu'à 29 % en 2035",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "estimation"
  },
  {
   "id": "solaire_prevision_2035",
@@ -73,7 +76,8 @@
   "note": "fourchette CanREA de 17 à 26 GW, soit 3 à 5 fois le parc actuel",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "prevision"
  },
  {
   "id": "solaire_ajout_utility_2025",
@@ -87,7 +91,8 @@
   "carte": null,
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  },
  {
   "id": "stockage_ajout_2025",
@@ -101,6 +106,7 @@
   "carte": null,
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  }
 ]

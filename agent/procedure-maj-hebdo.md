@@ -24,6 +24,12 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 7. Lire `data/users/<id>/check` et `runs` du dashboard s'ils existent et corriger une erreur évidente.
 8. **Compte rendu dans le fil** (court, moins de 80 mots) : ce qui a changé (ancienne et nouvelle valeur), nombre de nouveaux signaux, et en tête tout signal `fort` (c'est l'alerte). Si rien n'a changé, le dire en une phrase.
 
+## Noyau de fiabilité (principes de confiance)
+`assembler.py` appelle `agent/fiabilite.py`, qui ajoute sans intervention : un score `qualite` (0 à 100, avec ses raisons) à chaque indicateur et série officielle, une `fourchette` à 80 % aux estimations et prévisions, une `prevision` naïve (période suivante) à chaque série, et `_dashboard/precision.json` (test rétrospectif du modèle naïf + suivi des prévisions passées, journalisées dans `<dossier>/previsions.json`). Ce qu'il faut fournir à la main :
+- chaque ligne d'`indicateurs.json` a un champ `nature` : `mesure`, `sondage`, `estimation` ou `prevision` ;
+- chaque piste de `pistes.json` a un champ `facteurs` : liste de `{facteur, poids (principal ou secondaire), preuve}`.
+Ne jamais modifier `previsions.json` à la main : c'est l'historique qui prouve la précision.
+
 ## Règles
 - Chaque chiffre a une URL source. Aucune estimation présentée comme un fait.
 - Ne pas modifier la structure (niveaux, codes) sans l'accord de JAY.

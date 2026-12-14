@@ -16,7 +16,18 @@
   "unite_aff": "logements",
   "fmt": ",d",
   "unite_var": " %",
-  "note": "vs oct. 2025 · Québec +9,9 %, Ontario +24,9 %"
+  "note": "vs oct. 2025 · Québec +9,9 %, Ontario +24,9 %",
+  "nature": "mesure",
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "ventes_fabrication",
@@ -35,7 +46,18 @@
   "unite_aff": "M$ CA",
   "fmt": ",.1f",
   "unite_var": " %",
-  "note": "vs oct. 2025 · Québec 230,8 M$ (+3,6 %)"
+  "note": "vs oct. 2025 · Québec 230,8 M$ (+3,6 %)",
+  "nature": "mesure",
+  "qualite": {
+   "score": 90,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "2 relevés distincts dans l’historique",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "tp_residentielles",
@@ -54,7 +76,18 @@
   "unite_aff": "unités",
   "fmt": ",d",
   "unite_var": " %",
-  "note": "vs cumul T3 2025 · thermopompes commerciales +68 %, mini-splits -23 %"
+  "note": "vs cumul T3 2025 · thermopompes commerciales +68 %, mini-splits -23 %",
+  "nature": "mesure",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée récente (3 mois ou moins)",
+    "2 relevés distincts dans l’historique",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "tarif_hq",
@@ -73,7 +106,18 @@
   "unite_aff": "%",
   "fmt": ",.1f",
   "unite_var": "",
-  "note": "2,9 % prévu en 2027, 2,6 % en 2028"
+  "note": "2,9 % prévu en 2027, 2,6 % en 2028",
+  "nature": "mesure",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "parc_tp",
@@ -87,7 +131,24 @@
   "code": "ENR.CVC.RES",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "estimation",
+  "qualite": {
+   "score": 52,
+   "niveau": "faible",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée ancienne (3 ans)",
+    "un seul relevé, pas encore de tendance",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 934500.0,
+   "haut": 1735500.0,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
+  }
  },
  {
   "id": "tp_subventionnees",
@@ -101,7 +162,18 @@
   "code": "ENR.CVC.RES",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "mesure",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "import_radiateurs",
@@ -115,7 +187,18 @@
   "code": "ENR.CVC.*.RSI",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "mesure",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "import_tp",
@@ -129,7 +212,18 @@
   "code": "ENR.CVC.*.MSP",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "mesure",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "taille",
@@ -148,7 +242,24 @@
   "unite_aff": "G$ CA",
   "fmt": ",.1f",
   "unite_var": " %",
-  "note": "vs 2025 · +2,6 %/an en moyenne depuis 2021"
+  "note": "vs 2025 · +2,6 %/an en moyenne depuis 2021",
+  "nature": "estimation",
+  "qualite": {
+   "score": 61,
+   "niveau": "moyenne",
+   "raisons": [
+    "rapport d'entreprise ou firme d'analyse (méthode non publique)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 24.4,
+   "haut": 36.6,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±20 % selon la qualité (moyenne). Indicative, pas statistique."
+  }
  },
  {
   "id": "cagr",
@@ -162,7 +273,24 @@
   "code": "ENR.DME",
   "geo": "CA",
   "marche": "DME",
-  "carte": null
+  "carte": null,
+  "nature": "estimation",
+  "qualite": {
+   "score": 61,
+   "niveau": "moyenne",
+   "raisons": [
+    "rapport d'entreprise ou firme d'analyse (méthode non publique)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 2.1,
+   "haut": 3.1,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±20 % selon la qualité (moyenne). Indicative, pas statistique."
+  }
  },
  {
   "id": "confiance",
@@ -181,7 +309,18 @@
   "unite_aff": "points",
   "fmt": "+d",
   "unite_var": " pts",
-  "note": "vs T3 2026 · 79 % prévoient une hausse en 2027"
+  "note": "vs T3 2026 · 79 % prévoient une hausse en 2027",
+  "nature": "sondage",
+  "qualite": {
+   "score": 77,
+   "niveau": "élevée",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée récente (3 mois ou moins)",
+    "2 relevés distincts dans l’historique",
+    "sondage (opinion déclarée)"
+   ]
+  }
  },
  {
   "id": "permis",
@@ -200,7 +339,18 @@
   "unite_aff": "G$ CA",
   "fmt": ",.1f",
   "unite_var": " %",
-  "note": "vs sept. 2026 · indicateur avancé de la demande"
+  "note": "vs sept. 2026 · indicateur avancé de la demande",
+  "nature": "mesure",
+  "qualite": {
+   "score": 90,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "2 relevés distincts dans l’historique",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "ebci",
@@ -219,7 +369,18 @@
   "unite_aff": "/ 50 neutre",
   "fmt": ",.1f",
   "unite_var": " pts",
-  "note": "vs oct. 2026 · au-dessus de 50 = expansion"
+  "note": "vs oct. 2026 · au-dessus de 50 = expansion",
+  "nature": "sondage",
+  "qualite": {
+   "score": 54,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "sondage (opinion déclarée)"
+   ]
+  }
  },
  {
   "id": "perspectives2027",
@@ -233,7 +394,18 @@
   "code": "ENR.DME",
   "geo": "CA",
   "marche": "DME",
-  "carte": null
+  "carte": null,
+  "nature": "sondage",
+  "qualite": {
+   "score": 77,
+   "niveau": "élevée",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée récente (3 mois ou moins)",
+    "2 relevés distincts dans l’historique",
+    "sondage (opinion déclarée)"
+   ]
+  }
  },
  {
   "id": "ventes_322_12m",
@@ -252,7 +424,18 @@
   "note": "StatCan, somme des 12 derniers mois ; le Québec pèse environ 35 %",
   "code": "FOR.PAP",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 90,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "2 relevés distincts dans l’historique",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "nbsk_chine_net",
@@ -271,7 +454,18 @@
   "note": "moyenne sur 9 mois : 663 $ contre 739 $ (selon Mercer)",
   "code": "FOR.PAP.EXP.NBK",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 67,
+   "niveau": "moyenne",
+   "raisons": [
+    "rapport d'entreprise ou firme d'analyse (méthode non publique)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "exports_pate_canada",
@@ -290,7 +484,18 @@
   "note": "calcul à partir du rapport BC Stats ; demande chinoise plus faible",
   "code": "FOR.PAP.EXP",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "capacite_pate_resineux_fermee",
@@ -309,7 +514,24 @@
   "note": "chiffre de TTO BMA présenté en mai 2026, donc avant la fermeture de Northwood (300 000 t, juil. 2026) ; Howe Sound, arrêtée en août, a vu son redémarrage annoncé le 1er oct. 2026 ; périmètre exact (Canada seul ou plus large) à confirmer dans l'article",
   "code": "FOR.PAP.NBK",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "estimation",
+  "qualite": {
+   "score": 44,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée de moins de 12 mois",
+    "2 relevés distincts dans l’historique",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 3.3,
+   "haut": 6.1,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
+  }
  },
  {
   "id": "nbsk_realisation_mercer",
@@ -322,7 +544,18 @@
   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html",
   "code": "FOR.PAP.NBK",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 67,
+   "niveau": "moyenne",
+   "raisons": [
+    "rapport d'entreprise ou firme d'analyse (méthode non publique)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "etablissements_322_quebec",
@@ -335,7 +568,18 @@
   "source": "https://formabois.ca/app/uploads/2026/01/26197-Diagnostic-sous-sectoriel-PP-rapport-final.pdf",
   "geo": "CA-QC",
   "code": "FOR.PAP",
-  "marche": "PAP"
+  "marche": "PAP",
+  "nature": "mesure",
+  "qualite": {
+   "score": 55,
+   "niveau": "moyenne",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée de moins de 24 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "emploi_secteur_forestier",
@@ -348,7 +592,24 @@
   "source": "https://www.fpac.ca/posts/fpac-launches-new-economic-impact-dashboard-showcasing-real-time-value-of-canadas-forest-products-sector",
   "code": "FOR",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "estimation",
+  "qualite": {
+   "score": 49,
+   "niveau": "faible",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée de moins de 24 mois",
+    "un seul relevé, pas encore de tendance",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 135828.0,
+   "haut": 252252.0,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
+  }
  },
  {
   "id": "ventes_3222_12m",
@@ -361,7 +622,18 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.TRA"
+  "code": "FOR.PAP.TRA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 90,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "2 relevés distincts dans l’historique",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "solaire_cumule_mw",
@@ -380,7 +652,18 @@
   "note": "environ 5,4 GW au total, dont seulement 57 MW de grands parcs ajoutés en 2025",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 45,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "stockage_installe_mw",
@@ -399,7 +682,18 @@
   "note": "plus que doublé en 2025, dont 502 MW ajoutés en Ontario",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 63,
+   "niveau": "moyenne",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "part_renouvelable_demande",
@@ -418,7 +712,24 @@
   "note": "prévision CanREA : jusqu'à 29 % en 2035",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "estimation",
+  "qualite": {
+   "score": 57,
+   "niveau": "moyenne",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 7.8,
+   "haut": 11.6,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±20 % selon la qualité (moyenne). Indicative, pas statistique."
+  }
  },
  {
   "id": "solaire_prevision_2035",
@@ -437,7 +748,24 @@
   "note": "fourchette CanREA de 17 à 26 GW, soit 3 à 5 fois le parc actuel",
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "prevision",
+  "qualite": {
+   "score": 67,
+   "niveau": "moyenne",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "prévision"
+   ]
+  },
+  "fourchette": {
+   "bas": 21.0,
+   "haut": 31.0,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±20 % selon la qualité (moyenne). Indicative, pas statistique."
+  }
  },
  {
   "id": "solaire_ajout_utility_2025",
@@ -451,7 +779,18 @@
   "carte": null,
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 63,
+   "niveau": "moyenne",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "id": "stockage_ajout_2025",
@@ -465,6 +804,17 @@
   "carte": null,
   "marche": "SOL",
   "code": "ENR.SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure",
+  "qualite": {
+   "score": 63,
+   "niveau": "moyenne",
+   "raisons": [
+    "association ou comité sectoriel (données de l'industrie)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
  }
 ]

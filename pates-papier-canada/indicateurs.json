@@ -16,7 +16,8 @@
   "note": "StatCan, somme des 12 derniers mois ; le Québec pèse environ 35 %",
   "code": "FOR.PAP",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  },
  {
   "id": "nbsk_chine_net",
@@ -35,7 +36,8 @@
   "note": "moyenne sur 9 mois : 663 $ contre 739 $ (selon Mercer)",
   "code": "FOR.PAP.EXP.NBK",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  },
  {
   "id": "exports_pate_canada",
@@ -54,7 +56,8 @@
   "note": "calcul à partir du rapport BC Stats ; demande chinoise plus faible",
   "code": "FOR.PAP.EXP",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  },
  {
   "id": "capacite_pate_resineux_fermee",
@@ -73,7 +76,8 @@
   "note": "chiffre de TTO BMA présenté en mai 2026, donc avant la fermeture de Northwood (300 000 t, juil. 2026) ; Howe Sound, arrêtée en août, a vu son redémarrage annoncé le 1er oct. 2026 ; périmètre exact (Canada seul ou plus large) à confirmer dans l'article",
   "code": "FOR.PAP.NBK",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "estimation"
  },
  {
   "id": "nbsk_realisation_mercer",
@@ -86,7 +90,8 @@
   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html",
   "code": "FOR.PAP.NBK",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "mesure"
  },
  {
   "id": "etablissements_322_quebec",
@@ -99,7 +104,8 @@
   "source": "https://formabois.ca/app/uploads/2026/01/26197-Diagnostic-sous-sectoriel-PP-rapport-final.pdf",
   "geo": "CA-QC",
   "code": "FOR.PAP",
-  "marche": "PAP"
+  "marche": "PAP",
+  "nature": "mesure"
  },
  {
   "id": "emploi_secteur_forestier",
@@ -112,7 +118,8 @@
   "source": "https://www.fpac.ca/posts/fpac-launches-new-economic-impact-dashboard-showcasing-real-time-value-of-canadas-forest-products-sector",
   "code": "FOR",
   "marche": "PAP",
-  "geo": "CA"
+  "geo": "CA",
+  "nature": "estimation"
  },
  {
   "id": "ventes_3222_12m",
@@ -125,6 +132,7 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.TRA"
+  "code": "FOR.PAP.TRA",
+  "nature": "mesure"
  }
 ]

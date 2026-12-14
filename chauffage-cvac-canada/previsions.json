@@ -1,0 +1,62 @@
+[
+ {
+  "cree_le": "2026-12-14",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 790391.0,
+  "bas": 729318.5,
+  "haut": 851463.5,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-14",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 230764.0,
+  "bas": 190936.2,
+  "haut": 270591.8,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-14",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 21059.0,
+  "bas": 18297.0,
+  "haut": 23821.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-14",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 6511.0,
+  "bas": 4110.9,
+  "haut": 8911.1,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-14",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 4656.0,
+  "bas": 2856.9,
+  "haut": 6455.1,
+  "niveau": 80,
+  "valeur_reelle": null
+ }
+]
