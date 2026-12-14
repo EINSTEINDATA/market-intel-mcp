@@ -27,11 +27,11 @@
   "marche": "CVC"
  },
  {
-  "segment": "Construction neuve (tous segments)",
+  "segment": "Construction neuve (résidentiel et multirésidentiel)",
   "tendance": "En hausse",
   "detail": "Mises en chantier +6,3 % sur un an en oct. 2026",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
-  "code": "ENR.CVC.RES",
+  "code": "ENR.CVC.*",
   "geo": "CA",
   "marche": "CVC"
  },

@@ -1,17 +1,27 @@
 [
  {
   "type": "module",
-  "ordre": 1,
-  "titre": "Les 10 piliers du chauffage électrique et CVAC",
-  "duree_min": 5,
-  "contenu": "Résistif (plinthes, convecteurs), câble chauffant, contrôles programmables, maison connectée, VRC/VRE, chauffage de conduit, air d'appoint, fournaise et chaudière électriques, thermopompe murale, thermopompe centrale. Ils se regroupent en 4 familles qui ont les mêmes moteurs de demande : résistif, thermopompes, contrôles, ventilation.",
-  "a_retenir": "Le résistif suit la construction neuve ; les thermopompes suivent les subventions et le prix de l'énergie.",
-  "section": "intro",
-  "marche": "CVC"
+  "titre": "Qui achète : les 5 verticaux",
+  "duree_min": 4,
+  "contenu": "Résidentiel (unifamilial), multirésidentiel, commercial, institutionnel, industriel. Le résidentiel dépend des subventions et de la rénovation ; le multirésidentiel et le commercial suivent les mises en chantier et le code du bâtiment ; l'institutionnel et l'industriel suivent les appels d'offres et les cycles de projet.",
+  "a_retenir": "Le code vertical (RES, MRS, COM, INS, IND) dit qui achète. Un même produit change de logique de vente selon le vertical.",
+  "section": "segments",
+  "marche": "CVC",
+  "ordre": 1
  },
  {
   "type": "module",
   "ordre": 2,
+  "titre": "Ce qu'on vend : les 10 segments de produits",
+  "duree_min": 5,
+  "contenu": "Les 10 segments (appelés « piliers » dans les anciens documents) : chauffage résistif, contrôles programmables, maison connectée, thermopompe murale, thermopompe centrale, VRC/VRE, air d'appoint, chauffage de conduit, fournaise et chaudière, câble chauffant. Ils forment 5 familles qui ont les mêmes moteurs de demande : électrique terminal, thermopompes, ventilation et air, combustion et hydronique, câble de spécialité.",
+  "a_retenir": "Le code segment (RSI, CTL, CON, MSP, TPC, VRC, APP, CND, FRN, CAB) relie chaque fait du dashboard à un pilier de produits. Le résistif suit la construction neuve ; les thermopompes suivent les subventions et le prix de l'énergie.",
+  "section": "segments",
+  "marche": "CVC"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
   "titre": "Les moteurs de la demande",
   "duree_min": 5,
   "contenu": "Construction neuve (mises en chantier SCHL), rénovation et remplacement, subventions (LogisVert au Québec, programmes fédéraux), prix de l'électricité, rigueur de l'hiver (degrés-jours de chauffage) et réglementation sur le mazout et le gaz.",
@@ -21,7 +31,7 @@
  },
  {
   "type": "module",
-  "ordre": 3,
+  "ordre": 4,
   "titre": "Où en est le Canada",
   "duree_min": 4,
   "contenu": "Environ 1,34 million de thermopompes en 2023, dont 83 % dans des maisons unifamiliales. Le Québec a fait 36 % des ajouts depuis 2000. En 2026, les thermopompes résidentielles reculent fortement après la fin des anciennes subventions fédérales (-31 % en cumul à la fin du T3), alors que le commercial progresse (+68 %). Une nouvelle Remise nationale fédérale (2 000 $ à 10 000 $) est rétroactive aux installations depuis le 1er nov. 2026.",
@@ -31,7 +41,7 @@
  },
  {
   "type": "module",
-  "ordre": 4,
+  "ordre": 5,
   "titre": "La chaîne de distribution",
   "duree_min": 4,
   "contenu": "Fabricants (Stelpro, Ouellet, Glen Dimplex pour le résistif ; Mitsubishi, Daikin, Fujitsu, Lennox, Carrier pour les thermopompes), distributeurs électriques et CVAC, entrepreneurs électriciens et frigoristes, détaillants (Home Depot, Rona, Canac), puis l'utilisateur final.",
@@ -40,55 +50,72 @@
   "marche": "CVC"
  },
  {
-  "type": "glossaire",
-  "ordre": 10,
-  "titre": "Biénergie",
-  "contenu": "Thermopompe électrique avec un appoint au gaz naturel, encouragée au Québec par Hydro-Québec et Énergir.",
-  "section": "glossaire",
+  "type": "terme",
+  "terme": "Vertical",
+  "definition": "Type de client qui achète : résidentiel, multirésidentiel, commercial, institutionnel, industriel. Appelé « segment » dans les anciens documents MARKET_APP.",
   "marche": "CVC"
  },
  {
-  "type": "glossaire",
-  "ordre": 11,
-  "titre": "DJC (degrés-jours de chauffage)",
-  "contenu": "Somme des écarts quotidiens entre 18 °C et la température moyenne : mesure la rigueur de l'hiver et explique une partie des ventes saisonnières.",
-  "section": "glossaire",
+  "type": "terme",
+  "terme": "Segment (pilier)",
+  "definition": "Catégorie de produits vendus, par exemple chauffage résistif ou thermopompe murale. Les « 10 piliers » de MARKET_APP sont les 10 segments de cette fiche.",
   "marche": "CVC"
  },
  {
-  "type": "glossaire",
-  "ordre": 12,
-  "titre": "$/W",
-  "contenu": "Prix divisé par la puissance en watts : permet de comparer des appareils résistifs de tailles différentes.",
-  "section": "glossaire",
+  "type": "terme",
+  "terme": "Biénergie",
+  "definition": "Thermopompe électrique avec un appoint au gaz naturel, encouragée au Québec par Hydro-Québec et Énergir.",
+  "marche": "CVC"
+ },
+ {
+  "type": "terme",
+  "terme": "DJC (degrés-jours de chauffage)",
+  "definition": "Somme des écarts quotidiens entre 18 °C et la température moyenne : mesure la rigueur de l'hiver et explique une partie des ventes saisonnières.",
+  "marche": "CVC"
+ },
+ {
+  "type": "terme",
+  "terme": "$/W",
+  "definition": "Prix divisé par la puissance en watts : permet de comparer des appareils résistifs de tailles différentes.",
   "marche": "CVC"
  },
  {
   "type": "quiz",
-  "ordre": 20,
-  "titre": "Quelle province a fait le plus d'ajouts de thermopompes depuis 2000 ?",
+  "ordre": 1,
+  "question": "Quelle province a fait le plus d'ajouts de thermopompes depuis 2000 ?",
   "choix": [
    "Ontario",
    "Québec",
    "Colombie-Britannique"
   ],
-  "reponse": "Québec",
+  "bonne": 1,
   "explication": "36 % des ajouts entre 2000 et 2023 (Régie de l'énergie du Canada).",
-  "section": "quiz",
   "marche": "CVC"
  },
  {
   "type": "quiz",
-  "ordre": 21,
-  "titre": "Comment ont évolué les livraisons de thermopompes résidentielles au T1 2026 ?",
+  "ordre": 2,
+  "question": "Comment ont évolué les livraisons de thermopompes résidentielles au T1 2026 ?",
   "choix": [
    "+12 %",
    "-48 %",
    "Stables"
   ],
-  "reponse": "-48 %",
+  "bonne": 1,
   "explication": "HRAI : 5 230 unités contre 10 013 au T1 2025.",
-  "section": "quiz",
+  "marche": "CVC"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "Un entrepreneur qui installe des thermopompes murales dans un immeuble à logements : quel code ?",
+  "choix": [
+   "ENR.CVC.MRS.MSP",
+   "ENR.CVC.MSP.MRS",
+   "ENR.CVC.RES.TPC"
+  ],
+  "bonne": 0,
+  "explication": "Le vertical (qui achète : multirésidentiel, MRS) vient avant le segment (ce qu'on vend : thermopompe murale, MSP).",
   "marche": "CVC"
  }
 ]

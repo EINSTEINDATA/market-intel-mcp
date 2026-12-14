@@ -31,6 +31,12 @@
    "CA-ON-TOR"
   ]
  },
+ "vocabulaire": {
+  "note": "Vocabulaire du master. Dans MARKET_APP, les « piliers » sont ici les segments (ce qu'on vend) et les « segments clients » sont ici les verticaux (qui achète).",
+  "vertical": "Niveau 3 : qui achète (type de client)",
+  "segment": "Niveau 4 : ce qu'on vend (pilier de produits)",
+  "code": "ENR.CVC.<vertical>.<segment>, * = tous"
+ },
  "verticaux": {
   "RES": "Résidentiel (unifamilial)",
   "MRS": "Multirésidentiel",
@@ -46,29 +52,38 @@
   "VRC": "VRC / VRE",
   "CND": "Chauffage de conduit",
   "APP": "Air d'appoint",
-  "FRN": "Fournaise et chaudière électriques",
+  "FRN": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
   "MSP": "Thermopompe murale (mini-split)",
   "TPC": "Thermopompe centrale canalisée"
  },
  "familles": {
-  "Résistif": [
+  "Électrique terminal": [
    "RSI",
-   "CAB",
-   "CND",
-   "FRN"
+   "CTL",
+   "CON"
   ],
   "Thermopompes": [
    "MSP",
    "TPC"
   ],
-  "Contrôles": [
-   "CTL",
-   "CON"
-  ],
-  "Ventilation": [
+  "Ventilation et air": [
    "VRC",
-   "APP"
+   "APP",
+   "CND"
+  ],
+  "Combustion et hydronique": [
+   "FRN"
+  ],
+  "Câble de spécialité": [
+   "CAB"
   ]
+ },
+ "moteurs_familles": {
+  "Électrique terminal": "Tarifs d'électricité, rénovation, degrés-jours, taux d'attachement contrôle/plinthe",
+  "Thermopompes": "Subventions (LogisVert), prix électricité vs gaz, climatisation, réglementation",
+  "Ventilation et air": "Code du bâtiment, étanchéité, mises en chantier, multirésidentiel et commercial",
+  "Combustion et hydronique": "Conversions mazout/gaz, réglementation, prix de l'énergie",
+  "Câble de spécialité": "Projets commerciaux et industriels, cycle de projet plutôt que saison"
  },
  "sources": {
   "indicateurs": [
