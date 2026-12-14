@@ -289,5 +289,91 @@
     }
    }
   ]
+ },
+ "inter_piliers": {
+  "note": "Règles entre segments (piliers). Le noyau (agent/inter_piliers.py) en tire des pistes avec les données publiques du marché ; avec des ventes branchées, la règle « par client » dit quoi chercher.",
+  "regles": [
+   {
+    "id": "substitution-tp-resistif",
+    "type": "substitution",
+    "de": [
+     "MSP",
+     "TPC"
+    ],
+    "vers": [
+     "RSI",
+     "FRN"
+    ],
+    "titre": "Substitution : chaque thermopompe installée réduit le besoin en chauffage résistif et en fournaise",
+    "mecanisme": "En rénovation, la thermopompe devient le chauffage principal ; les plinthes et la fournaise passent en appoint, ou disparaissent.",
+    "indicateurs": [
+     "tp_residentielles",
+     "tp_subventionnees",
+     "parc_tp"
+    ],
+    "action": "Intégrer le transfert dans les prévisions du résistif (rénovation surtout) et repositionner les plinthes et convecteurs sur l'appoint, la construction neuve et les pièces non desservies.",
+    "suivi": "Livraisons HRAI de thermopompes ; programmes d'aide ; part du résistif dans la construction neuve",
+    "par_client": "Clients dont les achats de thermopompes montent pendant que ceux de résistif baissent : vérifier qu'on capte bien le transfert plutôt que de le subir.",
+    "code": "ENR.CVC.RES.RSI",
+    "horizon": "6-24 mois",
+    "priorite": 2
+   },
+   {
+    "id": "attachement-tpc",
+    "type": "attachement",
+    "de": [
+     "TPC"
+    ],
+    "vers": [
+     "CND",
+     "CTL",
+     "VRC"
+    ],
+    "titre": "Attachement : vendre le système complet autour de chaque thermopompe centrale",
+    "mecanisme": "Une thermopompe centrale entraîne souvent un chauffage de conduit d'appoint, un contrôle et un VRC/VRE (exigé dans le neuf par le Code national du bâtiment).",
+    "indicateurs": [
+     "ventes_fabrication",
+     "mises_chantier"
+    ],
+    "segments": [
+     "COM.TPC"
+    ],
+    "action": "Offres groupées thermopompe centrale + chauffage de conduit + contrôle + VRC/VRE pour les entrepreneurs, et liste de vérification à la soumission.",
+    "suivi": "Thermopompes commerciales (HRAI) ; mises en chantier multirésidentielles",
+    "par_client": "Clients qui achètent des thermopompes centrales mais pas de chauffage de conduit, de contrôles ou de VRC/VRE : opportunité de vente croisée.",
+    "code": "ENR.CVC.COM.TPC",
+    "horizon": "0-12 mois",
+    "priorite": 1
+   },
+   {
+    "id": "portefeuille",
+    "type": "portefeuille",
+    "titre": "Portefeuille : orienter inventaire et effort de vente vers les segments en croissance",
+    "orientation": {
+     "declin": [
+      "RSI",
+      "FRN"
+     ],
+     "croissance": [
+      "MSP",
+      "TPC",
+      "VRC",
+      "CON"
+     ],
+     "stable": [
+      "CTL",
+      "CND",
+      "APP",
+      "CAB"
+     ]
+    },
+    "action": "Revoir chaque trimestre la part de l'inventaire et du temps de vente consacrée aux segments en déclin ; former l'équipe sur les segments en croissance.",
+    "suivi": "Tendance de chaque segment (onglet Aperçu) ; combler les segments sans donnée publique",
+    "par_client": "Part de chaque segment dans les achats de chaque client, comparée à la tendance du marché : un client resté sur les segments en déclin est à risque.",
+    "code": "ENR.CVC",
+    "horizon": "3-24 mois",
+    "priorite": 2
+   }
+  ]
  }
 }
