@@ -18,6 +18,7 @@ avec Claude (agents + MCP).
 | 3. Structure | Taxonomie secteur › marché › vertical › segment ; géographie ISO 3166 pays › province › ville | `*/fiche-marche.json`, `mcp-market-intel/pays.json` |
 | 4. Fiches de marché | Un dossier par marché : indicateurs, segments, acteurs, signaux, historique, formation, pistes | `distribution-electrique-canada/`, `solaire-stockage-canada/`, `pates-papier-canada/` |
 | 5. Assemblage | Fusion des fiches en jeux de données du dashboard | `agent/assembler.py` → `_dashboard/` |
+| 5b. Fiabilité | Score de qualité (0 à 100) sur chaque chiffre, fourchettes à 80 %, explication des pistes par facteur, historique de précision (modèle naïf testé, prévisions suivies) | `agent/fiabilite.py` → `_dashboard/precision.json` |
 | 6. Usages | Formation (modules, glossaire, quiz), pistes d'action avec preuves, comparaisons entre pays (base 100) | dashboard |
 
 Mise à jour **à la demande** (procédure : `agent/procedure-maj-hebdo.md`). Feuille de route en 7 phases et

@@ -4,6 +4,13 @@
   "type": "Croissance",
   "piste": "Se préparer aux résultats de l'appel d'offres solaire d'Hydro-Québec",
   "pourquoi": "60 offres pour 481 MW, résultats attendus au T1 2027 : les lauréats achèteront rapidement équipement et services.",
+  "facteurs": [
+   {
+    "facteur": "Appel d'offres solaire d'Hydro-Québec",
+    "poids": "principal",
+    "preuve": "60 offres, 481 MW, résultats au T1 2027"
+   }
+  ],
   "preuves": "Signal fort du 15 avr. 2026 ; acteurs Hydro-Québec",
   "action": "Lister les soumissionnaires, préparer offres d'approvisionnement et de services aux lauréats.",
   "suivi": "Annonce des lauréats",
@@ -18,6 +25,18 @@
   "type": "Croissance",
   "piste": "Viser le stockage à grande échelle en Ontario",
   "pourquoi": "640 MW attribués avec des contrats de 20 ans, à un prix plus bas que le tour précédent : le marché du stockage s'industrialise.",
+  "facteurs": [
+   {
+    "facteur": "Contrats de stockage en Ontario",
+    "poids": "principal",
+    "preuve": "640 MW, contrats de 20 ans"
+   },
+   {
+    "facteur": "Baisse des prix",
+    "poids": "secondaire",
+    "preuve": "Prix plus bas que le tour précédent"
+   }
+  ],
   "preuves": "Signal fort du 19 juin 2026 ; Neoen 200 MW / 1 600 MWh à Dryden",
   "action": "Partenariats avec les lauréats LT2 et les Premières Nations partenaires.",
   "suivi": "Prochains appels de l'IESO",
@@ -32,6 +51,23 @@
   "type": "Risque",
   "piste": "Sécuriser la chaîne d'approvisionnement face aux tarifs et au contenu canadien",
   "pourquoi": "Tarifs américains de 50 %, consultation sur le contenu canadien et blocs-batteries plus chers.",
+  "facteurs": [
+   {
+    "facteur": "Tarifs américains de 50 %",
+    "poids": "principal",
+    "preuve": "Signal du 28 août 2026"
+   },
+   {
+    "facteur": "Contenu canadien",
+    "poids": "secondaire",
+    "preuve": "Consultation (13 févr. 2026)"
+   },
+   {
+    "facteur": "Coût des blocs-batteries",
+    "poids": "secondaire",
+    "preuve": "Signal du 10 déc. 2026"
+   }
+  ],
   "preuves": "Signaux du 28 août, du 13 févr. et du 10 déc. 2026",
   "action": "Qualifier des fournisseurs canadiens ou hors États-Unis ; clauses de prix.",
   "suivi": "Décision d'Ottawa sur le contenu canadien",
@@ -46,6 +82,13 @@
   "type": "Développement de marché",
   "piste": "Surveiller la propriété des producteurs après le rachat de Boralex",
   "pourquoi": "Brookfield et La Caisse ont conclu le rachat de Boralex (environ 9 G$) le 14 août 2026 : les politiques d'achat peuvent changer.",
+  "facteurs": [
+   {
+    "facteur": "Changement de propriétaire de Boralex",
+    "poids": "principal",
+    "preuve": "Rachat par Brookfield et La Caisse, clôturé le 14 août 2026"
+   }
+  ],
   "preuves": "Signal fort du 25 mars 2026 ; clôture confirmée par Brookfield le 14 août 2026 (https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex)",
   "action": "Cartographier les nouveaux décideurs et revoir les comptes clés.",
   "suivi": "Nouvelles orientations d'achat de Boralex sous Brookfield et La Caisse",

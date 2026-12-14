@@ -16,7 +16,8 @@
   "unite_aff": "G$ CA",
   "fmt": ",.1f",
   "unite_var": " %",
-  "note": "vs 2025 · +2,6 %/an en moyenne depuis 2021"
+  "note": "vs 2025 · +2,6 %/an en moyenne depuis 2021",
+  "nature": "estimation"
  },
  {
   "id": "cagr",
@@ -30,7 +31,8 @@
   "code": "ENR.DME",
   "geo": "CA",
   "marche": "DME",
-  "carte": null
+  "carte": null,
+  "nature": "estimation"
  },
  {
   "id": "confiance",
@@ -49,7 +51,8 @@
   "unite_aff": "points",
   "fmt": "+d",
   "unite_var": " pts",
-  "note": "vs T3 2026 · 79 % prévoient une hausse en 2027"
+  "note": "vs T3 2026 · 79 % prévoient une hausse en 2027",
+  "nature": "sondage"
  },
  {
   "id": "permis",
@@ -68,7 +71,8 @@
   "unite_aff": "G$ CA",
   "fmt": ",.1f",
   "unite_var": " %",
-  "note": "vs sept. 2026 · indicateur avancé de la demande"
+  "note": "vs sept. 2026 · indicateur avancé de la demande",
+  "nature": "mesure"
  },
  {
   "id": "ebci",
@@ -87,7 +91,8 @@
   "unite_aff": "/ 50 neutre",
   "fmt": ",.1f",
   "unite_var": " pts",
-  "note": "vs oct. 2026 · au-dessus de 50 = expansion"
+  "note": "vs oct. 2026 · au-dessus de 50 = expansion",
+  "nature": "sondage"
  },
  {
   "id": "perspectives2027",
@@ -101,6 +106,7 @@
   "code": "ENR.DME",
   "geo": "CA",
   "marche": "DME",
-  "carte": null
+  "carte": null,
+  "nature": "sondage"
  }
 ]

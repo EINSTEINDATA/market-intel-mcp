@@ -18,7 +18,25 @@
   "var_12_mois_pct": 15.4,
   "var_unite": "%",
   "ref": "16100047:1.1.1.243.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 790391.0,
+   "bas": 729318.0,
+   "haut": 851464.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "CVC",
@@ -39,7 +57,25 @@
   "var_12_mois_pct": 3.6,
   "var_unite": "%",
   "ref": "16100048:5.1.1.243.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 230764.0,
+   "bas": 190936.0,
+   "haut": 270592.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "CVC",
@@ -60,7 +96,25 @@
   "var_12_mois_pct": 6.3,
   "var_unite": "%",
   "ref": "34100143:1.1.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 21059.0,
+   "bas": 18297.0,
+   "haut": 23821.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "CVC",
@@ -81,7 +135,25 @@
   "var_12_mois_pct": 9.9,
   "var_unite": "%",
   "ref": "34100143:7.1.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 6511.0,
+   "bas": 4111.0,
+   "haut": 8911.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "CVC",
@@ -102,7 +174,25 @@
   "var_12_mois_pct": 24.9,
   "var_unite": "%",
   "ref": "34100143:12.1.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 4656.0,
+   "bas": 2857.0,
+   "haut": 6455.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -123,7 +213,25 @@
   "var_12_mois_pct": 17.9,
   "var_unite": "%",
   "ref": "20100074:1.20.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 5183315.0,
+   "bas": 4610554.0,
+   "haut": 5756076.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -144,7 +252,25 @@
   "var_12_mois_pct": 0.7,
   "var_unite": "%",
   "ref": "34100292:1.33.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 5466580.0,
+   "bas": 2798998.0,
+   "haut": 8134162.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -165,7 +291,25 @@
   "var_12_mois_pct": 9.2,
   "var_unite": "%",
   "ref": "34100292:1.4.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 9481819.0,
+   "bas": 7418250.0,
+   "haut": 11545388.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -182,7 +326,25 @@
   "var_12_mois_pct": -0.3,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 1.74268536175708,
+   "bas": -0.89588124919521,
+   "haut": 4.38125197270937,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -203,7 +365,25 @@
   "var_12_mois_pct": 6.1,
   "var_unite": "%",
   "ref": "20100074:6.20.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 877396.0,
+   "bas": 696070.0,
+   "haut": 1058722.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -224,7 +404,25 @@
   "var_12_mois_pct": -6.7,
   "var_unite": "%",
   "ref": "34100292:6.33.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 869112.0,
+   "bas": 533237.0,
+   "haut": 1204987.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -245,7 +443,25 @@
   "var_12_mois_pct": -19.6,
   "var_unite": "%",
   "ref": "34100292:6.4.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 1765137.0,
+   "bas": 1277351.0,
+   "haut": 2252923.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -266,7 +482,25 @@
   "var_12_mois_pct": 28.5,
   "var_unite": "%",
   "ref": "20100074:7.20.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 2546489.0,
+   "bas": 2219679.0,
+   "haut": 2873299.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -287,7 +521,25 @@
   "var_12_mois_pct": 29.6,
   "var_unite": "%",
   "ref": "34100292:7.33.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 2886303.0,
+   "bas": 948349.0,
+   "haut": 4824257.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -308,7 +560,25 @@
   "var_12_mois_pct": 31.5,
   "var_unite": "%",
   "ref": "34100292:7.4.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 3889594.0,
+   "bas": 3025425.0,
+   "haut": 4753763.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -329,7 +599,25 @@
   "var_12_mois_pct": 10.8,
   "var_unite": "%",
   "ref": "34100292:24.33.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 525862.0,
+   "bas": 223899.0,
+   "haut": 827825.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -350,7 +638,25 @@
   "var_12_mois_pct": -5.3,
   "var_unite": "%",
   "ref": "34100292:24.4.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 921688.0,
+   "bas": 613826.0,
+   "haut": 1229550.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -371,7 +677,25 @@
   "var_12_mois_pct": -67.5,
   "var_unite": "%",
   "ref": "34100292:26.33.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 47609.0,
+   "bas": 4247.0,
+   "haut": 90971.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -392,7 +716,25 @@
   "var_12_mois_pct": -43.7,
   "var_unite": "%",
   "ref": "34100292:26.4.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 113214.0,
+   "bas": 44589.0,
+   "haut": 181839.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -413,7 +755,25 @@
   "var_12_mois_pct": -27.8,
   "var_unite": "%",
   "ref": "34100292:45.33.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 909193.0,
+   "bas": 183913.0,
+   "haut": 1634473.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -434,7 +794,25 @@
   "var_12_mois_pct": 66.2,
   "var_unite": "%",
   "ref": "34100292:45.4.1.1.1.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 1827673.0,
+   "bas": 1208565.0,
+   "haut": 2446781.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -455,7 +833,25 @@
   "var_12_mois_pct": 43.4,
   "var_unite": "%",
   "ref": "mwts:US",
-  "source": "https://www.census.gov/wholesale/index.html"
+  "source": "https://www.census.gov/wholesale/index.html",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 125575.0,
+   "bas": 112685.0,
+   "haut": 138465.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "DME",
@@ -472,7 +868,25 @@
   "var_12_mois_pct": -0.6,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:US",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 2.16138195623856,
+   "bas": -0.96608474075237,
+   "haut": 5.28884865322949,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -489,7 +903,25 @@
   "var_12_mois_pct": -0.3,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 1.74268536175708,
+   "bas": -0.89588124919521,
+   "haut": 4.38125197270937,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -510,7 +942,25 @@
   "var_12_mois_pct": 0.6,
   "var_unite": "%",
   "ref": "16100047:1.1.1.104.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 2546547.0,
+   "bas": 2447825.0,
+   "haut": 2645269.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -531,7 +981,25 @@
   "var_12_mois_pct": -14.0,
   "var_unite": "%",
   "ref": "16100047:1.1.1.106.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 572568.0,
+   "bas": 523392.0,
+   "haut": 621744.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -552,7 +1020,25 @@
   "var_12_mois_pct": 0.3,
   "var_unite": "%",
   "ref": "16100047:1.1.1.111.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 1276865.0,
+   "bas": 1211311.0,
+   "haut": 1342419.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -573,7 +1059,25 @@
   "var_12_mois_pct": -0.1,
   "var_unite": "%",
   "ref": "16100047:1.1.1.112.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 619220.0,
+   "bas": 574267.0,
+   "haut": 664173.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -594,7 +1098,25 @@
   "var_12_mois_pct": -0.0,
   "var_unite": "%",
   "ref": "16100047:1.1.1.113.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 458899.0,
+   "bas": 427364.0,
+   "haut": 490434.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -615,7 +1137,25 @@
   "var_12_mois_pct": 7.5,
   "var_unite": "%",
   "ref": "16100048:5.1.1.104.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 909016.0,
+   "bas": 841793.0,
+   "haut": 976239.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -636,7 +1176,25 @@
   "var_12_mois_pct": -1.7,
   "var_unite": "%",
   "ref": "16100048:5.1.1.111.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 392677.0,
+   "bas": 373459.0,
+   "haut": 411895.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -657,7 +1215,25 @@
   "var_12_mois_pct": -2.4,
   "var_unite": "%",
   "ref": "16100048:5.1.1.112.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 184030.0,
+   "bas": 168228.0,
+   "haut": 199832.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -678,7 +1254,25 @@
   "var_12_mois_pct": 1.8,
   "var_unite": "%",
   "ref": "16100048:5.1.1.113.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 111796.0,
+   "bas": 102325.0,
+   "haut": 121267.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -699,7 +1293,25 @@
   "var_12_mois_pct": 2.7,
   "var_unite": "%",
   "ref": "16100048:6.1.1.104.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 812983.0,
+   "bas": 753968.0,
+   "haut": 871998.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -720,7 +1332,25 @@
   "var_12_mois_pct": -22.4,
   "var_unite": "%",
   "ref": "16100048:6.1.1.106.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 91473.0,
+   "bas": 78145.0,
+   "haut": 104801.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -741,7 +1371,25 @@
   "var_12_mois_pct": 3.2,
   "var_unite": "%",
   "ref": "16100048:6.1.1.111.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 624581.0,
+   "bas": 574620.0,
+   "haut": 674542.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -762,7 +1410,25 @@
   "var_12_mois_pct": 4.0,
   "var_unite": "%",
   "ref": "16100048:6.1.1.112.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 285638.0,
+   "bas": 264423.0,
+   "haut": 306853.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -783,7 +1449,25 @@
   "var_12_mois_pct": 2.7,
   "var_unite": "%",
   "ref": "16100048:6.1.1.113.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 210606.0,
+   "bas": 196637.0,
+   "haut": 224575.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -804,7 +1488,25 @@
   "var_12_mois_pct": -23.3,
   "var_unite": "%",
   "ref": "16100048:10.1.1.104.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "8 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 267704.0,
+   "bas": 214775.0,
+   "haut": 320633.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -825,7 +1527,25 @@
   "var_12_mois_pct": -46.6,
   "var_unite": "%",
   "ref": "16100048:10.1.1.106.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "11 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 112584.0,
+   "bas": 94187.0,
+   "haut": 130981.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -846,7 +1566,25 @@
   "var_12_mois_pct": 1.7,
   "var_unite": "%",
   "ref": "16100048:10.1.1.111.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "8 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 65941.0,
+   "bas": 56937.0,
+   "haut": 74945.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -867,7 +1605,17 @@
   "var_12_mois_pct": -1.2,
   "var_unite": "%",
   "ref": "16100048:10.1.1.112.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "historique court (5 périodes)",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "marche": "PAP",
@@ -888,7 +1636,25 @@
   "var_12_mois_pct": -1.2,
   "var_unite": "%",
   "ref": "16100048:10.1.1.113.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "9 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 47885.0,
+   "bas": 38537.0,
+   "haut": 57233.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -909,7 +1675,25 @@
   "var_12_mois_pct": 15.4,
   "var_unite": "%",
   "ref": "16100048:9.1.1.104.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "8 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 216335.0,
+   "bas": 195470.0,
+   "haut": 237200.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -930,7 +1714,17 @@
   "var_12_mois_pct": null,
   "var_unite": "%",
   "ref": "16100048:9.1.1.106.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "historique court (3 périodes)",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "marche": "PAP",
@@ -951,7 +1745,25 @@
   "var_12_mois_pct": 8.4,
   "var_unite": "%",
   "ref": "16100048:9.1.1.111.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "11 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 53272.0,
+   "bas": 46942.0,
+   "haut": 59602.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -972,7 +1784,17 @@
   "var_12_mois_pct": null,
   "var_unite": "%",
   "ref": "16100048:9.1.1.113.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "historique court (3 périodes)",
+    "valeur mesurée"
+   ]
+  }
  },
  {
   "marche": "PAP",
@@ -989,7 +1811,25 @@
   "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FI",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FI"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FI",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.173444509584499,
+   "bas": -1.93595551773845,
+   "haut": 2.282844536907448,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1010,7 +1850,25 @@
   "var_12_mois_pct": 3.9,
   "var_unite": "%",
   "ref": "sts_inpr_m:FI",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 85.6,
+   "bas": 75.1,
+   "haut": 96.1,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1027,7 +1885,25 @@
   "var_12_mois_pct": 0.5,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:SE",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=SE"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=SE",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 1.54316373266217,
+   "bas": -2.08459226382802,
+   "haut": 5.17091972915236,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1048,7 +1924,25 @@
   "var_12_mois_pct": null,
   "var_unite": "%",
   "ref": "sts_inpr_m:SE",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "12 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 92.5,
+   "bas": 82.7,
+   "haut": 102.3,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1065,7 +1959,25 @@
   "var_12_mois_pct": 0.7,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:DE",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.239578342117881,
+   "bas": -2.323694583732652,
+   "haut": 2.802851267968414,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1086,7 +1998,25 @@
   "var_12_mois_pct": -2.1,
   "var_unite": "%",
   "ref": "sts_inpr_m:DE",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 83.4,
+   "bas": 74.4,
+   "haut": 92.4,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1107,7 +2037,25 @@
   "var_12_mois_pct": -2.2,
   "var_unite": "%",
   "ref": "sts_inpr_m:DE",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 84.9,
+   "bas": 75.3,
+   "haut": 94.5,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1124,7 +2072,25 @@
   "var_12_mois_pct": -0.3,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FR",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.840949955479587,
+   "bas": -2.747019737411363,
+   "haut": 4.428919648370537,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1145,7 +2111,25 @@
   "var_12_mois_pct": -4.6,
   "var_unite": "%",
   "ref": "sts_inpr_m:FR",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 90.0,
+   "bas": 79.0,
+   "haut": 101.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "PAP",
@@ -1166,7 +2150,25 @@
   "var_12_mois_pct": -4.5,
   "var_unite": "%",
   "ref": "sts_inpr_m:FR",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 92.8,
+   "bas": 77.0,
+   "haut": 108.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1183,7 +2185,25 @@
   "var_12_mois_pct": -0.3,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 1.74268536175708,
+   "bas": -0.89588124919521,
+   "haut": 4.38125197270937,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1204,7 +2224,25 @@
   "var_12_mois_pct": -10.2,
   "var_unite": "%",
   "ref": "25100015:1.1.9.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 548695.0,
+   "bas": 351175.0,
+   "haut": 746215.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1225,7 +2263,25 @@
   "var_12_mois_pct": 7.8,
   "var_unite": "%",
   "ref": "25100015:1.1.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 47904291.0,
+   "bas": 42397704.0,
+   "haut": 53410878.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1242,7 +2298,25 @@
   "var_12_mois_pct": -0.0,
   "var_unite": "pts",
   "ref": "EG.ELC.RNEW.ZS:CA",
-  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=CA"
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=CA",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée ancienne (5 ans)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2022",
+   "valeur": 67.0163805768966,
+   "bas": 65.8041565665276,
+   "haut": 68.2286045872656,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1263,7 +2337,25 @@
   "var_12_mois_pct": -17.4,
   "var_unite": "%",
   "ref": "25100015:6.1.9.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 1240.0,
+   "bas": 658.0,
+   "haut": 1822.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1284,7 +2376,25 @@
   "var_12_mois_pct": -2.0,
   "var_unite": "%",
   "ref": "25100015:6.1.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 12386232.0,
+   "bas": 10292983.0,
+   "haut": 14479481.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1305,7 +2415,25 @@
   "var_12_mois_pct": -9.3,
   "var_unite": "%",
   "ref": "25100015:7.1.9.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 216862.0,
+   "bas": 145188.0,
+   "haut": 288536.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1326,7 +2454,25 @@
   "var_12_mois_pct": 7.9,
   "var_unite": "%",
   "ref": "25100015:7.1.1.0.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501"
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 13639760.0,
+   "bas": 12176550.0,
+   "haut": 15102970.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1343,7 +2489,25 @@
   "var_12_mois_pct": -0.3,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FR",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.840949955479587,
+   "bas": -2.747019737411363,
+   "haut": 4.428919648370537,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1364,7 +2528,25 @@
   "var_12_mois_pct": 3.0,
   "var_unite": "%",
   "ref": "nrg_cb_pem:FR",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 2653.756,
+   "bas": 1639.369,
+   "haut": 3668.143,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1385,7 +2567,25 @@
   "var_12_mois_pct": -8.5,
   "var_unite": "%",
   "ref": "nrg_cb_pem:FR",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 41156.94,
+   "bas": 35943.64,
+   "haut": 46370.24,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1402,7 +2602,25 @@
   "var_12_mois_pct": -1.6,
   "var_unite": "pts",
   "ref": "EG.ELC.RNEW.ZS:FR",
-  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=FR"
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=FR",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée ancienne (5 ans)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2022",
+   "valeur": 22.8074034074034,
+   "bas": 19.9488424255258,
+   "haut": 25.665964389281,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1419,7 +2637,25 @@
   "var_12_mois_pct": 0.7,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:DE",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.239578342117881,
+   "bas": -2.323694583732652,
+   "haut": 2.802851267968414,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1440,7 +2676,25 @@
   "var_12_mois_pct": null,
   "var_unite": "%",
   "ref": "nrg_cb_pem:DE",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "12 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 10473.0,
+   "bas": 6468.0,
+   "haut": 14478.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1461,7 +2715,25 @@
   "var_12_mois_pct": null,
   "var_unite": "%",
   "ref": "nrg_cb_pem:DE",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "12 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 38543.139,
+   "bas": 35124.404,
+   "haut": 41961.874,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1478,7 +2750,25 @@
   "var_12_mois_pct": -5.0,
   "var_unite": "pts",
   "ref": "EG.ELC.RNEW.ZS:DE",
-  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=DE"
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=DE",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée ancienne (5 ans)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2022",
+   "valeur": 39.832111961348,
+   "bas": 35.624396265055,
+   "haut": 44.039827657641,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1495,7 +2785,25 @@
   "var_12_mois_pct": -0.6,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:ES",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=ES"
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=ES",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 2.82495400578509,
+   "bas": -0.89217495361678,
+   "haut": 6.54208296518696,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1516,7 +2824,25 @@
   "var_12_mois_pct": null,
   "var_unite": "%",
   "ref": "nrg_cb_pem:ES",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "12 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 6291.876,
+   "bas": 4830.548,
+   "haut": 7753.204,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1537,7 +2863,25 @@
   "var_12_mois_pct": null,
   "var_unite": "%",
   "ref": "nrg_cb_pem:ES",
-  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr"
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "12 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 24539.78,
+   "bas": 21890.23,
+   "haut": 27189.33,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  },
  {
   "marche": "SOL",
@@ -1554,6 +2898,24 @@
   "var_12_mois_pct": 2.5,
   "var_unite": "pts",
   "ref": "EG.ELC.RNEW.ZS:ES",
-  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=ES"
+  "source": "https://donnees.banquemondiale.org/indicateur/EG.ELC.RNEW.ZS?locations=ES",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée ancienne (5 ans)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2022",
+   "valeur": 47.0149136749395,
+   "bas": 40.3191949708493,
+   "haut": 53.7106323790297,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
  }
 ]

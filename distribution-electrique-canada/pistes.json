@@ -4,6 +4,23 @@
   "type": "Croissance",
   "piste": "Bâtir une offre dédiée aux centres de données en Ontario et au Québec",
   "pourquoi": "Les centres de données tirent la demande industrielle, l'Ontario publie un cadre pour ces projets et les ventes des grossistes ontariens sont en forte hausse.",
+  "facteurs": [
+   {
+    "facteur": "Demande des centres de données",
+    "poids": "principal",
+    "preuve": "Sondages ÉFC T3 et T4"
+   },
+   {
+    "facteur": "Ventes des grossistes ontariens",
+    "poids": "principal",
+    "preuve": "StatCan : +28,5 % sur 12 mois (sept.)"
+   },
+   {
+    "facteur": "Cadre ontarien pour les projets",
+    "poids": "secondaire",
+    "preuve": "Annonce du 7 déc. 2026"
+   }
+  ],
   "preuves": "Sondages ÉFC T3 et T4 (centres de données principal moteur de la demande) ; cadre ontarien (7 déc. 2026) ; StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.)",
   "action": "Équipe projets dédiée (distribution d'énergie, câbles, datacom), entente avec 2 ou 3 entrepreneurs spécialisés, stock de transformateurs et appareillage à long délai.",
   "suivi": "Permis non résidentiels Ontario ; projets de plus de 500 M$ dans les signaux",
@@ -18,6 +35,18 @@
   "type": "Défense",
   "piste": "Protéger les comptes industriels face à l'arrivée des fabricants dans la distribution",
   "pourquoi": "WEG prend le contrôle de V. J. Pamensky : un fabricant peut maintenant vendre directement aux mines, au pétrole et au manufacturier.",
+  "facteurs": [
+   {
+    "facteur": "Fabricant qui entre dans la distribution",
+    "poids": "principal",
+    "preuve": "WEG achète V. J. Pamensky (9 déc. 2026, 120,2 M$)"
+   },
+   {
+    "facteur": "Consolidation",
+    "poids": "secondaire",
+    "preuve": "Rexel, Sonepar, Wesco"
+   }
+  ],
   "preuves": "Signal fort du 9 déc. 2026 (WEG, 120,2 M$) ; consolidation continue (Rexel, Sonepar, Wesco)",
   "action": "Repérer les comptes moteurs et automatisation à risque, proposer services (inventaire en consignation, réparation, formation), sécuriser les ententes de marques concurrentes.",
   "suivi": "Nouveaux signaux d'acquisition ; part des ventes du segment AUT",
@@ -32,6 +61,23 @@
   "type": "Développement de marché",
   "piste": "Prioriser le non résidentiel à Montréal plutôt que le résidentiel au Québec",
   "pourquoi": "Au Québec, le résidentiel recule nettement alors que le non résidentiel montréalais progresse.",
+  "facteurs": [
+   {
+    "facteur": "Recul du résidentiel au Québec",
+    "poids": "principal",
+    "preuve": "Permis résidentiels Québec -19,6 % (oct.)"
+   },
+   {
+    "facteur": "Hausse du non résidentiel à Montréal",
+    "poids": "principal",
+    "preuve": "+10,8 % sur 12 mois"
+   },
+   {
+    "facteur": "Volatilité mensuelle",
+    "poids": "secondaire",
+    "preuve": "Un seul mois : à confirmer sur 3 mois"
+   }
+  ],
   "preuves": "StatCan (oct.) : permis résidentiels Québec -19,6 %, Montréal non résidentiel +10,8 % sur 12 mois. À confirmer sur 3 mois : un mois isolé est volatil.",
   "action": "Réaffecter du temps de représentants vers les entrepreneurs commerciaux et institutionnels de Montréal ; suivre les appels d'offres publics.",
   "suivi": "Permis non résidentiels CA-QC-MTL chaque mois",
@@ -46,6 +92,18 @@
   "type": "Croissance",
   "piste": "Se positionner sur l'électrification et le réseau (services publics)",
   "pourquoi": "La demande d'électricité pourrait plus que doubler en 25 ans, ce qui entraîne des investissements massifs en réseau.",
+  "facteurs": [
+   {
+    "facteur": "Hausse de la demande d'électricité",
+    "poids": "principal",
+    "preuve": "Signal du 28 nov. 2025"
+   },
+   {
+    "facteur": "Appels d'offres d'Hydro-Québec",
+    "poids": "secondaire",
+    "preuve": "Marché SOL"
+   }
+  ],
   "preuves": "Signal du 28 nov. 2025 (demande d'électricité) ; appels d'offres Hydro-Québec (marché SOL)",
   "action": "Offre services publics (câble moyenne tension, appareillage), qualification fournisseur auprès d'Hydro-Québec et des distributeurs ontariens.",
   "suivi": "Appels d'offres des services publics dans les signaux",
@@ -60,6 +118,23 @@
   "type": "Risque",
   "piste": "Prévoir la hausse des coûts des matériaux et des tarifs douaniers",
   "pourquoi": "L'indice NEMA baisse et les répondants citent l'inflation des matériaux et les tarifs.",
+  "facteurs": [
+   {
+    "facteur": "Perturbations d'approvisionnement",
+    "poids": "principal",
+    "preuve": "ÉFC T4 : 43 % (29 % au T3)"
+   },
+   {
+    "facteur": "Indice NEMA en baisse",
+    "poids": "secondaire",
+    "preuve": "55,3 actuel, 63,2 à 6 mois"
+   },
+   {
+    "facteur": "Cuivre en baisse (effet contraire)",
+    "poids": "secondaire",
+    "preuve": "-9,6 % sur un mois (11 déc. 2026)"
+   }
+  ],
   "preuves": "NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026) ; ÉFC T4 : 43 % signalent des perturbations d'approvisionnement (29 % au T3). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)",
   "action": "Clauses d'ajustement de prix sur les soumissions longues, achats anticipés sur les familles exposées (cuivre, acier), sources de rechange.",
   "suivi": "Indice NEMA ; prix du cuivre",

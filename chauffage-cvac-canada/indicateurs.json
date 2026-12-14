@@ -16,7 +16,8 @@
   "unite_aff": "logements",
   "fmt": ",d",
   "unite_var": " %",
-  "note": "vs oct. 2025 · Québec +9,9 %, Ontario +24,9 %"
+  "note": "vs oct. 2025 · Québec +9,9 %, Ontario +24,9 %",
+  "nature": "mesure"
  },
  {
   "id": "ventes_fabrication",
@@ -35,7 +36,8 @@
   "unite_aff": "M$ CA",
   "fmt": ",.1f",
   "unite_var": " %",
-  "note": "vs oct. 2025 · Québec 230,8 M$ (+3,6 %)"
+  "note": "vs oct. 2025 · Québec 230,8 M$ (+3,6 %)",
+  "nature": "mesure"
  },
  {
   "id": "tp_residentielles",
@@ -54,7 +56,8 @@
   "unite_aff": "unités",
   "fmt": ",d",
   "unite_var": " %",
-  "note": "vs cumul T3 2025 · thermopompes commerciales +68 %, mini-splits -23 %"
+  "note": "vs cumul T3 2025 · thermopompes commerciales +68 %, mini-splits -23 %",
+  "nature": "mesure"
  },
  {
   "id": "tarif_hq",
@@ -73,7 +76,8 @@
   "unite_aff": "%",
   "fmt": ",.1f",
   "unite_var": "",
-  "note": "2,9 % prévu en 2027, 2,6 % en 2028"
+  "note": "2,9 % prévu en 2027, 2,6 % en 2028",
+  "nature": "mesure"
  },
  {
   "id": "parc_tp",
@@ -87,7 +91,8 @@
   "code": "ENR.CVC.RES",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "estimation"
  },
  {
   "id": "tp_subventionnees",
@@ -101,7 +106,8 @@
   "code": "ENR.CVC.RES",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "mesure"
  },
  {
   "id": "import_radiateurs",
@@ -115,7 +121,8 @@
   "code": "ENR.CVC.*.RSI",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "mesure"
  },
  {
   "id": "import_tp",
@@ -129,6 +136,7 @@
   "code": "ENR.CVC.*.MSP",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null
+  "carte": null,
+  "nature": "mesure"
  }
 ]
