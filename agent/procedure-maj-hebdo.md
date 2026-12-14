@@ -24,6 +24,15 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 7. Lire `data/users/<id>/check` et `runs` du dashboard s'ils existent et corriger une erreur évidente.
 8. **Compte rendu dans le fil** (court, moins de 80 mots) : ce qui a changé (ancienne et nouvelle valeur), nombre de nouveaux signaux, et en tête tout signal `fort` (c'est l'alerte). Si rien n'a changé, le dire en une phrase.
 
+## Sous-agent prix (marchés qui ont `suivi_prix` dans leur fiche, aujourd'hui CVC)
+1. Pour chaque produit de `fiche-marche.json › suivi_prix › produits` et chaque détaillant listé :
+   - Home Depot : Alexandria `home-depot` › `products/search` avec `country: "ca"` et le numéro de modèle (une recherche par marque suffit souvent : `"Stelpro convector 1500W"`, `"Convectair 1500W 240V"`), 5 crédits par appel ;
+   - Rona et autres pages JavaScript : `firecrawl_scrape` de l'URL du produit avec `formats: ["summary"]` (le prix est dans les métadonnées `price`), 1 crédit ;
+   - Walmart.ca, Amazon, Wayfair : ne pas essayer (anti-robots).
+2. Ajouter une ligne par produit et détaillant à `prix.json` : `date`, `produit` (id de la fiche), `detaillant`, `prix`, `devise`, `url`, `collecte`. Ne jamais modifier un relevé passé. Produit introuvable ou en rupture : ne rien ajouter et le noter dans le compte rendu.
+3. L'assembleur (`agent/prix.py`) calcule le $/W, le $/W à 208 V, l'écart à la médiane de la catégorie et la variation depuis le relevé précédent ; une baisse sous `seuil_alerte_pct` (-5 % par défaut) devient un signal « Prix » de force `fort`, donc une alerte en tête du compte rendu.
+4. Ajouter un produit : une entrée dans `suivi_prix › produits` (même catégorie = même type, puissance, tension et thermostat).
+
 ## Noyau de fiabilité (principes de confiance)
 `assembler.py` appelle `agent/fiabilite.py`, qui ajoute sans intervention : un score `qualite` (0 à 100, avec ses raisons) à chaque indicateur et série officielle, une `fourchette` à 80 % aux estimations et prévisions, une `prevision` naïve (période suivante) à chaque série, et `_dashboard/precision.json` (test rétrospectif du modèle naïf + suivi des prévisions passées, journalisées dans `<dossier>/previsions.json`). Ce qu'il faut fournir à la main :
 - chaque ligne d'`indicateurs.json` a un champ `nature` : `mesure`, `sondage`, `estimation` ou `prevision` ;

@@ -129,9 +129,9 @@ footer{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding:0 16px
 const SH={CVC:'Chauffage et CVAC',DME:'Distribution électrique',SOL:'Solaire et stockage',PAP:'Pâtes et papier'};
 const MK0={CVC:'#22e1ff',DME:'#9dff3a',SOL:'#ffd23f',PAP:'#ff6bd6'},PAL=['#22e1ff','#9dff3a','#ffd23f','#ff6bd6','#a78bfa','#ff9f43','#2ee6a8'];
 let MK={};
-const TABS=[['apercu','Aperçu'],['series','Séries officielles'],['signaux','Signaux'],['acteurs','Acteurs'],['pistes','Pistes d’action'],['formation','Formation'],['fiabilite','Fiabilité']];
+const TABS=[['apercu','Aperçu'],['series','Séries officielles'],['signaux','Signaux'],['acteurs','Acteurs'],['pistes','Pistes d’action'],['prix','Prix'],['formation','Formation'],['fiabilite','Fiabilité']];
 const GEO={CA:'Canada','CA-QC':'Québec','CA-ON':'Ontario','CA-BC':'Colombie-Britannique','CA-AB':'Alberta','CA-QC-MTL':'Montréal','CA-QC-QUE':'Québec (RMR)','CA-ON-TOR':'Toronto',US:'États-Unis',FR:'France',DE:'Allemagne',ES:'Espagne',FI:'Finlande',SE:'Suède'};
-const FILES=['marches','indicateurs','statcan','statcan_points','signaux','acteurs','pistes','segments','formation','confiance','historique','precision'];
+const FILES=['marches','indicateurs','statcan','statcan_points','signaux','acteurs','pistes','segments','formation','confiance','historique','precision','prix'];
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const U=u=>/^https?:\/\//.test(u||'')?E(u):'';
 const nf=(d)=>new Intl.NumberFormat('fr-CA',{maximumFractionDigits:d,minimumFractionDigits:d});
@@ -187,7 +187,7 @@ const ptsOf=(m,id,g)=>D.statcan_points.filter(p=>p.marche===m&&p.id===id&&p.geo=
 function head(){
   document.documentElement.style.setProperty('--a',MK[M]);
   document.getElementById('mk').innerHTML=D.marches.map(m=>'<button type="button" style="--c:'+MK[m.code]+'" aria-pressed="'+(m.code===M)+'" data-m="'+E(m.code)+'"><b></b>'+E(SH[m.code]||m.nom)+'</button>').join('');
-  const n={signaux:D.signaux.filter(r=>r.marche===M).length,acteurs:D.acteurs.filter(r=>r.marche===M).length,pistes:D.pistes.filter(r=>r.marche===M).length,series:D.statcan.filter(r=>r.marche===M).length};
+  const n={signaux:D.signaux.filter(r=>r.marche===M).length,acteurs:D.acteurs.filter(r=>r.marche===M).length,pistes:D.pistes.filter(r=>r.marche===M).length,series:D.statcan.filter(r=>r.marche===M).length,prix:(D.prix||[]).filter(r=>r.marche===M).length};
   document.getElementById('tabs').innerHTML=TABS.map(t=>'<a href="#'+t[0]+'"'+(t[0]===T?' aria-current="page"':'')+'>'+t[1]+(n[t[0]]?'<span>'+n[t[0]]+'</span>':'')+'</a>').join('');
 }
 const mkt=()=>D.marches.find(m=>m.code===M)||D.marches[0];
@@ -277,6 +277,19 @@ function formation(){
   document.querySelectorAll('.q').forEach(el=>{const q=qz[+el.dataset.q];el.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>{if(el.dataset.done)return;el.dataset.done=1;ans++;const good=b.dataset.c===q.reponse;if(good)ok++;b.classList.add(good?'ok':'ko');el.querySelectorAll('[data-c]').forEach(x=>{if(x.dataset.c===q.reponse)x.classList.add('ok')});const p=el.querySelector('p');p.hidden=false;p.textContent=(good?'Bonne réponse. ':'Réponse : '+q.reponse+'. ')+(q.explication||'');document.getElementById('score').innerHTML='Score : <b class="'+(ok/ans>=.8?'up':'dn')+'">'+ok+' / '+ans+'</b>'+(ans===qz.length?(ok/ans>=.8?' · objectif de 80 % atteint':' · vise 80 %, relis les modules'):'')}))});
 }
 
+function prix(){
+  const all=(D.prix||[]).filter(r=>r.marche===M),cats=[...new Set(all.map(r=>r.categorie))],al=D.signaux.filter(r=>r.marche===M&&r.type==='Prix'&&r.force==='fort');
+  const n2=(v,d)=>v==null?'—':nf(d).format(v);
+  if(!all.length){main.innerHTML=heroH('Prix en tablette','Pas encore de suivi de prix pour ce marché. Il suffit d’ajouter des produits dans suivi_prix de la fiche du marché.');return}
+  const last=all.map(r=>r.date).sort().at(-1);
+  main.innerHTML=heroH('Prix en tablette','Prix publics des détaillants, ramenés en dollars par watt pour comparer des appareils différents. Une baisse d’au moins 5 % déclenche une alerte. Dernier relevé : '+last+'.')+
+  (al.length?'<section class="card" style="margin-bottom:14px"><h2>Alertes de prix</h2>'+al.map(sigH).join('')+'</section>':'')+
+  cats.map(c=>{const rs=all.filter(r=>r.categorie===c),mx=Math.max(...rs.map(r=>r.prix_w));return '<section class="card" style="margin-bottom:14px"><h2>'+E(c)+'</h2><p class="sub">Médiane de la catégorie : '+n2(rs[0].mediane_categorie_w,3)+' $/W</p>'+
+    rs.map(r=>'<div class="hb" style="cursor:default"><span class="k">'+E(r.marque+' '+(r.gamme||''))+' · '+E(r.detaillant)+'</span><span class="tr"><i style="left:0;width:'+(r.prix_w/mx*100)+'%;background:'+MK[M]+'"></i></span><b>'+n2(r.prix_w,3)+'</b></div>').join('')+
+    '<div class="scroll" style="margin-top:10px"><table class="stack"><thead><tr><th>Produit</th><th>Modèle</th><th>Détaillant</th><th>Prix</th><th>$/W</th><th>$/W à 208 V</th><th>Vs médiane</th><th>Variation</th></tr></thead><tbody>'+
+    rs.map(r=>'<tr><td>'+E(r.marque+' '+(r.gamme||''))+'</td><td>'+E(r.modele)+'</td><td>'+(U(r.url)?'<a href="'+U(r.url)+'">'+E(r.detaillant)+' ↗</a>':E(r.detaillant))+'</td><td>'+n2(r.prix,2)+' $</td><td>'+n2(r.prix_w,3)+'</td><td>'+n2(r.prix_w_208,3)+'</td><td class="'+cls(r.ecart_categorie_pct==null?null:-r.ecart_categorie_pct)+'">'+(r.ecart_categorie_pct==null?'—':(r.ecart_categorie_pct>0?'+':'')+n2(r.ecart_categorie_pct,1)+' %')+'</td><td class="'+cls(r.variation_pct)+'">'+(r.variation_pct==null?'1er relevé':(r.variation_pct>0?'+':'')+n2(r.variation_pct,1)+' %')+'</td></tr>').join('')+'</tbody></table></div></section>'}).join('')+
+  '<p class="sub">À 208 V (bâtiments commerciaux), un appareil 240 V ne donne qu’environ 75 % de sa puissance, d’où un $/W plus élevé. Prix en ligne hors taxes, à revérifier avant usage commercial.</p>';
+}
 function fiabilite(){
   const ind=D.indicateurs.filter(r=>r.marche===M&&r.qualite),ser=D.statcan.filter(r=>r.marche===M&&r.qualite),pr=(D.precision||[]).filter(r=>r.marche===M),t=pr.filter(r=>r.type==='test'),su=pr.find(r=>r.type==='suivi');
   const nb=n=>ind.concat(ser).filter(r=>r.qualite.niveau===n).length,tt=t.reduce((a,r)=>a+r.tests,0),cov=tt?Math.round(t.reduce((a,r)=>a+r.couverture*r.tests,0)/tt):null;
@@ -292,7 +305,7 @@ function fiabilite(){
   '<section class="card" style="margin-top:14px"><h2>Historique de précision : modèle naïf</h2><p class="sub">« La prochaine période sera comme la dernière. » C’est la base que le futur moteur de prévision devra battre.</p><div class="scroll"><table class="stack"><thead><tr><th>Série</th><th>Géo</th><th>Tests</th><th>Erreur moyenne</th><th>Réel dans la fourchette à 80 %</th></tr></thead><tbody>'+
   t.map(r=>'<tr><td>'+E(lib(r.id,r.geo))+'</td><td>'+E(GEO[r.geo]||r.geo)+'</td><td>'+E(r.tests)+'</td><td>'+nf(1).format(r.erreur_moy)+' '+E(r.erreur_unite)+'</td><td class="'+(r.couverture>=70&&r.couverture<=90?'up':'dn')+'">'+E(r.couverture)+' %</td></tr>').join('')+'</tbody></table></div>'+(t.length?'':'<p class="empty">Aucune série assez longue pour un test.</p>')+'</section>';
 }
-const V={apercu,series,signaux,acteurs,pistes,formation,fiabilite};
+const V={apercu,series,signaux,acteurs,pistes,prix,formation,fiabilite};
 function render(){T=(location.hash.slice(1)in V)?location.hash.slice(1):'apercu';head();V[T]();}
 document.getElementById('mk').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;M=b.dataset.m;ss('m',M);F={sig:'tous',fort:false,q:'',pt:'tous'};render();window.scrollTo({top:0})});
 window.addEventListener('hashchange',()=>{render();window.scrollTo({top:0})});
