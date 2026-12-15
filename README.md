@@ -13,7 +13,7 @@ avec Claude (agents + MCP).
 
 | Étape | Amont → aval | Où |
 |---|---|---|
-| 1. Sources | StatCan (WDS), Eurostat (JSON-stat), US Census (EITS), IBGE Brésil, ONU Comtrade, Banque mondiale | `mcp-market-intel/connecteurs/` |
+| 1. Sources | StatCan (WDS), Eurostat (JSON-stat), US Census (EITS), IBGE Brésil, ONU Comtrade, Banque mondiale, Environnement Canada (degrés-jours) | `mcp-market-intel/connecteurs/` |
 | 2. Accès | Serveur MCP « market-intel-data » : 11 outils (séries, concordance SCIAN/NAICS/NACE/CITI, ajout de segment, commerce mondial par produit, questions en français) | `mcp-market-intel/server.py` |
 | 3. Structure | Taxonomie secteur › marché › vertical › segment ; géographie ISO 3166 pays › province › ville | `*/fiche-marche.json`, `mcp-market-intel/pays.json` |
 | 4. Fiches de marché | Un dossier par marché : indicateurs, segments, acteurs, signaux, historique, formation, pistes | `distribution-electrique-canada/`, `solaire-stockage-canada/`, `pates-papier-canada/` |

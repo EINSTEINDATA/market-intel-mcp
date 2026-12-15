@@ -3,6 +3,80 @@
   "marche": "CVC",
   "geo": "CA",
   "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 9481819.0,
+  "var_12_mois_pct": 9.2,
+  "var_unite": "%",
+  "ref": "34100292:1.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 9481819.0,
+   "bas": 7418250.0,
+   "haut": 11545388.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 1.74268536175708,
+  "var_12_mois_pct": -0.3,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:CA",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 1.74268536175708,
+   "bas": -0.89588124919521,
+   "haut": 4.38125197270937,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
   "id": "seg_fabrication_cvac",
   "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
   "unite": "k$",
@@ -34,45 +108,6 @@
    "valeur": 790391.0,
    "bas": 729318.0,
    "haut": 851464.0,
-   "niveau": 80,
-   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
-  }
- },
- {
-  "marche": "CVC",
-  "geo": "CA-QC",
-  "pays": "CA",
-  "id": "seg_fabrication_cvac",
-  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
-  "unite": "k$",
-  "connecteur": "statcan",
-  "agence": "Statistique Canada",
-  "classification": {
-   "scian": "3334",
-   "naics": "3334",
-   "nace": "C28"
-  },
-  "periode": "2026-10",
-  "valeur": 230764.0,
-  "var_12_mois_pct": 3.6,
-  "var_unite": "%",
-  "ref": "16100048:5.1.1.243.0.0.0.0.0.0",
-  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
-  "qualite": {
-   "score": 100,
-   "niveau": "élevée",
-   "raisons": [
-    "source officielle (agence statistique, gouvernement ou régulateur)",
-    "donnée récente (3 mois ou moins)",
-    "13 périodes d’historique",
-    "valeur mesurée"
-   ]
-  },
-  "prevision": {
-   "periode": "2026-11",
-   "valeur": 230764.0,
-   "bas": 190936.0,
-   "haut": 270592.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -118,6 +153,201 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "ipc_electricite",
+  "libelle": "Prix de l'électricité pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-11",
+  "valeur": 180.9,
+  "var_12_mois_pct": 3.4,
+  "var_unite": "%",
+  "ref": "18100004:2.92.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 180.9,
+   "bas": 180.2,
+   "haut": 181.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "ipc_gaz_naturel",
+  "libelle": "Prix du gaz naturel pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2212",
+   "naics": "2212",
+   "nace": "D352"
+  },
+  "periode": "2026-11",
+  "valeur": 129.8,
+  "var_12_mois_pct": 2.4,
+  "var_unite": "%",
+  "ref": "18100004:2.94.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 129.8,
+   "bas": 127.0,
+   "haut": 132.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "ipc_mazout",
+  "libelle": "Prix du mazout et autres combustibles (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "4471",
+   "naics": "4571",
+   "nace": "G4730"
+  },
+  "periode": "2026-11",
+  "valeur": 492.3,
+  "var_12_mois_pct": 46.0,
+  "var_unite": "%",
+  "ref": "18100004:2.95.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 492.3,
+   "bas": 443.0,
+   "haut": 541.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 1765137.0,
+  "var_12_mois_pct": -19.6,
+  "var_unite": "%",
+  "ref": "34100292:6.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 1765137.0,
+   "bas": 1277351.0,
+   "haut": 2252923.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 230764.0,
+  "var_12_mois_pct": 3.6,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 230764.0,
+   "bas": 190936.0,
+   "haut": 270592.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-QC",
   "pays": "CA",
   "id": "mises_en_chantier",
@@ -157,6 +387,201 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "ipc_electricite",
+  "libelle": "Prix de l'électricité pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-11",
+  "valeur": 137.8,
+  "var_12_mois_pct": 2.4,
+  "var_unite": "%",
+  "ref": "18100004:11.92.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 137.8,
+   "bas": 137.8,
+   "haut": 137.8,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "ipc_gaz_naturel",
+  "libelle": "Prix du gaz naturel pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2212",
+   "naics": "2212",
+   "nace": "D352"
+  },
+  "periode": "2026-11",
+  "valeur": 146.1,
+  "var_12_mois_pct": 0.0,
+  "var_unite": "%",
+  "ref": "18100004:11.94.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 146.1,
+   "bas": 142.1,
+   "haut": 150.1,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "ipc_mazout",
+  "libelle": "Prix du mazout et autres combustibles (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "4471",
+   "naics": "4571",
+   "nace": "G4730"
+  },
+  "periode": "2026-11",
+  "valeur": 483.0,
+  "var_12_mois_pct": 24.8,
+  "var_unite": "%",
+  "ref": "18100004:11.95.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 483.0,
+   "bas": 420.0,
+   "haut": 546.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 3889594.0,
+  "var_12_mois_pct": 31.5,
+  "var_unite": "%",
+  "ref": "34100292:7.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 3889594.0,
+   "bas": 3025425.0,
+   "haut": 4753763.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 249419.0,
+  "var_12_mois_pct": 27.9,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 249419.0,
+   "bas": 213017.0,
+   "haut": 285821.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-ON",
   "pays": "CA",
   "id": "mises_en_chantier",
@@ -190,6 +615,774 @@
    "valeur": 4656.0,
    "bas": 2857.0,
    "haut": 6455.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "ipc_electricite",
+  "libelle": "Prix de l'électricité pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-11",
+  "valeur": 189.8,
+  "var_12_mois_pct": 5.0,
+  "var_unite": "%",
+  "ref": "18100004:14.92.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 189.8,
+   "bas": 189.2,
+   "haut": 190.4,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "ipc_gaz_naturel",
+  "libelle": "Prix du gaz naturel pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2212",
+   "naics": "2212",
+   "nace": "D352"
+  },
+  "periode": "2026-11",
+  "valeur": 116.5,
+  "var_12_mois_pct": 3.0,
+  "var_unite": "%",
+  "ref": "18100004:14.94.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 116.5,
+   "bas": 113.7,
+   "haut": 119.3,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "ipc_mazout",
+  "libelle": "Prix du mazout et autres combustibles (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "4471",
+   "naics": "4571",
+   "nace": "G4730"
+  },
+  "periode": "2026-11",
+  "valeur": 539.7,
+  "var_12_mois_pct": 58.0,
+  "var_unite": "%",
+  "ref": "18100004:14.95.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 539.7,
+   "bas": 496.7,
+   "haut": 582.7,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 171146.0,
+  "var_12_mois_pct": 14.1,
+  "var_unite": "%",
+  "ref": "16100048:9.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 171146.0,
+   "bas": 137475.0,
+   "haut": 204817.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 3970.0,
+  "var_12_mois_pct": -17.9,
+  "var_unite": "%",
+  "ref": "34100143:19.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 3970.0,
+   "bas": 3467.0,
+   "haut": 4473.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "ipc_electricite",
+  "libelle": "Prix de l'électricité pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-11",
+  "valeur": 216.3,
+  "var_12_mois_pct": -0.8,
+  "var_unite": "%",
+  "ref": "18100004:23.92.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 216.3,
+   "bas": 214.3,
+   "haut": 218.3,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "ipc_gaz_naturel",
+  "libelle": "Prix du gaz naturel pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2212",
+   "naics": "2212",
+   "nace": "D352"
+  },
+  "periode": "2026-11",
+  "valeur": 194.9,
+  "var_12_mois_pct": -1.2,
+  "var_unite": "%",
+  "ref": "18100004:23.94.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 194.9,
+   "bas": 179.2,
+   "haut": 210.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 55158.0,
+  "var_12_mois_pct": 19.6,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 55158.0,
+   "bas": 38674.0,
+   "haut": 71642.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 3794.0,
+  "var_12_mois_pct": 36.3,
+  "var_unite": "%",
+  "ref": "34100143:20.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 3794.0,
+   "bas": 2531.0,
+   "haut": 5057.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "ipc_electricite",
+  "libelle": "Prix de l'électricité pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2211",
+   "naics": "2211",
+   "nace": "D351"
+  },
+  "periode": "2026-11",
+  "valeur": 213.1,
+  "var_12_mois_pct": 4.0,
+  "var_unite": "%",
+  "ref": "18100004:26.92.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 213.1,
+   "bas": 212.6,
+   "haut": 213.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "ipc_gaz_naturel",
+  "libelle": "Prix du gaz naturel pour les ménages (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2212",
+   "naics": "2212",
+   "nace": "D352"
+  },
+  "periode": "2026-11",
+  "valeur": 127.4,
+  "var_12_mois_pct": 8.4,
+  "var_unite": "%",
+  "ref": "18100004:26.94.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 127.4,
+   "bas": 125.9,
+   "haut": 128.9,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "ipc_mazout",
+  "libelle": "Prix du mazout et autres combustibles (IPC, indice 2002=100)",
+  "unite": "indice",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "4471",
+   "naics": "4571",
+   "nace": "G4730"
+  },
+  "periode": "2026-11",
+  "valeur": 507.9,
+  "var_12_mois_pct": 56.6,
+  "var_unite": "%",
+  "ref": "18100004:26.95.0.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 507.9,
+   "bas": 449.2,
+   "haut": 566.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC-MTL",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 921688.0,
+  "var_12_mois_pct": -5.3,
+  "var_unite": "%",
+  "ref": "34100292:24.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 921688.0,
+   "bas": 613826.0,
+   "haut": 1229550.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC-MTL",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 3165.0,
+  "var_12_mois_pct": 11.4,
+  "var_unite": "%",
+  "ref": "34100143:8.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 3165.0,
+   "bas": 1975.0,
+   "haut": 4355.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC-MTL",
+  "pays": "CA",
+  "id": "degres_jours_chauffage",
+  "libelle": "Degrés-jours de chauffage à la station principale de la ville (Environnement Canada)",
+  "unite": "DJC",
+  "connecteur": "eccc",
+  "agence": "Environnement Canada",
+  "classification": null,
+  "periode": "2026-11",
+  "valeur": 306.6,
+  "var_12_mois_pct": -39.3,
+  "var_unite": "%",
+  "ref": "climate-daily:7025251",
+  "source": "https://climat.meteo.gc.ca/climate_data/daily_data_f.html?StationID=&climateID=7025251",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 306.6,
+   "bas": -243.1,
+   "haut": 856.3,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC-QUE",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 113214.0,
+  "var_12_mois_pct": -43.7,
+  "var_unite": "%",
+  "ref": "34100292:26.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 113214.0,
+   "bas": 44589.0,
+   "haut": 181839.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-QC-QUE",
+  "pays": "CA",
+  "id": "degres_jours_chauffage",
+  "libelle": "Degrés-jours de chauffage à la station principale de la ville (Environnement Canada)",
+  "unite": "DJC",
+  "connecteur": "eccc",
+  "agence": "Environnement Canada",
+  "classification": null,
+  "periode": "2026-11",
+  "valeur": 440.9,
+  "var_12_mois_pct": -18.4,
+  "var_unite": "%",
+  "ref": "climate-daily:701S001",
+  "source": "https://climat.meteo.gc.ca/climate_data/daily_data_f.html?StationID=&climateID=701S001",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 440.9,
+   "bas": -214.3,
+   "haut": 1096.1,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON-TOR",
+  "pays": "CA",
+  "id": "permis_residentiels",
+  "libelle": "Valeur des permis de bâtir résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 1827673.0,
+  "var_12_mois_pct": 66.2,
+  "var_unite": "%",
+  "ref": "34100292:45.4.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 1827673.0,
+   "bas": 1208565.0,
+   "haut": 2446781.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON-TOR",
+  "pays": "CA",
+  "id": "mises_en_chantier",
+  "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+  "unite": "logements",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2361",
+   "naics": "2361",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 1900.0,
+  "var_12_mois_pct": 31.5,
+  "var_unite": "%",
+  "ref": "34100143:13.1.1.0.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 1900.0,
+   "bas": 1109.0,
+   "haut": 2691.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-ON-TOR",
+  "pays": "CA",
+  "id": "degres_jours_chauffage",
+  "libelle": "Degrés-jours de chauffage à la station principale de la ville (Environnement Canada)",
+  "unite": "DJC",
+  "connecteur": "eccc",
+  "agence": "Environnement Canada",
+  "classification": null,
+  "periode": "2026-11",
+  "valeur": 273.7,
+  "var_12_mois_pct": -31.0,
+  "var_unite": "%",
+  "ref": "climate-daily:6158355",
+  "source": "https://climat.meteo.gc.ca/climate_data/daily_data_f.html?StationID=&climateID=6158355",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-12",
+   "valeur": 273.7,
+   "bas": 11.0,
+   "haut": 536.4,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }

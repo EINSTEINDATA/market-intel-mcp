@@ -212,6 +212,45 @@
     "naics": "2361",
     "nace": "F41"
    }
+  },
+  "ipc_electricite": {
+   "libelle": "Prix de l'électricité pour les ménages (IPC, indice 2002=100)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "2211",
+    "naics": "2211",
+    "nace": "D351"
+   }
+  },
+  "ipc_gaz_naturel": {
+   "libelle": "Prix du gaz naturel pour les ménages (IPC, indice 2002=100)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "2212",
+    "naics": "2212",
+    "nace": "D352"
+   }
+  },
+  "ipc_mazout": {
+   "libelle": "Prix du mazout et autres combustibles (IPC, indice 2002=100)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "4471",
+    "naics": "4571",
+    "nace": "G4730"
+   }
+  },
+  "degres_jours_chauffage": {
+   "libelle": "Degrés-jours de chauffage (base 18 °C, somme mensuelle)",
+   "marches": [
+    "CVC"
+   ]
   }
  },
  "series": [
@@ -648,6 +687,73 @@
     "CA-BC": 20
    },
    "statut": "testé"
+  },
+  {
+   "concept": "ipc_electricite",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 18100004,
+   "coord_modele": "{g}.92.0.0.0.0.0.0.0.0",
+   "unite": "indice",
+   "geo": {
+    "CA": 2,
+    "CA-QC": 11,
+    "CA-QC-MTL": 13,
+    "CA-ON": 14,
+    "CA-ON-TOR": 16,
+    "CA-AB": 23,
+    "CA-BC": 26
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ipc_gaz_naturel",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 18100004,
+   "coord_modele": "{g}.94.0.0.0.0.0.0.0.0",
+   "unite": "indice",
+   "geo": {
+    "CA": 2,
+    "CA-QC": 11,
+    "CA-QC-MTL": 13,
+    "CA-ON": 14,
+    "CA-ON-TOR": 16,
+    "CA-AB": 23,
+    "CA-BC": 26
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "ipc_mazout",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 18100004,
+   "coord_modele": "{g}.95.0.0.0.0.0.0.0.0",
+   "unite": "indice",
+   "geo": {
+    "CA": 2,
+    "CA-QC": 11,
+    "CA-QC-MTL": 13,
+    "CA-ON": 14,
+    "CA-ON-TOR": 16,
+    "CA-BC": 26
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "degres_jours_chauffage",
+   "pays": "CA",
+   "connecteur": "eccc",
+   "champ": "HEATING_DEGREE_DAYS",
+   "unite": "DJC",
+   "geo": {
+    "CA-QC-MTL": "7025251",
+    "CA-QC-QUE": "701S001",
+    "CA-ON-TOR": "6158355"
+   },
+   "statut": "testé",
+   "libelle_local": "Degrés-jours de chauffage à la station principale de la ville (Environnement Canada)"
   }
  ],
  "export": {
@@ -684,7 +790,12 @@
   "CVC": [
    "CA",
    "CA-QC",
-   "CA-ON"
+   "CA-ON",
+   "CA-AB",
+   "CA-BC",
+   "CA-QC-MTL",
+   "CA-QC-QUE",
+   "CA-ON-TOR"
   ]
  }
 }

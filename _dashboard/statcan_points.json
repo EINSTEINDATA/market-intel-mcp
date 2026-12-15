@@ -1,6 +1,188 @@
 [
  {
   "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 8679554.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 6682252.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 6887750.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 5732615.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 6386600.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 9540694.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 8143739.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 8300361.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 9310497.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 8008231.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 8035618.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 7647716.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 9481819.0
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2013",
+  "valeur": 2.32581356612762
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2014",
+  "valeur": 2.87346675579731
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2015",
+  "valeur": 0.64997101491096
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2016",
+  "valeur": 1.03855091989323
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2017",
+  "valeur": 3.03383491841392
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2018",
+  "valeur": 2.74296341402246
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2019",
+  "valeur": 1.90843193887251
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": -5.03823342794087
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 5.95052804984759
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 4.69541985045903
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 1.95308552199025
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2.04626605401701
+ },
+ {
+  "marche": "CVC",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 1.74268536175708
+ },
+ {
+  "marche": "CVC",
   "id": "seg_fabrication_cvac",
   "geo": "CA",
   "periode": "2025-10",
@@ -67,7 +249,7 @@
   "id": "seg_fabrication_cvac",
   "geo": "CA",
   "periode": "2026-07",
-  "valeur": 679295.0
+  "valeur": 679209.0
  },
  {
   "marche": "CVC",
@@ -89,6 +271,461 @@
   "geo": "CA",
   "periode": "2026-10",
   "valeur": 790391.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 19806.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 22616.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 20716.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 16475.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 16333.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 16398.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 21389.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 22157.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 20265.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 19600.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 18363.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 19984.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 21059.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 174.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 175.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 175.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 175.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 175.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 177.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 177.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 177.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 178.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 178.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 178.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 178.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA",
+  "periode": "2026-11",
+  "valeur": 180.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 126.7
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 128.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 136.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 134.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 133.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 129.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 126.7
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 129.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 130.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 130.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 129.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 129.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA",
+  "periode": "2026-11",
+  "valeur": 129.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 337.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 325.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 323.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 356.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 432.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 444.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 427.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 394.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 408.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 447.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 494.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 516.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA",
+  "periode": "2026-11",
+  "valeur": 492.3
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 2194965.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 1432406.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 1221706.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 1442243.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 1599262.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 1820441.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 2361852.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 2040851.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 2432893.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 1691656.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 1760279.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 1957673.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 1765137.0
  },
  {
   "marche": "CVC",
@@ -184,97 +821,6 @@
  {
   "marche": "CVC",
   "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2025-10",
-  "valeur": 19806.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2025-11",
-  "valeur": 22616.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2025-12",
-  "valeur": 20716.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-01",
-  "valeur": 16475.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-02",
-  "valeur": 16333.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-03",
-  "valeur": 16398.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-04",
-  "valeur": 21389.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-05",
-  "valeur": 22157.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-06",
-  "valeur": 20265.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-07",
-  "valeur": 19600.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-08",
-  "valeur": 18363.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-09",
-  "valeur": 19984.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
-  "geo": "CA",
-  "periode": "2026-10",
-  "valeur": 21059.0
- },
- {
-  "marche": "CVC",
-  "id": "mises_en_chantier",
   "geo": "CA-QC",
   "periode": "2025-10",
   "valeur": 5926.0
@@ -362,6 +908,461 @@
   "geo": "CA-QC",
   "periode": "2026-10",
   "valeur": 6511.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 134.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 134.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 134.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 134.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 134.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-QC",
+  "periode": "2026-11",
+  "valeur": 137.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 146.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 147.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 151.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 150.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 152.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 148.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 149.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 148.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 149.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 149.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 147.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 152.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-QC",
+  "periode": "2026-11",
+  "valeur": 146.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 387.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 356.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 361.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 412.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 481.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 462.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 427.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 387.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 423.7
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 466.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 531.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 528.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-QC",
+  "periode": "2026-11",
+  "valeur": 483.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 2958933.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 2102972.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 2591594.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 2121271.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 2303478.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 2573042.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 2697172.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 2877925.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 3117984.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 2824755.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 2873297.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 2798828.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 3889594.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 195051.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 219809.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 196480.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 166870.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 184753.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 201023.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 218362.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 204652.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 208449.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 232499.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 191040.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 201580.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 249419.0
  },
  {
   "marche": "CVC",
@@ -453,6 +1454,1826 @@
   "geo": "CA-ON",
   "periode": "2026-10",
   "valeur": 4656.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 180.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 180.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 181.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 181.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 181.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 181.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 182.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 182.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 182.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 182.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 182.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 182.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-ON",
+  "periode": "2026-11",
+  "valeur": 189.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 113.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 113.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 122.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 122.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 122.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 115.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 115.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 115.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 118.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 118.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 118.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 116.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-ON",
+  "periode": "2026-11",
+  "valeur": 116.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 341.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 339.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 330.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 354.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 446.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 480.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 465.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 439.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 440.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 475.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 511.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 552.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-ON",
+  "periode": "2026-11",
+  "valeur": 539.7
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2025-10",
+  "valeur": 150007.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 140666.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 168561.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 172044.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 133576.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 159019.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-04",
+  "valeur": 153933.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-05",
+  "valeur": 141194.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-06",
+  "valeur": 135109.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 120568.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 117923.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 148788.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 171146.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2025-10",
+  "valeur": 4834.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 4380.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 3256.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 3348.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 3306.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 3016.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-04",
+  "valeur": 3157.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-05",
+  "valeur": 4878.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-06",
+  "valeur": 4372.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 4267.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 4640.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 4576.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 3970.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 218.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 218.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 221.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 222.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 219.7
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-04",
+  "valeur": 217.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-05",
+  "valeur": 217.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-06",
+  "valeur": 217.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 216.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 216.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 216.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 216.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-AB",
+  "periode": "2026-11",
+  "valeur": 216.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 197.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 212.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 213.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 195.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 191.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-04",
+  "valeur": 193.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-05",
+  "valeur": 174.9
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-06",
+  "valeur": 197.2
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 185.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 187.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 180.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 186.7
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-AB",
+  "periode": "2026-11",
+  "valeur": 194.9
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 46119.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 49430.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 36047.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 49039.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 34039.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 35659.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 36146.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 43373.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 45723.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 53984.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 44294.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 62811.0
+ },
+ {
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 55158.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 2784.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 3357.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 3805.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 4105.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 3298.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 2231.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 4607.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 2921.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 2940.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 2794.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 3731.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 4364.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 3794.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 205.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 205.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 205.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 205.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 205.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 211.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 211.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 211.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 213.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 213.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 213.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 213.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_electricite",
+  "geo": "CA-BC",
+  "periode": "2026-11",
+  "valeur": 213.1
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 117.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 117.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 130.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 130.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 130.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 125.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 125.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 125.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 127.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 127.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 127.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 127.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_gaz_naturel",
+  "geo": "CA-BC",
+  "periode": "2026-11",
+  "valeur": 127.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 324.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 315.4
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 298.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 327.3
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 392.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 456.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 444.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 404.8
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 394.6
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 442.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 485.0
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 504.5
+ },
+ {
+  "marche": "CVC",
+  "id": "ipc_mazout",
+  "geo": "CA-BC",
+  "periode": "2026-11",
+  "valeur": 507.9
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-10",
+  "valeur": 973526.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-11",
+  "valeur": 656564.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-12",
+  "valeur": 463029.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-01",
+  "valeur": 626190.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-02",
+  "valeur": 631912.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-03",
+  "valeur": 661664.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-04",
+  "valeur": 1076923.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-05",
+  "valeur": 776601.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-06",
+  "valeur": 999539.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-07",
+  "valeur": 663565.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-08",
+  "valeur": 724696.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-09",
+  "valeur": 716643.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-10",
+  "valeur": 921688.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-10",
+  "valeur": 2842.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-11",
+  "valeur": 3289.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-12",
+  "valeur": 2315.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-01",
+  "valeur": 1423.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-02",
+  "valeur": 1011.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-03",
+  "valeur": 2436.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-04",
+  "valeur": 2365.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-05",
+  "valeur": 3167.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-06",
+  "valeur": 3005.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-07",
+  "valeur": 2458.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-08",
+  "valeur": 1897.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-09",
+  "valeur": 1266.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-10",
+  "valeur": 3165.0
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-11",
+  "valeur": 504.8
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2025-12",
+  "valeur": 797.4
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-01",
+  "valeur": 822.3
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-02",
+  "valeur": 738.4
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-03",
+  "valeur": 579.7
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-04",
+  "valeur": 319.5
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-05",
+  "valeur": 154.3
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-06",
+  "valeur": 5.7
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-07",
+  "valeur": 0.2
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-08",
+  "valeur": 0.6
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-09",
+  "valeur": 63.0
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-10",
+  "valeur": 273.5
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-11",
+  "valeur": 306.6
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-10",
+  "valeur": 201191.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-11",
+  "valeur": 165380.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-12",
+  "valeur": 267699.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-01",
+  "valeur": 386941.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-02",
+  "valeur": 165083.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-03",
+  "valeur": 225182.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-04",
+  "valeur": 334094.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-05",
+  "valeur": 259319.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-06",
+  "valeur": 309615.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-07",
+  "valeur": 257055.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-08",
+  "valeur": 145976.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-09",
+  "valeur": 293568.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-10",
+  "valeur": 113214.0
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-11",
+  "valeur": 540.3
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2025-12",
+  "valeur": 888.1
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-01",
+  "valeur": 932.9
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-02",
+  "valeur": 834.8
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-03",
+  "valeur": 711.3
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-04",
+  "valeur": 422.1
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-05",
+  "valeur": 263.2
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-06",
+  "valeur": 42.7
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-07",
+  "valeur": 7.2
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-08",
+  "valeur": 29.4
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-09",
+  "valeur": 139.8
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-10",
+  "valeur": 370.2
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-QC-QUE",
+  "periode": "2026-11",
+  "valeur": 440.9
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-10",
+  "valeur": 1099580.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-11",
+  "valeur": 707306.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-12",
+  "valeur": 1372268.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-01",
+  "valeur": 1101035.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-02",
+  "valeur": 1344138.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-03",
+  "valeur": 1338225.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-04",
+  "valeur": 1290061.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-05",
+  "valeur": 1233349.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-06",
+  "valeur": 1358713.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-07",
+  "valeur": 1358354.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-08",
+  "valeur": 996068.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-09",
+  "valeur": 1095566.0
+ },
+ {
+  "marche": "CVC",
+  "id": "permis_residentiels",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-10",
+  "valeur": 1827673.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-10",
+  "valeur": 1445.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-11",
+  "valeur": 2051.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-12",
+  "valeur": 2462.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-01",
+  "valeur": 2312.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-02",
+  "valeur": 1072.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-03",
+  "valeur": 1505.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-04",
+  "valeur": 3080.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-05",
+  "valeur": 3124.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-06",
+  "valeur": 2132.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-07",
+  "valeur": 1540.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-08",
+  "valeur": 1192.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-09",
+  "valeur": 1440.0
+ },
+ {
+  "marche": "CVC",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-10",
+  "valeur": 1900.0
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-11",
+  "valeur": 396.9
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2025-12",
+  "valeur": 626.6
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-01",
+  "valeur": 725.8
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-02",
+  "valeur": 582.9
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-03",
+  "valeur": 467.6
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-04",
+  "valeur": 282.3
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-05",
+  "valeur": 160.9
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-06",
+  "valeur": 8.1
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-07",
+  "valeur": 0.0
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-08",
+  "valeur": 0.0
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-09",
+  "valeur": 23.6
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-10",
+  "valeur": 160.0
+ },
+ {
+  "marche": "CVC",
+  "id": "degres_jours_chauffage",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-11",
+  "valeur": 273.7
  },
  {
   "marche": "DME",
