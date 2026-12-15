@@ -1,6 +1,157 @@
 [
  {
   "type": "module",
+  "ordre": 1,
+  "titre": "Ce qu'est un centre de données, vu par l'électricien",
+  "duree_min": 4,
+  "section": "marche",
+  "contenu": "Un centre de données est une usine à électricité : il transforme des mégawatts en calcul, puis en chaleur. Pour le fournisseur, chaque projet se lit en deux familles : l'alimentation (transformateurs, appareillage, ASI, groupes électrogènes, câbles) et le refroidissement (air ou liquide).",
+  "a_retenir": "On compte un centre de données en mégawatts (MW), pas en mètres carrés.",
+  "marche": "CDD"
+ },
+ {
+  "type": "module",
+  "ordre": 2,
+  "titre": "La taille du marché et son rythme",
+  "duree_min": 4,
+  "section": "indicateurs",
+  "contenu": "Environ 2,2 GW en exploitation et 3,7 GW en construction au Canada (estimation Mordor 2026). Les inventaires diffèrent beaucoup (822 MW selon DC Market Insights) : on suit donc aussi des mesures dures, comme les importations de serveurs (+52 % en 2025).",
+  "a_retenir": "Quand deux sources se contredisent, on affiche les deux et on suit une mesure officielle.",
+  "marche": "CDD"
+ },
+ {
+  "type": "module",
+  "ordre": 3,
+  "titre": "Qui achète : les 4 verticaux",
+  "duree_min": 3,
+  "section": "verticaux",
+  "contenu": "Hyperscale (Microsoft, Google), colocation (eStruxture, Cologix, Vantage), campus de calcul IA (Beacon, Bell AI Fabric, QScale) et entreprises ou institutions (salles serveurs, périphérie). Le distributeur local d'électricité achète aussi : c'est lui qui bâtit le poste.",
+  "a_retenir": "Le code ENR.CDD.COL.TRF = transformateurs pour un exploitant de colocation.",
+  "marche": "CDD"
+ },
+ {
+  "type": "module",
+  "ordre": 4,
+  "titre": "Le vrai frein : le réseau",
+  "duree_min": 4,
+  "section": "signaux",
+  "contenu": "Québec : autorisation dès 5 MW et tarif CD à l'étude. Ontario : guide du 30 novembre 2026, évaluation de l'IESO au-delà de 50 MW. Alberta : plafond de 1 200 MW plein, production sur place exigée. Colombie-Britannique : 400 MW attribués par concours.",
+  "a_retenir": "Un projet sans branchement autorisé n'achètera pas de matériel : suivre les autorisations avant les annonces.",
+  "marche": "CDD"
+ },
+ {
+  "type": "module",
+  "ordre": 5,
+  "titre": "Les segments porteurs et les délais",
+  "duree_min": 3,
+  "section": "segments",
+  "contenu": "Transformateurs (18-36 mois), appareillage moyenne tension (52-80 semaines), ASI (30-48 semaines) : la disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
+  "a_retenir": "Dans ce marché, vendre c'est réserver de la capacité d'usine.",
+  "marche": "CDD"
+ },
+ {
+  "type": "terme",
+  "terme": "MW (mégawatt)",
+  "definition": "Unité de puissance ; un grand centre de données IA dépasse 100 MW, soit environ 100 000 foyers sur un an.",
+  "marche": "CDD"
+ },
+ {
+  "type": "terme",
+  "terme": "PUE",
+  "definition": "Rapport entre l'énergie totale du site et celle des serveurs ; 1,38 en moyenne au Canada. Plus il est bas, moins on dépense en refroidissement.",
+  "marche": "CDD"
+ },
+ {
+  "type": "terme",
+  "terme": "Hyperscale",
+  "definition": "Très grand exploitant d'infonuagique (Microsoft, Google, AWS) qui bâtit ses propres campus.",
+  "marche": "CDD"
+ },
+ {
+  "type": "terme",
+  "terme": "Colocation",
+  "definition": "Exploitant qui loue de l'espace, de l'électricité et du refroidissement à plusieurs clients.",
+  "marche": "CDD"
+ },
+ {
+  "type": "terme",
+  "terme": "Tarif CD",
+  "definition": "Tarif d'électricité proposé par Hydro-Québec pour les centres de données de 5 MW et plus.",
+  "marche": "CDD"
+ },
+ {
+  "type": "terme",
+  "terme": "Refroidissement liquide",
+  "definition": "Liquide amené jusqu'aux puces ou immersion des serveurs ; nécessaire au-delà d'environ 40 à 50 kW par baie.",
+  "marche": "CDD"
+ },
+ {
+  "type": "quiz",
+  "ordre": 1,
+  "question": "En quelle unité mesure-t-on la taille d'un centre de données ?",
+  "choix": [
+   "En mètres carrés",
+   "En mégawatts",
+   "En nombre de serveurs"
+  ],
+  "bonne": 1,
+  "explication": "La puissance électrique disponible détermine ce qu'on peut y installer.",
+  "marche": "CDD"
+ },
+ {
+  "type": "quiz",
+  "ordre": 2,
+  "question": "Pourquoi les groupes électrogènes sont-ils porteurs en Alberta ?",
+  "choix": [
+   "Le plafond de réseau de 1 200 MW est plein",
+   "Le gaz y est interdit",
+   "Les hivers sont doux"
+  ],
+  "bonne": 0,
+  "explication": "Les nouveaux projets doivent apporter leur propre production.",
+  "marche": "CDD"
+ },
+ {
+  "type": "quiz",
+  "ordre": 3,
+  "question": "À Cambridge, qui achète le nouveau poste de 40 M$ ?",
+  "choix": [
+   "Le centre de données",
+   "La société de distribution locale",
+   "Hydro-Québec"
+  ],
+  "bonne": 1,
+  "explication": "Le distributeur local (GrandBridge) bâtit le poste pour brancher le centre de données.",
+  "marche": "CDD"
+ },
+ {
+  "type": "quiz",
+  "ordre": 4,
+  "question": "Quel indicateur annonce le mieux les futures mises en service ?",
+  "choix": [
+   "Les importations de serveurs",
+   "Le prix du cuivre",
+   "Les mises en chantier de logements"
+  ],
+  "bonne": 0,
+  "explication": "Les serveurs arrivent avant la mise en service : +52 % en 2025.",
+  "marche": "CDD"
+ },
+ {
+  "type": "quiz",
+  "ordre": 5,
+  "question": "Que mesure le PUE ?",
+  "choix": [
+   "La densité des baies",
+   "L'efficacité énergétique du site",
+   "Le délai de branchement"
+  ],
+  "bonne": 1,
+  "explication": "Énergie totale divisée par l'énergie des serveurs.",
+  "marche": "CDD"
+ },
+ {
+  "type": "module",
   "titre": "Qui achète : les 5 verticaux",
   "duree_min": 4,
   "contenu": "Résidentiel (unifamilial), multirésidentiel, commercial, institutionnel, industriel. Le résidentiel dépend des subventions et de la rénovation ; le multirésidentiel et le commercial suivent les mises en chantier et le code du bâtiment ; l'institutionnel et l'industriel suivent les appels d'offres et les cycles de projet.",

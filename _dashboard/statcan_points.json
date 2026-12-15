@@ -1,5 +1,2175 @@
 [
  {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 5425932.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 3976571.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 4143498.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 4008796.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 3874360.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 7003513.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 4535023.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 4751959.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 10774483.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 5151722.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 4961533.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 4665185.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 5466580.0
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2013",
+  "valeur": 2.32581356612762
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2014",
+  "valeur": 2.87346675579731
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2015",
+  "valeur": 0.64997101491096
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2016",
+  "valeur": 1.03855091989323
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2017",
+  "valeur": 3.03383491841392
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2018",
+  "valeur": 2.74296341402246
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2019",
+  "valeur": 1.90843193887251
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": -5.03823342794087
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 5.95052804984759
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 4.69541985045903
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 1.95308552199025
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2.04626605401701
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 1.74268536175708
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 684974.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 661751.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 617948.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 629425.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 614281.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 659523.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 644413.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 644739.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 651343.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 679209.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 619290.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 667702.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 790391.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 213293.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 209878.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 202151.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 183825.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 192138.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 223559.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 199630.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 208889.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 222768.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 214686.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 218416.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 244445.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 209949.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 446272.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 427119.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 398932.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 377103.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 410583.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 473093.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 474846.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 486465.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 494917.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 468675.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 428975.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 480590.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA",
+  "periode": "2026-10",
+  "valeur": 466044.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2025-10",
+  "valeur": 111371.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2025-11",
+  "valeur": 125430.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2025-12",
+  "valeur": 172659.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-01",
+  "valeur": 106831.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-02",
+  "valeur": 127337.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-03",
+  "valeur": 148222.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-04",
+  "valeur": 135837.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-05",
+  "valeur": 128781.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-06",
+  "valeur": 132403.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-07",
+  "valeur": 121636.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-08",
+  "valeur": 118002.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_alimentation_sans_coupure",
+  "geo": "CA",
+  "periode": "2026-09",
+  "valeur": 140729.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": 1841697605.327
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 2176431193.792
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 2593629919.145
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 2767566973.63
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2924358127.315
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 3133476788.93
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": 1475105889.587
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 1584734228.441
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 1947974028.308
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 2300269299.041
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2461853902.179
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 2521746665.822
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": 1303826552.064
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 1559969645.27
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 1812759624.201
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 1943873730.67
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 1936893878.037
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 1981677462.028
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": 2132464976.595
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 2637863898.893
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 2838984963.657
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 2514252584.458
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 2887317863.811
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 4389909072.223
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": 745975648.372
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 1045572801.088
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 1366478839.947
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 1331117765.522
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 897602293.939
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 930746930.221
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "CA",
+  "periode": "2020",
+  "valeur": 767861178.17
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "CA",
+  "periode": "2021",
+  "valeur": 1014363155.454
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "CA",
+  "periode": "2022",
+  "valeur": 763387029.277
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "CA",
+  "periode": "2023",
+  "valeur": 732004026.506
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "CA",
+  "periode": "2024",
+  "valeur": 645845823.85
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "CA",
+  "periode": "2025",
+  "valeur": 581531468.443
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 931231.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 552348.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 486054.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 538450.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 415111.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 815002.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 1049684.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 788361.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 1436048.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 1053107.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 1075341.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 747537.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 869112.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 222793.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 181233.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 155984.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 184203.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 202611.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 198976.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 174548.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 190963.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 178548.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 199528.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 185096.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 177255.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 230764.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 69310.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 70101.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 60164.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 51357.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 62468.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 64041.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-04",
+  "valeur": 55215.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-05",
+  "valeur": 55101.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-06",
+  "valeur": 61603.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-07",
+  "valeur": 65180.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 66944.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 68280.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-QC",
+  "periode": "2026-10",
+  "valeur": 63209.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2025-10",
+  "valeur": 119880.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2025-11",
+  "valeur": 86729.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2025-12",
+  "valeur": 60594.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2026-01",
+  "valeur": 64214.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2026-02",
+  "valeur": 82041.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2026-03",
+  "valeur": 103070.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2026-08",
+  "valeur": 90938.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-QC",
+  "periode": "2026-09",
+  "valeur": 101989.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 2227168.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 1664610.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 1908380.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 2219744.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 983736.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 2414769.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 2143184.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 2118030.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 6963244.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 2218330.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 1594022.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 1769148.0
+ },
+ {
+  "marche": "CDD",
+  "id": "permis_non_residentiels",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 2886303.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 195051.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 219809.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 196480.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 166870.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 184753.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 201023.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 218362.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 204652.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 208449.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 232499.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 191040.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 201580.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 249419.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 92301.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2025-11",
+  "valeur": 93335.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2025-12",
+  "valeur": 91417.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-01",
+  "valeur": 87742.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-02",
+  "valeur": 85495.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-03",
+  "valeur": 108934.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 95770.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 102774.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 107604.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 105328.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 99404.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 120296.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-ON",
+  "periode": "2026-10",
+  "valeur": 94967.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-ON",
+  "periode": "2025-10",
+  "valeur": 210475.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-ON",
+  "periode": "2026-04",
+  "valeur": 253052.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-ON",
+  "periode": "2026-05",
+  "valeur": 254145.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-ON",
+  "periode": "2026-06",
+  "valeur": 236663.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-ON",
+  "periode": "2026-07",
+  "valeur": 252836.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-ON",
+  "periode": "2026-08",
+  "valeur": 224367.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-ON",
+  "periode": "2026-09",
+  "valeur": 258938.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2025-10",
+  "valeur": 150007.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 140666.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 168561.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 172044.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 133576.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 159019.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-04",
+  "valeur": 153933.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-05",
+  "valeur": 141194.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-06",
+  "valeur": 135109.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 120568.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 117923.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 148788.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 171146.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2025-10",
+  "valeur": 44895.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2025-11",
+  "valeur": 25318.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2025-12",
+  "valeur": 20842.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-01",
+  "valeur": 32931.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-02",
+  "valeur": 35860.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-03",
+  "valeur": 48010.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-04",
+  "valeur": 48540.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-05",
+  "valeur": 50488.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-06",
+  "valeur": 60881.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-07",
+  "valeur": 52832.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-08",
+  "valeur": 46159.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-09",
+  "valeur": 57853.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-AB",
+  "periode": "2026-10",
+  "valeur": 47915.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 46119.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 49430.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 36047.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 49039.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 34039.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 35659.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 36146.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 43373.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 45723.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 53984.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 44294.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 62811.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 55158.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 5647.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 5709.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_transformateurs",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 5735.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2025-10",
+  "valeur": 29084.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2025-11",
+  "valeur": 45179.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2025-12",
+  "valeur": 68165.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-01",
+  "valeur": 48720.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-02",
+  "valeur": 49402.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-03",
+  "valeur": 50700.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-04",
+  "valeur": 44245.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-05",
+  "valeur": 44546.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-06",
+  "valeur": 48222.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-07",
+  "valeur": 41718.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-08",
+  "valeur": 41749.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-09",
+  "valeur": 37343.0
+ },
+ {
+  "marche": "CDD",
+  "id": "seg_appareillage_de_distribution",
+  "geo": "CA-BC",
+  "periode": "2026-10",
+  "valeur": 41179.0
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2013",
+  "valeur": 2.11783009443471
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2014",
+  "valeur": 2.52381981757846
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2015",
+  "valeur": 2.94555045227337
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2016",
+  "valeur": 1.81945147909089
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2017",
+  "valeur": 2.45762230126449
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2018",
+  "valeur": 2.96650506701943
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2019",
+  "valeur": 2.58382533052225
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": -2.081375977796
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 6.15202247867526
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 2.52421385073222
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 2.93436322440155
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 2.79318715363841
+ },
+ {
+  "marche": "CDD",
+  "id": "croissance_pib",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 2.16138195623856
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": 16145717226.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 18972202999.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 23428787974.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 27362750372.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 29793489907.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_transformateurs",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 35389651029.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": 12445254963.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 14242553385.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 16348272548.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 18882035098.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 20128450254.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_appareillage",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 21658562442.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": 10961650433.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 13225373551.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 16080921552.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 17950900157.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 17447188773.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_onduleurs",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 18164939378.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": 32063649488.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 32735014344.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 42673645112.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 37058766568.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 61929248987.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_serveurs",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 164570065539.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": 1966951462.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 2045722537.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 2643386156.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 1976059719.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 1772072409.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_groupes_electrogenes",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 2762315590.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "US",
+  "periode": "2020",
+  "valeur": 1733173823.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "US",
+  "periode": "2021",
+  "valeur": 2456537295.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "US",
+  "periode": "2022",
+  "valeur": 2283448458.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "US",
+  "periode": "2023",
+  "valeur": 2420838235.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "US",
+  "periode": "2024",
+  "valeur": 2808741486.0
+ },
+ {
+  "marche": "CDD",
+  "id": "importations_refroidisseurs",
+  "geo": "US",
+  "periode": "2025",
+  "valeur": 3755495174.0
+ },
+ {
   "marche": "CVC",
   "id": "permis_residentiels",
   "geo": "CA",

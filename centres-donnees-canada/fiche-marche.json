@@ -1,0 +1,209 @@
+{
+ "secteur": {
+  "code": "ENR",
+  "nom": "Énergie et électricité"
+ },
+ "marche": {
+  "code": "CDD",
+  "nom": "Centres de données : électricité et refroidissement",
+  "codes": {
+   "CA": "SCIAN 518210 (demande)",
+   "US": "NAICS 518210",
+   "UE": "NACE J63.11",
+   "ONU": "CITI 6311"
+  },
+  "note": "Le marché suit ce que les centres de données achètent en électricité et en refroidissement. Il prolonge le vertical CDD du marché DME (ENR.DME.CDD.*) et touche le CVC (refroidissement) et SOL (stockage)."
+ },
+ "geo": {
+  "pays": [
+   "CA"
+  ],
+  "regions": [
+   "CA-QC",
+   "CA-ON",
+   "CA-AB",
+   "CA-BC"
+  ],
+  "villes": [
+   "CA-QC-MTL",
+   "CA-QC-QUE",
+   "CA-ON-TOR"
+  ]
+ },
+ "vocabulaire": {
+  "vertical": "Niveau 3 : qui achète (type d'exploitant)",
+  "segment": "Niveau 4 : ce qu'on vend",
+  "code": "ENR.CDD.<vertical>.<segment>, * = tous"
+ },
+ "verticaux": {
+  "HYP": "Hyperscale et infonuagique (Microsoft, Google, AWS)",
+  "COL": "Colocation (eStruxture, Cologix, Vantage)",
+  "IAC": "Campus de calcul IA (GPU, très haute densité)",
+  "ENT": "Entreprises, institutions et périphérie (salles serveurs, edge)"
+ },
+ "segments": {
+  "TRF": "Transformateurs",
+  "APP": "Appareillage moyenne et basse tension, tableaux",
+  "ASI": "Alimentation sans coupure (onduleurs, batteries)",
+  "GEN": "Groupes électrogènes de secours",
+  "CMT": "Câbles moyenne tension et raccordement",
+  "REF": "Refroidissement par air (refroidisseurs, unités CRAH)",
+  "LIQ": "Refroidissement liquide (direct sur puce, immersion)"
+ },
+ "familles": {
+  "Alimentation électrique": [
+   "TRF",
+   "APP",
+   "ASI",
+   "GEN",
+   "CMT"
+  ],
+  "Refroidissement": [
+   "REF",
+   "LIQ"
+  ]
+ },
+ "segments_porteurs": {
+  "_lisez_moi": "Verdict par segment (déc. 2026) et séries publiques qui le mesurent (concepts de series.json).",
+  "TRF": {
+   "verdict": "Très porteur",
+   "pourquoi": "18 à 36 mois de délai, prix jusqu'à +20 % ; chaque campus a son poste de transformation.",
+   "classes": {
+    "scian": "335311",
+    "naics": "335311",
+    "nace": "C27.11",
+    "sh": "8504"
+   },
+   "series": [
+    "seg_transformateurs",
+    "importations_transformateurs"
+   ]
+  },
+  "APP": {
+   "verdict": "Très porteur",
+   "pourquoi": "Appareillage 15 kV à 52-80 semaines de délai.",
+   "classes": {
+    "scian": "335315",
+    "naics": "335313",
+    "nace": "C27.12",
+    "sh": "8537"
+   },
+   "series": [
+    "seg_appareillage_de_distribution",
+    "importations_appareillage"
+   ]
+  },
+  "ASI": {
+   "verdict": "Très porteur",
+   "pourquoi": "Onduleurs de 500 à 1 500 kVA à 30-48 semaines ; la densité IA multiplie la puissance par baie.",
+   "classes": {
+    "scian": "335999",
+    "naics": "335999",
+    "nace": "C27.90",
+    "sh": "850440"
+   },
+   "series": [
+    "seg_alimentation_sans_coupure",
+    "importations_onduleurs"
+   ]
+  },
+  "GEN": {
+   "verdict": "Porteur",
+   "pourquoi": "Secours obligatoire ; l'Ontario et l'Alberta poussent aussi la production sur place (« apportez votre électricité »).",
+   "classes": {
+    "scian": "335312",
+    "naics": "335312",
+    "nace": "C27.11",
+    "sh": "8502"
+   },
+   "series": [
+    "importations_groupes_electrogenes"
+   ]
+  },
+  "CMT": {
+   "verdict": "Porteur",
+   "pourquoi": "Raccordement des postes et des campus.",
+   "classes": {
+    "scian": "33592",
+    "naics": "335929",
+    "nace": "C27.32",
+    "sh": "8544"
+   },
+   "series": [
+    "importations_cables"
+   ]
+  },
+  "REF": {
+   "verdict": "Porteur",
+   "pourquoi": "Toute la chaleur des serveurs doit être évacuée ; le climat froid du Québec réduit la facture.",
+   "classes": {
+    "scian": "333416",
+    "naics": "333415",
+    "nace": "C28.25",
+    "sh": "841869"
+   },
+   "series": [
+    "seg_fabrication_cvac",
+    "importations_refroidisseurs"
+   ]
+  },
+  "LIQ": {
+   "verdict": "Émergent, très porteur",
+   "pourquoi": "Les baies IA dépassent ce que l'air peut refroidir ; pas encore de série publique propre.",
+   "classes": {
+    "scian": "333416",
+    "naics": "333415",
+    "nace": "C28.25",
+    "sh": "8419"
+   },
+   "series": []
+  }
+ },
+ "indicateurs_avances": [
+  "importations_serveurs",
+  "permis_non_residentiels",
+  "autorisations Hydro-Québec (5 MW et plus)",
+  "demandes de branchement IESO et AESO"
+ ],
+ "sources": {
+  "indicateurs": [
+   "mordorintelligence.com (capacité, DCI)",
+   "dcmarketinsights.com (inventaire des installations)",
+   "Hydro-Québec, IESO, AESO (demande et plafonds)",
+   "ONU Comtrade (importations)",
+   "Statistique Canada (ventes des fabricants, permis)"
+  ],
+  "actualite": [
+   "datacentre.ca",
+   "datacenterdynamics.com",
+   "canada.constructconnect.com",
+   "ici.radio-canada.ca",
+   "legal500.com (encadrement)"
+  ]
+ },
+ "mots_cles": [
+  "centre de données",
+  "data centre",
+  "Hydro-Québec tarif CD",
+  "IESO data centre",
+  "AESO large load",
+  "Microsoft",
+  "Google",
+  "AWS",
+  "eStruxture",
+  "Cologix",
+  "Vantage",
+  "QScale",
+  "Beacon AI",
+  "Bell AI Fabric",
+  "refroidissement liquide",
+  "transformateur délai"
+ ],
+ "signal_fort": [
+  "projet de plus de 100 MW annoncé ou autorisé",
+  "changement de tarif ou de règle de branchement (Québec, Ontario, Alberta, C.-B.)",
+  "variation de plus de 10 % des importations de serveurs ou de transformateurs",
+  "délai de livraison de matériel électrique en hausse"
+ ],
+ "frequence": "hebdo, lundi"
+}
