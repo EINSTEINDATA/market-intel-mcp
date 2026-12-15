@@ -554,5 +554,112 @@
   "horizon": "0-12 mois",
   "marche": "SOL",
   "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 2,
+  "type": "Inter-piliers : substitution",
+  "piste": "Substitution : chaque thermopompe installée réduit le besoin en chauffage résistif et en fournaise",
+  "pourquoi": "En rénovation, la thermopompe devient le chauffage principal ; les plinthes et la fournaise passent en appoint, ou disparaissent. Segments touchés : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique).",
+  "facteurs": [
+   {
+    "facteur": "Livraisons de thermopompes résidentielles (cumul à la fin du T3)",
+    "poids": "principal",
+    "preuve": "18 093 unités (-31,4 % vs cumul T3 2025 (26 369)), Cumul T3 2026"
+   },
+   {
+    "facteur": "Thermopompes installées avec aide fédérale depuis 2020",
+    "poids": "secondaire",
+    "preuve": "286 778 unités, Mars 2026"
+   },
+   {
+    "facteur": "Parc de thermopompes au Canada",
+    "poids": "secondaire",
+    "preuve": "1 335 000 unités, 2023"
+   }
+  ],
+  "preuves": "Livraisons de thermopompes résidentielles (cumul à la fin du T3) : 18 093 unités (-31,4 % vs cumul T3 2025 (26 369)), Cumul T3 2026 ; Thermopompes installées avec aide fédérale depuis 2020 : 286 778 unités, Mars 2026 ; Parc de thermopompes au Canada : 1 335 000 unités, 2023",
+  "action": "Intégrer le transfert dans les prévisions du résistif (rénovation surtout) et repositionner les plinthes et convecteurs sur l'appoint, la construction neuve et les pièces non desservies.",
+  "suivi": "Livraisons HRAI de thermopompes ; programmes d'aide ; part du résistif dans la construction neuve",
+  "par_client": "Clients dont les achats de thermopompes montent pendant que ceux de résistif baissent : vérifier qu'on capte bien le transfert plutôt que de le subir.",
+  "code": "ENR.CVC.RES.RSI",
+  "geo": "CA",
+  "horizon": "6-24 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider",
+  "gabarit": "substitution",
+  "regle": "substitution-tp-resistif"
+ },
+ {
+  "priorite": 1,
+  "type": "Inter-piliers : attachement",
+  "piste": "Attachement : vendre le système complet autour de chaque thermopompe centrale",
+  "pourquoi": "Une thermopompe centrale entraîne souvent un chauffage de conduit d'appoint, un contrôle et un VRC/VRE (exigé dans le neuf par le Code national du bâtiment). À proposer avec Thermopompe centrale canalisée : Chauffage de conduit, Contrôles et thermostats programmables, VRC / VRE.",
+  "facteurs": [
+   {
+    "facteur": "Thermopompes commerciales en hausse",
+    "poids": "principal",
+    "preuve": "+162 % au T1, +67 % au T2 et +68 % en cumul à la fin du T3 2026"
+   },
+   {
+    "facteur": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+    "poids": "principal",
+    "preuve": "790,4 M$ CA (+15,4 % vs oct. 2025), Oct. 2026"
+   },
+   {
+    "facteur": "Logements mis en chantier (centres de 10 000 hab. et plus)",
+    "poids": "secondaire",
+    "preuve": "21 059 logements (+6,3 % vs oct. 2025), Oct. 2026"
+   }
+  ],
+  "preuves": "Ventes des fabricants d'appareils CVAC (SCIAN 3334) : 790,4 M$ CA (+15,4 % vs oct. 2025), Oct. 2026 ; Logements mis en chantier (centres de 10 000 hab. et plus) : 21 059 logements (+6,3 % vs oct. 2025), Oct. 2026 ; Thermopompes commerciales : en hausse (+162 % au T1, +67 % au T2 et +68 % en cumul à la fin du T3 2026)",
+  "action": "Offres groupées thermopompe centrale + chauffage de conduit + contrôle + VRC/VRE pour les entrepreneurs, et liste de vérification à la soumission.",
+  "suivi": "Thermopompes commerciales (HRAI) ; mises en chantier multirésidentielles",
+  "par_client": "Clients qui achètent des thermopompes centrales mais pas de chauffage de conduit, de contrôles ou de VRC/VRE : opportunité de vente croisée.",
+  "code": "ENR.CVC.COM.TPC",
+  "geo": "CA",
+  "horizon": "0-12 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider",
+  "gabarit": "attachement",
+  "regle": "attachement-tpc"
+ },
+ {
+  "priorite": 2,
+  "type": "Inter-piliers : portefeuille",
+  "piste": "Portefeuille : orienter inventaire et effort de vente vers les segments en croissance",
+  "pourquoi": "En croissance structurelle : Thermopompe murale (mini-split), Thermopompe centrale canalisée, VRC / VRE, Maison connectée. En déclin : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique). Données publiques par segment manquantes pour : VRC / VRE, Maison connectée, Contrôles et thermostats programmables, Chauffage de conduit, Air d'appoint, Câble chauffant (plancher, déglaçage, traçage).",
+  "facteurs": [
+   {
+    "facteur": "Thermopompe murale (mini-split)",
+    "poids": "principal",
+    "preuve": "croissance attendue ; observé en baisse (Thermopompes résidentielles) : écart avec l’attendu, à expliquer"
+   },
+   {
+    "facteur": "Thermopompe centrale canalisée",
+    "poids": "principal",
+    "preuve": "croissance attendue ; observé en hausse (Thermopompes commerciales)"
+   },
+   {
+    "facteur": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+    "poids": "principal",
+    "preuve": "déclin attendu ; observé stable (Chauffage résistif) : écart avec l’attendu, à expliquer"
+   },
+   {
+    "facteur": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
+    "poids": "principal",
+    "preuve": "déclin attendu ; observé en baisse (Fournaises résidentielles)"
+   }
+  ],
+  "preuves": "Thermopompe murale (mini-split) : croissance attendue ; observé en baisse (Thermopompes résidentielles) : écart avec l’attendu, à expliquer ; Thermopompe centrale canalisée : croissance attendue ; observé en hausse (Thermopompes commerciales) ; Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs) : déclin attendu ; observé stable (Chauffage résistif) : écart avec l’attendu, à expliquer ; Fournaise et chaudière (électrique, gaz, mazout ; hydronique) : déclin attendu ; observé en baisse (Fournaises résidentielles)",
+  "action": "Revoir chaque trimestre la part de l'inventaire et du temps de vente consacrée aux segments en déclin ; former l'équipe sur les segments en croissance.",
+  "suivi": "Tendance de chaque segment (onglet Aperçu) ; combler les segments sans donnée publique",
+  "par_client": "Part de chaque segment dans les achats de chaque client, comparée à la tendance du marché : un client resté sur les segments en déclin est à risque.",
+  "code": "ENR.CVC",
+  "geo": "CA",
+  "horizon": "3-24 mois",
+  "marche": "CVC",
+  "statut": "Analyse Claude à valider",
+  "gabarit": "portefeuille",
+  "regle": "portefeuille"
  }
 ]

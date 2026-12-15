@@ -20,6 +20,7 @@ avec Claude (agents + MCP).
 | 5. Assemblage | Fusion des fiches en jeux de données du dashboard | `agent/assembler.py` → `_dashboard/` |
 | 5b. Fiabilité | Score de qualité (0 à 100) sur chaque chiffre, fourchettes à 80 %, explication des pistes par facteur, historique de précision (modèle naïf testé, prévisions suivies) | `agent/fiabilite.py` → `_dashboard/precision.json` |
 | 5c. Prix | Prix en tablette des détaillants, $/W, écart à la médiane de la catégorie, alerte à -5 % (CVC) | `agent/prix.py`, `chauffage-cvac-canada/prix.json` |
+| 5d. Inter-piliers | Pistes générées à partir de règles de substitution, d'attachement et de portefeuille (CVC) | `agent/inter_piliers.py` |
 | 6. Usages | Formation (modules, glossaire, quiz), pistes d'action avec preuves, comparaisons entre pays (base 100) | dashboard |
 
 Mise à jour **à la demande** (procédure : `agent/procedure-maj-hebdo.md`). Feuille de route en 7 phases et

@@ -33,6 +33,9 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 3. L'assembleur (`agent/prix.py`) calcule le $/W, le $/W à 208 V, l'écart à la médiane de la catégorie et la variation depuis le relevé précédent ; une baisse sous `seuil_alerte_pct` (-5 % par défaut) devient un signal « Prix » de force `fort`, donc une alerte en tête du compte rendu.
 4. Ajouter un produit : une entrée dans `suivi_prix › produits` (même catégorie = même type, puissance, tension et thermostat).
 
+## Pistes inter-piliers (gabarits)
+Les règles vivent dans `fiche-marche.json › inter_piliers › regles` (types `substitution`, `attachement`, `portefeuille`). `agent/inter_piliers.py` (appelé par l'assembleur) en tire une piste par règle à chaque mise à jour, avec les indicateurs et les tendances de segments du moment comme preuves. Ne pas les recopier dans `pistes.json`. Ajouter une règle : `id`, `type`, `de`/`vers` (codes de segments) ou `orientation` (portefeuille), `titre`, `mecanisme`, `indicateurs` (ids), `segments` (ex. `COM.TPC`), `action`, `suivi`, `par_client` (ce qu'on chercherait avec des ventes), `code`, `horizon`, `priorite`.
+
 ## Noyau de fiabilité (principes de confiance)
 `assembler.py` appelle `agent/fiabilite.py`, qui ajoute sans intervention : un score `qualite` (0 à 100, avec ses raisons) à chaque indicateur et série officielle, une `fourchette` à 80 % aux estimations et prévisions, une `prevision` naïve (période suivante) à chaque série, et `_dashboard/precision.json` (test rétrospectif du modèle naïf + suivi des prévisions passées, journalisées dans `<dossier>/previsions.json`). Ce qu'il faut fournir à la main :
 - chaque ligne d'`indicateurs.json` a un champ `nature` : `mesure`, `sondage`, `estimation` ou `prevision` ;

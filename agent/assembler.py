@@ -31,6 +31,10 @@ for r in merged['statcan']:
 _spec = importlib.util.spec_from_file_location('fiabilite', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fiabilite.py'))
 fiabilite = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(fiabilite)
 fiabilite.enrichir(merged, points, marches, BASE)
+# Pistes inter-piliers (substitution, attachement, portefeuille) tirées des règles de chaque fiche
+_spec = importlib.util.spec_from_file_location('inter_piliers', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inter_piliers.py'))
+inter = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(inter)
+merged['pistes'] += inter.generer(BASE, marches, merged)
 # Sous-agent prix : $/W, position dans la catégorie, alertes de baisse
 _spec = importlib.util.spec_from_file_location('prix', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'prix.py'))
 prix = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(prix)
