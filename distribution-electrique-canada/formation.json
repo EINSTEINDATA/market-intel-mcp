@@ -32,16 +32,26 @@
  {
   "type": "module",
   "ordre": 4,
-  "titre": "Ce qu'on vend : les 7 segments de produits",
+  "titre": "Ce qu'on vend : 11 segments en 7 familles",
   "duree_min": 4,
-  "contenu": "Distribution d'énergie (disjoncteurs, panneaux, transformateurs), fils et câbles, éclairage et contrôles, automatisation et moteurs, datacom et sécurité, renouvelables et recharge VE, outils et fournitures. Les fils et câbles suivent le prix du cuivre ; l'automatisation suit l'investissement industriel.",
-  "a_retenir": "Le code segment (PWR, CAB, LUM, AUT, DAT, REN, OUT) relie chaque fait du dashboard à une famille de produits.",
+  "contenu": "Distribution d'énergie (transformateurs TRF, appareillage et tableaux APP, alimentation sans coupure ASI), fils et câbles (bâtiment CAB, moyenne tension CMT), éclairage (luminaires DEL LUM, contrôles et rénovation ECL), automatisation et moteurs, datacom et sécurité, renouvelables et recharge VE, outils et fournitures. Chaque segment est relié à son code d'industrie : SCIAN au Canada, NAICS aux États-Unis, NACE en Europe et SH pour le commerce.",
+  "a_retenir": "Le vertical dit qui achète (CDD, IND...) ; le segment dit ce qu'on vend (TRF, APP...). Ensemble : ENR.DME.CDD.TRF = transformateurs pour centres de données.",
   "section": "segments",
   "marche": "DME"
  },
  {
   "type": "module",
   "ordre": 5,
+  "titre": "Les segments porteurs en 2026",
+  "duree_min": 4,
+  "section": "segments",
+  "marche": "DME",
+  "contenu": "Transformateurs et appareillage sont les plus porteurs : la demande des centres de données et du réseau dépasse la capacité des usines (transformateurs à 18-36 mois de délai, appareillage moyenne tension à 52-80 semaines). L'alimentation sans coupure et les câbles moyenne tension suivent le même moteur. L'éclairage est mature : la croissance restante est dans les contrôles et la rénovation.",
+  "a_retenir": "Dans un segment en pénurie, on gagne le projet avec la disponibilité, pas avec le prix."
+ },
+ {
+  "type": "module",
+  "ordre": 6,
   "titre": "Les grands joueurs et la consolidation",
   "duree_min": 6,
   "contenu": "Quatre groupes internationaux dominent : Sonepar (Lumen, Gescan…), Rexel (Westburne, Nedco), Wesco (EECOL) et CED (Guillevin), plus Graybar. Ils achètent les indépendants régionaux depuis des années (Robertson, Independent Electric Supply, Electro-Mag). Nouveau : des fabricants entrent dans la distribution (WEG achète 51 % de V. J. Pamensky).",
@@ -51,7 +61,7 @@
  },
  {
   "type": "module",
-  "ordre": 6,
+  "ordre": 7,
   "titre": "Lire les indicateurs avancés",
   "duree_min": 5,
   "contenu": "Les permis de bâtir annoncent les chantiers de 6 à 18 mois à l'avance. Le sondage trimestriel d'ÉFC et l'indice NEMA mesurent la confiance des fabricants et distributeurs. Les ventes des grossistes (StatCan) confirment ce qui se passe réellement. Un mois isolé est bruité : regarde la tendance sur 3 mois et la comparaison avec l'an dernier.",
@@ -61,7 +71,7 @@
  },
  {
   "type": "module",
-  "ordre": 7,
+  "ordre": 8,
   "titre": "Les géographies qui comptent",
   "duree_min": 4,
   "contenu": "L'Ontario est le plus gros marché et le plus dynamique en ce moment (ventes des grossistes +28,5 % sur un an en septembre). Le Québec croît plus lentement (+6,1 %) ; Montréal tient grâce au non résidentiel. Les grands projets (centres de données, réseau d'Hydro-Québec) concentrent la demande dans quelques régions.",
@@ -192,6 +202,50 @@
   ],
   "bonne": 0,
   "explication": "Sans désaisonnalisation, comparer deux mois qui se suivent mélange la saison et la tendance.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Appareillage (switchgear)",
+  "definition": "Ensemble de disjoncteurs, sectionneurs et tableaux qui protègent et répartissent l'électricité ; en moyenne tension (5 à 38 kV), délais de plus d'un an en 2026.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "ASI (alimentation sans coupure)",
+  "definition": "Onduleur et batteries qui gardent un équipement sous tension pendant une panne ; indispensable dans un centre de données. En anglais : UPS.",
+  "marche": "DME"
+ },
+ {
+  "type": "terme",
+  "terme": "Code SH",
+  "definition": "Système harmonisé des douanes : 8504 = transformateurs, 8537 = tableaux de commande, 8544 = fils et câbles, 9405 = luminaires. Sert à suivre les importations.",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 6,
+  "question": "Quel segment est le moins porteur en 2026 ?",
+  "choix": [
+   "Transformateurs",
+   "Luminaires DEL",
+   "Appareillage moyenne tension"
+  ],
+  "bonne": 1,
+  "explication": "Le passage aux DEL est presque terminé ; la vigueur vient de la distribution d'énergie (transformateurs, appareillage).",
+  "marche": "DME"
+ },
+ {
+  "type": "quiz",
+  "ordre": 7,
+  "question": "Que désigne le code ENR.DME.CDD.TRF ?",
+  "choix": [
+   "Transformateurs vendus aux centres de données",
+   "Câbles pour le commerce de détail",
+   "Tarifs des transformateurs"
+  ],
+  "bonne": 0,
+  "explication": "CDD est le vertical (centres de données, qui achète) et TRF le segment (transformateurs, ce qu'on vend).",
   "marche": "DME"
  }
 ]

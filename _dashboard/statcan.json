@@ -1401,9 +1401,9 @@
    "naics": "4236",
    "nace": "G4669"
   },
-  "periode": "2026-09",
-  "valeur": 5183315.0,
-  "var_12_mois_pct": 17.9,
+  "periode": "2026-10",
+  "valeur": 5192348.0,
+  "var_12_mois_pct": 8.8,
   "var_unite": "%",
   "ref": "20100074:1.20.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
@@ -1418,10 +1418,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 5183315.0,
-   "bas": 4610554.0,
-   "haut": 5756076.0,
+   "periode": "2026-11",
+   "valeur": 5192348.0,
+   "bas": 4633925.0,
+   "haut": 5750771.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -1541,6 +1541,366 @@
  },
  {
   "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 4271593336.029,
+  "var_12_mois_pct": 4.2,
+  "var_unite": "%",
+  "ref": "HS8544:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 209949.0,
+  "var_12_mois_pct": -1.6,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 209949.0,
+   "bas": 185439.0,
+   "haut": 234459.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 466044.0,
+  "var_12_mois_pct": 4.4,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 466044.0,
+   "bas": 425047.0,
+   "haut": 507041.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_alimentation_sans_coupure",
+  "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27"
+  },
+  "periode": "2026-09",
+  "valeur": 140729.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.284.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "12 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 140729.0,
+   "bas": 113625.0,
+   "haut": 167833.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 356223.0,
+  "var_12_mois_pct": 46.1,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.282.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 356223.0,
+   "bas": 311538.0,
+   "haut": 400908.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 144518.0,
+  "var_12_mois_pct": -2.6,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 144518.0,
+   "bas": 129065.0,
+   "haut": 159971.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 3133476788.93,
+  "var_12_mois_pct": 7.2,
+  "var_unite": "%",
+  "ref": "HS8504:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 2521746665.822,
+  "var_12_mois_pct": 2.4,
+  "var_unite": "%",
+  "ref": "HS8537:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 1981677462.028,
+  "var_12_mois_pct": 2.3,
+  "var_unite": "%",
+  "ref": "HS850440:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 1560342004.115,
+  "var_12_mois_pct": 1.0,
+  "var_unite": "%",
+  "ref": "HS9405:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
   "geo": "CA-QC",
   "pays": "CA",
   "id": "ventes_grossistes_elec",
@@ -1553,9 +1913,9 @@
    "naics": "4236",
    "nace": "G4669"
   },
-  "periode": "2026-09",
-  "valeur": 877396.0,
-  "var_12_mois_pct": 6.1,
+  "periode": "2026-10",
+  "valeur": 840947.0,
+  "var_12_mois_pct": -8.8,
   "var_unite": "%",
   "ref": "20100074:6.20.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
@@ -1570,10 +1930,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 877396.0,
-   "bas": 696070.0,
-   "haut": 1058722.0,
+   "periode": "2026-11",
+   "valeur": 840947.0,
+   "bas": 667154.0,
+   "haut": 1014740.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -1658,6 +2018,123 @@
  },
  {
   "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 63209.0,
+  "var_12_mois_pct": -8.8,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 63209.0,
+   "bas": 54299.0,
+   "haut": 72119.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-09",
+  "valeur": 101989.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "8 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-10",
+   "valeur": 101989.0,
+   "bas": 73697.0,
+   "haut": 130281.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 65229.0,
+  "var_12_mois_pct": -19.8,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "11 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 65229.0,
+   "bas": 58156.0,
+   "haut": 72302.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
   "geo": "CA-ON",
   "pays": "CA",
   "id": "ventes_grossistes_elec",
@@ -1670,9 +2147,9 @@
    "naics": "4236",
    "nace": "G4669"
   },
-  "periode": "2026-09",
-  "valeur": 2546489.0,
-  "var_12_mois_pct": 28.5,
+  "periode": "2026-10",
+  "valeur": 2582207.0,
+  "var_12_mois_pct": 15.8,
   "var_unite": "%",
   "ref": "20100074:7.20.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
@@ -1687,10 +2164,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 2546489.0,
-   "bas": 2219679.0,
-   "haut": 2873299.0,
+   "periode": "2026-11",
+   "valeur": 2582207.0,
+   "bas": 2252935.0,
+   "haut": 2911479.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -1769,6 +2246,154 @@
    "valeur": 3889594.0,
    "bas": 3025425.0,
    "haut": 4753763.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 94967.0,
+  "var_12_mois_pct": 2.9,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 94967.0,
+   "bas": 76704.0,
+   "haut": 113230.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-09",
+  "valeur": 258938.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "7 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 199331.0,
+  "var_12_mois_pct": 44.7,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.282.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 199331.0,
+   "bas": 174718.0,
+   "haut": 223944.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 57850.0,
+  "var_12_mois_pct": 28.7,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 57850.0,
+   "bas": 46246.0,
+   "haut": 69454.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -2011,6 +2636,1144 @@
   "marche": "DME",
   "geo": "US",
   "pays": "US",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 2.16138195623856,
+  "var_12_mois_pct": -0.6,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:US",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 2.16138195623856,
+   "bas": -0.96608474075237,
+   "haut": 5.28884865322949,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 36889214914.0,
+  "var_12_mois_pct": 15.3,
+  "var_unite": "%",
+  "ref": "HS8544:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=842&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 35389651029.0,
+  "var_12_mois_pct": 18.8,
+  "var_unite": "%",
+  "ref": "HS8504:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=842&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 21658562442.0,
+  "var_12_mois_pct": 7.6,
+  "var_unite": "%",
+  "ref": "HS8537:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=842&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 18164939378.0,
+  "var_12_mois_pct": 4.1,
+  "var_unite": "%",
+  "ref": "HS850440:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=842&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 8859439820.0,
+  "var_12_mois_pct": -8.6,
+  "var_unite": "%",
+  "ref": "HS9405:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=842&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 5735.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "historique court (3 périodes)",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 41179.0,
+  "var_12_mois_pct": 41.6,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 41179.0,
+   "bas": 30671.0,
+   "haut": 51687.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 17065.0,
+  "var_12_mois_pct": 1.9,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "11 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 17065.0,
+   "bas": 12676.0,
+   "haut": 21454.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.239578342117881,
+  "var_12_mois_pct": 0.7,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:DE",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.239578342117881,
+   "bas": -2.323694583732652,
+   "haut": 2.802851267968414,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 17062179288.209,
+  "var_12_mois_pct": 13.7,
+  "var_unite": "%",
+  "ref": "HS8544:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 104.0,
+  "var_12_mois_pct": 7.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 104.0,
+   "bas": 93.0,
+   "haut": 115.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 104.0,
+  "var_12_mois_pct": 7.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 104.0,
+   "bas": 93.0,
+   "haut": 115.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_alimentation_sans_coupure",
+  "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 98.4,
+  "var_12_mois_pct": 7.1,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 98.4,
+   "bas": 84.3,
+   "haut": 112.5,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 87.6,
+  "var_12_mois_pct": 8.4,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 87.6,
+   "bas": 73.2,
+   "haut": 102.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 65.3,
+  "var_12_mois_pct": -15.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 65.3,
+   "bas": 54.3,
+   "haut": 76.3,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 14036142513.381,
+  "var_12_mois_pct": 11.4,
+  "var_unite": "%",
+  "ref": "HS8504:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 12315852709.601,
+  "var_12_mois_pct": 6.4,
+  "var_unite": "%",
+  "ref": "HS8537:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 9676661739.518,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "HS850440:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 3894787410.252,
+  "var_12_mois_pct": 16.4,
+  "var_unite": "%",
+  "ref": "HS9405:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.840949955479587,
+  "var_12_mois_pct": -0.3,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:FR",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.840949955479587,
+   "bas": -2.747019737411363,
+   "haut": 4.428919648370537,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 5853904186.819,
+  "var_12_mois_pct": 10.1,
+  "var_unite": "%",
+  "ref": "HS8544:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 115.4,
+  "var_12_mois_pct": 4.3,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 115.4,
+   "bas": 85.3,
+   "haut": 145.5,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 115.4,
+  "var_12_mois_pct": 4.3,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 115.4,
+   "bas": 85.3,
+   "haut": 145.5,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_alimentation_sans_coupure",
+  "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 121.3,
+  "var_12_mois_pct": 6.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 121.3,
+   "bas": 89.5,
+   "haut": 153.1,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 119.7,
+  "var_12_mois_pct": 1.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 119.7,
+   "bas": 88.3,
+   "haut": 151.1,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 116.6,
+  "var_12_mois_pct": -5.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 116.6,
+   "bas": 69.8,
+   "haut": 163.4,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 4640353903.932,
+  "var_12_mois_pct": 11.3,
+  "var_unite": "%",
+  "ref": "HS8504:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 2916232524.262,
+  "var_12_mois_pct": 14.2,
+  "var_unite": "%",
+  "ref": "HS8537:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 3339146972.69,
+  "var_12_mois_pct": 8.8,
+  "var_unite": "%",
+  "ref": "HS850440:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 2222026423.061,
+  "var_12_mois_pct": 2.6,
+  "var_unite": "%",
+  "ref": "HS9405:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 47915.0,
+  "var_12_mois_pct": 6.7,
+  "var_unite": "%",
+  "ref": "16100048:9.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 47915.0,
+   "bas": 32500.0,
+   "haut": 63330.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
   "id": "ventes_grossistes_elec",
   "libelle": "Ventes des grossistes en appareils et produits électriques et électroniques (NAICS 4236, plus large : inclut l'électronique)",
   "unite": "M$US",
@@ -2042,41 +3805,6 @@
    "valeur": 125575.0,
    "bas": 112685.0,
    "haut": 138465.0,
-   "niveau": 80,
-   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
-  }
- },
- {
-  "marche": "DME",
-  "geo": "US",
-  "pays": "US",
-  "id": "croissance_pib",
-  "libelle": "Croissance du PIB réel (contexte)",
-  "unite": "%",
-  "connecteur": "banque_mondiale",
-  "agence": "Banque mondiale",
-  "classification": null,
-  "periode": "2025",
-  "valeur": 2.16138195623856,
-  "var_12_mois_pct": -0.6,
-  "var_unite": "pts",
-  "ref": "NY.GDP.MKTP.KD.ZG:US",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US",
-  "qualite": {
-   "score": 88,
-   "niveau": "élevée",
-   "raisons": [
-    "source officielle (agence statistique, gouvernement ou régulateur)",
-    "donnée de moins de 12 mois",
-    "13 périodes d’historique",
-    "valeur mesurée"
-   ]
-  },
-  "prevision": {
-   "periode": "2026",
-   "valeur": 2.16138195623856,
-   "bas": -0.96608474075237,
-   "haut": 5.28884865322949,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }

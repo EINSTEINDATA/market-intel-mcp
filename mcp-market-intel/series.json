@@ -251,6 +251,113 @@
    "marches": [
     "CVC"
    ]
+  },
+  "seg_transformateurs": {
+   "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "335311",
+    "naics": "33531",
+    "nace": "C271"
+   }
+  },
+  "seg_appareillage_de_distribution": {
+   "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "335315",
+    "naics": "33531",
+    "nace": "C271"
+   }
+  },
+  "seg_alimentation_sans_coupure": {
+   "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "335999",
+    "naics": "33599",
+    "nace": "C27"
+   }
+  },
+  "seg_fils_et_cables": {
+   "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "33592",
+    "naics": "33592",
+    "nace": "C273"
+   }
+  },
+  "seg_eclairage": {
+   "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "3351",
+    "naics": "3351",
+    "nace": "C274"
+   }
+  },
+  "importations_transformateurs": {
+   "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "335311",
+    "naics": "33531",
+    "nace": "C271",
+    "citi": "2710",
+    "sh": "8504"
+   }
+  },
+  "importations_appareillage": {
+   "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "335315",
+    "naics": "33531",
+    "nace": "C271",
+    "citi": "2710",
+    "sh": "8537"
+   }
+  },
+  "importations_onduleurs": {
+   "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "335999",
+    "naics": "33599",
+    "nace": "C279",
+    "citi": "2790",
+    "sh": "850440"
+   }
+  },
+  "importations_luminaires": {
+   "libelle": "Importations de luminaires (SH 9405)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "scian": "3351",
+    "naics": "3351",
+    "nace": "C274",
+    "citi": "2740",
+    "sh": "9405"
+   }
   }
  },
  "series": [
@@ -566,6 +673,216 @@
    "statut": "testé"
   },
   {
+   "concept": "seg_transformateurs",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.277.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_transformateurs",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.277.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_transformateurs",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C271"
+   },
+   "unite": "indice",
+   "geo": {
+    "DE": "DE",
+    "FR": "FR"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_appareillage_de_distribution",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.279.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_appareillage_de_distribution",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.279.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10,
+    "CA-AB": 9
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_appareillage_de_distribution",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C271"
+   },
+   "unite": "indice",
+   "geo": {
+    "DE": "DE",
+    "FR": "FR"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_alimentation_sans_coupure",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.284.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_alimentation_sans_coupure",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C27"
+   },
+   "unite": "indice",
+   "geo": {
+    "DE": "DE",
+    "FR": "FR"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_fils_et_cables",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.282.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_fils_et_cables",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.282.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-ON": 6
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_fils_et_cables",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C273"
+   },
+   "unite": "indice",
+   "geo": {
+    "DE": "DE",
+    "FR": "FR"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_eclairage",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.269.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_eclairage",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.269.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_eclairage",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C274"
+   },
+   "unite": "indice",
+   "geo": {
+    "DE": "DE",
+    "FR": "FR"
+   },
+   "statut": "testé"
+  },
+  {
    "concept": "part_renouvelable_elec",
    "pays": "*",
    "connecteur": "banque_mondiale",
@@ -608,6 +925,46 @@
    "pays": "*",
    "connecteur": "comtrade",
    "sh": "8544",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_luminaires",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "9405",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_onduleurs",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "850440",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_appareillage",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "8537",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_transformateurs",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "8504",
    "flux": "M",
    "unite": "$US",
    "geo": "ISO2",
@@ -765,7 +1122,11 @@
    "CA-QC-MTL",
    "CA-QC-QUE",
    "CA-ON-TOR",
-   "US"
+   "US",
+   "CA-BC",
+   "DE",
+   "FR",
+   "CA-AB"
   ],
   "SOL": [
    "CA",

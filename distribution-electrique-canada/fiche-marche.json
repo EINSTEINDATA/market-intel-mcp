@@ -39,14 +39,182 @@
   "RSC": "Ressources (mines, pétrole et gaz)",
   "SPU": "Services publics"
  },
+ "vocabulaire": {
+  "note": "Les verticaux disent qui achète ; les segments disent ce qu'on vend. Ancien code PWR = famille Distribution d'énergie (TRF, APP, ASI).",
+  "vertical": "Niveau 3 : qui achète (type de client)",
+  "segment": "Niveau 4 : ce qu'on vend",
+  "code": "ENR.DME.<vertical>.<segment>, * = tous"
+ },
  "segments": {
-  "PWR": "Distribution d'énergie",
-  "CAB": "Fils et câbles",
-  "LUM": "Éclairage et contrôles",
+  "TRF": "Transformateurs (distribution et puissance)",
+  "APP": "Appareillage et tableaux de distribution (disjoncteurs, panneaux, moyenne tension)",
+  "ASI": "Alimentation sans coupure et salles électriques préfabriquées",
+  "CAB": "Fils et câbles du bâtiment",
+  "CMT": "Câbles moyenne tension",
+  "LUM": "Luminaires DEL",
+  "ECL": "Contrôles d'éclairage et rénovation",
   "AUT": "Automatisation et moteurs",
   "DAT": "Datacom et sécurité",
   "REN": "Renouvelables et recharge VE",
   "OUT": "Outils et fournitures"
+ },
+ "familles": {
+  "Distribution d'énergie (ancien PWR)": [
+   "TRF",
+   "APP",
+   "ASI"
+  ],
+  "Fils et câbles": [
+   "CAB",
+   "CMT"
+  ],
+  "Éclairage": [
+   "LUM",
+   "ECL"
+  ],
+  "Automatisation": [
+   "AUT"
+  ],
+  "Datacom": [
+   "DAT"
+  ],
+  "Renouvelables et VE": [
+   "REN"
+  ],
+  "Fournitures": [
+   "OUT"
+  ]
+ },
+ "segments_porteurs": {
+  "_lisez_moi": "Verdict par segment (déc. 2026) et ce qui le mesure. Séries : concepts de series.json. Source de l'analyse : doc « Market Intel : nouveaux segments, audit et plan » (section Segments porteurs).",
+  "TRF": {
+   "verdict": "Très porteur",
+   "pourquoi": "Pénurie : délais de 18 à 36 mois et prix jusqu'à 20 % plus élevés ; demande des centres de données et du réseau supérieure à la capacité des usines.",
+   "classes": {
+    "scian": "335311",
+    "naics": "335311",
+    "nace": "C27.11",
+    "sh": "8504"
+   },
+   "series": [
+    "seg_transformateurs",
+    "importations_transformateurs"
+   ],
+   "a_suivre": "Délais de livraison, plans d'investissement d'Hydro-Québec et d'Hydro One"
+  },
+  "APP": {
+   "verdict": "Très porteur",
+   "pourquoi": "Appareillage 15 kV : 52 à 80 semaines de délai contre environ 24 avant la pandémie ; centres de données, stockage, réseau et réindustrialisation tirent la même demande.",
+   "classes": {
+    "scian": "335315 (Canada ; 335313-335314 aux É.-U.)",
+    "naics": "335313, 335314",
+    "nace": "C27.12",
+    "sh": "8535-8537"
+   },
+   "series": [
+    "seg_appareillage_de_distribution",
+    "importations_appareillage",
+    "permis_non_residentiels"
+   ],
+   "a_suivre": "Indice EBCI de la NEMA (États-Unis)"
+  },
+  "ASI": {
+   "verdict": "Porteur",
+   "pourquoi": "Même moteur que les centres de données ; onduleurs de 500 à 1 500 kVA à 30-48 semaines de délai.",
+   "classes": {
+    "scian": "335999",
+    "naics": "335999",
+    "nace": "C27.90",
+    "sh": "850440"
+   },
+   "series": [
+    "seg_alimentation_sans_coupure",
+    "importations_onduleurs"
+   ],
+   "a_suivre": "Annonces de campus de données (indicateur StatCan large : tout « autre matériel électrique »)"
+  },
+  "CMT": {
+   "verdict": "Porteur",
+   "pourquoi": "Raccordement des parcs solaires, du stockage et des centres de données.",
+   "classes": {
+    "scian": "33592",
+    "naics": "335929",
+    "nace": "C27.32",
+    "sh": "8544"
+   },
+   "series": [
+    "seg_fils_et_cables",
+    "importations_cables"
+   ],
+   "a_suivre": "Prix du cuivre (série StatCan = tous fils et câbles, pas seulement moyenne tension)"
+  },
+  "LUM": {
+   "verdict": "Mature",
+   "pourquoi": "Le passage aux DEL est presque terminé ; la NEMA note que la vigueur de nov. 2026 vient de la distribution d'énergie plutôt que de l'éclairage.",
+   "classes": {
+    "scian": "3351",
+    "naics": "3351",
+    "nace": "C27.40",
+    "sh": "9405"
+   },
+   "series": [
+    "seg_eclairage",
+    "importations_luminaires"
+   ],
+   "a_suivre": "Volet éclairage de l'indice NEMA"
+  },
+  "ECL": {
+   "verdict": "Porteur en niche",
+   "pourquoi": "Codes énergétiques et programmes d'efficacité exigent des contrôles ; grands bâtiments commerciaux et institutionnels à moderniser.",
+   "classes": {
+    "scian": "335315 et 334512",
+    "naics": "335314 et 334512",
+    "nace": "C27.33",
+    "sh": "—"
+   },
+   "series": [
+    "seg_eclairage",
+    "permis_non_residentiels"
+   ],
+   "a_suivre": "Subventions d'efficacité (Hydro-Québec, IESO), permis de rénovation ; pas de série publique propre aux contrôles"
+  }
+ },
+ "segments_classes": {
+  "seg_transformateurs": {
+   "nom": "Transformateurs",
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  },
+  "seg_appareillage_de_distribution": {
+   "nom": "Appareillage de distribution",
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  },
+  "seg_alimentation_sans_coupure": {
+   "nom": "Alimentation sans coupure",
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  },
+  "seg_fils_et_cables": {
+   "nom": "Fils et câbles",
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C27",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  },
+  "seg_eclairage": {
+   "nom": "Éclairage",
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C27",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  }
  },
  "sources": {
   "indicateurs": [
