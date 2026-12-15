@@ -416,7 +416,7 @@ def analyser_marche(dossier, code):
         'marche': code, 'genere_le': AUJ.isoformat(), 'donnees': origine,
         'avertissement': ("Données FICTIVES (exemple) : codes, quantités, prix et stocks inventés. Le rythme suit de vraies "
                           "séries publiques du Québec avec 2 à 3 mois de retard, donc le lien avec le marché est construit : "
-                          "seul ton export réel dira s'il tient.") if origine == 'exemple' else None,
+                          "seul ton export réel dira s'il tient.") if origine == 'exemple' else conf.get('note'),
         'periode_debut': periodes[0], 'derniere_periode': periodes[-1], 'horizon_mois': H,
         'methode': (f"Test à origine glissante sur {O} mois : choix du modèle de chaque article sur les {S} premiers, jugement "
                     f"sur les {O - S} derniers (jamais vus au moment du choix). Retenu seulement s'il bat le naïf. Erreur = "
