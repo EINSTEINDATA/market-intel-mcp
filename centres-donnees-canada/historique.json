@@ -1,0 +1,56 @@
+[
+ {
+  "date_maj": "2026-12-15",
+  "id": "capacite_exploitation",
+  "valeur": 2240,
+  "variation": null,
+  "periode": "2026",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "marche": "CDD"
+ },
+ {
+  "date_maj": "2026-12-15",
+  "id": "capacite_construction",
+  "valeur": 3696,
+  "variation": null,
+  "periode": "2026",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "marche": "CDD"
+ },
+ {
+  "date_maj": "2026-12-15",
+  "id": "pointe_quebec",
+  "valeur": 190,
+  "variation": null,
+  "periode": "2026",
+  "source": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees",
+  "marche": "CDD"
+ },
+ {
+  "date_maj": "2026-12-15",
+  "id": "importations_serveurs_ind",
+  "valeur": 4.39,
+  "variation": 52.0,
+  "periode": "2025",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=847150&Reporters=124&Partners=0",
+  "marche": "CDD"
+ },
+ {
+  "date_maj": "2026-12-15",
+  "id": "demandes_alberta",
+  "valeur": 19565,
+  "variation": null,
+  "periode": "2026-07",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "marche": "CDD"
+ },
+ {
+  "date_maj": "2026-12-15",
+  "id": "energie_ontario",
+  "valeur": 4.5,
+  "variation": null,
+  "periode": "2027",
+  "source": "https://themaplemarkets.ca/en/newsroom/ai-data-centres-canada-electricity-grid-2026-hydro-quebec-ieso-aeso",
+  "marche": "CDD"
+ }
+]

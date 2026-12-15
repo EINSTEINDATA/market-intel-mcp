@@ -1,5 +1,16 @@
 [
  {
+  "code": "CDD",
+  "secteur": "ENR",
+  "nom": "Centres de données : électricité et refroidissement",
+  "titre": "Centres de données au Canada : électricité et refroidissement",
+  "geo": "CA",
+  "resume": "Le Canada exploite environ 2,2 GW de centres de données et en construit 3,7 GW de plus (Mordor, 2026). Le frein n'est plus la demande mais le réseau : le Québec exige une autorisation dès 5 MW et Hydro-Québec veut un tarif propre aux centres de données, l'Ontario encadre les branchements depuis le 30 novembre, et le plafond de 1 200 MW de l'Alberta est entièrement alloué. Pour le matériel, chaque projet tire transformateurs, appareillage, ASI et refroidissement, aux délais les plus longs du marché ; les importations de serveurs ont bondi de 52 % en 2025.",
+  "confiance_titre": "",
+  "confiance_note": "",
+  "dossier": "centres-donnees-canada"
+ },
+ {
   "code": "CVC",
   "secteur": "ENR",
   "nom": "Chauffage électrique et CVAC",

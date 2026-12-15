@@ -15,7 +15,8 @@
   "permis_non_residentiels": {
    "libelle": "Valeur des permis de bâtir non résidentiels",
    "marches": [
-    "DME"
+    "DME",
+    "CDD"
    ],
    "classification": {
     "scian": "2362",
@@ -41,7 +42,8 @@
     "DME",
     "SOL",
     "PAP",
-    "CVC"
+    "CVC",
+    "CDD"
    ]
   },
   "production_solaire": {
@@ -194,7 +196,8 @@
   "seg_fabrication_cvac": {
    "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
    "marches": [
-    "CVC"
+    "CVC",
+    "CDD"
    ],
    "classification": {
     "scian": "3334",
@@ -255,7 +258,8 @@
   "seg_transformateurs": {
    "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
    "marches": [
-    "DME"
+    "DME",
+    "CDD"
    ],
    "classification": {
     "scian": "335311",
@@ -266,7 +270,8 @@
   "seg_appareillage_de_distribution": {
    "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
    "marches": [
-    "DME"
+    "DME",
+    "CDD"
    ],
    "classification": {
     "scian": "335315",
@@ -277,7 +282,8 @@
   "seg_alimentation_sans_coupure": {
    "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
    "marches": [
-    "DME"
+    "DME",
+    "CDD"
    ],
    "classification": {
     "scian": "335999",
@@ -310,7 +316,8 @@
   "importations_transformateurs": {
    "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
    "marches": [
-    "DME"
+    "DME",
+    "CDD"
    ],
    "classification": {
     "scian": "335311",
@@ -323,7 +330,8 @@
   "importations_appareillage": {
    "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
    "marches": [
-    "DME"
+    "DME",
+    "CDD"
    ],
    "classification": {
     "scian": "335315",
@@ -336,7 +344,8 @@
   "importations_onduleurs": {
    "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
    "marches": [
-    "DME"
+    "DME",
+    "CDD"
    ],
    "classification": {
     "scian": "335999",
@@ -357,6 +366,45 @@
     "nace": "C274",
     "citi": "2740",
     "sh": "9405"
+   }
+  },
+  "importations_serveurs": {
+   "libelle": "Importations d'unités de traitement, dont les serveurs (SH 847150)",
+   "marches": [
+    "CDD"
+   ],
+   "classification": {
+    "scian": "334110",
+    "naics": "334111",
+    "nace": "C2620",
+    "citi": "2620",
+    "sh": "847150"
+   }
+  },
+  "importations_groupes_electrogenes": {
+   "libelle": "Importations de groupes électrogènes (SH 8502)",
+   "marches": [
+    "CDD"
+   ],
+   "classification": {
+    "scian": "335312",
+    "naics": "335312",
+    "nace": "C2711",
+    "citi": "2710",
+    "sh": "8502"
+   }
+  },
+  "importations_refroidisseurs": {
+   "libelle": "Importations de matériel frigorifique, dont les refroidisseurs (SH 841869)",
+   "marches": [
+    "CDD"
+   ],
+   "classification": {
+    "scian": "333416",
+    "naics": "333415",
+    "nace": "C2825",
+    "citi": "2819",
+    "sh": "841869"
    }
   }
  },
@@ -981,6 +1029,36 @@
    "statut": "testé"
   },
   {
+   "concept": "importations_serveurs",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "847150",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_groupes_electrogenes",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "8502",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_refroidisseurs",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "841869",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
    "concept": "production_papier_indice",
    "pays": "BR",
    "connecteur": "ibge",
@@ -1157,6 +1235,14 @@
    "CA-QC-MTL",
    "CA-QC-QUE",
    "CA-ON-TOR"
+  ],
+  "CDD": [
+   "CA",
+   "CA-QC",
+   "CA-ON",
+   "CA-AB",
+   "CA-BC",
+   "US"
   ]
  }
 }

@@ -16,7 +16,7 @@ avec Claude (agents + MCP).
 | 1. Sources | StatCan (WDS), Eurostat (JSON-stat), US Census (EITS), IBGE Brésil, ONU Comtrade, Banque mondiale, Environnement Canada (degrés-jours) | `mcp-market-intel/connecteurs/` |
 | 2. Accès | Serveur MCP « market-intel-data » : 12 outils (séries, historique long, concordance SCIAN/NAICS/NACE/CITI, ajout de segment, commerce mondial par produit, questions en français) | `mcp-market-intel/server.py` |
 | 3. Structure | Taxonomie secteur › marché › vertical › segment ; géographie ISO 3166 pays › province › ville | `*/fiche-marche.json`, `mcp-market-intel/pays.json` |
-| 4. Fiches de marché | Un dossier par marché : indicateurs, segments, acteurs, signaux, historique, formation, pistes | `distribution-electrique-canada/`, `solaire-stockage-canada/`, `pates-papier-canada/` |
+| 4. Fiches de marché | Un dossier par marché : indicateurs, segments, acteurs, signaux, historique, formation, pistes | `distribution-electrique-canada/`, `solaire-stockage-canada/`, `pates-papier-canada/`, `chauffage-cvac-canada/`, `centres-donnees-canada/` |
 | 5. Assemblage | Fusion des fiches en jeux de données du dashboard | `agent/assembler.py` → `_dashboard/` |
 | 5b. Fiabilité | Score de qualité (0 à 100) sur chaque chiffre, fourchettes à 80 %, explication des pistes par facteur, historique de précision (modèle naïf testé, prévisions suivies) | `agent/fiabilite.py` → `_dashboard/precision.json` |
 | 5c. Prix | Prix en tablette des détaillants, $/W, écart à la médiane de la catégorie, alerte à -5 % (CVC) | `agent/prix.py`, `chauffage-cvac-canada/prix.json` |

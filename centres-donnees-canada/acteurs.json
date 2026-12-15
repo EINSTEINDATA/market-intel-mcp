@@ -1,0 +1,82 @@
+[
+ {
+  "groupe": "Microsoft",
+  "bannieres": "Azure",
+  "presence": "Toronto (Etobicoke, 250 MW en construction), Vaughan, Québec",
+  "fait_recent": "Phase 1 de Vaughan terminée en juillet 2026, équipement et essais jusqu'au début de 2028",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "geo": "CA-ON",
+  "code": "ENR.CDD.HYP",
+  "marche": "CDD"
+ },
+ {
+  "groupe": "Google",
+  "bannieres": "Google Cloud",
+  "presence": "Montréal ; projet au Québec",
+  "fait_recent": "Conteste le tarif CD d'Hydro-Québec et a offert de payer plus pour garantir son approvisionnement (déc. 2026)",
+  "source": "https://canada.constructconnect.com/dcn/news/resource/2026/12/google-offered-to-pay-more-to-lock-in-energy-supply-for-proposed-quebec-data-centre",
+  "geo": "CA-QC",
+  "code": "ENR.CDD.HYP",
+  "marche": "CDD"
+ },
+ {
+  "groupe": "Vantage Data Centers",
+  "bannieres": "QC1, QC2",
+  "presence": "Québec (campus QC2, 86 MW)",
+  "fait_recent": "Plus grande installation en exploitation recensée au Canada",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "geo": "CA-QC-QUE",
+  "code": "ENR.CDD.COL",
+  "marche": "CDD"
+ },
+ {
+  "groupe": "eStruxture",
+  "bannieres": "MTL, TOR, CAL, VAN",
+  "presence": "Montréal, Toronto, Calgary, Vancouver",
+  "fait_recent": "218 MW en exploitation et en projet",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "geo": "CA",
+  "code": "ENR.CDD.COL",
+  "marche": "CDD"
+ },
+ {
+  "groupe": "Cologix",
+  "bannieres": "MTL, TOR, VAN",
+  "presence": "Montréal, Toronto, Vancouver",
+  "fait_recent": "136 MW au Canada",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "geo": "CA",
+  "code": "ENR.CDD.COL",
+  "marche": "CDD"
+ },
+ {
+  "groupe": "Bell Canada",
+  "bannieres": "Bell AI Fabric",
+  "presence": "Colombie-Britannique, Québec",
+  "fait_recent": "314 MW de projets de centres de données IA",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "geo": "CA",
+  "code": "ENR.CDD.IAC",
+  "marche": "CDD"
+ },
+ {
+  "groupe": "Beacon AI Centers",
+  "bannieres": "Indus Data Centre Hub",
+  "presence": "Rocky View County (Alberta)",
+  "fait_recent": "Projet de 1 200 MW, en attente d'accès au réseau (phase 2 de l'AESO)",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "geo": "CA-AB",
+  "code": "ENR.CDD.IAC",
+  "marche": "CDD"
+ },
+ {
+  "groupe": "QScale",
+  "bannieres": "Q01 Lévis",
+  "presence": "Lévis (Québec)",
+  "fait_recent": "60 MW en projet, refroidissement adapté au calcul haute densité",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "geo": "CA-QC-QUE",
+  "code": "ENR.CDD.IAC",
+  "marche": "CDD"
+ }
+]

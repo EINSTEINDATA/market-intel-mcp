@@ -1,0 +1,82 @@
+[
+ {
+  "segment": "Transformateurs et appareillage",
+  "tendance": "En hausse",
+  "detail": "Très porteur : transformateurs à 18-36 mois de délai, appareillage 15 kV à 52-80 semaines. Les usines canadiennes de transformateurs ne suivent pas (-1,6 % sur un an en oct. 2026, StatCan)",
+  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "code": "ENR.CDD.*.TRF",
+  "niveau": "segment",
+  "geo": "CA",
+  "marche": "CDD"
+ },
+ {
+  "segment": "Alimentation sans coupure",
+  "tendance": "En hausse",
+  "detail": "Onduleurs de 500 à 1 500 kVA à 30-48 semaines de délai ; la densité des baies IA augmente la puissance par salle",
+  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "code": "ENR.CDD.*.ASI",
+  "niveau": "segment",
+  "geo": "CA",
+  "marche": "CDD"
+ },
+ {
+  "segment": "Groupes électrogènes",
+  "tendance": "En hausse",
+  "detail": "Secours obligatoire et production sur place encouragée en Ontario et en Alberta ; importations SH 8502 de 0,93 G$ US en 2025 (+3,7 %)",
+  "source": "https://www.legal500.com/intelligence/canada/energy-and-natural-resources/ontarios-data-centre-playbook-and-bill-158-a-new-regime-for-rates-connection-approvals-and-regulatory-oversight",
+  "code": "ENR.CDD.*.GEN",
+  "niveau": "segment",
+  "geo": "CA",
+  "marche": "CDD"
+ },
+ {
+  "segment": "Refroidissement liquide",
+  "tendance": "En hausse",
+  "detail": "Émergent : les campus de calcul IA dépassent ce que l'air peut évacuer ; pas encore de série publique propre",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "code": "ENR.CDD.IAC.LIQ",
+  "niveau": "segment",
+  "geo": "CA",
+  "marche": "CDD"
+ },
+ {
+  "segment": "Refroidissement par air",
+  "tendance": "Stable",
+  "detail": "Importations de matériel frigorifique SH 841869 en baisse (-10 % en 2025) : le marché passe vers le liquide et le refroidissement naturel au Québec",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "code": "ENR.CDD.*.REF",
+  "niveau": "segment",
+  "geo": "CA",
+  "marche": "CDD"
+ },
+ {
+  "segment": "Hyperscale",
+  "tendance": "En hausse",
+  "detail": "Microsoft construit 250 MW à Etobicoke et a terminé la phase 1 de Vaughan en juillet 2026 ; Google négocie son approvisionnement au Québec",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "code": "ENR.CDD.HYP",
+  "niveau": "vertical",
+  "geo": "CA",
+  "marche": "CDD"
+ },
+ {
+  "segment": "Campus de calcul IA",
+  "tendance": "En hausse",
+  "detail": "Projets géants en Alberta (Beacon, 1 200 MW à Rocky View) mais plafond de réseau atteint : l'avenir passe par la production sur place",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "code": "ENR.CDD.IAC",
+  "niveau": "vertical",
+  "geo": "CA",
+  "marche": "CDD"
+ },
+ {
+  "segment": "Colocation",
+  "tendance": "Stable",
+  "detail": "eStruxture (218 MW), Cologix (136 MW), Vantage (86 MW à Québec) : croissance freinée par l'accès au réseau et le futur tarif CD",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "code": "ENR.CDD.COL",
+  "niveau": "vertical",
+  "geo": "CA",
+  "marche": "CDD"
+ }
+]

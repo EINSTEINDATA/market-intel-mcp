@@ -1,0 +1,1994 @@
+[
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 5466580.0,
+  "var_12_mois_pct": 0.7,
+  "var_unite": "%",
+  "ref": "34100292:1.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 5425932.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 3976571.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 4143498.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 4008796.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 3874360.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 7003513.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 4535023.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 4751959.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 10774483.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 5151722.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 4961533.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 4665185.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 5466580.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 1.74268536175708,
+  "var_12_mois_pct": -0.3,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:CA",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 2.32581356612762
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.87346675579731
+   },
+   {
+    "periode": "2015",
+    "valeur": 0.64997101491096
+   },
+   {
+    "periode": "2016",
+    "valeur": 1.03855091989323
+   },
+   {
+    "periode": "2017",
+    "valeur": 3.03383491841392
+   },
+   {
+    "periode": "2018",
+    "valeur": 2.74296341402246
+   },
+   {
+    "periode": "2019",
+    "valeur": 1.90843193887251
+   },
+   {
+    "periode": "2020",
+    "valeur": -5.03823342794087
+   },
+   {
+    "periode": "2021",
+    "valeur": 5.95052804984759
+   },
+   {
+    "periode": "2022",
+    "valeur": 4.69541985045903
+   },
+   {
+    "periode": "2023",
+    "valeur": 1.95308552199025
+   },
+   {
+    "periode": "2024",
+    "valeur": 2.04626605401701
+   },
+   {
+    "periode": "2025",
+    "valeur": 1.74268536175708
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 790391.0,
+  "var_12_mois_pct": 15.4,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 684974.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 661751.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 617948.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 629425.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 614281.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 659523.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 644413.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 644739.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 651343.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 679209.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 619290.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 667702.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 790391.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 209949.0,
+  "var_12_mois_pct": -1.6,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 213293.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 209878.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 202151.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 183825.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 192138.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 223559.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 199630.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 208889.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 222768.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 214686.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 218416.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 244445.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 209949.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 466044.0,
+  "var_12_mois_pct": 4.4,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 446272.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 427119.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 398932.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 377103.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 410583.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 473093.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 474846.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 486465.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 494917.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 468675.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 428975.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 480590.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 466044.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_alimentation_sans_coupure",
+  "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27"
+  },
+  "periode": "2026-09",
+  "valeur": 140729.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.284.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 111371.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 125430.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 172659.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 106831.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 127337.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 148222.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 135837.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 128781.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 132403.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 121636.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 118002.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 140729.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 3133476788.93,
+  "var_12_mois_pct": 7.2,
+  "var_unite": "%",
+  "ref": "HS8504:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1841697605.327
+   },
+   {
+    "periode": "2021",
+    "valeur": 2176431193.792
+   },
+   {
+    "periode": "2022",
+    "valeur": 2593629919.145
+   },
+   {
+    "periode": "2023",
+    "valeur": 2767566973.63
+   },
+   {
+    "periode": "2024",
+    "valeur": 2924358127.315
+   },
+   {
+    "periode": "2025",
+    "valeur": 3133476788.93
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 2521746665.822,
+  "var_12_mois_pct": 2.4,
+  "var_unite": "%",
+  "ref": "HS8537:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1475105889.587
+   },
+   {
+    "periode": "2021",
+    "valeur": 1584734228.441
+   },
+   {
+    "periode": "2022",
+    "valeur": 1947974028.308
+   },
+   {
+    "periode": "2023",
+    "valeur": 2300269299.041
+   },
+   {
+    "periode": "2024",
+    "valeur": 2461853902.179
+   },
+   {
+    "periode": "2025",
+    "valeur": 2521746665.822
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 1981677462.028,
+  "var_12_mois_pct": 2.3,
+  "var_unite": "%",
+  "ref": "HS850440:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1303826552.064
+   },
+   {
+    "periode": "2021",
+    "valeur": 1559969645.27
+   },
+   {
+    "periode": "2022",
+    "valeur": 1812759624.201
+   },
+   {
+    "periode": "2023",
+    "valeur": 1943873730.67
+   },
+   {
+    "periode": "2024",
+    "valeur": 1936893878.037
+   },
+   {
+    "periode": "2025",
+    "valeur": 1981677462.028
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_serveurs",
+  "libelle": "Importations d'unités de traitement, dont les serveurs (SH 847150)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334110",
+   "naics": "334111",
+   "nace": "C2620",
+   "citi": "2620",
+   "sh": "847150"
+  },
+  "periode": "2025",
+  "valeur": 4389909072.223,
+  "var_12_mois_pct": 52.0,
+  "var_unite": "%",
+  "ref": "HS847150:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=847150&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 2132464976.595
+   },
+   {
+    "periode": "2021",
+    "valeur": 2637863898.893
+   },
+   {
+    "periode": "2022",
+    "valeur": 2838984963.657
+   },
+   {
+    "periode": "2023",
+    "valeur": 2514252584.458
+   },
+   {
+    "periode": "2024",
+    "valeur": 2887317863.811
+   },
+   {
+    "periode": "2025",
+    "valeur": 4389909072.223
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_groupes_electrogenes",
+  "libelle": "Importations de groupes électrogènes (SH 8502)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335312",
+   "naics": "335312",
+   "nace": "C2711",
+   "citi": "2710",
+   "sh": "8502"
+  },
+  "periode": "2025",
+  "valeur": 930746930.221,
+  "var_12_mois_pct": 3.7,
+  "var_unite": "%",
+  "ref": "HS8502:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8502&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 745975648.372
+   },
+   {
+    "periode": "2021",
+    "valeur": 1045572801.088
+   },
+   {
+    "periode": "2022",
+    "valeur": 1366478839.947
+   },
+   {
+    "periode": "2023",
+    "valeur": 1331117765.522
+   },
+   {
+    "periode": "2024",
+    "valeur": 897602293.939
+   },
+   {
+    "periode": "2025",
+    "valeur": 930746930.221
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_refroidisseurs",
+  "libelle": "Importations de matériel frigorifique, dont les refroidisseurs (SH 841869)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "333416",
+   "naics": "333415",
+   "nace": "C2825",
+   "citi": "2819",
+   "sh": "841869"
+  },
+  "periode": "2025",
+  "valeur": 581531468.443,
+  "var_12_mois_pct": -10.0,
+  "var_unite": "%",
+  "ref": "HS841869:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841869&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 767861178.17
+   },
+   {
+    "periode": "2021",
+    "valeur": 1014363155.454
+   },
+   {
+    "periode": "2022",
+    "valeur": 763387029.277
+   },
+   {
+    "periode": "2023",
+    "valeur": 732004026.506
+   },
+   {
+    "periode": "2024",
+    "valeur": 645845823.85
+   },
+   {
+    "periode": "2025",
+    "valeur": 581531468.443
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 869112.0,
+  "var_12_mois_pct": -6.7,
+  "var_unite": "%",
+  "ref": "34100292:6.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 931231.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 552348.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 486054.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 538450.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 415111.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 815002.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 1049684.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 788361.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 1436048.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 1053107.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 1075341.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 747537.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 869112.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 230764.0,
+  "var_12_mois_pct": 3.6,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 222793.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 181233.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 155984.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 184203.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 202611.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 198976.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 174548.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 190963.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 178548.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 199528.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 185096.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 177255.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 230764.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 63209.0,
+  "var_12_mois_pct": -8.8,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 69310.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 70101.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 60164.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 51357.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 62468.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 64041.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 55215.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 55101.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 61603.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 65180.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 66944.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 68280.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 63209.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-09",
+  "valeur": 101989.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 119880.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 86729.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 60594.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 64214.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 82041.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 103070.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 90938.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 101989.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "permis_non_residentiels",
+  "libelle": "Valeur des permis de bâtir non résidentiels",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "2362",
+   "naics": "2362",
+   "nace": "F41"
+  },
+  "periode": "2026-10",
+  "valeur": 2886303.0,
+  "var_12_mois_pct": 29.6,
+  "var_unite": "%",
+  "ref": "34100292:7.33.1.1.1.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410029201",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 2227168.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 1664610.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 1908380.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 2219744.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 983736.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 2414769.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 2143184.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 2118030.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 6963244.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 2218330.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 1594022.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 1769148.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 2886303.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 249419.0,
+  "var_12_mois_pct": 27.9,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 195051.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 219809.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 196480.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 166870.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 184753.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 201023.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 218362.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 204652.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 208449.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 232499.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 191040.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 201580.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 249419.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 94967.0,
+  "var_12_mois_pct": 2.9,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 92301.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 93335.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 91417.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 87742.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 85495.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 108934.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 95770.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 102774.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 107604.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 105328.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 99404.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 120296.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 94967.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-09",
+  "valeur": 258938.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 210475.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 253052.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 254145.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 236663.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 252836.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 224367.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 258938.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 171146.0,
+  "var_12_mois_pct": 14.1,
+  "var_unite": "%",
+  "ref": "16100048:9.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 150007.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 140666.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 168561.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 172044.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 133576.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 159019.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 153933.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 141194.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 135109.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 120568.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 117923.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 148788.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 171146.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 47915.0,
+  "var_12_mois_pct": 6.7,
+  "var_unite": "%",
+  "ref": "16100048:9.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 44895.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 25318.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 20842.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 32931.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 35860.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 48010.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 48540.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 50488.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 60881.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 52832.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 46159.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 57853.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 47915.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_fabrication_cvac",
+  "libelle": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3334",
+   "naics": "3334",
+   "nace": "C28"
+  },
+  "periode": "2026-10",
+  "valeur": 55158.0,
+  "var_12_mois_pct": 19.6,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.243.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 46119.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 49430.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 36047.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 49039.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 34039.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 35659.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 36146.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 43373.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 45723.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 53984.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 44294.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 62811.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 55158.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 5735.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2026-07",
+    "valeur": 5647.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 5709.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 5735.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 41179.0,
+  "var_12_mois_pct": 41.6,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 29084.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 45179.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 68165.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 48720.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 49402.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 50700.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 44245.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 44546.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 48222.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 41718.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 41749.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 37343.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 41179.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "US",
+  "pays": "US",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 2.16138195623856,
+  "var_12_mois_pct": -0.6,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:US",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 2.11783009443471
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.52381981757846
+   },
+   {
+    "periode": "2015",
+    "valeur": 2.94555045227337
+   },
+   {
+    "periode": "2016",
+    "valeur": 1.81945147909089
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.45762230126449
+   },
+   {
+    "periode": "2018",
+    "valeur": 2.96650506701943
+   },
+   {
+    "periode": "2019",
+    "valeur": 2.58382533052225
+   },
+   {
+    "periode": "2020",
+    "valeur": -2.081375977796
+   },
+   {
+    "periode": "2021",
+    "valeur": 6.15202247867526
+   },
+   {
+    "periode": "2022",
+    "valeur": 2.52421385073222
+   },
+   {
+    "periode": "2023",
+    "valeur": 2.93436322440155
+   },
+   {
+    "periode": "2024",
+    "valeur": 2.79318715363841
+   },
+   {
+    "periode": "2025",
+    "valeur": 2.16138195623856
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 35389651029.0,
+  "var_12_mois_pct": 18.8,
+  "var_unite": "%",
+  "ref": "HS8504:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 16145717226.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 18972202999.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 23428787974.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 27362750372.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 29793489907.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 35389651029.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 21658562442.0,
+  "var_12_mois_pct": 7.6,
+  "var_unite": "%",
+  "ref": "HS8537:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 12445254963.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 14242553385.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 16348272548.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 18882035098.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 20128450254.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 21658562442.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 18164939378.0,
+  "var_12_mois_pct": 4.1,
+  "var_unite": "%",
+  "ref": "HS850440:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 10961650433.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 13225373551.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 16080921552.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 17950900157.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 17447188773.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 18164939378.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_serveurs",
+  "libelle": "Importations d'unités de traitement, dont les serveurs (SH 847150)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334110",
+   "naics": "334111",
+   "nace": "C2620",
+   "citi": "2620",
+   "sh": "847150"
+  },
+  "periode": "2025",
+  "valeur": 164570065539.0,
+  "var_12_mois_pct": 165.7,
+  "var_unite": "%",
+  "ref": "HS847150:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=847150&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 32063649488.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 32735014344.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 42673645112.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 37058766568.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 61929248987.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 164570065539.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_groupes_electrogenes",
+  "libelle": "Importations de groupes électrogènes (SH 8502)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335312",
+   "naics": "335312",
+   "nace": "C2711",
+   "citi": "2710",
+   "sh": "8502"
+  },
+  "periode": "2025",
+  "valeur": 2762315590.0,
+  "var_12_mois_pct": 55.9,
+  "var_unite": "%",
+  "ref": "HS8502:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8502&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1966951462.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 2045722537.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 2643386156.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 1976059719.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 1772072409.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 2762315590.0
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_refroidisseurs",
+  "libelle": "Importations de matériel frigorifique, dont les refroidisseurs (SH 841869)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "333416",
+   "naics": "333415",
+   "nace": "C2825",
+   "citi": "2819",
+   "sh": "841869"
+  },
+  "periode": "2025",
+  "valeur": 3755495174.0,
+  "var_12_mois_pct": 33.7,
+  "var_unite": "%",
+  "ref": "HS841869:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841869&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1733173823.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 2456537295.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 2283448458.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 2420838235.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 2808741486.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 3755495174.0
+   }
+  ]
+ }
+]

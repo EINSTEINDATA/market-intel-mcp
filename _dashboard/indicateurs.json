@@ -1,5 +1,203 @@
 [
  {
+  "id": "capacite_exploitation",
+  "indicateur": "Capacité des centres de données en exploitation",
+  "valeur": 2240,
+  "unite": "MW",
+  "variation": null,
+  "comparaison": "2026",
+  "periode": "2026",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "carte": 1,
+  "libelle": "Capacité en exploitation · 2026",
+  "unite_aff": "MW",
+  "fmt": "d",
+  "unite_var": " %",
+  "note": "Estimation DCI (Mordor). DC Market Insights recense 822 MW : les inventaires varient du simple au triple",
+  "nature": "estimation",
+  "code": "ENR.CDD",
+  "geo": "CA",
+  "marche": "CDD",
+  "qualite": {
+   "score": 51,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 1568.0,
+   "haut": 2912.0,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
+  }
+ },
+ {
+  "id": "capacite_construction",
+  "indicateur": "Capacité en construction",
+  "valeur": 3696,
+  "unite": "MW",
+  "variation": null,
+  "comparaison": "2026",
+  "periode": "2026",
+  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "carte": 2,
+  "libelle": "En construction · 2026",
+  "unite_aff": "MW",
+  "fmt": "d",
+  "unite_var": " %",
+  "note": "Et 6 292 MW annoncés d'ici 2032 ; Ontario 1 507 MW en chantier",
+  "nature": "estimation",
+  "code": "ENR.CDD",
+  "geo": "CA",
+  "marche": "CDD",
+  "qualite": {
+   "score": 51,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "estimation (modèle ou compilation)"
+   ]
+  },
+  "fourchette": {
+   "bas": 2587.0,
+   "haut": 4805.0,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
+  }
+ },
+ {
+  "id": "pointe_quebec",
+  "indicateur": "Pointe des centres de données au Québec (tarif CD)",
+  "valeur": 190,
+  "unite": "MW",
+  "variation": null,
+  "comparaison": "vers ~1 000 MW en 2035",
+  "periode": "2026",
+  "source": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees",
+  "carte": 3,
+  "libelle": "Pointe au Québec · 2026",
+  "unite_aff": "MW",
+  "fmt": "d",
+  "unite_var": " %",
+  "note": "Hydro-Québec : environ 1 000 MW d'ici 2035, soit 5 fois plus",
+  "nature": "mesure",
+  "code": "ENR.CDD",
+  "geo": "CA-QC",
+  "marche": "CDD",
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "id": "importations_serveurs_ind",
+  "indicateur": "Importations canadiennes de serveurs (SH 847150)",
+  "valeur": 4.39,
+  "unite": "G$ US",
+  "variation": 52.0,
+  "comparaison": "vs 2024",
+  "periode": "2025",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=847150&Reporters=124&Partners=0",
+  "carte": 4,
+  "libelle": "Importations de serveurs · 2025",
+  "unite_aff": "G$ US",
+  "fmt": ",.1f",
+  "unite_var": " %",
+  "note": "Indicateur avancé : les serveurs arrivent avant la mise en service",
+  "nature": "mesure",
+  "code": "ENR.CDD",
+  "geo": "CA",
+  "marche": "CDD",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "id": "demandes_alberta",
+  "indicateur": "Demandes de branchement de centres de données en Alberta",
+  "valeur": 19565,
+  "unite": "MW",
+  "variation": null,
+  "comparaison": "vs plafond de 1 200 MW",
+  "periode": "2026-07",
+  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "carte": null,
+  "libelle": "Demandes en Alberta",
+  "unite_aff": "MW",
+  "fmt": "d",
+  "unite_var": " %",
+  "note": "Plafond intérimaire de 1 200 MW entièrement alloué",
+  "nature": "mesure",
+  "code": "ENR.CDD",
+  "geo": "CA-AB",
+  "marche": "CDD",
+  "qualite": {
+   "score": 52,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée de moins de 6 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "id": "energie_ontario",
+  "indicateur": "Énergie des centres de données en Ontario (prévision IESO)",
+  "valeur": 4.5,
+  "unite": "TWh",
+  "variation": null,
+  "comparaison": "2027 ; 22,6 TWh en 2050",
+  "periode": "2027",
+  "source": "https://themaplemarkets.ca/en/newsroom/ai-data-centres-canada-electricity-grid-2026-hydro-quebec-ieso-aeso",
+  "carte": null,
+  "libelle": "Ontario, prévision 2027",
+  "unite_aff": "TWh",
+  "fmt": ",.1f",
+  "unite_var": " %",
+  "note": "Perspective de planification annuelle 2026 de l'IESO",
+  "nature": "prevision",
+  "code": "ENR.CDD",
+  "geo": "CA-ON",
+  "marche": "CDD",
+  "qualite": {
+   "score": 49,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "prévision"
+   ]
+  },
+  "fourchette": {
+   "bas": 3.1,
+   "haut": 5.9,
+   "niveau": 80,
+   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
+  }
+ },
+ {
   "id": "mises_chantier",
   "indicateur": "Logements mis en chantier (centres de 10 000 hab. et plus)",
   "valeur": 21059,
