@@ -133,8 +133,17 @@ def indices_saison(series, t, debut):
         mm = (sum(w[1:-1]) + (w[0] + w[-1]) / 2) / 12
         if mm > 0:
             ratios[(s + debut_mois[0]) % 12].append(tot[s] / mm)
-    if sum(len(r) for r in ratios) < 12 or any(not r for r in ratios):
-        return [1.0] * 12
+    if any(not r for r in ratios):
+        # Historique trop court pour une moyenne mobile centrée (moins de 3 ans) : ratio de chaque mois à la
+        # moyenne des 12 derniers mois connus, moins précis mais utilisable dès 12 mois
+        ratios = [[] for _ in range(12)]
+        for s in range(debut + 11, t + 1):
+            mm = moy(tot[s - 11:s + 1])
+            if mm > 0:
+                ratios[(s + debut_mois[0]) % 12].append(tot[s] / mm)
+        ratios = [r if r else [1.0] for r in ratios]
+        if t - debut < 11:
+            return [1.0] * 12
     idx = [moy(r) for r in ratios]
     k = 12 / sum(idx)
     return [i * k for i in idx]
@@ -229,6 +238,9 @@ def wape(paires):
 def analyser_marche(dossier, code):
     conf = json.load(open(os.path.join(dossier, 'ventes-articles', 'config.json')))
     ventes, cat, origine, src = lire(dossier, conf)
+    fc = os.path.join(src, 'config.json')  # réglages propres à l'export (ex. historique plus court), facultatif
+    if origine == 'prive' and os.path.exists(fc):
+        conf = {**conf, **json.load(open(fc))}
     toutes = sorted({p for v in ventes.values() for p in v['q']})
     periodes = [toutes[0]]
     while periodes[-1] < toutes[-1]:
@@ -269,7 +281,8 @@ def analyser_marche(dossier, code):
     noms = json.load(open(ff)).get('segments', {}) if os.path.exists(ff) else {}
     fams = {}
     for f in sorted({r['famille'] for r in arts.values()}):
-        concept = conf.get('moteurs_familles', {}).get(f)
+        mf = conf.get('moteurs_familles', {})
+        concept = mf.get(f, mf.get('_defaut'))
         regs = [r['region'] for r in arts.values() if r['famille'] == f]
         geo = max(set(regs), key=regs.count)
         el, g = elan_de(concept, geo) if concept else ([None] * n, None)
@@ -403,7 +416,7 @@ def analyser_marche(dossier, code):
         'marche': code, 'genere_le': AUJ.isoformat(), 'donnees': origine,
         'avertissement': ("Données FICTIVES (exemple) : codes, quantités, prix et stocks inventés. Le rythme suit de vraies "
                           "séries publiques du Québec avec 2 à 3 mois de retard, donc le lien avec le marché est construit : "
-                          "seul ton export réel dira s'il tient.") if origine == 'exemple' else None,
+                          "seul ton export réel dira s'il tient.") if origine == 'exemple' else conf.get('note'),
         'periode_debut': periodes[0], 'derniere_periode': periodes[-1], 'horizon_mois': H,
         'methode': (f"Test à origine glissante sur {O} mois : choix du modèle de chaque article sur les {S} premiers, jugement "
                     f"sur les {O - S} derniers (jamais vus au moment du choix). Retenu seulement s'il bat le naïf. Erreur = "
