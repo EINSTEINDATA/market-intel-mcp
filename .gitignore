@@ -3,3 +3,7 @@ __pycache__/
 .env
 .census_key
 _installation/market-intel.zip
+
+# Ventes réelles par article (export ERP) : jamais sur GitHub
+**/ventes-articles/prive/
+_dashboard/*-prive.json

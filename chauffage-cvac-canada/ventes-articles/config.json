@@ -1,0 +1,45 @@
+{
+ "_lisez_moi": "Prévision à l'article (agent/prevision_articles.py). Dépose ton export ERP dans prive/ (ignoré par git, jamais publié) : ventes.csv et, si possible, catalogue.csv. Sans prive/, le moteur tourne sur exemple/ (données fictives). Si les en-têtes de ton ERP sont différents, indique-les dans colonnes.",
+ "dossier_prive": "prive",
+ "dossier_exemple": "exemple",
+ "colonnes": {
+  "ventes": {
+   "periode": "periode",
+   "article": "article",
+   "quantite": "quantite",
+   "ventes_cad": "ventes_cad",
+   "region": "region"
+  },
+  "catalogue": {
+   "article": "article",
+   "description": "description",
+   "famille": "famille",
+   "prix_liste_cad": "prix_liste_cad",
+   "stock_actuel": "stock_actuel",
+   "delai_semaines": "delai_semaines"
+  }
+ },
+ "separateur": ",",
+ "region_par_defaut": "CA-QC",
+ "horizon_mois": 6,
+ "origines_test": 18,
+ "origines_selection": 9,
+ "niveau_fourchette": 80,
+ "delai_publication_mois": 2,
+ "moteurs_familles": {
+  "RSI": "mises_en_chantier",
+  "CTL": "mises_en_chantier",
+  "CON": "mises_en_chantier",
+  "CAB": "mises_en_chantier",
+  "FRN": "mises_en_chantier",
+  "APP": "mises_en_chantier",
+  "MSP": "seg_fabrication_cvac",
+  "TPC": "seg_fabrication_cvac",
+  "VRC": "seg_fabrication_cvac",
+  "CND": "seg_fabrication_cvac"
+ },
+ "moteurs_libelles": {
+  "mises_en_chantier": "Mises en chantier (SCHL, via Statistique Canada)",
+  "seg_fabrication_cvac": "Ventes des fabricants d'appareils CVAC (Statistique Canada)"
+ }
+}
