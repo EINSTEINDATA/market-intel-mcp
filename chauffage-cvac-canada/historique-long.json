@@ -1,0 +1,4669 @@
+{
+ "collecte_le": "2026-12-15",
+ "series": {
+  "seg_fabrication_cvac|CA": {
+   "unite": "k$",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+   "points": [
+    {
+     "periode": "2014-11",
+     "valeur": 269969.0
+    },
+    {
+     "periode": "2014-12",
+     "valeur": 259670.0
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 237707.0
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 245149.0
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 282709.0
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 276611.0
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 267021.0
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 276039.0
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 251738.0
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 254754.0
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 291865.0
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 304805.0
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 284540.0
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 249292.0
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 262040.0
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 267015.0
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 303790.0
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 286408.0
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 278791.0
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 316105.0
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 264316.0
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 296734.0
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 315927.0
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 305714.0
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 329463.0
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 284346.0
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 277950.0
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 277703.0
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 332506.0
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 298499.0
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 345507.0
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 337392.0
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 292804.0
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 329549.0
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 325472.0
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 357064.0
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 353238.0
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 309998.0
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 243162.0
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 303329.0
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 292553.0
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 322266.0
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 392847.0
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 330604.0
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 335127.0
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 359182.0
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 368006.0
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 408252.0
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 408841.0
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 321653.0
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 330355.0
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 338409.0
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 340893.0
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 341413.0
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 411422.0
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 328957.0
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 355513.0
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 386514.0
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 390912.0
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 414325.0
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 370252.0
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 344662.0
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 362692.0
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 329497.0
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 325745.0
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 250746.0
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 290520.0
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 367846.0
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 376573.0
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 362431.0
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 421699.0
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 428801.0
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 416648.0
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 393327.0
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 409598.0
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 411817.0
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 486754.0
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 427950.0
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 447746.0
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 423383.0
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 412027.0
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 440528.0
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 473732.0
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 458571.0
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 476392.0
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 461830.0
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 389980.0
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 428501.0
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 505227.0
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 404912.0
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 439220.0
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 453789.0
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 377189.0
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 486878.0
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 518075.0
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 511346.0
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 559303.0
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 472134.0
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 508491.0
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 534987.0
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 598387.0
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 454035.0
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 597650.0
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 538025.0
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 501728.0
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 562487.0
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 559596.0
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 595302.0
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 627993.0
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 485461.0
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 596721.0
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 552605.0
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 561793.0
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 582202.0
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 580093.0
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 529229.0
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 497602.0
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 536234.0
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 556122.0
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 645426.0
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 649739.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 565013.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 576000.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 585686.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 670316.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 621518.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 601583.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 534549.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 569025.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 670796.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 624454.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 684974.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 661751.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 617948.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 629425.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 614281.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 659523.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 644413.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 644739.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 651343.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 679209.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 619290.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 667702.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 790391.0
+    }
+   ]
+  },
+  "mises_en_chantier|CA": {
+   "unite": "logements",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+   "points": [
+    {
+     "periode": "2014-11",
+     "valeur": 15815.0
+    },
+    {
+     "periode": "2014-12",
+     "valeur": 13261.0
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 11528.0
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 9026.0
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 13045.0
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 14177.0
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 17128.0
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 17082.0
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 16320.0
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 17279.0
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 19165.0
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 16017.0
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 17550.0
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 13280.0
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 9712.0
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 13024.0
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 12909.0
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 14478.0
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 16053.0
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 18648.0
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 16496.0
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 14514.0
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 18423.0
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 15583.0
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 15056.0
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 15751.0
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 12342.0
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 12308.0
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 16127.0
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 16197.0
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 16283.0
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 18161.0
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 18972.0
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 17822.0
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 18784.0
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 17983.0
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 20511.0
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 16884.0
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 13126.0
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 14700.0
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 14279.0
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 15973.0
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 15993.0
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 20962.0
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 16777.0
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 15671.0
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 16739.0
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 17183.0
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 18353.0
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 16956.0
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 12456.0
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 10264.0
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 12852.0
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 18167.0
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 16409.0
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 21549.0
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 18123.0
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 17763.0
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 19186.0
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 17067.0
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 17114.0
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 15779.0
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 12111.0
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 13229.0
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 12830.0
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 12658.0
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 16027.0
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 18840.0
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 20233.0
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 20550.0
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 18188.0
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 18314.0
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 21344.0
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 17799.0
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 17127.0
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 15677.0
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 21698.0
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 20801.0
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 22110.0
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 23587.0
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 21629.0
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 19541.0
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 20210.0
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 18941.0
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 25014.0
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 17806.0
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 13402.0
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 15465.0
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 16116.0
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 20887.0
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 23110.0
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 23663.0
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 22246.0
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 20796.0
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 24104.0
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 21157.0
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 21278.0
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 18366.0
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 13224.0
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 15828.0
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 14761.0
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 20286.0
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 15659.0
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 23572.0
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 20487.0
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 19503.0
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 22239.0
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 22164.0
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 17197.0
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 18593.0
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 14944.0
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 17513.0
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 17111.0
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 18561.0
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 21834.0
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 20530.0
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 22680.0
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 16844.0
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 18880.0
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 19764.0
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 22504.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 16532.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 15957.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 14420.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 14925.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 21938.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 23879.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 23292.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 23135.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 18112.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 22375.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 19806.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 22616.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 20716.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 16475.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 16333.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 16398.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 21389.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 22157.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 20265.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 19600.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 18363.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 19984.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 21059.0
+    }
+   ]
+  },
+  "ipc_electricite|CA": {
+   "unite": "indice",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+   "points": [
+    {
+     "periode": "2014-12",
+     "valeur": 140.3
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 141.1
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 140.3
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 139.3
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 140.7
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 142.3
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 141.8
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 145.2
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 145.0
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 143.6
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 144.2
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 145.5
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 145.7
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 149.5
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 149.1
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 149.8
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 149.8
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 151.4
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 151.6
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 153.1
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 153.1
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 152.1
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 151.8
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 150.6
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 150.9
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 148.4
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 147.9
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 147.4
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 147.9
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 143.0
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 143.5
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 139.1
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 139.4
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 139.0
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 139.1
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 138.9
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 139.3
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 141.0
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 141.0
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 141.1
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 143.4
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 141.9
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 142.1
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 143.7
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 143.7
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 143.7
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 143.9
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 143.6
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 144.3
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 145.2
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 145.1
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 144.2
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 144.6
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 145.1
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 145.2
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 145.9
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 146.0
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 146.0
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 146.3
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 147.6
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 148.6
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 148.5
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 148.9
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 145.1
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 138.6
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 138.4
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 145.5
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 147.1
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 147.1
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 148.2
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 146.5
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 146.8
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 147.9
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 141.9
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 144.3
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 148.0
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 149.6
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 148.3
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 147.8
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 150.8
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 152.2
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 151.0
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 150.8
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 151.9
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 153.5
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 154.5
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 156.1
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 153.8
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 155.1
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 155.1
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 156.1
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 152.7
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 154.1
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 153.3
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 155.5
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 154.4
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 157.4
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 152.5
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 152.5
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 157.3
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 161.9
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 163.7
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 165.1
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 170.6
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 173.1
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 170.3
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 165.9
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 167.1
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 167.7
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 169.4
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 168.8
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 167.5
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 169.8
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 168.9
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 169.0
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 169.2
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 170.1
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 169.3
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 169.2
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 169.1
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 169.6
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 169.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 168.9
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 168.9
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 171.4
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 171.2
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 171.8
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 172.2
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 172.4
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 172.3
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 172.3
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 174.9
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 175.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 175.4
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 175.8
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 175.6
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 177.3
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 177.6
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 177.6
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 178.4
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 178.4
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 178.5
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 178.4
+    },
+    {
+     "periode": "2026-11",
+     "valeur": 180.9
+    }
+   ]
+  },
+  "ipc_gaz_naturel|CA": {
+   "unite": "indice",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+   "points": [
+    {
+     "periode": "2014-12",
+     "valeur": 124.4
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 125.5
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 123.5
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 124.2
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 114.3
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 112.1
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 115.7
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 116.9
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 118.9
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 120.5
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 111.6
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 109.2
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 108.4
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 102.1
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 104.6
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 102.6
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 99.7
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 99.6
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 101.2
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 104.9
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 107.1
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 107.1
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 107.8
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 109.0
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 107.1
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 118.0
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 115.0
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 113.4
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 114.9
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 113.2
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 111.3
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 115.1
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 116.3
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 113.8
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 112.0
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 112.4
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 113.7
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 114.5
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 115.9
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 113.2
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 109.6
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 107.0
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 106.0
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 108.5
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 107.7
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 107.9
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 107.6
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 109.9
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 109.0
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 111.9
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 113.2
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 117.5
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 120.8
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 119.4
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 111.7
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 112.0
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 114.0
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 114.2
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 111.1
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 113.1
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 114.4
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 114.0
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 113.9
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 111.7
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 113.8
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 115.4
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 115.1
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 112.7
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 113.5
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 116.2
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 124.0
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 127.3
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 125.8
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 124.0
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 123.9
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 127.5
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 131.7
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 134.5
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 134.7
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 133.7
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 134.8
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 135.1
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 147.2
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 151.4
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 150.5
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 149.7
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 151.3
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 151.3
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 160.9
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 165.0
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 169.7
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 190.7
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 183.5
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 185.1
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 184.4
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 187.3
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 188.3
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 184.0
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 175.8
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 171.5
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 162.3
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 159.3
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 159.8
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 160.7
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 163.2
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 161.4
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 160.2
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 160.8
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 161.0
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 153.8
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 159.1
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 153.5
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 154.1
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 153.2
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 152.0
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 151.6
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 151.6
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 152.3
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 148.6
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 151.7
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 152.1
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 161.2
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 162.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 163.3
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 132.4
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 132.3
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 130.5
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 140.5
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 139.7
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 138.6
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 123.3
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 126.7
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 128.9
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 136.6
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 134.3
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 133.8
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 129.2
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 126.7
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 129.5
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 130.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 130.3
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 129.2
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 129.3
+    },
+    {
+     "periode": "2026-11",
+     "valeur": 129.8
+    }
+   ]
+  },
+  "seg_fabrication_cvac|CA-QC": {
+   "unite": "k$",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+   "points": [
+    {
+     "periode": "2014-11",
+     "valeur": 80032.0
+    },
+    {
+     "periode": "2014-12",
+     "valeur": 86285.0
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 72620.0
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 80898.0
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 91781.0
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 84469.0
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 84931.0
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 84875.0
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 76985.0
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 87288.0
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 92771.0
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 102222.0
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 92986.0
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 82890.0
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 85976.0
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 84905.0
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 91679.0
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 80240.0
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 77913.0
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 88462.0
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 79404.0
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 80023.0
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 95564.0
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 88939.0
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 97928.0
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 82113.0
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 79172.0
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 77978.0
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 85278.0
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 70096.0
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 77973.0
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 75649.0
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 66900.0
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 69458.0
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 70228.0
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 80031.0
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 80979.0
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 71664.0
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 64983.0
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 84495.0
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 80681.0
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 91711.0
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 93166.0
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 100817.0
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 81363.0
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 92436.0
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 95640.0
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 114955.0
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 106791.0
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 84380.0
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 105081.0
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 95723.0
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 93965.0
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 95281.0
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 107557.0
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 91182.0
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 98868.0
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 121578.0
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 130489.0
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 127008.0
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 110743.0
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 103542.0
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 117832.0
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 101318.0
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 87355.0
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 42475.0
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 61867.0
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 90601.0
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 90272.0
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 107695.0
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 118499.0
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 113373.0
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 114359.0
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 108694.0
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 114585.0
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 120528.0
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 127160.0
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 109004.0
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 100699.0
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 110311.0
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 105404.0
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 126271.0
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 130233.0
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 119488.0
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 110960.0
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 131406.0
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 128833.0
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 116371.0
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 139524.0
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 121703.0
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 130565.0
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 116406.0
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 90041.0
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 122404.0
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 137377.0
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 161886.0
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 169651.0
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 153502.0
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 174675.0
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 197196.0
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 170618.0
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 145156.0
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 174849.0
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 139299.0
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 151062.0
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 162295.0
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 164588.0
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 192994.0
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 224152.0
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 137173.0
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 233785.0
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 186203.0
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 172165.0
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 177251.0
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 184480.0
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 152674.0
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 144053.0
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 169292.0
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 183261.0
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 195533.0
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 218160.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 186496.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 169197.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 195599.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 213143.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 231481.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 178358.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 140357.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 163454.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 241022.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 185272.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 222793.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 181233.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 155984.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 184203.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 202611.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 198976.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 174548.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 190963.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 178548.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 199528.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 185096.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 177255.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 230764.0
+    }
+   ]
+  },
+  "mises_en_chantier|CA-QC": {
+   "unite": "logements",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
+   "points": [
+    {
+     "periode": "2014-11",
+     "valeur": 3844.0
+    },
+    {
+     "periode": "2014-12",
+     "valeur": 2589.0
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 1300.0
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 982.0
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 1730.0
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 2470.0
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 3266.0
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 3450.0
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 3570.0
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 2409.0
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 4597.0
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 2874.0
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 2894.0
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 3487.0
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 1441.0
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 1826.0
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 1820.0
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 2552.0
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 3580.0
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 3222.0
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 2486.0
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 2097.0
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 4722.0
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 2757.0
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 2844.0
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 3181.0
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 1404.0
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 2148.0
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 3337.0
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 3135.0
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 2964.0
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 3449.0
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 3403.0
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 2618.0
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 4963.0
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 4595.0
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 4064.0
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 4643.0
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 1522.0
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 2480.0
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 2837.0
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 4232.0
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 3381.0
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 4865.0
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 2841.0
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 1854.0
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 4171.0
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 4057.0
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 3957.0
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 4624.0
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 1737.0
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 1871.0
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 3885.0
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 4157.0
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 4157.0
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 5274.0
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 3847.0
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 3072.0
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 4001.0
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 4689.0
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 3665.0
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 3179.0
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 3148.0
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 2510.0
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 2827.0
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 5319.0
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 5883.0
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 4770.0
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 3656.0
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 4981.0
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 4466.0
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 5136.0
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 4536.0
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 4509.0
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 4137.0
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 4395.0
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 5682.0
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 5074.0
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 6431.0
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 4980.0
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 3015.0
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 5360.0
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 4810.0
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 5298.0
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 3618.0
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 3734.0
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 2568.0
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 3981.0
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 5474.0
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 5656.0
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 5199.0
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 4383.0
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 3052.0
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 3693.0
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 4776.0
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 3869.0
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 2010.0
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 1940.0
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 2338.0
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 1800.0
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 2758.0
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 1977.0
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 2897.0
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 2707.0
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 3038.0
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 4356.0
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 3662.0
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 2390.0
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 2727.0
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 2585.0
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 1919.0
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 2253.0
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 2629.0
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 4798.0
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 4995.0
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 2927.0
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 2726.0
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 3957.0
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 4213.0
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 5578.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 2641.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 4197.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 2381.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 3559.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 4288.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 6572.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 4858.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 4422.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 2904.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 4601.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 5926.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 6537.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 3975.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 2909.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 2795.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 5505.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 4696.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 5656.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 4763.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 5134.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 3720.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 3893.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 6511.0
+    }
+   ]
+  },
+  "ipc_electricite|CA-QC": {
+   "unite": "indice",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+   "points": [
+    {
+     "periode": "2014-12",
+     "valeur": 120.2
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 120.2
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 120.2
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 120.2
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 122.9
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 123.6
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 118.5
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 123.2
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 126.9
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 134.6
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 137.8
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 137.8
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 137.8
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 137.8
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 137.8
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 137.8
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 137.8
+    },
+    {
+     "periode": "2026-11",
+     "valeur": 137.8
+    }
+   ]
+  },
+  "ipc_gaz_naturel|CA-QC": {
+   "unite": "indice",
+   "agence": "Statistique Canada",
+   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000401",
+   "points": [
+    {
+     "periode": "2014-12",
+     "valeur": 113.3
+    },
+    {
+     "periode": "2015-01",
+     "valeur": 115.9
+    },
+    {
+     "periode": "2015-02",
+     "valeur": 114.2
+    },
+    {
+     "periode": "2015-03",
+     "valeur": 113.2
+    },
+    {
+     "periode": "2015-04",
+     "valeur": 111.5
+    },
+    {
+     "periode": "2015-05",
+     "valeur": 110.5
+    },
+    {
+     "periode": "2015-06",
+     "valeur": 111.3
+    },
+    {
+     "periode": "2015-07",
+     "valeur": 111.0
+    },
+    {
+     "periode": "2015-08",
+     "valeur": 110.5
+    },
+    {
+     "periode": "2015-09",
+     "valeur": 110.8
+    },
+    {
+     "periode": "2015-10",
+     "valeur": 109.0
+    },
+    {
+     "periode": "2015-11",
+     "valeur": 107.9
+    },
+    {
+     "periode": "2015-12",
+     "valeur": 107.6
+    },
+    {
+     "periode": "2016-01",
+     "valeur": 106.6
+    },
+    {
+     "periode": "2016-02",
+     "valeur": 108.0
+    },
+    {
+     "periode": "2016-03",
+     "valeur": 106.3
+    },
+    {
+     "periode": "2016-04",
+     "valeur": 104.4
+    },
+    {
+     "periode": "2016-05",
+     "valeur": 104.6
+    },
+    {
+     "periode": "2016-06",
+     "valeur": 105.2
+    },
+    {
+     "periode": "2016-07",
+     "valeur": 105.2
+    },
+    {
+     "periode": "2016-08",
+     "valeur": 106.5
+    },
+    {
+     "periode": "2016-09",
+     "valeur": 106.2
+    },
+    {
+     "periode": "2016-10",
+     "valeur": 107.2
+    },
+    {
+     "periode": "2016-11",
+     "valeur": 107.4
+    },
+    {
+     "periode": "2016-12",
+     "valeur": 107.4
+    },
+    {
+     "periode": "2017-01",
+     "valeur": 109.9
+    },
+    {
+     "periode": "2017-02",
+     "valeur": 108.7
+    },
+    {
+     "periode": "2017-03",
+     "valeur": 107.6
+    },
+    {
+     "periode": "2017-04",
+     "valeur": 107.4
+    },
+    {
+     "periode": "2017-05",
+     "valeur": 108.6
+    },
+    {
+     "periode": "2017-06",
+     "valeur": 108.3
+    },
+    {
+     "periode": "2017-07",
+     "valeur": 107.4
+    },
+    {
+     "periode": "2017-08",
+     "valeur": 106.9
+    },
+    {
+     "periode": "2017-09",
+     "valeur": 106.5
+    },
+    {
+     "periode": "2017-10",
+     "valeur": 107.1
+    },
+    {
+     "periode": "2017-11",
+     "valeur": 106.3
+    },
+    {
+     "periode": "2017-12",
+     "valeur": 106.9
+    },
+    {
+     "periode": "2018-01",
+     "valeur": 106.5
+    },
+    {
+     "periode": "2018-02",
+     "valeur": 106.5
+    },
+    {
+     "periode": "2018-03",
+     "valeur": 105.8
+    },
+    {
+     "periode": "2018-04",
+     "valeur": 104.7
+    },
+    {
+     "periode": "2018-05",
+     "valeur": 104.5
+    },
+    {
+     "periode": "2018-06",
+     "valeur": 104.6
+    },
+    {
+     "periode": "2018-07",
+     "valeur": 105.4
+    },
+    {
+     "periode": "2018-08",
+     "valeur": 105.2
+    },
+    {
+     "periode": "2018-09",
+     "valeur": 105.9
+    },
+    {
+     "periode": "2018-10",
+     "valeur": 106.8
+    },
+    {
+     "periode": "2018-11",
+     "valeur": 107.4
+    },
+    {
+     "periode": "2018-12",
+     "valeur": 110.7
+    },
+    {
+     "periode": "2019-01",
+     "valeur": 115.3
+    },
+    {
+     "periode": "2019-02",
+     "valeur": 113.5
+    },
+    {
+     "periode": "2019-03",
+     "valeur": 112.0
+    },
+    {
+     "periode": "2019-04",
+     "valeur": 110.8
+    },
+    {
+     "periode": "2019-05",
+     "valeur": 109.8
+    },
+    {
+     "periode": "2019-06",
+     "valeur": 109.8
+    },
+    {
+     "periode": "2019-07",
+     "valeur": 108.7
+    },
+    {
+     "periode": "2019-08",
+     "valeur": 108.2
+    },
+    {
+     "periode": "2019-09",
+     "valeur": 108.1
+    },
+    {
+     "periode": "2019-10",
+     "valeur": 106.7
+    },
+    {
+     "periode": "2019-11",
+     "valeur": 104.5
+    },
+    {
+     "periode": "2019-12",
+     "valeur": 99.3
+    },
+    {
+     "periode": "2020-01",
+     "valeur": 98.7
+    },
+    {
+     "periode": "2020-02",
+     "valeur": 98.1
+    },
+    {
+     "periode": "2020-03",
+     "valeur": 97.4
+    },
+    {
+     "periode": "2020-04",
+     "valeur": 96.1
+    },
+    {
+     "periode": "2020-05",
+     "valeur": 97.0
+    },
+    {
+     "periode": "2020-06",
+     "valeur": 97.9
+    },
+    {
+     "periode": "2020-07",
+     "valeur": 96.8
+    },
+    {
+     "periode": "2020-08",
+     "valeur": 96.9
+    },
+    {
+     "periode": "2020-09",
+     "valeur": 97.7
+    },
+    {
+     "periode": "2020-10",
+     "valeur": 99.2
+    },
+    {
+     "periode": "2020-11",
+     "valeur": 99.0
+    },
+    {
+     "periode": "2020-12",
+     "valeur": 99.3
+    },
+    {
+     "periode": "2021-01",
+     "valeur": 97.9
+    },
+    {
+     "periode": "2021-02",
+     "valeur": 98.3
+    },
+    {
+     "periode": "2021-03",
+     "valeur": 100.1
+    },
+    {
+     "periode": "2021-04",
+     "valeur": 99.8
+    },
+    {
+     "periode": "2021-05",
+     "valeur": 99.7
+    },
+    {
+     "periode": "2021-06",
+     "valeur": 100.6
+    },
+    {
+     "periode": "2021-07",
+     "valeur": 101.2
+    },
+    {
+     "periode": "2021-08",
+     "valeur": 103.5
+    },
+    {
+     "periode": "2021-09",
+     "valeur": 105.1
+    },
+    {
+     "periode": "2021-10",
+     "valeur": 120.3
+    },
+    {
+     "periode": "2021-11",
+     "valeur": 122.2
+    },
+    {
+     "periode": "2021-12",
+     "valeur": 121.4
+    },
+    {
+     "periode": "2022-01",
+     "valeur": 121.8
+    },
+    {
+     "periode": "2022-02",
+     "valeur": 121.9
+    },
+    {
+     "periode": "2022-03",
+     "valeur": 126.8
+    },
+    {
+     "periode": "2022-04",
+     "valeur": 131.9
+    },
+    {
+     "periode": "2022-05",
+     "valeur": 140.5
+    },
+    {
+     "periode": "2022-06",
+     "valeur": 148.2
+    },
+    {
+     "periode": "2022-07",
+     "valeur": 155.7
+    },
+    {
+     "periode": "2022-08",
+     "valeur": 149.2
+    },
+    {
+     "periode": "2022-09",
+     "valeur": 154.1
+    },
+    {
+     "periode": "2022-10",
+     "valeur": 162.7
+    },
+    {
+     "periode": "2022-11",
+     "valeur": 155.6
+    },
+    {
+     "periode": "2022-12",
+     "valeur": 152.7
+    },
+    {
+     "periode": "2023-01",
+     "valeur": 153.8
+    },
+    {
+     "periode": "2023-02",
+     "valeur": 142.7
+    },
+    {
+     "periode": "2023-03",
+     "valeur": 136.2
+    },
+    {
+     "periode": "2023-04",
+     "valeur": 131.4
+    },
+    {
+     "periode": "2023-05",
+     "valeur": 128.7
+    },
+    {
+     "periode": "2023-06",
+     "valeur": 128.0
+    },
+    {
+     "periode": "2023-07",
+     "valeur": 128.5
+    },
+    {
+     "periode": "2023-08",
+     "valeur": 129.8
+    },
+    {
+     "periode": "2023-09",
+     "valeur": 130.7
+    },
+    {
+     "periode": "2023-10",
+     "valeur": 132.3
+    },
+    {
+     "periode": "2023-11",
+     "valeur": 130.0
+    },
+    {
+     "periode": "2023-12",
+     "valeur": 131.6
+    },
+    {
+     "periode": "2024-01",
+     "valeur": 125.5
+    },
+    {
+     "periode": "2024-02",
+     "valeur": 128.3
+    },
+    {
+     "periode": "2024-03",
+     "valeur": 125.4
+    },
+    {
+     "periode": "2024-04",
+     "valeur": 123.7
+    },
+    {
+     "periode": "2024-05",
+     "valeur": 123.9
+    },
+    {
+     "periode": "2024-06",
+     "valeur": 124.5
+    },
+    {
+     "periode": "2024-07",
+     "valeur": 126.4
+    },
+    {
+     "periode": "2024-08",
+     "valeur": 125.1
+    },
+    {
+     "periode": "2024-09",
+     "valeur": 125.0
+    },
+    {
+     "periode": "2024-10",
+     "valeur": 129.2
+    },
+    {
+     "periode": "2024-11",
+     "valeur": 129.4
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 129.3
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 135.8
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 140.9
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 146.2
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 154.7
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 150.6
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 149.6
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 147.5
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 147.4
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 145.6
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 144.8
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 146.1
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 147.5
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 151.9
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 150.9
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 152.6
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 148.8
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 149.2
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 148.6
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 149.4
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 149.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 147.9
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 152.0
+    },
+    {
+     "periode": "2026-11",
+     "valeur": 146.1
+    }
+   ]
+  }
+ }
+}

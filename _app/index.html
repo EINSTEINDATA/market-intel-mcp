@@ -129,9 +129,9 @@ footer{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding:0 16px
 const SH={CVC:'Chauffage et CVAC',DME:'Distribution électrique',SOL:'Solaire et stockage',PAP:'Pâtes et papier'};
 const MK0={CVC:'#22e1ff',DME:'#9dff3a',SOL:'#ffd23f',PAP:'#ff6bd6'},PAL=['#22e1ff','#9dff3a','#ffd23f','#ff6bd6','#a78bfa','#ff9f43','#2ee6a8'];
 let MK={};
-const TABS=[['apercu','Aperçu'],['series','Séries officielles'],['signaux','Signaux'],['acteurs','Acteurs'],['pistes','Pistes d’action'],['prix','Prix'],['formation','Formation'],['fiabilite','Fiabilité']];
+const TABS=[['apercu','Aperçu'],['series','Séries officielles'],['signaux','Signaux'],['acteurs','Acteurs'],['pistes','Pistes d’action'],['prix','Prix'],['prevision','Prévision'],['formation','Formation'],['fiabilite','Fiabilité']];
 const GEO={CA:'Canada','CA-QC':'Québec','CA-ON':'Ontario','CA-BC':'Colombie-Britannique','CA-AB':'Alberta','CA-QC-MTL':'Montréal','CA-QC-QUE':'Québec (RMR)','CA-ON-TOR':'Toronto',US:'États-Unis',FR:'France',DE:'Allemagne',ES:'Espagne',FI:'Finlande',SE:'Suède'};
-const FILES=['marches','indicateurs','statcan','statcan_points','signaux','acteurs','pistes','segments','formation','confiance','historique','precision','prix'];
+const FILES=['marches','indicateurs','statcan','statcan_points','signaux','acteurs','pistes','segments','formation','confiance','historique','precision','prix','prevision'];
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const U=u=>/^https?:\/\//.test(u||'')?E(u):'';
 const nf=(d)=>new Intl.NumberFormat('fr-CA',{maximumFractionDigits:d,minimumFractionDigits:d});
@@ -177,6 +177,30 @@ function line(el,pts,unit,color){
     const tip=el.querySelector('.tip'),c=el.querySelector('.hc'),hz=el.querySelector('.hz');
     const mv=e=>{const r=el.getBoundingClientRect(),x=e.clientX-r.left;let i=Math.round((x-p.l)/((w-p.l-p.r)/Math.max(pts.length-1,1)));i=Math.max(0,Math.min(pts.length-1,i));const d=pts[i],s=sv(d.valeur,unit);c.setAttribute('cx',xs(i));c.setAttribute('cy',y(d.valeur));tip.textContent=per(d.periode)+' · '+s[0]+' '+s[1];tip.style.left=Math.max(60,Math.min(w-60,xs(i)))+'px';tip.style.top=y(d.valeur)+'px';tip.style.opacity=1};
     hz.addEventListener('pointermove',mv);hz.addEventListener('pointerdown',mv);hz.addEventListener('pointerleave',()=>tip.style.opacity=0);
+  };
+  draw();const ro=new ResizeObserver(()=>draw());ro.observe(el);el._ro&&el._ro.disconnect();el._ro=ro;
+}
+/* forecast chart: actual line, forecast dashed line, 80 % band */
+function fchart(el,rec,prev,unit,color){
+  const draw=()=>{
+    const w=el.clientWidth,h=el.clientHeight,p={l:46,r:14,t:14,b:28},all=rec.concat(prev),n=all.length;
+    if(!w||!n){el.innerHTML='<p class="empty">Pas de prévision.</p>';return}
+    const xs=d3x(n,p.l,w-p.r),vs=rec.map(d=>d.valeur).concat(prev.flatMap(d=>[d.bas,d.haut])),mn=Math.min(...vs),mx=Math.max(...vs),pad=(mx-mn)*.1||1;
+    const y=v=>p.t+(h-p.t-p.b)*(1-(v-(mn-pad))/((mx+pad)-(mn-pad))),k=rec.length-1;
+    const L=(a,o,f)=>a.map((d,i)=>(i?'L':'M')+xs(i+o).toFixed(1)+','+y(f(d)).toFixed(1)).join('');
+    const pv=[{periode:rec[k].periode,valeur:rec[k].valeur,bas:rec[k].valeur,haut:rec[k].valeur}].concat(prev);
+    const band=L(pv,k,d=>d.haut)+pv.slice().reverse().map((d,i)=>'L'+xs(k+pv.length-1-i).toFixed(1)+','+y(d.bas).toFixed(1)).join('')+'Z';
+    const ticks=[mn,(mn+mx)/2,mx],step=Math.ceil(n/(w<500?4:7));
+    el.innerHTML='<svg role="img" aria-label="Historique et prévision sur 6 mois avec fourchette à 80 %">'+
+      ticks.map(t=>'<line x1="'+p.l+'" x2="'+(w-p.r)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="#1d2535"/><text x="'+(p.l-8)+'" y="'+(y(t)+4)+'" text-anchor="end" font-size="11" fill="#8d98ad">'+E(sv(t,unit)[0])+'</text>').join('')+
+      all.map((d,i)=>i%step&&i!==n-1?'':'<text x="'+xs(i)+'" y="'+(h-8)+'" text-anchor="middle" font-size="11" fill="#8d98ad">'+E(per(d.periode))+'</text>').join('')+
+      '<line x1="'+xs(k)+'" x2="'+xs(k)+'" y1="'+p.t+'" y2="'+(h-p.b)+'" stroke="#3a4560" stroke-dasharray="3 4"/>'+
+      '<path d="'+band+'" fill="'+color+'" opacity=".16"/><path d="'+L(rec,0,d=>d.valeur)+'" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-linejoin="round"/>'+
+      '<path d="'+L(pv,k,d=>d.valeur)+'" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-dasharray="6 5"/>'+
+      '<circle r="5" fill="'+color+'" stroke="#06080d" stroke-width="2" cx="-20" cy="-20" class="hc"/><rect x="'+p.l+'" y="0" width="'+(w-p.l-p.r)+'" height="'+h+'" fill="transparent" class="hz"/></svg><div class="tip"></div>';
+    const tip=el.querySelector('.tip'),c=el.querySelector('.hc');
+    const mv=e=>{const r=el.getBoundingClientRect();let i=Math.round((e.clientX-r.left-p.l)/((w-p.l-p.r)/Math.max(n-1,1)));i=Math.max(0,Math.min(n-1,i));const d=all[i],s=sv(d.valeur,unit);c.setAttribute('cx',xs(i));c.setAttribute('cy',y(d.valeur));tip.textContent=per(d.periode)+' · '+s[0]+' '+s[1]+(d.bas!=null?' (prévu, '+sv(d.bas,unit)[0]+' à '+sv(d.haut,unit)[0]+')':'');tip.style.left=Math.max(80,Math.min(w-80,xs(i)))+'px';tip.style.top=y(d.valeur)+'px';tip.style.opacity=1};
+    const hz=el.querySelector('.hz');hz.addEventListener('pointermove',mv);hz.addEventListener('pointerdown',mv);hz.addEventListener('pointerleave',()=>tip.style.opacity=0);
   };
   draw();const ro=new ResizeObserver(()=>draw());ro.observe(el);el._ro&&el._ro.disconnect();el._ro=ro;
 }
@@ -290,11 +314,34 @@ function prix(){
     rs.map(r=>'<tr><td>'+E(r.marque+' '+(r.gamme||''))+'</td><td>'+E(r.modele)+'</td><td>'+(U(r.url)?'<a href="'+U(r.url)+'">'+E(r.detaillant)+' ↗</a>':E(r.detaillant))+'</td><td>'+n2(r.prix,2)+' $</td><td>'+n2(r.prix_w,3)+'</td><td>'+n2(r.prix_w_208,3)+'</td><td class="'+cls(r.ecart_categorie_pct==null?null:-r.ecart_categorie_pct)+'">'+(r.ecart_categorie_pct==null?'—':(r.ecart_categorie_pct>0?'+':'')+n2(r.ecart_categorie_pct,1)+' %')+'</td><td class="'+cls(r.variation_pct)+'">'+(r.variation_pct==null?'1er relevé':(r.variation_pct>0?'+':'')+n2(r.variation_pct,1)+' %')+'</td></tr>').join('')+'</tbody></table></div></section>'}).join('')+
   '<p class="sub">À 208 V (bâtiments commerciaux), un appareil 240 V ne donne qu’environ 75 % de sa puissance, d’où un $/W plus élevé. Prix en ligne hors taxes, à revérifier avant usage commercial.</p>';
 }
+function prevision(){
+  const P=(D.prevision||[]).find(r=>r.marche===M);
+  if(!P){main.innerHTML=heroH('Prévision du marché','Pas encore de moteur de prévision pour ce marché. Il suffit d’ajouter une section prevision dans la fiche du marché (cible et facteurs).');return}
+  const cs=P.cibles.filter(c=>!c.erreur),sel=st('pv_'+M,cs[0]&&cs[0].geo),c=cs.find(x=>x.geo===sel)||cs[0],sg=v=>v==null?'—':(v>0?'+':'')+nf(1).format(v)+' %';
+  const mx=Math.max(...c.modeles.map(m=>m.erreur_validation||0));
+  main.innerHTML=heroH('Où va le marché d’ici 6 mois','Prévision des ventes sur séries publiques. Cinq modèles concourent ; on ne garde le gagnant que s’il bat le modèle naïf sur des mois qu’il n’a jamais vus.')+
+  '<div class="filters">'+cs.map(x=>'<button type="button" class="btn'+(x===c?' on':'')+'" data-g="'+E(x.geo)+'">'+E(GEO[x.geo]||x.geo)+'</button>').join('')+'</div>'+
+  '<div class="grid kpis">'+
+  '<div class="card kpi"><div class="l">Ventes prévues, '+E(per(c.previsions[0].periode))+' à '+E(per(c.previsions.at(-1).periode))+'</div><div class="v">'+E(sv(c.cumul.total_prevu,c.unite).join(' '))+'</div><div class="n">Fourchette à 80 % : '+E(sv(c.cumul.total_bas,c.unite)[0])+' à '+E(sv(c.cumul.total_haut,c.unite).join(' '))+'</div></div>'+
+  '<div class="card kpi"><div class="l">Vs les mêmes mois l’an dernier</div><div class="v '+cls(c.cumul.vs_an_avant_pct)+'">'+sg(c.cumul.vs_an_avant_pct)+'</div><div class="n">Vs les 6 derniers mois : '+sg(c.cumul.vs_6_derniers_mois_pct)+'</div></div>'+
+  '<div class="card kpi"><div class="l">Précision vs le modèle naïf</div><div class="v '+(c.bat_le_naif?'up':'dn')+'">'+(c.bat_le_naif?c.gain_vs_naif_pct+'<small>% plus précis</small>':'Ne bat pas')+'</div><div class="n">Erreur moyenne '+nf(1).format(c.erreur_validation)+' % contre '+nf(1).format(c.erreur_naif)+' % · fourchette tenue '+E(c.couverture_fourchette)+' % du temps (cible '+E(c.niveau)+' %)</div></div></div>'+
+  '<section class="card"><div class="hd"><h2>'+E(c.libelle)+'</h2><span class="tag">'+E(c.modele_retenu_libelle)+'</span></div><p class="sub">Trait plein : réel ('+E(c.agence)+'). Pointillé : prévision. Zone : fourchette à 80 %.</p><div class="ch" id="pch"></div><p style="color:#c4cddd;margin:10px 0 0">'+E(c.lecture)+'</p><p class="sub">Source : '+(U(c.source)?'<a href="'+U(c.source)+'">'+E(host(c.source))+' ↗</a>':E(c.agence))+' · historique depuis '+E(per(c.historique_debut))+'</p></section>'+
+  '<div class="grid two" style="margin-top:14px"><section class="card"><h2>Le concours des modèles</h2><p class="sub">Erreur moyenne sur les 18 mois de test, horizons 1 à 6 mois. Plus court = meilleur.</p>'+
+  c.modeles.slice().sort((a,b)=>a.erreur_validation-b.erreur_validation).map(m=>'<div class="hb" style="cursor:default;grid-template-columns:minmax(0,11em) minmax(4em,1fr) 4em"><span class="k">'+E(m.libelle)+(m.modele===c.modele_retenu?' ✓':'')+'</span><span class="tr"><i style="left:0;width:'+(m.erreur_validation/mx*100)+'%;background:'+(m.modele===c.modele_retenu?MK[M]:m.modele==='naif'?'#ff6b6b':'#3a4560')+'"></i></span><b>'+nf(1).format(m.erreur_validation)+' %</b></div>').join('')+
+  '<p class="sub" style="margin-top:8px">Choisi sur les 24 mois précédents (gagnant du choix : '+E((c.modeles.find(m=>m.modele===c.gagnant_selection)||{}).libelle)+'), puis jugé ici sans retouche.</p></section>'+
+  '<section class="card"><h2>Ce qui pousse la prévision</h2><p class="sub">Effet moyen de chaque facteur sur les 6 mois prévus, selon le modèle à facteurs'+(c.modele_retenu==='facteurs'?' (retenu)':' (non retenu pour cette géo, montré pour lecture)')+'.</p>'+
+  c.facteurs.map(f=>'<div class="row"><div><b>'+E(f.libelle)+'</b><p>'+E(f.pourquoi)+(f.valeur_actuelle_pct!=null?' Valeur actuelle : '+sg(f.valeur_actuelle_pct)+'.':'')+'</p></div><span class="chip '+cls(f.effet_pct)+'">'+sg(f.effet_pct)+'</span></div>').join('')+
+  (P.non_retenus||[]).map(n=>'<div class="row"><div><b>'+E(n.libelle||n.concept)+'</b><p>'+E(n.raison)+'</p></div><span class="chip fl">Pas encore</span></div>').join('')+'</section></div>'+
+  '<section class="card" style="margin-top:14px"><h2>Mois par mois</h2><div class="scroll"><table class="stack"><thead><tr><th>Mois</th><th>Prévu</th><th>Bas (80 %)</th><th>Haut (80 %)</th></tr></thead><tbody>'+
+  c.previsions.map(d=>'<tr><td>'+E(per(d.periode))+'</td><td>'+E(sv(d.valeur,c.unite).join(' '))+'</td><td>'+E(sv(d.bas,c.unite).join(' '))+'</td><td>'+E(sv(d.haut,c.unite).join(' '))+'</td></tr>').join('')+'</tbody></table></div><p class="sub">'+E(P.methode)+' Généré le '+E(P.genere_le)+'.</p></section>';
+  fchart(document.getElementById('pch'),c.recent,c.previsions,c.unite,MK[M]);
+  document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{ss('pv_'+M,b.dataset.g);prevision()}));
+}
 function fiabilite(){
-  const ind=D.indicateurs.filter(r=>r.marche===M&&r.qualite),ser=D.statcan.filter(r=>r.marche===M&&r.qualite),pr=(D.precision||[]).filter(r=>r.marche===M),t=pr.filter(r=>r.type==='test'),su=pr.find(r=>r.type==='suivi');
+  const ind=D.indicateurs.filter(r=>r.marche===M&&r.qualite),ser=D.statcan.filter(r=>r.marche===M&&r.qualite),pr=(D.precision||[]).filter(r=>r.marche===M),t=pr.filter(r=>r.type==='test'),mo=pr.filter(r=>r.type==='moteur'),su=pr.find(r=>r.type==='suivi'&&r.modele==='naïf');
   const nb=n=>ind.concat(ser).filter(r=>r.qualite.niveau===n).length,tt=t.reduce((a,r)=>a+r.tests,0),cov=tt?Math.round(t.reduce((a,r)=>a+r.couverture*r.tests,0)/tt):null;
   const lib=(id,g)=>{const r=D.statcan.find(x=>x.marche===M&&x.id===id&&x.geo===g);return r?r.libelle:id};
-  const P=[['Traçabilité des sources','Chaque chiffre affiche sa source et sa date.','En place'],['Incertitude affichée','Fourchette à 80 % sur les estimations, les prévisions et la période suivante de chaque série.','En place'],['Explicabilité','Chaque piste d’action dit pourquoi, facteur par facteur, avec sa preuve.','En place'],['Historique de performance','Test rétrospectif du modèle naïf et suivi réel des prévisions passées (ci-dessous).','En place'],['Humain dans la boucle','L’outil recommande, l’équipe décide : statut de chaque piste dans Airtable.','En partie'],['Qualité des données','Score de 0 à 100 sur chaque chiffre : type de source, fraîcheur, profondeur, mesure ou estimation.','En place']];
+  const P=[['Traçabilité des sources','Chaque chiffre affiche sa source et sa date.','En place'],['Incertitude affichée','Fourchette à 80 % sur les estimations, les prévisions et la période suivante de chaque série.','En place'],['Explicabilité','Chaque piste d’action dit pourquoi, facteur par facteur, avec sa preuve.','En place'],['Historique de performance','Test rétrospectif du modèle naïf et du moteur de prévision, et suivi réel des prévisions passées (ci-dessous).','En place'],['Humain dans la boucle','L’outil recommande, l’équipe décide : statut de chaque piste dans Airtable.','En partie'],['Qualité des données','Score de 0 à 100 sur chaque chiffre : type de source, fraîcheur, profondeur, mesure ou estimation.','En place']];
   main.innerHTML=heroH('Peut-on s’y fier ?','Les 6 principes de confiance du noyau, appliqués à ce marché. Une fourchette à 80 % doit contenir le réel environ 8 fois sur 10 : on le vérifie.')+
   '<div class="grid kpis">'+
   '<div class="card kpi"><div class="l">Chiffres de qualité élevée</div><div class="v">'+nb('élevée')+'<small>sur '+(ind.length+ser.length)+'</small></div><div class="n">'+nb('moyenne')+' moyenne · '+nb('faible')+' faible</div></div>'+
@@ -302,10 +349,12 @@ function fiabilite(){
   '<div class="card kpi"><div class="l">Prévisions suivies</div><div class="v">'+(su?su.previsions:0)+'</div><div class="n">'+(su&&su.verifiees?su.verifiees+' vérifiées · '+su.couverture+' % dans la fourchette':'Aucune encore vérifiée : comparées au réel dès la publication')+'</div></div></div>'+
   '<div class="grid two" style="margin-top:14px"><section class="card"><h2>Les 6 principes</h2>'+P.map(p=>'<div class="row"><div><b>'+E(p[0])+'</b><p>'+E(p[1])+'</p></div><span class="chip '+(p[2]==='En place'?'up':'fl')+'">'+E(p[2])+'</span></div>').join('')+'</section>'+
   '<section class="card"><h2>Qualité de chaque indicateur</h2><p class="sub">Survole le score pour voir ses raisons</p>'+ind.map(r=>'<div class="row"><div><b>'+E(r.libelle||r.indicateur)+'</b><p>'+E(r.nature==='mesure'?'Mesure':r.nature==='sondage'?'Sondage':r.nature==='prevision'?'Prévision':'Estimation')+' · '+E(r.periode)+'</p></div>'+QL(r.qualite)+'</div>').join('')+'</section></div>'+
-  '<section class="card" style="margin-top:14px"><h2>Historique de précision : modèle naïf</h2><p class="sub">« La prochaine période sera comme la dernière. » C’est la base que le futur moteur de prévision devra battre.</p><div class="scroll"><table class="stack"><thead><tr><th>Série</th><th>Géo</th><th>Tests</th><th>Erreur moyenne</th><th>Réel dans la fourchette à 80 %</th></tr></thead><tbody>'+
-  t.map(r=>'<tr><td>'+E(lib(r.id,r.geo))+'</td><td>'+E(GEO[r.geo]||r.geo)+'</td><td>'+E(r.tests)+'</td><td>'+nf(1).format(r.erreur_moy)+' '+E(r.erreur_unite)+'</td><td class="'+(r.couverture>=70&&r.couverture<=90?'up':'dn')+'">'+E(r.couverture)+' %</td></tr>').join('')+'</tbody></table></div>'+(t.length?'':'<p class="empty">Aucune série assez longue pour un test.</p>')+'</section>';
+  '<section class="card" style="margin-top:14px"><h2>Historique de précision : modèle naïf</h2><p class="sub">« La prochaine période sera comme la dernière. » C’est la base que tout moteur de prévision doit battre.</p><div class="scroll"><table class="stack"><thead><tr><th>Série</th><th>Géo</th><th>Tests</th><th>Erreur moyenne</th><th>Réel dans la fourchette à 80 %</th></tr></thead><tbody>'+
+  t.map(r=>'<tr><td>'+E(lib(r.id,r.geo))+'</td><td>'+E(GEO[r.geo]||r.geo)+'</td><td>'+E(r.tests)+'</td><td>'+nf(1).format(r.erreur_moy)+' '+E(r.erreur_unite)+'</td><td class="'+(r.couverture>=70&&r.couverture<=90?'up':'dn')+'">'+E(r.couverture)+' %</td></tr>').join('')+'</tbody></table></div>'+(t.length?'':'<p class="empty">Aucune série assez longue pour un test.</p>')+'</section>'+
+  (mo.length?'<section class="card" style="margin-top:14px"><h2>Moteur de prévision vs naïf</h2><p class="sub">Test rétrospectif sur 18 mois jamais vus au moment de choisir le modèle, horizons 1 à 6 mois. Détail dans l’onglet Prévision.</p><div class="scroll"><table class="stack"><thead><tr><th>Série</th><th>Géo</th><th>Modèle retenu</th><th>Erreur moyenne</th><th>Naïf</th><th>Gain</th><th>Fourchette tenue</th></tr></thead><tbody>'+
+  mo.map(r=>'<tr><td>'+E(r.libelle)+'</td><td>'+E(GEO[r.geo]||r.geo)+'</td><td>'+E(r.modele)+'</td><td>'+nf(1).format(r.erreur_moy)+' %</td><td>'+nf(1).format(r.erreur_naif)+' %</td><td class="'+(r.bat_le_naif?'up':'dn')+'">'+(r.bat_le_naif?r.gain_vs_naif_pct+' %':'aucun')+'</td><td class="'+(r.couverture>=70&&r.couverture<=92?'up':'dn')+'">'+E(r.couverture)+' %</td></tr>').join('')+'</tbody></table></div></section>':'');
 }
-const V={apercu,series,signaux,acteurs,pistes,prix,formation,fiabilite};
+const V={apercu,series,signaux,acteurs,pistes,prix,prevision,formation,fiabilite};
 function render(){T=(location.hash.slice(1)in V)?location.hash.slice(1):'apercu';head();V[T]();}
 document.getElementById('mk').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;M=b.dataset.m;ss('m',M);F={sig:'tous',fort:false,q:'',pt:'tous'};render();window.scrollTo({top:0})});
 window.addEventListener('hashchange',()=>{render();window.scrollTo({top:0})});

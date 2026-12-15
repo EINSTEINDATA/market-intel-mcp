@@ -1260,6 +1260,54 @@
   "couverture": 78
  },
  {
+  "type": "moteur",
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "libelle": "Ventes des fabricants d'appareils CVAC, Canada",
+  "modele": "Moyenne 6 mois corrigée par les facteurs",
+  "erreur_moy": 4.7,
+  "erreur_naif": 7.6,
+  "gain_vs_naif_pct": 38,
+  "bat_le_naif": true,
+  "couverture": 91,
+  "tests": 93,
+  "erreur_unite": "%"
+ },
+ {
+  "type": "moteur",
+  "marche": "CVC",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "libelle": "Ventes des fabricants d'appareils CVAC, Québec",
+  "modele": "Moyenne des 6 derniers mois",
+  "erreur_moy": 9.2,
+  "erreur_naif": 15.0,
+  "gain_vs_naif_pct": 39,
+  "bat_le_naif": true,
+  "couverture": 90,
+  "tests": 93,
+  "erreur_unite": "%"
+ },
+ {
+  "type": "suivi",
+  "marche": "CVC",
+  "modele": "moteur : facteurs",
+  "previsions": 1,
+  "verifiees": 0,
+  "couverture": null,
+  "erreur_moy": null
+ },
+ {
+  "type": "suivi",
+  "marche": "CVC",
+  "modele": "moteur : moy6",
+  "previsions": 1,
+  "verifiees": 0,
+  "couverture": null,
+  "erreur_moy": null
+ },
+ {
   "type": "suivi",
   "marche": "CVC",
   "modele": "naïf",

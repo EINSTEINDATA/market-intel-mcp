@@ -1,0 +1,565 @@
+[
+ {
+  "marche": "CVC",
+  "genere_le": "2026-12-15",
+  "horizon_mois": 6,
+  "methode": "Test à origine glissante sur 42 mois : choix du modèle sur les 24 premiers, jugement sur les 18 derniers (jamais vus au moment du choix). Retenu seulement s'il bat le naïf. Fourchette à 80 % tirée des erreurs passées du modèle retenu.",
+  "cibles": [
+   {
+    "concept": "seg_fabrication_cvac",
+    "geo": "CA",
+    "libelle": "Ventes des fabricants d'appareils CVAC, Canada",
+    "pourquoi": "Meilleure mesure publique mensuelle du volume d'équipement CVAC qui entre dans le marché.",
+    "unite": "k$",
+    "agence": "Statistique Canada",
+    "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+    "historique_debut": "2014-11",
+    "derniere_periode": "2026-10",
+    "derniere_valeur": 790391.0,
+    "modele_retenu": "facteurs",
+    "modele_retenu_libelle": "Moyenne 6 mois corrigée par les facteurs",
+    "gagnant_selection": "facteurs",
+    "bat_le_naif": true,
+    "gain_vs_naif_pct": 38,
+    "erreur_validation": 4.7,
+    "erreur_naif": 7.6,
+    "couverture_fourchette": 91,
+    "tests_couverture": 93,
+    "niveau": 80,
+    "modeles": [
+     {
+      "modele": "naif",
+      "libelle": "Naïf (le prochain mois = le dernier)",
+      "erreur_selection": 9.8,
+      "erreur_validation": 7.6,
+      "par_horizon": [
+       6.6,
+       7.7,
+       7.4,
+       8.0,
+       8.0,
+       8.2
+      ]
+     },
+     {
+      "modele": "saisonnier",
+      "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+      "erreur_selection": 9.5,
+      "erreur_validation": 9.7,
+      "par_horizon": [
+       9.5,
+       9.9,
+       10.4,
+       10.2,
+       9.1,
+       8.9
+      ]
+     },
+     {
+      "modele": "moy3",
+      "libelle": "Moyenne des 3 derniers mois",
+      "erreur_selection": 7.7,
+      "erreur_validation": 6.6,
+      "par_horizon": [
+       6.3,
+       7.7,
+       6.8,
+       6.6,
+       5.9,
+       6.3
+      ]
+     },
+     {
+      "modele": "moy6",
+      "libelle": "Moyenne des 6 derniers mois",
+      "erreur_selection": 7.6,
+      "erreur_validation": 6.1,
+      "par_horizon": [
+       5.7,
+       6.1,
+       5.9,
+       6.2,
+       6.3,
+       6.8
+      ]
+     },
+     {
+      "modele": "facteurs",
+      "libelle": "Moyenne 6 mois corrigée par les facteurs",
+      "erreur_selection": 6.6,
+      "erreur_validation": 4.7,
+      "par_horizon": [
+       5.4,
+       5.1,
+       4.4,
+       4.3,
+       4.4,
+       4.2
+      ]
+     }
+    ],
+    "previsions": [
+     {
+      "periode": "2026-11",
+      "horizon": 1,
+      "valeur": 691368,
+      "bas": 624954,
+      "haut": 764839
+     },
+     {
+      "periode": "2026-12",
+      "horizon": 2,
+      "valeur": 696642,
+      "bas": 636364,
+      "haut": 762630
+     },
+     {
+      "periode": "2027-01",
+      "horizon": 3,
+      "valeur": 701455,
+      "bas": 637674,
+      "haut": 771616
+     },
+     {
+      "periode": "2027-02",
+      "horizon": 4,
+      "valeur": 706039,
+      "bas": 634931,
+      "haut": 785111
+     },
+     {
+      "periode": "2027-03",
+      "horizon": 5,
+      "valeur": 710469,
+      "bas": 638023,
+      "haut": 791142
+     },
+     {
+      "periode": "2027-04",
+      "horizon": 6,
+      "valeur": 714839,
+      "bas": 647255,
+      "haut": 789479
+     }
+    ],
+    "cumul": {
+     "periodes": "2026-11 à 2027-04",
+     "total_prevu": 4220812,
+     "total_bas": 3819201,
+     "total_haut": 4664817,
+     "vs_an_avant_pct": 10.3,
+     "vs_6_derniers_mois_pct": 4.1
+    },
+    "facteurs": [
+     {
+      "id": "tendance",
+      "libelle": "Tendance de fond (rattrape le retard de la moyenne 6 mois)",
+      "pourquoi": "Une moyenne de 6 mois est centrée trois mois en arrière : si le marché croît, elle sous-estime. La constante du modèle corrige ce retard.",
+      "geo": "CA",
+      "valeur_actuelle_pct": null,
+      "effet_pct": 4.3,
+      "dans_la_prevision": true
+     },
+     {
+      "id": "elan_mises_en_chantier",
+      "libelle": "Élan des mises en chantier (moyenne 3 mois vs 12 mois)",
+      "pourquoi": "Un logement mis en chantier reçoit son chauffage et sa ventilation quelques mois plus tard.",
+      "geo": "CA",
+      "valeur_actuelle_pct": 1.4,
+      "effet_pct": 0.1,
+      "dans_la_prevision": true
+     },
+     {
+      "id": "prix_relatif_energie",
+      "libelle": "Hausse sur 12 mois de l'électricité moins celle du gaz",
+      "pourquoi": "Quand le gaz renchérit plus vite que l'électricité, la thermopompe et l'électrique gagnent des projets.",
+      "geo": "CA",
+      "valeur_actuelle_pct": -1.3,
+      "effet_pct": 0.1,
+      "dans_la_prevision": true
+     }
+    ],
+    "recent": [
+     {
+      "periode": "2024-11",
+      "valeur": 649739.0
+     },
+     {
+      "periode": "2024-12",
+      "valeur": 565013.0
+     },
+     {
+      "periode": "2025-01",
+      "valeur": 576000.0
+     },
+     {
+      "periode": "2025-02",
+      "valeur": 585686.0
+     },
+     {
+      "periode": "2025-03",
+      "valeur": 670316.0
+     },
+     {
+      "periode": "2025-04",
+      "valeur": 621518.0
+     },
+     {
+      "periode": "2025-05",
+      "valeur": 601583.0
+     },
+     {
+      "periode": "2025-06",
+      "valeur": 534549.0
+     },
+     {
+      "periode": "2025-07",
+      "valeur": 569025.0
+     },
+     {
+      "periode": "2025-08",
+      "valeur": 670796.0
+     },
+     {
+      "periode": "2025-09",
+      "valeur": 624454.0
+     },
+     {
+      "periode": "2025-10",
+      "valeur": 684974.0
+     },
+     {
+      "periode": "2025-11",
+      "valeur": 661751.0
+     },
+     {
+      "periode": "2025-12",
+      "valeur": 617948.0
+     },
+     {
+      "periode": "2026-01",
+      "valeur": 629425.0
+     },
+     {
+      "periode": "2026-02",
+      "valeur": 614281.0
+     },
+     {
+      "periode": "2026-03",
+      "valeur": 659523.0
+     },
+     {
+      "periode": "2026-04",
+      "valeur": 644413.0
+     },
+     {
+      "periode": "2026-05",
+      "valeur": 644739.0
+     },
+     {
+      "periode": "2026-06",
+      "valeur": 651343.0
+     },
+     {
+      "periode": "2026-07",
+      "valeur": 679209.0
+     },
+     {
+      "periode": "2026-08",
+      "valeur": 619290.0
+     },
+     {
+      "periode": "2026-09",
+      "valeur": 667702.0
+     },
+     {
+      "periode": "2026-10",
+      "valeur": 790391.0
+     }
+    ],
+    "lecture": "Ventes des fabricants d'appareils CVAC, Canada : 4,22 G$ prévus de nov. 2026 à avr. 2027, 10,3 % au-dessus des mêmes mois l'an dernier. Modèle retenu : moyenne 6 mois corrigée par les facteurs, erreur moyenne de 4,7 % contre 7,6 % pour le naïf sur 18 mois de test (38 % plus précis)."
+   },
+   {
+    "concept": "seg_fabrication_cvac",
+    "geo": "CA-QC",
+    "libelle": "Ventes des fabricants d'appareils CVAC, Québec",
+    "pourquoi": "Même mesure pour le Québec ; plus volatile (moins d'usines, données non désaisonnalisées).",
+    "unite": "k$",
+    "agence": "Statistique Canada",
+    "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+    "historique_debut": "2014-11",
+    "derniere_periode": "2026-10",
+    "derniere_valeur": 230764.0,
+    "modele_retenu": "moy6",
+    "modele_retenu_libelle": "Moyenne des 6 derniers mois",
+    "gagnant_selection": "moy6",
+    "bat_le_naif": true,
+    "gain_vs_naif_pct": 39,
+    "erreur_validation": 9.2,
+    "erreur_naif": 15.0,
+    "couverture_fourchette": 90,
+    "tests_couverture": 93,
+    "niveau": 80,
+    "modeles": [
+     {
+      "modele": "naif",
+      "libelle": "Naïf (le prochain mois = le dernier)",
+      "erreur_selection": 17.6,
+      "erreur_validation": 15.0,
+      "par_horizon": [
+       16.4,
+       16.2,
+       17.8,
+       13.5,
+       13.0,
+       11.9
+      ]
+     },
+     {
+      "modele": "saisonnier",
+      "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+      "erreur_selection": 16.7,
+      "erreur_validation": 14.0,
+      "par_horizon": [
+       13.7,
+       14.3,
+       14.7,
+       14.8,
+       12.8,
+       13.7
+      ]
+     },
+     {
+      "modele": "moy3",
+      "libelle": "Moyenne des 3 derniers mois",
+      "erreur_selection": 15.3,
+      "erreur_validation": 11.3,
+      "par_horizon": [
+       13.8,
+       14.4,
+       10.9,
+       9.4,
+       7.4,
+       10.3
+      ]
+     },
+     {
+      "modele": "moy6",
+      "libelle": "Moyenne des 6 derniers mois",
+      "erreur_selection": 14.6,
+      "erreur_validation": 9.2,
+      "par_horizon": [
+       10.7,
+       10.2,
+       9.6,
+       8.6,
+       8.0,
+       7.6
+      ]
+     },
+     {
+      "modele": "facteurs",
+      "libelle": "Moyenne 6 mois corrigée par les facteurs",
+      "erreur_selection": 15.8,
+      "erreur_validation": 10.1,
+      "par_horizon": [
+       11.5,
+       10.4,
+       9.9,
+       9.7,
+       9.7,
+       9.2
+      ]
+     }
+    ],
+    "previsions": [
+     {
+      "periode": "2026-11",
+      "horizon": 1,
+      "valeur": 192891,
+      "bas": 156404,
+      "haut": 237890
+     },
+     {
+      "periode": "2026-12",
+      "horizon": 2,
+      "valeur": 192891,
+      "bas": 158691,
+      "haut": 234462
+     },
+     {
+      "periode": "2027-01",
+      "horizon": 3,
+      "valeur": 192891,
+      "bas": 156624,
+      "haut": 237555
+     },
+     {
+      "periode": "2027-02",
+      "horizon": 4,
+      "valeur": 192891,
+      "bas": 157569,
+      "haut": 236132
+     },
+     {
+      "periode": "2027-03",
+      "horizon": 5,
+      "valeur": 192891,
+      "bas": 158453,
+      "haut": 234813
+     },
+     {
+      "periode": "2027-04",
+      "horizon": 6,
+      "valeur": 192891,
+      "bas": 153908,
+      "haut": 241747
+     }
+    ],
+    "cumul": {
+     "periodes": "2026-11 à 2027-04",
+     "total_prevu": 1157346,
+     "total_bas": 941649,
+     "total_haut": 1422599,
+     "vs_an_avant_pct": 5.4,
+     "vs_6_derniers_mois_pct": -0.4
+    },
+    "facteurs": [
+     {
+      "id": "tendance",
+      "libelle": "Tendance de fond (rattrape le retard de la moyenne 6 mois)",
+      "pourquoi": "Une moyenne de 6 mois est centrée trois mois en arrière : si le marché croît, elle sous-estime. La constante du modèle corrige ce retard.",
+      "geo": "CA-QC",
+      "valeur_actuelle_pct": null,
+      "effet_pct": 1.6,
+      "dans_la_prevision": false
+     },
+     {
+      "id": "elan_mises_en_chantier",
+      "libelle": "Élan des mises en chantier (moyenne 3 mois vs 12 mois)",
+      "pourquoi": "Un logement mis en chantier reçoit son chauffage et sa ventilation quelques mois plus tard.",
+      "geo": "CA-QC",
+      "valeur_actuelle_pct": 0.9,
+      "effet_pct": 0.1,
+      "dans_la_prevision": false
+     },
+     {
+      "id": "prix_relatif_energie",
+      "libelle": "Hausse sur 12 mois de l'électricité moins celle du gaz",
+      "pourquoi": "Quand le gaz renchérit plus vite que l'électricité, la thermopompe et l'électrique gagnent des projets.",
+      "geo": "CA-QC",
+      "valeur_actuelle_pct": -2.5,
+      "effet_pct": 0.6,
+      "dans_la_prevision": false
+     }
+    ],
+    "recent": [
+     {
+      "periode": "2024-11",
+      "valeur": 218160.0
+     },
+     {
+      "periode": "2024-12",
+      "valeur": 186496.0
+     },
+     {
+      "periode": "2025-01",
+      "valeur": 169197.0
+     },
+     {
+      "periode": "2025-02",
+      "valeur": 195599.0
+     },
+     {
+      "periode": "2025-03",
+      "valeur": 213143.0
+     },
+     {
+      "periode": "2025-04",
+      "valeur": 231481.0
+     },
+     {
+      "periode": "2025-05",
+      "valeur": 178358.0
+     },
+     {
+      "periode": "2025-06",
+      "valeur": 140357.0
+     },
+     {
+      "periode": "2025-07",
+      "valeur": 163454.0
+     },
+     {
+      "periode": "2025-08",
+      "valeur": 241022.0
+     },
+     {
+      "periode": "2025-09",
+      "valeur": 185272.0
+     },
+     {
+      "periode": "2025-10",
+      "valeur": 222793.0
+     },
+     {
+      "periode": "2025-11",
+      "valeur": 181233.0
+     },
+     {
+      "periode": "2025-12",
+      "valeur": 155984.0
+     },
+     {
+      "periode": "2026-01",
+      "valeur": 184203.0
+     },
+     {
+      "periode": "2026-02",
+      "valeur": 202611.0
+     },
+     {
+      "periode": "2026-03",
+      "valeur": 198976.0
+     },
+     {
+      "periode": "2026-04",
+      "valeur": 174548.0
+     },
+     {
+      "periode": "2026-05",
+      "valeur": 190963.0
+     },
+     {
+      "periode": "2026-06",
+      "valeur": 178548.0
+     },
+     {
+      "periode": "2026-07",
+      "valeur": 199528.0
+     },
+     {
+      "periode": "2026-08",
+      "valeur": 185096.0
+     },
+     {
+      "periode": "2026-09",
+      "valeur": 177255.0
+     },
+     {
+      "periode": "2026-10",
+      "valeur": 230764.0
+     }
+    ],
+    "lecture": "Ventes des fabricants d'appareils CVAC, Québec : 1,16 G$ prévus de nov. 2026 à avr. 2027, 5,4 % au-dessus des mêmes mois l'an dernier. Modèle retenu : moyenne des 6 derniers mois, erreur moyenne de 9,2 % contre 15,0 % pour le naïf sur 18 mois de test (39 % plus précis)."
+   }
+  ],
+  "non_retenus": [
+   {
+    "concept": "degres_jours_chauffage",
+    "raison": "Historique de 12 ans encore incomplet (l'API météo d'ECCC coupe les longs téléchargements) ; à tester quand l'historique sera reconstitué.",
+    "libelle": "Degrés-jours de chauffage (météo)"
+   }
+  ]
+ }
+]

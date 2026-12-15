@@ -23,7 +23,7 @@ Repli : un concept sans source nationale pour un pays est servi par la Banque mo
 | ibge | IBGE (Brésil) | Brésil et États (CNAE 2.0), mensuel | non | testé en direct (PIM-PF, agrégat 8888) |
 | eccc | Environnement Canada (MSC GeoMet) | Stations climatologiques, quotidien agrégé en mois (degrés-jours de chauffage) | non | testé en direct (Montréal, Québec, Toronto) ; l'API coupe parfois la connexion, le connecteur réessaie |
 
-## Les 10 outils exposés à Claude
+## Les 12 outils exposés à Claude
 | Outil | Ce qu'il fait |
 |---|---|
 | sources_disponibles | Agences branchées et fiches pays |
@@ -35,7 +35,8 @@ Repli : un concept sans source nationale pour un pays est servi par la Banque mo
 | indicateurs_marche(marche, geo) | Séries officielles d'un marché pour une géo de n'importe quel pays |
 | concordance(scian) | Code SCIAN (Canada) → NAICS (États-Unis) et NACE (Europe), avec la qualité du lien |
 | ajouter_segment(marche, nom, scian, pays_europe, ecrire) | Ajoute un segment : trouve et teste seul les séries StatCan (Canada, provinces) et Eurostat |
-| lire_donnees(marche, type, filtre) | Lit les données de l'app (signaux, acteurs, pistes...) pour répondre aux questions |
+| historique(concept, geo, n) | Historique long (jusqu'à 12 ans) d'un concept pour une géo : sert au moteur de prévision |
+| lire_donnees(marche, type, filtre) | Lit les données de l'app (signaux, acteurs, pistes, prevision...) pour répondre aux questions |
 | questions_types() | 10 exemples de questions et les outils à utiliser |
 
 ## Ajouter un segment au besoin

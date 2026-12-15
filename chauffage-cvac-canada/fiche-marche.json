@@ -375,5 +375,55 @@
     "priorite": 2
    }
   ]
+ },
+ "prevision": {
+  "_lisez_moi": "Moteur de prévision (agent/prevision.py). Il prévoit la cible sur 6 mois avec plusieurs modèles, les teste à origine glissante sur le passé et ne garde un modèle que s'il bat le modèle naïf sur des mois qu'il n'a pas servi à choisir. Uniquement des séries publiques.",
+  "horizon_mois": 6,
+  "historique_mois": 144,
+  "origines_test": 42,
+  "origines_selection": 24,
+  "niveau_fourchette": 80,
+  "cibles": [
+   {
+    "concept": "seg_fabrication_cvac",
+    "geo": "CA",
+    "libelle": "Ventes des fabricants d'appareils CVAC, Canada",
+    "pourquoi": "Meilleure mesure publique mensuelle du volume d'équipement CVAC qui entre dans le marché."
+   },
+   {
+    "concept": "seg_fabrication_cvac",
+    "geo": "CA-QC",
+    "libelle": "Ventes des fabricants d'appareils CVAC, Québec",
+    "pourquoi": "Même mesure pour le Québec ; plus volatile (moins d'usines, données non désaisonnalisées)."
+   }
+  ],
+  "facteurs": [
+   {
+    "id": "elan_mises_en_chantier",
+    "concepts": [
+     "mises_en_chantier"
+    ],
+    "calcul": "elan",
+    "libelle": "Élan des mises en chantier (moyenne 3 mois vs 12 mois)",
+    "pourquoi": "Un logement mis en chantier reçoit son chauffage et sa ventilation quelques mois plus tard."
+   },
+   {
+    "id": "prix_relatif_energie",
+    "concepts": [
+     "ipc_electricite",
+     "ipc_gaz_naturel"
+    ],
+    "calcul": "ecart_12m",
+    "libelle": "Hausse sur 12 mois de l'électricité moins celle du gaz",
+    "pourquoi": "Quand le gaz renchérit plus vite que l'électricité, la thermopompe et l'électrique gagnent des projets."
+   }
+  ],
+  "non_retenus": [
+   {
+    "concept": "degres_jours_chauffage",
+    "raison": "Historique de 12 ans encore incomplet (l'API météo d'ECCC coupe les longs téléchargements) ; à tester quand l'historique sera reconstitué.",
+    "libelle": "Degrés-jours de chauffage (météo)"
+   }
+  ]
  }
 }
