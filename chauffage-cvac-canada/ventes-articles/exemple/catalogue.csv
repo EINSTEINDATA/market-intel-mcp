@@ -1,0 +1,24 @@
+article,description,famille,prix_liste_cad,stock_actuel,delai_semaines
+EX-PL0500,Plinthe électrique 500 W 240 V,RSI,62,544,3
+EX-PL1000,Plinthe électrique 1000 W 240 V,RSI,74,676,3
+EX-PL1500,Plinthe électrique 1500 W 240 V,RSI,86,932,3
+EX-CV1500,Convecteur mural 1500 W 240 V,RSI,249,140,6
+EX-CV2000,Convecteur mural 2000 W 240 V,RSI,279,302,6
+EX-VC4000,Ventilo-convecteur commercial 4000 W 347 V,RSI,689,14,8
+EX-TH3000,Thermostat électronique 3000 W,CTL,39,1288,4
+EX-THWIFI,Thermostat connecté Wi-Fi,CTL,129,80,5
+EX-THPROG,Thermostat programmable 4000 W,CTL,69,900,4
+EX-PASSE,Passerelle maison connectée,CON,159,182,5
+EX-MS12,Thermopompe murale 12 000 BTU,MSP,1590,58,10
+EX-MS18,Thermopompe murale 18 000 BTU,MSP,1990,227,10
+EX-MS24,Thermopompe murale 24 000 BTU,MSP,2490,148,10
+EX-TPC3T,Thermopompe centrale 3 tonnes,TPC,4890,85,12
+EX-UTA36,Unité de traitement d'air 36 000 BTU,TPC,2190,66,12
+EX-VRC150,VRC 150 pi³/min,VRC,1190,147,8
+EX-VRE200,VRE 200 pi³/min,VRC,1690,75,8
+EX-CBPL120,Câble chauffant de plancher 120 V (rouleau),CAB,229,336,4
+EX-CBDG,Câble de déglaçage de toiture 240 V,CAB,389,20,6
+EX-FE20,Fournaise électrique 20 kW,FRN,1390,506,8
+EX-CHEL,Chaudière électrique 24 kW,FRN,3290,12,10
+EX-CD5,Chauffage de conduit 5 kW,CND,419,95,6
+EX-AT10,Aérotherme commercial 10 kW 600 V,APP,1290,14,8

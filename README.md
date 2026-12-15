@@ -21,6 +21,7 @@ avec Claude (agents + MCP).
 | 5b. Fiabilité | Score de qualité (0 à 100) sur chaque chiffre, fourchettes à 80 %, explication des pistes par facteur, historique de précision (modèle naïf testé, prévisions suivies) | `agent/fiabilite.py` → `_dashboard/precision.json` |
 | 5c. Prix | Prix en tablette des détaillants, $/W, écart à la médiane de la catégorie, alerte à -5 % (CVC) | `agent/prix.py`, `chauffage-cvac-canada/prix.json` |
 | 5e. Prévision | Moteur de prévision à 6 mois sur séries publiques : 5 modèles testés à origine glissante, retenu seulement s'il bat le naïf, fourchette à 80 % vérifiée (CVC : 38 % plus précis que le naïf au Canada, 39 % au Québec) | `agent/prevision.py` → `<marché>/prevision.json` |
+| 5f. Prévision à l'article | Prévision de chaque article (SKU) sur 6 mois à partir d'un export ERP (CSV) : 6 modèles par article dont la saisonnalité de la famille et la tendance du marché public, ABC, profil de demande, point de commande selon stock et délai. Démo sur données fictives ; les vraies ventes vont dans `ventes-articles/prive/`, ignoré par git | `agent/prevision_articles.py` → `<marché>/ventes-articles/<exemple\|prive>/prevision-articles.json` |
 | 5d. Inter-piliers | Pistes générées à partir de règles de substitution, d'attachement et de portefeuille (CVC) | `agent/inter_piliers.py` |
 | 6. Usages | Formation (modules, glossaire, quiz), pistes d'action avec preuves, comparaisons entre pays (base 100) | dashboard |
 
