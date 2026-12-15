@@ -430,5 +430,29 @@
   "haut": 536.4,
   "niveau": 80,
   "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-15",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA",
+  "periode": "2026-11",
+  "modele": "moteur : facteurs",
+  "valeur_prevue": 691368,
+  "bas": 624954,
+  "haut": 764839,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-15",
+  "id": "seg_fabrication_cvac",
+  "geo": "CA-QC",
+  "periode": "2026-11",
+  "modele": "moteur : moy6",
+  "valeur_prevue": 192891,
+  "bas": 156404,
+  "haut": 237890,
+  "niveau": 80,
+  "valeur_reelle": null
  }
 ]

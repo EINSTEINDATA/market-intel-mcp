@@ -107,6 +107,20 @@ def indicateurs_marche(marche: str, geo: str = "CA", n: int = 13) -> list:
                 break                     # concept servi : on ne prend pas le repli
     return out
 
+def historique(concept: str, geo: str = "CA", n: int = 144) -> dict:
+    """Historique long d'un concept (ex. seg_fabrication_cvac) pour une géo : sert au moteur de prévision."""
+    for s in CONF["series"]:
+        if s["concept"] != concept:
+            continue
+        code = _code_source(s, geo)
+        if code is None:
+            continue
+        r = _connecteur(s["connecteur"]).serie(s, code, n)
+        if r:
+            return {"concept": concept, "geo": geo, "unite": s["unite"], "agence": _connecteur(s["connecteur"]).NOM,
+                    "source": r["url"], "ref": r["ref"], "points": r["points"]}
+    return {"concept": concept, "geo": geo, "erreur": "aucune série pour ce concept et cette géo"}
+
 # ---------------- segments au besoin (SCIAN > NAICS > NACE) ----------------
 import unicodedata
 CLASS = json.loads((ICI / "classifications.json").read_text(encoding="utf-8"))
@@ -220,11 +234,11 @@ def ajouter_segment(marche: str, nom: str, scian: str, pays_europe: list = None,
     return res
 
 # ---------------- questions en langage naturel ----------------
-TYPES_DONNEES = ("marche", "indicateurs", "segments", "acteurs", "signaux", "historique", "statcan", "formation", "pistes", "fiche-marche")
+TYPES_DONNEES = ("marche", "indicateurs", "segments", "acteurs", "signaux", "historique", "statcan", "formation", "pistes", "fiche-marche", "prevision")
 
 def lire_donnees(marche: str, type_donnees: str = "indicateurs", filtre: str = "") -> list:
     """Lit les données de l'app pour un marché (DME, SOL, PAP...) : marche, indicateurs, segments, acteurs,
-    signaux, historique, statcan (séries officielles, sans l'historique détaillé), formation, pistes ou fiche-marche.
+    signaux, historique, statcan (séries officielles, sans l'historique détaillé), formation, pistes, fiche-marche ou prevision (moteur de prévision).
     filtre : mot à chercher dans les lignes (ex. « Québec », « fort », « Domtar »). Sert à répondre aux questions en langage naturel."""
     if type_donnees not in TYPES_DONNEES:
         raise ValueError("type_donnees parmi : " + ", ".join(TYPES_DONNEES))
@@ -266,7 +280,7 @@ def questions_types() -> list:
      {"question": "Qu'est-ce qui a changé depuis la dernière mise à jour ?", "outils": "lire_donnees(<marché>, historique)"},
      {"question": "Quel indicateur suivre pour savoir si la piste X se confirme ?", "outils": "lire_donnees(<marché>, pistes, X) champ suivi, puis indicateurs_marche"}]
 
-OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, lire_donnees, commerce_mondial, questions_types)
+OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, lire_donnees, commerce_mondial, historique, questions_types)
 
 def _serveur():
     try:

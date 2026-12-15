@@ -27,7 +27,8 @@ points = []
 for r in merged['statcan']:
     for p in r.pop('points', []):
         points.append({'marche': r['marche'], 'id': r['id'], 'geo': r['geo'], 'periode': p['periode'], 'valeur': p['valeur']})
-# Noyau de fiabilité (principes de confiance) : qualité, fourchettes, précision
+# Noyau de fiabilité (principes de confiance) : qualité, fourchettes, précision, suivi du moteur de prévision
+# (le moteur lui-même tourne à part : python3 -I agent/prevision.py, il écrit <marché>/prevision.json)
 _spec = importlib.util.spec_from_file_location('fiabilite', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fiabilite.py'))
 fiabilite = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(fiabilite)
 fiabilite.enrichir(merged, points, marches, BASE)
@@ -42,6 +43,7 @@ _lignes, _alertes = prix.analyser(BASE, marches)
 merged['signaux'] += _alertes
 json.dump(_lignes, open(OUT + 'prix.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('precision'), open(OUT + 'precision.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(merged.pop('prevision'), open(OUT + 'prevision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(marches, open(OUT + 'marches.json', 'w'), ensure_ascii=False, indent=1)
 for t in TYPES:

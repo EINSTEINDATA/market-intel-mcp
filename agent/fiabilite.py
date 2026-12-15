@@ -163,8 +163,9 @@ def naif(points, unite):
     return prev, test
 
 
-def suivre(base, dossier, code, statcan, points):
-    """Journalise chaque prévision naïve, puis la compare au réel quand la période est publiée."""
+def suivre(base, dossier, code, statcan, points, moteur=None):
+    """Journalise chaque prévision (naïve, et celle du moteur à 1 mois s'il existe), puis la compare au réel
+    quand la période est publiée. Clé : série, géo, période, modèle (on ne réécrit jamais une ligne)."""
     f = os.path.join(base, dossier, 'previsions.json')
     journal = json.load(open(f)) if os.path.exists(f) else []
     reel = {(p['id'], p['geo'], p['periode']): p['valeur'] for p in points if p['marche'] == code}
@@ -175,14 +176,22 @@ def suivre(base, dossier, code, statcan, points):
             j['dans_fourchette'] = j['bas'] <= v <= j['haut']
             j['erreur_pct'] = round((v / j['valeur_prevue'] - 1) * 100, 1) if j['valeur_prevue'] else None
             j['verifie_le'] = AUJ.isoformat()
-    connus = {(j['id'], j['geo'], j['periode']) for j in journal}
+    connus = {(j['id'], j['geo'], j['periode'], j.get('modele', 'naïf')) for j in journal}
+    nouvelles = []
     for r in statcan:
         pr = r.get('prevision')
-        if r['marche'] != code or not pr or not pr['periode'] or (r['id'], r['geo'], pr['periode']) in connus:
-            continue
-        journal.append({'cree_le': AUJ.isoformat(), 'id': r['id'], 'geo': r['geo'], 'periode': pr['periode'],
-                        'modele': 'naïf', 'valeur_prevue': pr['valeur'], 'bas': pr['bas'], 'haut': pr['haut'],
-                        'niveau': pr['niveau'], 'valeur_reelle': None})
+        if r['marche'] == code and pr and pr['periode']:
+            nouvelles.append({'id': r['id'], 'geo': r['geo'], 'periode': pr['periode'], 'modele': 'naïf',
+                              'valeur_prevue': pr['valeur'], 'bas': pr['bas'], 'haut': pr['haut'], 'niveau': pr['niveau']})
+    for c in (moteur or {}).get('cibles', []):
+        p1 = next((p for p in c.get('previsions', []) if p['horizon'] == 1), None)
+        if p1:
+            nouvelles.append({'id': c['concept'], 'geo': c['geo'], 'periode': p1['periode'],
+                              'modele': 'moteur : ' + c['modele_retenu'], 'valeur_prevue': p1['valeur'],
+                              'bas': p1['bas'], 'haut': p1['haut'], 'niveau': c['niveau']})
+    for n in nouvelles:
+        if (n['id'], n['geo'], n['periode'], n['modele']) not in connus:
+            journal.append({'cree_le': AUJ.isoformat(), **n, 'valeur_reelle': None})
     json.dump(journal, open(f, 'w'), ensure_ascii=False, indent=1)
     return journal
 
@@ -216,13 +225,28 @@ def enrichir(merged, points, marches, base):
             precision.append({'type': 'test', 'marche': r['marche'], 'id': r['id'], 'geo': r['geo'],
                               'libelle': r.get('libelle'), **test})
     # Suivi réel des prévisions passées, par marché
+    merged['prevision'] = []
     for m in marches:
-        j = suivre(base, m['dossier'], m['code'], merged['statcan'], points)
-        res = [x for x in j if x.get('valeur_reelle') is not None]
-        precision.append({'type': 'suivi', 'marche': m['code'], 'modele': 'naïf', 'previsions': len(j),
-                          'verifiees': len(res),
-                          'couverture': round(sum(x['dans_fourchette'] for x in res) / len(res) * 100) if res else None,
-                          'erreur_moy': round(sum(abs(x['erreur_pct']) for x in res if x['erreur_pct'] is not None)
-                                              / len(res), 1) if res else None})
+        fm = os.path.join(base, m['dossier'], 'prevision.json')
+        moteur = json.load(open(fm)) if os.path.exists(fm) else None
+        if moteur:
+            merged['prevision'].append(moteur)
+            for c in moteur['cibles']:
+                if 'erreur' not in c:  # test rétrospectif du moteur, sur les mois jamais vus au moment du choix
+                    precision.append({'type': 'moteur', 'marche': m['code'], 'id': c['concept'], 'geo': c['geo'],
+                                      'libelle': c['libelle'], 'modele': c['modele_retenu_libelle'],
+                                      'erreur_moy': c['erreur_validation'], 'erreur_naif': c['erreur_naif'],
+                                      'gain_vs_naif_pct': c['gain_vs_naif_pct'], 'bat_le_naif': c['bat_le_naif'],
+                                      'couverture': c['couverture_fourchette'], 'tests': c['tests_couverture'],
+                                      'erreur_unite': '%'})
+        j = suivre(base, m['dossier'], m['code'], merged['statcan'], points, moteur)
+        for modele in sorted({x.get('modele', 'naïf') for x in j}):
+            jm = [x for x in j if x.get('modele', 'naïf') == modele]
+            res = [x for x in jm if x.get('valeur_reelle') is not None]
+            precision.append({'type': 'suivi', 'marche': m['code'], 'modele': modele, 'previsions': len(jm),
+                              'verifiees': len(res),
+                              'couverture': round(sum(x['dans_fourchette'] for x in res) / len(res) * 100) if res else None,
+                              'erreur_moy': round(sum(abs(x['erreur_pct']) for x in res if x['erreur_pct'] is not None)
+                                                  / len(res), 1) if res else None})
     merged['precision'] = precision
     return merged

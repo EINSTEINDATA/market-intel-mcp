@@ -42,6 +42,9 @@ Les règles vivent dans `fiche-marche.json › inter_piliers › regles` (types 
 - chaque piste de `pistes.json` a un champ `facteurs` : liste de `{facteur, poids (principal ou secondaire), preuve}`.
 Ne jamais modifier `previsions.json` à la main : c'est l'historique qui prouve la précision.
 
+## Moteur de prévision (marchés qui ont `prevision` dans leur fiche, aujourd'hui CVC)
+Après l'étape 5b (séries publiées) et avant l'assembleur : `python3 -I agent/prevision.py CVC --collecter` (recharge 12 ans d'historique public dans `<dossier>/historique-long.json`, puis écrit `<dossier>/prevision.json`). Sans `--collecter`, il réutilise l'historique déjà gardé. Le moteur fait concourir 5 modèles (naïf, naïf saisonnier, moyennes 3 et 6 mois, moyenne 6 mois corrigée par les facteurs de la fiche), choisit sur 24 mois de test et juge sur les 18 suivants ; il ne garde un modèle que s'il bat le naïf. L'assembleur journalise ensuite sa prévision à 1 mois dans `previsions.json` (modèle `moteur : …`) pour la comparer au réel. Dans le compte rendu : le cumul prévu sur 6 mois et la variation vs l'an dernier, et dire si le modèle retenu a changé. Ajouter un facteur : une entrée dans `prevision › facteurs` (`calcul` : `elan` ou `ecart_12m`), relancer, et ne le garder que si l'erreur de test baisse.
+
 ## Règles
 - Chaque chiffre a une URL source. Aucune estimation présentée comme un fait.
 - Ne pas modifier la structure (niveaux, codes) sans l'accord de JAY.
