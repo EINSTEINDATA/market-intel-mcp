@@ -21,6 +21,7 @@ Repli : un concept sans source nationale pour un pays est servi par la Banque mo
 | banque_mondiale | Banque mondiale | ~200 pays (annuel) | non | testé en direct (certaines séries s'arrêtent en 2021) |
 | comtrade | ONU Comtrade (API publique preview) | ~200 pays, commerce par produit (SH), annuel, $US | non | testé en direct (Brésil, Chine, Chili, Inde, Mexique) |
 | ibge | IBGE (Brésil) | Brésil et États (CNAE 2.0), mensuel | non | testé en direct (PIM-PF, agrégat 8888) |
+| eccc | Environnement Canada (MSC GeoMet) | Stations climatologiques, quotidien agrégé en mois (degrés-jours de chauffage) | non | testé en direct (Montréal, Québec, Toronto) ; l'API coupe parfois la connexion, le connecteur réessaie |
 
 ## Les 10 outils exposés à Claude
 | Outil | Ce qu'il fait |

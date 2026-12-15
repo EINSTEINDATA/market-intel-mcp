@@ -282,10 +282,10 @@ def _serveur():
         app.tool()(f)
     return app
 
-def _export(dossier):
+def _export(dossier, seulement=None):
     racine = Path(dossier)
     for m, geos in CONF["export"].items():
-        if m.startswith("_"):
+        if m.startswith("_") or (seulement and m != seulement):
             continue
         lignes = [r for g in geos for r in indicateurs_marche(m, g)]
         ok = [r for r in lignes if "erreur" not in r]
@@ -308,6 +308,7 @@ if __name__ == "__main__":
         i = sys.argv.index("--segment")
         print(json.dumps(ajouter_segment(sys.argv[i+1], sys.argv[i+2], sys.argv[i+3], ecrire="ecrire" in sys.argv), ensure_ascii=False, indent=1))
     elif "--export" in sys.argv:
-        _export(sys.argv[sys.argv.index("--export") + 1])
+        i = sys.argv.index("--export")   # python server.py --export . [MARCHÉ]
+        _export(sys.argv[i + 1], sys.argv[i + 2] if len(sys.argv) > i + 2 else None)
     else:
         _serveur().run()

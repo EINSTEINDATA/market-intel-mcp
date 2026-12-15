@@ -3,5 +3,5 @@
   chercher(mots, n)   -> [{ref, titre, fin}]          trouver un tableau
   serie(spec, code_geo_source, n) -> {points:[{periode, valeur}], url, ref} ou None
 Le cœur (server.py) ne connaît que cette interface : ajouter un pays = ajouter un connecteur."""
-from . import statcan, eurostat, banque_mondiale, census_us, comtrade, ibge
-CONNECTEURS = {m.ID: m for m in (statcan, eurostat, banque_mondiale, census_us, comtrade, ibge)}
+from . import statcan, eurostat, banque_mondiale, census_us, comtrade, ibge, eccc
+CONNECTEURS = {m.ID: m for m in (statcan, eurostat, banque_mondiale, census_us, comtrade, ibge, eccc)}
