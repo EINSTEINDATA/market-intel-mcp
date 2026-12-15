@@ -42,6 +42,18 @@ prix = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(prix)
 _lignes, _alertes = prix.analyser(BASE, marches)
 merged['signaux'] += _alertes
 json.dump(_lignes, open(OUT + 'prix.json', 'w'), ensure_ascii=False, indent=1)
+# Prévision à l'article (lancée à part : python3 -I agent/prevision_articles.py). Les données d'exemple vont dans
+# articles.json ; celles d'un vrai export ERP (dossier prive/) dans articles-prive.json, ignoré par git.
+_art = {'exemple': [], 'prive': []}
+for m in marches:
+    for o in ('prive', 'exemple'):
+        f = os.path.join(BASE, m['dossier'], 'ventes-articles', o, 'prevision-articles.json')
+        if os.path.exists(f):
+            _art[o].append(json.load(open(f)))
+            break
+json.dump(_art['exemple'], open(OUT + 'articles.json', 'w'), ensure_ascii=False, indent=1)
+if _art['prive']:
+    json.dump(_art['prive'], open(OUT + 'articles-prive.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('precision'), open(OUT + 'precision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('prevision'), open(OUT + 'prevision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)

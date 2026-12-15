@@ -129,7 +129,7 @@ footer{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding:0 16px
 const SH={CVC:'Chauffage et CVAC',DME:'Distribution électrique',SOL:'Solaire et stockage',PAP:'Pâtes et papier'};
 const MK0={CVC:'#22e1ff',DME:'#9dff3a',SOL:'#ffd23f',PAP:'#ff6bd6'},PAL=['#22e1ff','#9dff3a','#ffd23f','#ff6bd6','#a78bfa','#ff9f43','#2ee6a8'];
 let MK={};
-const TABS=[['apercu','Aperçu'],['series','Séries officielles'],['signaux','Signaux'],['acteurs','Acteurs'],['pistes','Pistes d’action'],['prix','Prix'],['prevision','Prévision'],['formation','Formation'],['fiabilite','Fiabilité']];
+const TABS=[['apercu','Aperçu'],['series','Séries officielles'],['signaux','Signaux'],['acteurs','Acteurs'],['pistes','Pistes d’action'],['prix','Prix'],['prevision','Prévision'],['articles','Articles'],['formation','Formation'],['fiabilite','Fiabilité']];
 const GEO={CA:'Canada','CA-QC':'Québec','CA-ON':'Ontario','CA-BC':'Colombie-Britannique','CA-AB':'Alberta','CA-QC-MTL':'Montréal','CA-QC-QUE':'Québec (RMR)','CA-ON-TOR':'Toronto',US:'États-Unis',FR:'France',DE:'Allemagne',ES:'Espagne',FI:'Finlande',SE:'Suède'};
 const FILES=['marches','indicateurs','statcan','statcan_points','signaux','acteurs','pistes','segments','formation','confiance','historique','precision','prix','prevision'];
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -212,7 +212,7 @@ const ptsOf=(m,id,g)=>D.statcan_points.filter(p=>p.marche===m&&p.id===id&&p.geo=
 function head(){
   document.documentElement.style.setProperty('--a',MK[M]);
   document.getElementById('mk').innerHTML=D.marches.map(m=>'<button type="button" style="--c:'+MK[m.code]+'" aria-pressed="'+(m.code===M)+'" data-m="'+E(m.code)+'"><b></b>'+E(SH[m.code]||m.nom)+'</button>').join('');
-  const n={signaux:D.signaux.filter(r=>r.marche===M).length,acteurs:D.acteurs.filter(r=>r.marche===M).length,pistes:D.pistes.filter(r=>r.marche===M).length,series:D.statcan.filter(r=>r.marche===M).length,prix:(D.prix||[]).filter(r=>r.marche===M).length};
+  const n={signaux:D.signaux.filter(r=>r.marche===M).length,acteurs:D.acteurs.filter(r=>r.marche===M).length,pistes:D.pistes.filter(r=>r.marche===M).length,series:D.statcan.filter(r=>r.marche===M).length,prix:(D.prix||[]).filter(r=>r.marche===M).length,articles:((D.articles||[]).find(r=>r.marche===M)||{articles:[]}).articles.length};
   document.getElementById('tabs').innerHTML=TABS.map(t=>'<a href="#'+t[0]+'"'+(t[0]===T?' aria-current="page"':'')+'>'+t[1]+(n[t[0]]?'<span>'+n[t[0]]+'</span>':'')+'</a>').join('');
 }
 const mkt=()=>D.marches.find(m=>m.code===M)||D.marches[0];
@@ -339,6 +339,50 @@ function prevision(){
   fchart(document.getElementById('pch'),c.recent,c.previsions,c.unite,MK[M]);
   document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{ss('pv_'+M,b.dataset.g);prevision()}));
 }
+function articles(){
+  const A=(D.articles||[]).find(r=>r.marche===M),money=v=>v==null?'—':v>=1e6?nf(2).format(v/1e6)+' M$':nf(0).format(v/1000)+' k$',sg=v=>v==null?'—':(v>0?'+':'')+nf(1).format(v)+' %',u=v=>v==null?'—':nf(v<10?1:0).format(v);
+  const fmt='<section class="card" style="margin-top:14px"><h2>Brancher tes vraies ventes</h2><p class="sub">Un export de ton ERP suffit, une ligne par article et par mois. Les fichiers restent dans un dossier privé, jamais publié sur GitHub.</p>'+
+    '<div class="row"><div><b>ventes.csv</b><p>periode (AAAA-MM ou date), article, quantite. Facultatif : ventes_cad, region (ex. CA-QC).</p></div><span class="tag">obligatoire</span></div>'+
+    '<div class="row"><div><b>catalogue.csv</b><p>article, description, famille (code du pilier, ex. RSI, MSP). Facultatif : prix_liste_cad, stock_actuel, delai_semaines (pour le point de commande).</p></div><span class="tag">conseillé</span></div>'+
+    '<div class="row"><div><b>Où les déposer</b><p>'+E(A?A.format.ou:'<marché>/ventes-articles/prive/')+'. Si les en-têtes de ton ERP sont différents, on les indique une fois dans config.json. Au moins 24 mois d’historique pour la saisonnalité.</p></div><span class="tag">privé</span></div></section>';
+  if(!A){main.innerHTML=heroH('Prévision à l’article','Pas encore de ventes à l’article pour ce marché. Le moteur prévoit chaque article à partir de tes propres ventes et utilise la tendance publique de sa famille comme facteur.')+fmt;return}
+  const R=A.resume,fams=A.familles,fsel=st('af_'+M,'tous'),asel=st('aa_'+M,'tous'),q=(F.aq||'').toLowerCase();
+  const rows=A.articles.filter(r=>(fsel==='tous'||r.famille===fsel)&&(asel==='tous'||r.action===asel)&&(!q||(r.article+' '+r.description).toLowerCase().includes(q)));
+  let cur=A.articles.find(r=>r.article===st('ai_'+M,''))||A.articles[0];
+  const mx=Math.max(...A.concours.map(c=>c.erreur_validation||0)),ac={Commander:'dn',Surstock:'fl',OK:'up'};
+  main.innerHTML=heroH('Où vont tes articles d’ici 6 mois','Prévision de chaque article à partir de tes ventes, avec la saisonnalité de sa famille et la tendance du marché public comme facteurs. Chaque modèle est testé sur le passé et doit battre le modèle naïf.')+
+  (A.avertissement?'<section class="card" style="margin-bottom:14px;border-color:#ffd23f"><b style="color:#ffd23f">Données d’exemple</b><p style="margin:4px 0 0;color:#c4cddd">'+E(A.avertissement)+'</p></section>':'')+
+  '<div class="grid kpis">'+
+  '<div class="card kpi"><div class="l">Ventes prévues, '+E(per(A.articles[0].previsions[0].periode))+' à '+E(per(A.articles[0].previsions.at(-1).periode))+'</div><div class="v">'+E(money(R.ventes_6m_prevues_cad))+'</div><div class="n">'+E(R.articles)+' articles · historique depuis '+E(per(A.periode_debut))+'</div></div>'+
+  '<div class="card kpi"><div class="l">Précision vs le modèle naïf</div><div class="v '+((R.gain_vs_naif_pct||0)>0?'up':'dn')+'">'+E(R.gain_vs_naif_pct)+'<small>% plus précis</small></div><div class="n">Erreur '+nf(1).format(R.erreur_portefeuille)+' % contre '+nf(1).format(R.erreur_naif)+' % · '+E(R.battent_le_naif)+' articles sur '+E(R.testes)+' battent le naïf</div></div>'+
+  '<div class="card kpi"><div class="l">Fourchette à 80 % tenue</div><div class="v">'+E(R.couverture_fourchette)+'<small>% du temps</small></div><div class="n">Moyenne des articles, sur les mois de test</div></div>'+
+  '<div class="card kpi"><div class="l">À faire maintenant</div><div class="v"><span class="dn">'+E(R.a_commander)+'</span><small>à commander</small> '+E(R.surstock)+'<small>surstock</small></div><div class="n">Surstock à écouler : '+E(money(R.valeur_surstock_cad))+' au-delà de 6 mois de besoins</div></div></div>'+
+  '<section class="card" id="adet"></section>'+
+  '<div class="grid two" style="margin-top:14px"><section class="card"><h2>Tes familles contre le marché public</h2><p class="sub">Ventes prévues sur 6 mois vs les mêmes mois l’an dernier, et ce que dit la série publique qui mène la famille.</p>'+
+  fams.map(f=>'<details><summary><span style="flex:1">'+E(f.famille_libelle)+' <span class="tag">'+E(f.famille)+'</span></span><span class="sub" style="margin:0">'+E(money(f.ventes_6m_prevues_cad))+'</span> <span class="chip '+cls(f.vs_an_avant_pct)+'">'+sg(f.vs_an_avant_pct)+'</span></summary><p style="color:#c4cddd;margin:6px 0 0 26px;font-size:14px">'+E(f.lecture)+'</p></details>').join('')+'</section>'+
+  '<section class="card"><h2>Le concours des modèles</h2><p class="sub">Erreur sur les mois de test, tout le portefeuille, pondérée en dollars. Plus court = meilleur.</p>'+
+  A.concours.slice().sort((a,b)=>a.erreur_validation-b.erreur_validation).map(m=>'<div class="hb" style="cursor:default;grid-template-columns:minmax(0,12em) minmax(4em,1fr) 4em"><span class="k">'+E(m.libelle)+'</span><span class="tr"><i style="left:0;width:'+(m.erreur_validation/mx*100)+'%;background:'+(m.modele==='retenu'?MK[M]:m.modele==='naif'?'#ff6b6b':'#3a4560')+'"></i></span><b>'+nf(1).format(m.erreur_validation)+' %</b></div>').join('')+
+  '<p class="sub" style="margin-top:8px">'+E(A.methode)+'</p></section></div>'+
+  '<section class="card" style="margin-top:14px"><div class="hd"><h2>Tous les articles</h2><input type="search" id="aq" placeholder="Chercher un article" aria-label="Chercher un article" value="'+E(F.aq||'')+'"></div>'+
+  '<div class="filters">'+[['tous','Toutes les familles']].concat(fams.map(f=>[f.famille,f.famille_libelle.split(' (')[0]])).map(x=>'<button type="button" class="btn'+(x[0]===fsel?' on':'')+'" data-af="'+E(x[0])+'">'+E(x[1])+'</button>').join('')+'</div>'+
+  '<div class="filters">'+[['tous','Toutes les actions'],['Commander','À commander'],['Surstock','Surstock'],['OK','OK']].map(x=>'<button type="button" class="btn'+(x[0]===asel?' on':'')+'" data-aa="'+E(x[0])+'">'+E(x[1])+'</button>').join('')+'</div>'+
+  '<div class="scroll"><table class="stack"><thead><tr><th>Article</th><th>Famille</th><th>ABC · profil</th><th>Prévu 6 mois (unités)</th><th>Vs an dernier</th><th>Erreur vs naïf</th><th>Stock</th><th>Action</th></tr></thead><tbody>'+
+  rows.map(r=>'<tr data-ai="'+E(r.article)+'" style="cursor:pointer'+(r===cur?';background:var(--pn2)':'')+'"><td><b>'+E(r.article)+'</b><br><span class="sub">'+E(r.description)+'</span></td><td>'+E(r.famille)+'</td><td>'+E(r.abc)+' · '+E(r.profil)+'</td><td>'+u(r.cumul.quantite)+' <span class="sub">('+u(r.cumul.bas)+' à '+u(r.cumul.haut)+')</span></td><td class="'+cls(r.cumul.vs_an_avant_pct)+'">'+sg(r.cumul.vs_an_avant_pct)+'</td><td class="'+(r.bat_le_naif?'up':'fl')+'">'+(r.erreur_validation==null?'trop récent':nf(1).format(r.erreur_validation)+' % vs '+nf(1).format(r.erreur_naif)+' %')+'</td><td>'+(r.stock==null?'—':u(r.stock)+' <span class="sub">('+(r.couverture_mois==null?'—':nf(1).format(r.couverture_mois))+' mois)</span>')+'</td><td>'+(r.action?'<span class="chip '+(ac[r.action]||'fl')+'">'+E(r.action==='Commander'?'Commander '+r.a_commander:r.action)+'</span>':'—')+'</td></tr>').join('')+
+  '</tbody></table></div>'+(rows.length?'':'<p class="empty">Aucun article pour ce filtre.</p>')+'<p class="sub" style="margin-top:8px">Clique un article pour voir sa courbe. ABC : A = articles qui font 80 % des ventes. Profil : régulier, erratique, intermittent (ventes un mois sur deux ou moins).</p></section>'+fmt;
+  const det=()=>{const r=cur,el=document.getElementById('adet'),mm=Math.max(...r.modeles.map(m=>m.erreur_validation||0))||1;
+    el.innerHTML='<div class="hd"><div><h2>'+E(r.article)+' · '+E(r.description)+'</h2><p class="sub" style="margin:2px 0 0">'+E(r.famille_libelle)+' · classe '+E(r.abc)+' · '+E(r.profil)+' · '+u(r.quantite_12m)+' unités et '+E(money(r.ventes_12m_cad))+' sur 12 mois</p></div><span class="tag">'+E(r.modele_retenu_libelle)+'</span></div>'+
+    '<div class="grid two"><div><p class="sub">Trait plein : tes ventes. Pointillé : prévision. Zone : fourchette à 80 %.</p><div class="ch" id="ach"></div></div><div>'+
+    (r.action?'<div class="row"><div><b>'+E(r.action==='Commander'?'Commander '+r.a_commander+' unités':r.action==='Surstock'?'Surstock':'Stock suffisant')+'</b><p>'+E(r.action_detail)+'</p></div><span class="chip '+(ac[r.action]||'fl')+'">'+E(r.action)+'</span></div>':'')+
+    '<div class="row"><div><b>6 prochains mois</b><p>'+u(r.cumul.quantite)+' unités ('+u(r.cumul.bas)+' à '+u(r.cumul.haut)+'), '+sg(r.cumul.vs_an_avant_pct)+' vs l’an dernier</p></div><b>'+E(money(r.cumul.ventes_cad))+'</b></div>'+
+    '<p class="sub" style="margin-top:10px">Modèles testés (erreur sur les mois de test)</p>'+r.modeles.filter(m=>m.erreur_validation!=null).sort((a,b)=>a.erreur_validation-b.erreur_validation).map(m=>'<div class="hb" style="cursor:default;grid-template-columns:minmax(0,11em) minmax(3em,1fr) 4em"><span class="k">'+E(m.libelle)+(m.modele===r.modele_retenu?' ✓':'')+'</span><span class="tr"><i style="left:0;width:'+(Math.min(m.erreur_validation,mm)/mm*100)+'%;background:'+(m.modele===r.modele_retenu?MK[M]:m.modele==='naif'?'#ff6b6b':'#3a4560')+'"></i></span><b>'+nf(1).format(m.erreur_validation)+' %</b></div>').join('')+
+    (r.couverture_fourchette!=null?'<p class="sub">Fourchette tenue '+E(r.couverture_fourchette)+' % du temps sur les mois de test (cible '+E(r.niveau)+' %).</p>':'')+'</div></div>';
+    fchart(document.getElementById('ach'),r.recent,r.previsions,'unités',MK[M])};
+  det();
+  document.querySelectorAll('[data-ai]').forEach(t=>t.addEventListener('click',()=>{cur=A.articles.find(r=>r.article===t.dataset.ai);ss('ai_'+M,cur.article);document.querySelectorAll('[data-ai]').forEach(x=>x.style.background=x===t?'var(--pn2)':'');det();document.getElementById('adet').scrollIntoView({behavior:'smooth',block:'start'})}));
+  document.querySelectorAll('[data-af]').forEach(b=>b.addEventListener('click',()=>{ss('af_'+M,b.dataset.af);articles()}));
+  document.querySelectorAll('[data-aa]').forEach(b=>b.addEventListener('click',()=>{ss('aa_'+M,b.dataset.aa);articles()}));
+  const qi=document.getElementById('aq');qi.addEventListener('input',()=>{F.aq=qi.value;const p=qi.selectionStart;articles();const n=document.getElementById('aq');n.focus();n.setSelectionRange(p,p)});
+}
 function fiabilite(){
   const ind=D.indicateurs.filter(r=>r.marche===M&&r.qualite),ser=D.statcan.filter(r=>r.marche===M&&r.qualite),pr=(D.precision||[]).filter(r=>r.marche===M),t=pr.filter(r=>r.type==='test'),mo=pr.filter(r=>r.type==='moteur'),su=pr.find(r=>r.type==='suivi'&&r.modele==='naïf');
   const nb=n=>ind.concat(ser).filter(r=>r.qualite.niveau===n).length,tt=t.reduce((a,r)=>a+r.tests,0),cov=tt?Math.round(t.reduce((a,r)=>a+r.couverture*r.tests,0)/tt):null;
@@ -356,12 +400,12 @@ function fiabilite(){
   (mo.length?'<section class="card" style="margin-top:14px"><h2>Moteur de prévision vs naïf</h2><p class="sub">Test rétrospectif sur 18 mois jamais vus au moment de choisir le modèle, horizons 1 à 6 mois. Détail dans l’onglet Prévision.</p><div class="scroll"><table class="stack"><thead><tr><th>Série</th><th>Géo</th><th>Modèle retenu</th><th>Erreur moyenne</th><th>Naïf</th><th>Gain</th><th>Fourchette tenue</th></tr></thead><tbody>'+
   mo.map(r=>'<tr><td>'+E(r.libelle)+'</td><td>'+E(GEO[r.geo]||r.geo)+'</td><td>'+E(r.modele)+'</td><td>'+nf(1).format(r.erreur_moy)+' %</td><td>'+nf(1).format(r.erreur_naif)+' %</td><td class="'+(r.bat_le_naif?'up':'dn')+'">'+(r.bat_le_naif?r.gain_vs_naif_pct+' %':'aucun')+'</td><td class="'+(r.couverture>=70&&r.couverture<=92?'up':'dn')+'">'+E(r.couverture)+' %</td></tr>').join('')+'</tbody></table></div></section>':'');
 }
-const V={apercu,series,signaux,acteurs,pistes,prix,prevision,formation,fiabilite};
+const V={apercu,series,signaux,acteurs,pistes,prix,prevision,articles,formation,fiabilite};
 function render(){if(!D.marches)return;T=(location.hash.slice(1)in V)?location.hash.slice(1):'apercu';head();V[T]();for(const q of ['#tabs [aria-current]','#mk [aria-pressed="true"]']){const el=document.querySelector(q),pa=el&&el.parentElement;if(pa&&pa.scrollWidth>pa.clientWidth)pa.scrollLeft=el.offsetLeft-(pa.clientWidth-el.offsetWidth)/2}}
 document.getElementById('mk').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;M=b.dataset.m;ss('m',M);F={sig:'tous',fort:false,q:'',pt:'tous'};render();window.scrollTo({top:0})});
 window.addEventListener('hashchange',()=>{render();window.scrollTo({top:0})});
 
-Promise.all(FILES.map(f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(a=>{FILES.forEach((f,i)=>D[f]=a[i]);if(!D.marches.some(m=>m.code===M))M=D.marches[0].code;D.marches.forEach((m,i)=>MK[m.code]=MK0[m.code]||PAL[i%PAL.length]);render()}).catch(e=>{main.innerHTML='<p class="empty">Les données n’ont pas pu être chargées ('+E(e.message)+').</p>'});
+Promise.all(FILES.map(f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(f);return r.json()})).concat(fetch('data/articles-prive.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('data/articles.json').then(r=>r.ok?r.json():[])).catch(()=>[]))).then(a=>{FILES.forEach((f,i)=>D[f]=a[i]);D.articles=a[FILES.length]||[];if(!D.marches.some(m=>m.code===M))M=D.marches[0].code;D.marches.forEach((m,i)=>MK[m.code]=MK0[m.code]||PAL[i%PAL.length]);render()}).catch(e=>{main.innerHTML='<p class="empty">Les données n’ont pas pu être chargées ('+E(e.message)+').</p>'});
 }
 </script>
 </body>

@@ -1,0 +1,4991 @@
+{
+ "marche": "CVC",
+ "genere_le": "2026-12-15",
+ "donnees": "exemple",
+ "avertissement": "Données FICTIVES (exemple) : codes, quantités, prix et stocks inventés. Le rythme suit de vraies séries publiques du Québec avec 2 à 3 mois de retard, donc le lien avec le marché est construit : seul ton export réel dira s'il tient.",
+ "periode_debut": "2021-11",
+ "derniere_periode": "2026-10",
+ "horizon_mois": 6,
+ "methode": "Test à origine glissante sur 18 mois : choix du modèle de chaque article sur les 9 premiers, jugement sur les 9 derniers (jamais vus au moment du choix). Retenu seulement s'il bat le naïf. Erreur = écart absolu cumulé en % des ventes réelles (WAPE), pondérée en dollars pour le portefeuille. Fourchette à 80 % tirée des erreurs passées.",
+ "resume": {
+  "articles": 23,
+  "testes": 22,
+  "battent_le_naif": 21,
+  "erreur_portefeuille": 20.0,
+  "erreur_naif": 45.7,
+  "gain_vs_naif_pct": 56,
+  "couverture_fourchette": 82,
+  "ventes_6m_prevues_cad": 5006287,
+  "a_commander": 10,
+  "surstock": 2,
+  "valeur_surstock_cad": 299825
+ },
+ "concours": [
+  {
+   "modele": "naif",
+   "libelle": "Naïf (le prochain mois = le dernier)",
+   "erreur_validation": 45.7
+  },
+  {
+   "modele": "saisonnier",
+   "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+   "erreur_validation": 22.2
+  },
+  {
+   "modele": "moy6",
+   "libelle": "Moyenne des 6 derniers mois",
+   "erreur_validation": 44.8
+  },
+  {
+   "modele": "croston",
+   "libelle": "Croston (demande intermittente)",
+   "erreur_validation": 38.2
+  },
+  {
+   "modele": "saison",
+   "libelle": "Niveau × saisonnalité de la famille",
+   "erreur_validation": 21.5
+  },
+  {
+   "modele": "saison_marche",
+   "libelle": "Saisonnalité + tendance du marché public",
+   "erreur_validation": 22.7
+  },
+  {
+   "modele": "retenu",
+   "libelle": "Meilleur modèle choisi pour chaque article",
+   "erreur_validation": 20.0
+  }
+ ],
+ "familles": [
+  {
+   "famille": "MSP",
+   "famille_libelle": "Thermopompe murale (mini-split)",
+   "articles": 3,
+   "ventes_12m_cad": 4290990,
+   "ventes_6m_prevues_cad": 1630139,
+   "vs_an_avant_pct": 7.6,
+   "moteur_public": "seg_fabrication_cvac",
+   "moteur_libelle": "Ventes des fabricants d'appareils CVAC (Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.1,
+   "effet_moteur_pct": -0.0,
+   "apport_moteur_points": -1.3,
+   "lecture": "3 article(s), 1630 k$ prévus sur 6 mois, +7,6 % vs les mêmes mois l'an dernier. Moteur public : Ventes des fabricants d'appareils CVAC (Statistique Canada) (CA-QC), élan actuel -0,1 % (moyenne 3 mois vs 12 mois), ce qui ajoute 0 % à la prévision. Sur les mois de test, ajouter ce moteur a augmenté l'erreur de 1,3 point(s)."
+  },
+  {
+   "famille": "TPC",
+   "famille_libelle": "Thermopompe centrale canalisée",
+   "articles": 2,
+   "ventes_12m_cad": 2042256,
+   "ventes_6m_prevues_cad": 942336,
+   "vs_an_avant_pct": 21.2,
+   "moteur_public": "seg_fabrication_cvac",
+   "moteur_libelle": "Ventes des fabricants d'appareils CVAC (Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.1,
+   "effet_moteur_pct": -0.0,
+   "apport_moteur_points": -4.9,
+   "lecture": "2 article(s), 942 k$ prévus sur 6 mois, +21,2 % vs les mêmes mois l'an dernier. Moteur public : Ventes des fabricants d'appareils CVAC (Statistique Canada) (CA-QC), élan actuel -0,1 % (moyenne 3 mois vs 12 mois), ce qui ajoute 0 % à la prévision. Sur les mois de test, ajouter ce moteur a augmenté l'erreur de 4,9 point(s)."
+  },
+  {
+   "famille": "RSI",
+   "famille_libelle": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+   "articles": 6,
+   "ventes_12m_cad": 1322645,
+   "ventes_6m_prevues_cad": 864227,
+   "vs_an_avant_pct": 7.5,
+   "moteur_public": "mises_en_chantier",
+   "moteur_libelle": "Mises en chantier (SCHL, via Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.9,
+   "effet_moteur_pct": -0.1,
+   "apport_moteur_points": -0.7,
+   "lecture": "6 article(s), 864 k$ prévus sur 6 mois, +7,5 % vs les mêmes mois l'an dernier. Moteur public : Mises en chantier (SCHL, via Statistique Canada) (CA-QC), élan actuel -0,9 % (moyenne 3 mois vs 12 mois), ce qui retire 0,1 % à la prévision. Sur les mois de test, ajouter ce moteur a augmenté l'erreur de 0,7 point(s)."
+  },
+  {
+   "famille": "VRC",
+   "famille_libelle": "VRC / VRE",
+   "articles": 2,
+   "ventes_12m_cad": 1008526,
+   "ventes_6m_prevues_cad": 527008,
+   "vs_an_avant_pct": 13.1,
+   "moteur_public": "seg_fabrication_cvac",
+   "moteur_libelle": "Ventes des fabricants d'appareils CVAC (Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.1,
+   "effet_moteur_pct": 0.0,
+   "apport_moteur_points": 0.7,
+   "lecture": "2 article(s), 527 k$ prévus sur 6 mois, +13,1 % vs les mêmes mois l'an dernier. Moteur public : Ventes des fabricants d'appareils CVAC (Statistique Canada) (CA-QC), élan actuel -0,1 % (moyenne 3 mois vs 12 mois), ce qui ajoute 0 % à la prévision. Sur les mois de test, ajouter ce moteur a réduit l'erreur de 0,7 point(s)."
+  },
+  {
+   "famille": "FRN",
+   "famille_libelle": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
+   "articles": 2,
+   "ventes_12m_cad": 711327,
+   "ventes_6m_prevues_cad": 460766,
+   "vs_an_avant_pct": 0.0,
+   "moteur_public": "mises_en_chantier",
+   "moteur_libelle": "Mises en chantier (SCHL, via Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.9,
+   "effet_moteur_pct": -0.3,
+   "apport_moteur_points": 8.3,
+   "lecture": "2 article(s), 461 k$ prévus sur 6 mois, +0,0 % vs les mêmes mois l'an dernier. Moteur public : Mises en chantier (SCHL, via Statistique Canada) (CA-QC), élan actuel -0,9 % (moyenne 3 mois vs 12 mois), ce qui retire 0,3 % à la prévision. Sur les mois de test, ajouter ce moteur a réduit l'erreur de 8,3 point(s)."
+  },
+  {
+   "famille": "CTL",
+   "famille_libelle": "Contrôles et thermostats programmables",
+   "articles": 3,
+   "ventes_12m_cad": 543681,
+   "ventes_6m_prevues_cad": 318081,
+   "vs_an_avant_pct": 11.2,
+   "moteur_public": "mises_en_chantier",
+   "moteur_libelle": "Mises en chantier (SCHL, via Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.9,
+   "effet_moteur_pct": -0.0,
+   "apport_moteur_points": 1.5,
+   "lecture": "3 article(s), 318 k$ prévus sur 6 mois, +11,2 % vs les mêmes mois l'an dernier. Moteur public : Mises en chantier (SCHL, via Statistique Canada) (CA-QC), élan actuel -0,9 % (moyenne 3 mois vs 12 mois), ce qui ajoute 0 % à la prévision. Sur les mois de test, ajouter ce moteur a réduit l'erreur de 1,5 point(s)."
+  },
+  {
+   "famille": "CAB",
+   "famille_libelle": "Câble chauffant (plancher, déglaçage, traçage)",
+   "articles": 2,
+   "ventes_12m_cad": 255297,
+   "ventes_6m_prevues_cad": 123036,
+   "vs_an_avant_pct": -4.1,
+   "moteur_public": "mises_en_chantier",
+   "moteur_libelle": "Mises en chantier (SCHL, via Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.9,
+   "effet_moteur_pct": -0.2,
+   "apport_moteur_points": -0.7,
+   "lecture": "2 article(s), 123 k$ prévus sur 6 mois, -4,1 % vs les mêmes mois l'an dernier. Moteur public : Mises en chantier (SCHL, via Statistique Canada) (CA-QC), élan actuel -0,9 % (moyenne 3 mois vs 12 mois), ce qui retire 0,2 % à la prévision. Sur les mois de test, ajouter ce moteur a augmenté l'erreur de 0,7 point(s)."
+  },
+  {
+   "famille": "CND",
+   "famille_libelle": "Chauffage de conduit",
+   "articles": 1,
+   "ventes_12m_cad": 119970,
+   "ventes_6m_prevues_cad": 65438,
+   "vs_an_avant_pct": -6.9,
+   "moteur_public": "seg_fabrication_cvac",
+   "moteur_libelle": "Ventes des fabricants d'appareils CVAC (Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.1,
+   "effet_moteur_pct": -0.0,
+   "apport_moteur_points": -1.5,
+   "lecture": "1 article(s), 65 k$ prévus sur 6 mois, -6,9 % vs les mêmes mois l'an dernier. Moteur public : Ventes des fabricants d'appareils CVAC (Statistique Canada) (CA-QC), élan actuel -0,1 % (moyenne 3 mois vs 12 mois), ce qui ajoute 0 % à la prévision. Sur les mois de test, ajouter ce moteur a augmenté l'erreur de 1,5 point(s)."
+  },
+  {
+   "famille": "CON",
+   "famille_libelle": "Maison connectée",
+   "articles": 1,
+   "ventes_12m_cad": 77262,
+   "ventes_6m_prevues_cad": 36377,
+   "vs_an_avant_pct": -11.0,
+   "moteur_public": "mises_en_chantier",
+   "moteur_libelle": "Mises en chantier (SCHL, via Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.9,
+   "effet_moteur_pct": 0.0,
+   "apport_moteur_points": null,
+   "lecture": "1 article(s), 36 k$ prévus sur 6 mois, -11,0 % vs les mêmes mois l'an dernier. Moteur public : Mises en chantier (SCHL, via Statistique Canada) (CA-QC), élan actuel -0,9 % (moyenne 3 mois vs 12 mois), ce qui ajoute 0 % à la prévision."
+  },
+  {
+   "famille": "APP",
+   "famille_libelle": "Air d'appoint",
+   "articles": 1,
+   "ventes_12m_cad": 66045,
+   "ventes_6m_prevues_cad": 38879,
+   "vs_an_avant_pct": 41.8,
+   "moteur_public": "mises_en_chantier",
+   "moteur_libelle": "Mises en chantier (SCHL, via Statistique Canada)",
+   "moteur_geo": "CA-QC",
+   "elan_public_pct": -0.9,
+   "effet_moteur_pct": -0.7,
+   "apport_moteur_points": -5.3,
+   "lecture": "1 article(s), 39 k$ prévus sur 6 mois, +41,8 % vs les mêmes mois l'an dernier. Moteur public : Mises en chantier (SCHL, via Statistique Canada) (CA-QC), élan actuel -0,9 % (moyenne 3 mois vs 12 mois), ce qui retire 0,7 % à la prévision. Sur les mois de test, ajouter ce moteur a augmenté l'erreur de 5,3 point(s)."
+  }
+ ],
+ "articles": [
+  {
+   "article": "EX-MS12",
+   "description": "Thermopompe murale 12 000 BTU",
+   "famille": "MSP",
+   "famille_libelle": "Thermopompe murale (mini-split)",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 1541.18,
+   "ventes_12m_cad": 1780062,
+   "quantite_12m": 1155,
+   "modele_retenu": "saison",
+   "modele_retenu_libelle": "Niveau × saisonnalité de la famille",
+   "gagnant_selection": "saison",
+   "bat_le_naif": true,
+   "erreur_validation": 7.3,
+   "erreur_naif": 43.5,
+   "gain_vs_naif_pct": 83,
+   "couverture_fourchette": 95,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 44.4,
+     "erreur_validation": 43.5
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 18.4,
+     "erreur_validation": 9.1
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 46.3,
+     "erreur_validation": 38.6
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 34.0,
+     "erreur_validation": 34.2
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 12.9,
+     "erreur_validation": 7.3
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 14.1,
+     "erreur_validation": 6.7
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 89.0,
+     "bas": 72.2,
+     "haut": 110.3
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 70.9,
+     "bas": 57.4,
+     "haut": 87.8
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 62.6,
+     "bas": 50.7,
+     "haut": 77.6
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 55.8,
+     "bas": 45.2,
+     "haut": 69.1
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 67.1,
+     "bas": 54.4,
+     "haut": 83.1
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 84.5,
+     "bas": 68.5,
+     "haut": 104.8
+    }
+   ],
+   "cumul": {
+    "quantite": 430,
+    "bas": 348,
+    "haut": 533,
+    "ventes_cad": 662553,
+    "vs_an_avant_pct": 4.1,
+    "vs_6_derniers_mois_pct": -42.1
+   },
+   "stock": 58.0,
+   "delai_semaines": 10.0,
+   "point_commande": 222,
+   "couverture_mois": 0.8,
+   "a_commander": 253,
+   "action": "Commander",
+   "action_detail": "Stock 58 sous le point de commande 222 (délai 10,0 sem.) : commander 253 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 68.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 75.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 59.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 47.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 57.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 89.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 122.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 162.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 141.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 120.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 61.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 93.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 95.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 69.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 55.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 54.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 50.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 90.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 117.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 156.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 168.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 119.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 82.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 100.0
+    }
+   ]
+  },
+  {
+   "article": "EX-TPC3T",
+   "description": "Thermopompe centrale 3 tonnes",
+   "famille": "TPC",
+   "famille_libelle": "Thermopompe centrale canalisée",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 4720.19,
+   "ventes_12m_cad": 1477419,
+   "quantite_12m": 313,
+   "modele_retenu": "croston",
+   "modele_retenu_libelle": "Croston (demande intermittente)",
+   "gagnant_selection": "croston",
+   "bat_le_naif": true,
+   "erreur_validation": 33.0,
+   "erreur_naif": 38.9,
+   "gain_vs_naif_pct": 15,
+   "couverture_fourchette": 87,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 51.1,
+     "erreur_validation": 38.9
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 52.6,
+     "erreur_validation": 34.7
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 52.3,
+     "erreur_validation": 35.5
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 34.4,
+     "erreur_validation": 33.0
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 35.0,
+     "erreur_validation": 35.8
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 35.9,
+     "erreur_validation": 41.3
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 25.9,
+     "bas": 13.7,
+     "haut": 51.6
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 25.9,
+     "bas": 13.7,
+     "haut": 51.6
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 25.9,
+     "bas": 13.7,
+     "haut": 51.6
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 25.9,
+     "bas": 13.7,
+     "haut": 51.6
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 25.9,
+     "bas": 13.7,
+     "haut": 51.6
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 25.9,
+     "bas": 13.7,
+     "haut": 51.6
+    }
+   ],
+   "cumul": {
+    "quantite": 155,
+    "bas": 82,
+    "haut": 310,
+    "ventes_cad": 733517,
+    "vs_an_avant_pct": 26.3,
+    "vs_6_derniers_mois_pct": -18.2
+   },
+   "stock": 85.0,
+   "delai_semaines": 12.0,
+   "point_commande": 143,
+   "couverture_mois": 3.3,
+   "a_commander": 84,
+   "action": "Commander",
+   "action_detail": "Stock 85 sous le point de commande 143 (délai 12,0 sem.) : commander 84 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 8.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 12.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 8.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 27.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 26.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 66.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 40.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 38.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 26.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 27.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 28.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 23.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 13.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 11.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 32.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 33.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 45.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 28.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 32.0
+    }
+   ]
+  },
+  {
+   "article": "EX-MS18",
+   "description": "Thermopompe murale 18 000 BTU",
+   "famille": "MSP",
+   "famille_libelle": "Thermopompe murale (mini-split)",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 1918.89,
+   "ventes_12m_cad": 1435328,
+   "quantite_12m": 748,
+   "modele_retenu": "saison",
+   "modele_retenu_libelle": "Niveau × saisonnalité de la famille",
+   "gagnant_selection": "saison",
+   "bat_le_naif": true,
+   "erreur_validation": 18.1,
+   "erreur_naif": 39.0,
+   "gain_vs_naif_pct": 54,
+   "couverture_fourchette": 92,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 43.9,
+     "erreur_validation": 39.0
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 22.1,
+     "erreur_validation": 10.7
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 48.9,
+     "erreur_validation": 35.7
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 37.3,
+     "erreur_validation": 32.7
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 21.4,
+     "erreur_validation": 18.1
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 23.7,
+     "erreur_validation": 22.4
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 57.7,
+     "bas": 41.9,
+     "haut": 81.6
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 45.9,
+     "bas": 33.4,
+     "haut": 65.0
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 40.5,
+     "bas": 29.5,
+     "haut": 57.4
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 36.1,
+     "bas": 26.3,
+     "haut": 51.2
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 43.4,
+     "bas": 31.6,
+     "haut": 61.5
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 54.8,
+     "bas": 39.8,
+     "haut": 77.5
+    }
+   ],
+   "cumul": {
+    "quantite": 278,
+    "bas": 202,
+    "haut": 394,
+    "ventes_cad": 534218,
+    "vs_an_avant_pct": 8.7,
+    "vs_6_derniers_mois_pct": -43.4
+   },
+   "stock": 227.0,
+   "delai_semaines": 10.0,
+   "point_commande": 164,
+   "couverture_mois": 4.9,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "4,9 mois de stock, au-dessus du point de commande (164).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 36.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 44.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 43.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 36.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 60.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 62.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 75.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 107.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 102.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 81.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 65.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 80.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 64.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 34.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 37.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 39.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 67.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 104.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 103.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 67.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 74.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 77.0
+    }
+   ]
+  },
+  {
+   "article": "EX-MS24",
+   "description": "Thermopompe murale 24 000 BTU",
+   "famille": "MSP",
+   "famille_libelle": "Thermopompe murale (mini-split)",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 2406.26,
+   "ventes_12m_cad": 1075600,
+   "quantite_12m": 447,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 13.9,
+   "erreur_naif": 40.1,
+   "gain_vs_naif_pct": 65,
+   "couverture_fourchette": 85,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 58.2,
+     "erreur_validation": 40.1
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 32.3,
+     "erreur_validation": 26.0
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 52.0,
+     "erreur_validation": 36.3
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 41.0,
+     "erreur_validation": 33.9
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 25.1,
+     "erreur_validation": 13.6
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 24.2,
+     "erreur_validation": 13.9
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 36.6,
+     "bas": 26.7,
+     "haut": 51.1
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 29.6,
+     "bas": 21.6,
+     "haut": 41.3
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 26.1,
+     "bas": 19.1,
+     "haut": 36.5
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 23.3,
+     "bas": 17.0,
+     "haut": 32.6
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 28.3,
+     "bas": 20.6,
+     "haut": 39.6
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 36.2,
+     "bas": 26.4,
+     "haut": 50.7
+    }
+   ],
+   "cumul": {
+    "quantite": 180,
+    "bas": 131,
+    "haut": 252,
+    "ventes_cad": 433368,
+    "vs_an_avant_pct": 11.9,
+    "vs_6_derniers_mois_pct": -37.0
+   },
+   "stock": 148.0,
+   "delai_semaines": 10.0,
+   "point_commande": 104,
+   "couverture_mois": 4.9,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "4,9 mois de stock, au-dessus du point de commande (104).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 25.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 25.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 11.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 19.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 16.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 48.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 44.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 73.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 51.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 18.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 38.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 43.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 26.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 28.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 29.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 44.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 54.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 65.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 39.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 49.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 35.0
+    }
+   ]
+  },
+  {
+   "article": "EX-VRC150",
+   "description": "VRC 150 pi³/min",
+   "famille": "VRC",
+   "famille_libelle": "VRC / VRE",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 1150.55,
+   "ventes_12m_cad": 597137,
+   "quantite_12m": 519,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 15.1,
+   "erreur_naif": 22.3,
+   "gain_vs_naif_pct": 32,
+   "couverture_fourchette": 72,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 14.4,
+     "erreur_validation": 22.3
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 18.3,
+     "erreur_validation": 14.9
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 14.0,
+     "erreur_validation": 18.0
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 18.4,
+     "erreur_validation": 20.1
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 15.6,
+     "erreur_validation": 14.5
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 12.4,
+     "erreur_validation": 15.1
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 47.0,
+     "bas": 36.0,
+     "haut": 56.8
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 46.2,
+     "bas": 35.5,
+     "haut": 55.8
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 43.9,
+     "bas": 33.7,
+     "haut": 53.0
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 41.5,
+     "bas": 31.8,
+     "haut": 50.1
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 47.2,
+     "bas": 36.2,
+     "haut": 57.0
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 42.5,
+     "bas": 32.6,
+     "haut": 51.3
+    }
+   ],
+   "cumul": {
+    "quantite": 268,
+    "bas": 206,
+    "haut": 324,
+    "ventes_cad": 308693,
+    "vs_an_avant_pct": 13.2,
+    "vs_6_derniers_mois_pct": -4.9
+   },
+   "stock": 147.0,
+   "delai_semaines": 8.0,
+   "point_commande": 104,
+   "couverture_mois": 3.3,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "3,3 mois de stock, au-dessus du point de commande (104).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 32.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 38.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 37.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 36.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 48.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 49.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 47.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 42.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 49.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 47.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 40.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 46.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 45.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 31.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 32.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 43.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 49.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 42.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 48.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 55.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 53.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 35.0
+    }
+   ]
+  },
+  {
+   "article": "EX-FE20",
+   "description": "Fournaise électrique 20 kW",
+   "famille": "FRN",
+   "famille_libelle": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 1345.99,
+   "ventes_12m_cad": 584158,
+   "quantite_12m": 434,
+   "modele_retenu": "saisonnier",
+   "modele_retenu_libelle": "Naïf saisonnier (= même mois l'an dernier)",
+   "gagnant_selection": "saisonnier",
+   "bat_le_naif": true,
+   "erreur_validation": 28.1,
+   "erreur_naif": 71.4,
+   "gain_vs_naif_pct": 61,
+   "couverture_fourchette": 33,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 62.8,
+     "erreur_validation": 71.4
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 24.3,
+     "erreur_validation": 28.1
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 57.2,
+     "erreur_validation": 94.9
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 48.7,
+     "erreur_validation": 62.3
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 29.2,
+     "erreur_validation": 50.4
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 28.9,
+     "erreur_validation": 38.7
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 71.0,
+     "bas": 54.2,
+     "haut": 132.0
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 56.0,
+     "bas": 42.7,
+     "haut": 104.1
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 66.0,
+     "bas": 50.4,
+     "haut": 122.7
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 44.0,
+     "bas": 33.6,
+     "haut": 81.8
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 28.0,
+     "bas": 21.4,
+     "haut": 52.0
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 23.0,
+     "bas": 17.6,
+     "haut": 42.7
+    }
+   ],
+   "cumul": {
+    "quantite": 288,
+    "bas": 220,
+    "haut": 535,
+    "ventes_cad": 387644,
+    "vs_an_avant_pct": 0.0,
+    "vs_6_derniers_mois_pct": 97.3
+   },
+   "stock": 506.0,
+   "delai_semaines": 8.0,
+   "point_commande": 220,
+   "couverture_mois": 10.5,
+   "a_commander": null,
+   "action": "Surstock",
+   "action_detail": "10,5 mois de stock alors que la demande prévue ne le justifie pas : ralentir les achats.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 68.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 59.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 39.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 50.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 48.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 8.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 16.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 10.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 26.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 38.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 60.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 71.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 56.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 66.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 44.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 28.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 23.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 13.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 16.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 19.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 29.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 48.0
+    }
+   ]
+  },
+  {
+   "article": "EX-UTA36",
+   "description": "Unité de traitement d'air 36 000 BTU",
+   "famille": "TPC",
+   "famille_libelle": "Thermopompe centrale canalisée",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 2139.53,
+   "ventes_12m_cad": 564837,
+   "quantite_12m": 264,
+   "modele_retenu": "saison",
+   "modele_retenu_libelle": "Niveau × saisonnalité de la famille",
+   "gagnant_selection": "saison",
+   "bat_le_naif": true,
+   "erreur_validation": 28.8,
+   "erreur_naif": 38.5,
+   "gain_vs_naif_pct": 25,
+   "couverture_fourchette": 85,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 53.4,
+     "erreur_validation": 38.5
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 35.8,
+     "erreur_validation": 38.2
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 48.8,
+     "erreur_validation": 41.2
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 32.1,
+     "erreur_validation": 38.6
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 27.4,
+     "erreur_validation": 28.8
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 30.3,
+     "erreur_validation": 32.2
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 16.5,
+     "bas": 11.2,
+     "haut": 26.4
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 16.7,
+     "bas": 11.4,
+     "haut": 26.7
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 16.1,
+     "bas": 11.0,
+     "haut": 25.7
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 12.5,
+     "bas": 8.5,
+     "haut": 19.9
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 16.1,
+     "bas": 10.9,
+     "haut": 25.7
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 19.7,
+     "bas": 13.4,
+     "haut": 31.4
+    }
+   ],
+   "cumul": {
+    "quantite": 98,
+    "bas": 66,
+    "haut": 156,
+    "ventes_cad": 208819,
+    "vs_an_avant_pct": 6.1,
+    "vs_6_derniers_mois_pct": -43.3
+   },
+   "stock": 66.0,
+   "delai_semaines": 12.0,
+   "point_commande": 73,
+   "couverture_mois": 4.1,
+   "a_commander": 24,
+   "action": "Commander",
+   "action_detail": "Stock 66 sous le point de commande 73 (délai 12,0 sem.) : commander 24 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 18.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 6.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 8.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 25.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 51.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 33.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 17.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 23.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 18.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 22.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 17.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 13.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 5.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 17.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 22.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 26.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 33.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 32.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 32.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 27.0
+    }
+   ]
+  },
+  {
+   "article": "EX-VRE200",
+   "description": "VRE 200 pi³/min",
+   "famille": "VRC",
+   "famille_libelle": "VRC / VRE",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 1639.0,
+   "ventes_12m_cad": 411389,
+   "quantite_12m": 251,
+   "modele_retenu": "moy6",
+   "modele_retenu_libelle": "Moyenne des 6 derniers mois",
+   "gagnant_selection": "moy6",
+   "bat_le_naif": true,
+   "erreur_validation": 18.4,
+   "erreur_naif": 24.9,
+   "gain_vs_naif_pct": 26,
+   "couverture_fourchette": 100,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 40.7,
+     "erreur_validation": 24.9
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 35.1,
+     "erreur_validation": 39.0
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 28.4,
+     "erreur_validation": 18.4
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 28.6,
+     "erreur_validation": 25.4
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 31.9,
+     "erreur_validation": 24.6
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 29.5,
+     "erreur_validation": 22.1
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 22.2,
+     "bas": 18.4,
+     "haut": 35.8
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 22.2,
+     "bas": 18.4,
+     "haut": 35.8
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 22.2,
+     "bas": 18.4,
+     "haut": 35.8
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 22.2,
+     "bas": 18.4,
+     "haut": 35.8
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 22.2,
+     "bas": 18.4,
+     "haut": 35.8
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 22.2,
+     "bas": 18.4,
+     "haut": 35.8
+    }
+   ],
+   "cumul": {
+    "quantite": 133,
+    "bas": 110,
+    "haut": 215,
+    "ventes_cad": 218315,
+    "vs_an_avant_pct": 12.9,
+    "vs_6_derniers_mois_pct": 0.2
+   },
+   "stock": 75.0,
+   "delai_semaines": 8.0,
+   "point_commande": 66,
+   "couverture_mois": 3.4,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "3,4 mois de stock, au-dessus du point de commande (66).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 23.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 12.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 16.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 17.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 12.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 5.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 16.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 7.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 13.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 17.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 29.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 13.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 22.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 19.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 22.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 16.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 30.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 25.0
+    }
+   ]
+  },
+  {
+   "article": "EX-CV1500",
+   "description": "Convecteur mural 1500 W 240 V",
+   "famille": "RSI",
+   "famille_libelle": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 241.61,
+   "ventes_12m_cad": 407363,
+   "quantite_12m": 1686,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 16.0,
+   "erreur_naif": 88.9,
+   "gain_vs_naif_pct": 82,
+   "couverture_fourchette": 44,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 60.5,
+     "erreur_validation": 88.9
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 28.3,
+     "erreur_validation": 15.2
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 60.7,
+     "erreur_validation": 96.1
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 56.9,
+     "erreur_validation": 64.0
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 23.6,
+     "erreur_validation": 10.7
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 19.3,
+     "erreur_validation": 16.0
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 247.8,
+     "bas": 208.2,
+     "haut": 348.5
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 227.6,
+     "bas": 191.2,
+     "haut": 320.1
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 227.9,
+     "bas": 191.5,
+     "haut": 320.5
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 187.2,
+     "bas": 157.3,
+     "haut": 263.3
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 134.9,
+     "bas": 113.3,
+     "haut": 189.6
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 76.0,
+     "bas": 63.8,
+     "haut": 106.8
+    }
+   ],
+   "cumul": {
+    "quantite": 1101,
+    "bas": 925,
+    "haut": 1549,
+    "ventes_cad": 266115,
+    "vs_an_avant_pct": 3.6,
+    "vs_6_derniers_mois_pct": 76.8
+   },
+   "stock": 140.0,
+   "delai_semaines": 6.0,
+   "point_commande": 471,
+   "couverture_mois": 0.8,
+   "a_commander": 579,
+   "action": "Commander",
+   "action_detail": "Stock 140 sous le point de commande 471 (délai 6,0 sem.) : commander 579 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 179.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 147.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 122.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 158.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 93.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 75.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 51.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 40.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 72.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 156.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 263.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 218.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 207.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 187.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 243.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 141.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 67.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 36.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 39.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 64.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 88.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 134.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 262.0
+    }
+   ]
+  },
+  {
+   "article": "EX-CV2000",
+   "description": "Convecteur mural 2000 W 240 V",
+   "famille": "RSI",
+   "famille_libelle": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+   "abc": "A",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 270.26,
+   "ventes_12m_cad": 277019,
+   "quantite_12m": 1025,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 14.0,
+   "erreur_naif": 73.6,
+   "gain_vs_naif_pct": 81,
+   "couverture_fourchette": 74,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 59.7,
+     "erreur_validation": 73.6
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 18.4,
+     "erreur_validation": 17.6
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 56.4,
+     "erreur_validation": 81.7
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 51.0,
+     "erreur_validation": 59.4
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 16.9,
+     "erreur_validation": 20.0
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 14.7,
+     "erreur_validation": 14.0
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 150.7,
+     "bas": 129.3,
+     "haut": 221.5
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 138.4,
+     "bas": 118.8,
+     "haut": 203.5
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 138.6,
+     "bas": 119.0,
+     "haut": 203.8
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 113.9,
+     "bas": 97.7,
+     "haut": 167.4
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 82.0,
+     "bas": 70.4,
+     "haut": 120.6
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 46.2,
+     "bas": 39.7,
+     "haut": 68.0
+    }
+   ],
+   "cumul": {
+    "quantite": 670,
+    "bas": 575,
+    "haut": 985,
+    "ventes_cad": 181022,
+    "vs_an_avant_pct": 13.5,
+    "vs_6_derniers_mois_pct": 54.0
+   },
+   "stock": 302.0,
+   "delai_semaines": 6.0,
+   "point_commande": 300,
+   "couverture_mois": 2.7,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "2,7 mois de stock, au-dessus du point de commande (300).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 112.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 92.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 103.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 90.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 72.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 49.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 23.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 27.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 45.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 93.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 148.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 136.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 101.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 100.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 129.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 73.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 51.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 30.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 40.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 37.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 48.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 90.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 190.0
+    }
+   ]
+  },
+  {
+   "article": "EX-PL1000",
+   "description": "Plinthe électrique 1000 W 240 V",
+   "famille": "RSI",
+   "famille_libelle": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+   "abc": "B",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 71.87,
+   "ventes_12m_cad": 264845,
+   "quantite_12m": 3685,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 12.9,
+   "erreur_naif": 76.0,
+   "gain_vs_naif_pct": 83,
+   "couverture_fourchette": 85,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 59.3,
+     "erreur_validation": 76.0
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 17.1,
+     "erreur_validation": 11.1
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 58.2,
+     "erreur_validation": 83.0
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 52.4,
+     "erreur_validation": 58.9
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 18.3,
+     "erreur_validation": 13.4
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 16.4,
+     "erreur_validation": 12.9
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 541.7,
+     "bas": 436.1,
+     "haut": 738.8
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 497.4,
+     "bas": 400.5,
+     "haut": 678.4
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 498.0,
+     "bas": 401.0,
+     "haut": 679.2
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 409.0,
+     "bas": 329.3,
+     "haut": 557.8
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 294.6,
+     "bas": 237.2,
+     "haut": 401.8
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 165.9,
+     "bas": 133.6,
+     "haut": 226.3
+    }
+   ],
+   "cumul": {
+    "quantite": 2407,
+    "bas": 1938,
+    "haut": 3282,
+    "ventes_cad": 172965,
+    "vs_an_avant_pct": 10.0,
+    "vs_6_derniers_mois_pct": 60.8
+   },
+   "stock": 676.0,
+   "delai_semaines": 3.0,
+   "point_commande": 511,
+   "couverture_mois": 1.7,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "1,7 mois de stock, au-dessus du point de commande (511).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 430.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 353.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 406.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 330.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 236.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 156.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 110.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 97.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 110.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 152.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 373.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 593.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 451.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 439.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 393.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 467.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 287.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 151.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 111.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 99.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 154.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 209.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 355.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 569.0
+    }
+   ]
+  },
+  {
+   "article": "EX-THWIFI",
+   "description": "Thermostat connecté Wi-Fi",
+   "famille": "CTL",
+   "famille_libelle": "Contrôles et thermostats programmables",
+   "abc": "B",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 125.38,
+   "ventes_12m_cad": 241858,
+   "quantite_12m": 1929,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 10.4,
+   "erreur_naif": 32.0,
+   "gain_vs_naif_pct": 68,
+   "couverture_fourchette": 100,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 41.4,
+     "erreur_validation": 32.0
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 23.9,
+     "erreur_validation": 14.2
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 33.4,
+     "erreur_validation": 36.3
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 34.2,
+     "erreur_validation": 31.0
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 18.4,
+     "erreur_validation": 18.7
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 18.2,
+     "erreur_validation": 10.4
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 254.3,
+     "bas": 211.0,
+     "haut": 340.8
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 228.8,
+     "bas": 189.9,
+     "haut": 306.6
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 211.5,
+     "bas": 175.5,
+     "haut": 283.5
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 197.3,
+     "bas": 163.7,
+     "haut": 264.4
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 165.0,
+     "bas": 136.9,
+     "haut": 221.1
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 135.8,
+     "bas": 112.7,
+     "haut": 182.0
+    }
+   ],
+   "cumul": {
+    "quantite": 1193,
+    "bas": 990,
+    "haut": 1598,
+    "ventes_cad": 149541,
+    "vs_an_avant_pct": 29.9,
+    "vs_6_derniers_mois_pct": 18.0
+   },
+   "stock": 80.0,
+   "delai_semaines": 5.0,
+   "point_commande": 388,
+   "couverture_mois": 0.4,
+   "a_commander": 563,
+   "action": "Commander",
+   "action_detail": "Stock 80 sous le point de commande 388 (délai 5,0 sem.) : commander 563 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 180.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 149.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 158.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 133.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 158.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 105.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 66.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 102.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 92.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 146.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 224.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 233.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 201.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 161.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 142.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 166.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 143.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 105.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 110.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 102.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 152.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 178.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 219.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 250.0
+    }
+   ]
+  },
+  {
+   "article": "EX-CBPL120",
+   "description": "Câble chauffant de plancher 120 V (rouleau)",
+   "famille": "CAB",
+   "famille_libelle": "Câble chauffant (plancher, déglaçage, traçage)",
+   "abc": "B",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 218.1,
+   "ventes_12m_cad": 220060,
+   "quantite_12m": 1009,
+   "modele_retenu": "saisonnier",
+   "modele_retenu_libelle": "Naïf saisonnier (= même mois l'an dernier)",
+   "gagnant_selection": "saisonnier",
+   "bat_le_naif": true,
+   "erreur_validation": 20.7,
+   "erreur_naif": 28.7,
+   "gain_vs_naif_pct": 28,
+   "couverture_fourchette": 54,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 46.6,
+     "erreur_validation": 28.7
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 21.4,
+     "erreur_validation": 20.7
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 38.2,
+     "erreur_validation": 35.3
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 34.1,
+     "erreur_validation": 24.5
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 28.4,
+     "erreur_validation": 27.8
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 40.8,
+     "erreur_validation": 30.9
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 96.0,
+     "bas": 93.2,
+     "haut": 174.0
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 97.0,
+     "bas": 94.2,
+     "haut": 175.8
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 92.0,
+     "bas": 89.3,
+     "haut": 166.8
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 68.0,
+     "bas": 66.0,
+     "haut": 123.2
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 71.0,
+     "bas": 68.9,
+     "haut": 128.7
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 59.0,
+     "bas": 57.3,
+     "haut": 106.9
+    }
+   ],
+   "cumul": {
+    "quantite": 483,
+    "bas": 469,
+    "haut": 875,
+    "ventes_cad": 105341,
+    "vs_an_avant_pct": 0.0,
+    "vs_6_derniers_mois_pct": -8.2
+   },
+   "stock": 336.0,
+   "delai_semaines": 4.0,
+   "point_commande": 161,
+   "couverture_mois": 4.2,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "4,2 mois de stock, au-dessus du point de commande (161).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 55.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 70.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 78.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 64.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 32.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 52.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 55.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 61.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 48.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 61.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 109.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 165.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 96.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 97.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 92.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 68.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 71.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 59.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 54.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 73.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 87.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 73.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 110.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 129.0
+    }
+   ]
+  },
+  {
+   "article": "EX-PL1500",
+   "description": "Plinthe électrique 1500 W 240 V",
+   "famille": "RSI",
+   "famille_libelle": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+   "abc": "B",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 83.49,
+   "ventes_12m_cad": 216651,
+   "quantite_12m": 2595,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 14.1,
+   "erreur_naif": 82.6,
+   "gain_vs_naif_pct": 83,
+   "couverture_fourchette": 82,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 58.9,
+     "erreur_validation": 82.6
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 19.6,
+     "erreur_validation": 12.1
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 58.5,
+     "erreur_validation": 94.0
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 53.1,
+     "erreur_validation": 64.6
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 20.1,
+     "erreur_validation": 8.7
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 16.9,
+     "erreur_validation": 14.1
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 381.5,
+     "bas": 307.0,
+     "haut": 479.5
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 350.3,
+     "bas": 282.0,
+     "haut": 440.4
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 350.7,
+     "bas": 282.3,
+     "haut": 440.9
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 288.1,
+     "bas": 231.9,
+     "haut": 362.1
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 207.5,
+     "bas": 167.0,
+     "haut": 260.9
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 116.9,
+     "bas": 94.1,
+     "haut": 146.9
+    }
+   ],
+   "cumul": {
+    "quantite": 1695,
+    "bas": 1364,
+    "haut": 2131,
+    "ventes_cad": 141512,
+    "vs_an_avant_pct": 3.8,
+    "vs_6_derniers_mois_pct": 76.2
+   },
+   "stock": 932.0,
+   "delai_semaines": 3.0,
+   "point_commande": 332,
+   "couverture_mois": 3.3,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "3,3 mois de stock, au-dessus du point de commande (332).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 310.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 260.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 215.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 243.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 167.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 108.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 79.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 74.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 72.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 113.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 237.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 425.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 319.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 343.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 311.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 306.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 238.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 116.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 72.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 66.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 78.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 138.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 210.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 398.0
+    }
+   ]
+  },
+  {
+   "article": "EX-TH3000",
+   "description": "Thermostat électronique 3000 W",
+   "famille": "CTL",
+   "famille_libelle": "Contrôles et thermostats programmables",
+   "abc": "B",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 38.02,
+   "ventes_12m_cad": 205832,
+   "quantite_12m": 5414,
+   "modele_retenu": "saison",
+   "modele_retenu_libelle": "Niveau × saisonnalité de la famille",
+   "gagnant_selection": "saison",
+   "bat_le_naif": true,
+   "erreur_validation": 7.4,
+   "erreur_naif": 41.5,
+   "gain_vs_naif_pct": 82,
+   "couverture_fourchette": 82,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 32.7,
+     "erreur_validation": 41.5
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 12.2,
+     "erreur_validation": 12.2
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 33.3,
+     "erreur_validation": 41.6
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 31.8,
+     "erreur_validation": 31.3
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 8.9,
+     "erreur_validation": 7.4
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 11.0,
+     "erreur_validation": 8.7
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 664.8,
+     "bas": 641.1,
+     "haut": 852.9
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 585.5,
+     "bas": 564.6,
+     "haut": 751.2
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 537.0,
+     "bas": 517.8,
+     "haut": 689.0
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 491.2,
+     "bas": 473.7,
+     "haut": 630.2
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 408.4,
+     "bas": 393.8,
+     "haut": 523.9
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 336.5,
+     "bas": 324.5,
+     "haut": 431.7
+    }
+   ],
+   "cumul": {
+    "quantite": 3023,
+    "bas": 2916,
+    "haut": 3879,
+    "ventes_cad": 114945,
+    "vs_an_avant_pct": -0.1,
+    "vs_6_derniers_mois_pct": 26.6
+   },
+   "stock": 1288.0,
+   "delai_semaines": 4.0,
+   "point_commande": 786,
+   "couverture_mois": 2.6,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "2,6 mois de stock, au-dessus du point de commande (786).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 515.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 498.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 453.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 481.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 357.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 332.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 228.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 286.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 237.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 406.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 473.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 570.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 595.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 551.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 538.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 482.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 501.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 358.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 249.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 240.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 307.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 416.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 527.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 650.0
+    }
+   ]
+  },
+  {
+   "article": "EX-CHEL",
+   "description": "Chaudière électrique 24 kW",
+   "famille": "FRN",
+   "famille_libelle": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
+   "abc": "B",
+   "profil": "intermittent",
+   "historique_mois": 60,
+   "prix_moyen": 3179.22,
+   "ventes_12m_cad": 127169,
+   "quantite_12m": 40,
+   "modele_retenu": "saisonnier",
+   "modele_retenu_libelle": "Naïf saisonnier (= même mois l'an dernier)",
+   "gagnant_selection": "saisonnier",
+   "bat_le_naif": true,
+   "erreur_validation": 89.7,
+   "erreur_naif": 181.0,
+   "gain_vs_naif_pct": 50,
+   "couverture_fourchette": 100,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 101.0,
+     "erreur_validation": 181.0
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 67.9,
+     "erreur_validation": 89.7
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 101.6,
+     "erreur_validation": 145.0
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 97.0,
+     "erreur_validation": 128.8
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 77.2,
+     "erreur_validation": 86.3
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 78.2,
+     "erreur_validation": 93.4
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 0.0,
+     "bas": 0,
+     "haut": 4.0
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 0.0,
+     "bas": 0,
+     "haut": 4.0
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 14.0,
+     "bas": 0,
+     "haut": 70.0
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 4.0,
+     "bas": 0,
+     "haut": 20.0
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 5.0,
+     "bas": 0,
+     "haut": 25.0
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 0.0,
+     "bas": 0,
+     "haut": 4.0
+    }
+   ],
+   "cumul": {
+    "quantite": 23,
+    "bas": 0,
+    "haut": 127,
+    "ventes_cad": 73122,
+    "vs_an_avant_pct": 0.0,
+    "vs_6_derniers_mois_pct": 35.3
+   },
+   "stock": 12.0,
+   "delai_semaines": 10.0,
+   "point_commande": 30,
+   "couverture_mois": 3.1,
+   "a_commander": 18,
+   "action": "Commander",
+   "action_detail": "Stock 12 sous le point de commande 30 (délai 10,0 sem.) : commander 18 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 7.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 12.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 7.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 2.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 2.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 7.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 7.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 14.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 4.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 5.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 7.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 10.0
+    }
+   ]
+  },
+  {
+   "article": "EX-CD5",
+   "description": "Chauffage de conduit 5 kW",
+   "famille": "CND",
+   "famille_libelle": "Chauffage de conduit",
+   "abc": "B",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 403.94,
+   "ventes_12m_cad": 119970,
+   "quantite_12m": 297,
+   "modele_retenu": "naif",
+   "modele_retenu_libelle": "Naïf (le prochain mois = le dernier)",
+   "gagnant_selection": "saison",
+   "bat_le_naif": false,
+   "erreur_validation": 38.4,
+   "erreur_naif": 38.4,
+   "gain_vs_naif_pct": 0,
+   "couverture_fourchette": 100,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 88.3,
+     "erreur_validation": 38.4
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 44.2,
+     "erreur_validation": 54.6
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 65.2,
+     "erreur_validation": 68.7
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 54.2,
+     "erreur_validation": 39.9
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 38.8,
+     "erreur_validation": 39.8
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 38.8,
+     "erreur_validation": 41.3
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 27.0,
+     "bas": 9.3,
+     "haut": 106.9
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 27.0,
+     "bas": 9.3,
+     "haut": 106.9
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 27.0,
+     "bas": 9.3,
+     "haut": 106.9
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 27.0,
+     "bas": 9.3,
+     "haut": 106.9
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 27.0,
+     "bas": 9.3,
+     "haut": 106.9
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 27.0,
+     "bas": 9.3,
+     "haut": 106.9
+    }
+   ],
+   "cumul": {
+    "quantite": 162,
+    "bas": 56,
+    "haut": 641,
+    "ventes_cad": 65438,
+    "vs_an_avant_pct": -6.9,
+    "vs_6_derniers_mois_pct": 31.7
+   },
+   "stock": 95.0,
+   "delai_semaines": 6.0,
+   "point_commande": 148,
+   "couverture_mois": 3.5,
+   "a_commander": 80,
+   "action": "Commander",
+   "action_detail": "Stock 95 sous le point de commande 148 (délai 6,0 sem.) : commander 80 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 38.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 40.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 17.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 6.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 14.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 5.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 10.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 22.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 56.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 35.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 67.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 19.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 21.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 12.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 19.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 13.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 10.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 24.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 30.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 27.0
+    }
+   ]
+  },
+  {
+   "article": "EX-PL0500",
+   "description": "Plinthe électrique 500 W 240 V",
+   "famille": "RSI",
+   "famille_libelle": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+   "abc": "C",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 60.56,
+   "ventes_12m_cad": 117794,
+   "quantite_12m": 1945,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 9.0,
+   "erreur_naif": 78.6,
+   "gain_vs_naif_pct": 89,
+   "couverture_fourchette": 90,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 57.1,
+     "erreur_validation": 78.6
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 17.8,
+     "erreur_validation": 19.0
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 55.1,
+     "erreur_validation": 89.9
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 48.3,
+     "erreur_validation": 66.8
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 16.1,
+     "erreur_validation": 13.9
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 14.0,
+     "erreur_validation": 9.0
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 285.9,
+     "bas": 232.7,
+     "haut": 351.2
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 262.6,
+     "bas": 213.7,
+     "haut": 322.5
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 262.9,
+     "bas": 214.0,
+     "haut": 322.9
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 215.9,
+     "bas": 175.7,
+     "haut": 265.2
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 155.6,
+     "bas": 126.6,
+     "haut": 191.1
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 87.6,
+     "bas": 71.3,
+     "haut": 107.6
+    }
+   ],
+   "cumul": {
+    "quantite": 1270,
+    "bas": 1034,
+    "haut": 1560,
+    "ventes_cad": 76945,
+    "vs_an_avant_pct": 8.6,
+    "vs_6_derniers_mois_pct": 63.9
+   },
+   "stock": 544.0,
+   "delai_semaines": 3.0,
+   "point_commande": 243,
+   "couverture_mois": 2.6,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "2,6 mois de stock, au-dessus du point de commande (243).",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 290.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 184.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 218.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 183.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 116.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 69.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 49.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 66.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 49.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 110.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 192.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 294.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 257.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 233.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 199.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 205.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 184.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 92.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 56.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 45.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 60.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 98.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 164.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 352.0
+    }
+   ]
+  },
+  {
+   "article": "EX-THPROG",
+   "description": "Thermostat programmable 4000 W",
+   "famille": "CTL",
+   "famille_libelle": "Contrôles et thermostats programmables",
+   "abc": "C",
+   "profil": "régulier",
+   "historique_mois": 60,
+   "prix_moyen": 66.66,
+   "ventes_12m_cad": 95991,
+   "quantite_12m": 1440,
+   "modele_retenu": "saison",
+   "modele_retenu_libelle": "Niveau × saisonnalité de la famille",
+   "gagnant_selection": "saison",
+   "bat_le_naif": true,
+   "erreur_validation": 13.0,
+   "erreur_naif": 31.9,
+   "gain_vs_naif_pct": 59,
+   "couverture_fourchette": 69,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 36.9,
+     "erreur_validation": 31.9
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 15.2,
+     "erreur_validation": 12.8
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 32.3,
+     "erreur_validation": 40.1
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 27.6,
+     "erreur_validation": 25.1
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 13.6,
+     "erreur_validation": 13.0
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 17.3,
+     "erreur_validation": 22.4
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 176.8,
+     "bas": 140.2,
+     "haut": 217.3
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 155.7,
+     "bas": 123.5,
+     "haut": 191.4
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 142.8,
+     "bas": 113.3,
+     "haut": 175.6
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 130.6,
+     "bas": 103.6,
+     "haut": 160.6
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 108.6,
+     "bas": 86.1,
+     "haut": 133.5
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 89.5,
+     "bas": 71.0,
+     "haut": 110.0
+    }
+   ],
+   "cumul": {
+    "quantite": 804,
+    "bas": 638,
+    "haut": 988,
+    "ventes_cad": 53595,
+    "vs_an_avant_pct": -4.4,
+    "vs_6_derniers_mois_pct": 34.2
+   },
+   "stock": 900.0,
+   "delai_semaines": 4.0,
+   "point_commande": 201,
+   "couverture_mois": 6.7,
+   "a_commander": null,
+   "action": "Surstock",
+   "action_detail": "6,7 mois de stock alors que la demande prévue baisse : ralentir les achats.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 202.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 124.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 115.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 124.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 97.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 103.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 59.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 92.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 89.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 129.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 135.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 161.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 165.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 192.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 118.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 156.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 102.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 108.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 66.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 79.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 90.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 107.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 115.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 142.0
+    }
+   ]
+  },
+  {
+   "article": "EX-PASSE",
+   "description": "Passerelle maison connectée",
+   "famille": "CON",
+   "famille_libelle": "Maison connectée",
+   "abc": "C",
+   "profil": "régulier",
+   "historique_mois": 14,
+   "prix_moyen": 155.46,
+   "ventes_12m_cad": 77262,
+   "quantite_12m": 497,
+   "modele_retenu": "moy6",
+   "modele_retenu_libelle": "Moyenne des 6 derniers mois",
+   "gagnant_selection": null,
+   "bat_le_naif": null,
+   "erreur_validation": 37.8,
+   "erreur_naif": 38.9,
+   "gain_vs_naif_pct": null,
+   "couverture_fourchette": null,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": null,
+     "erreur_validation": 38.9
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": null,
+     "erreur_validation": 37.8
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": null,
+     "erreur_validation": 46.7
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 39.0,
+     "bas": 23.3,
+     "haut": 72.8
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 39.0,
+     "bas": 23.3,
+     "haut": 72.8
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 39.0,
+     "bas": 23.3,
+     "haut": 72.8
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 39.0,
+     "bas": 23.3,
+     "haut": 72.8
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 39.0,
+     "bas": 23.3,
+     "haut": 72.8
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 39.0,
+     "bas": 23.3,
+     "haut": 72.8
+    }
+   ],
+   "cumul": {
+    "quantite": 234,
+    "bas": 140,
+    "haut": 437,
+    "ventes_cad": 36377,
+    "vs_an_avant_pct": -11.0,
+    "vs_6_derniers_mois_pct": 0.0
+   },
+   "stock": 182.0,
+   "delai_semaines": 5.0,
+   "point_commande": 84,
+   "couverture_mois": 4.7,
+   "a_commander": null,
+   "action": "OK",
+   "action_detail": "4,7 mois de stock, au-dessus du point de commande (84).",
+   "recent": [
+    {
+     "periode": "2025-09",
+     "valeur": 6.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 16.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 41.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 51.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 34.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 59.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 36.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 42.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 25.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 33.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 24.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 31.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 51.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 70.0
+    }
+   ]
+  },
+  {
+   "article": "EX-AT10",
+   "description": "Aérotherme commercial 10 kW 600 V",
+   "famille": "APP",
+   "famille_libelle": "Air d'appoint",
+   "abc": "C",
+   "profil": "intermittent",
+   "historique_mois": 60,
+   "prix_moyen": 1246.13,
+   "ventes_12m_cad": 66045,
+   "quantite_12m": 53,
+   "modele_retenu": "moy6",
+   "modele_retenu_libelle": "Moyenne des 6 derniers mois",
+   "gagnant_selection": "moy6",
+   "bat_le_naif": true,
+   "erreur_validation": 103.2,
+   "erreur_naif": 111.6,
+   "gain_vs_naif_pct": 8,
+   "couverture_fourchette": 85,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 155.0,
+     "erreur_validation": 111.6
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 169.2,
+     "erreur_validation": 58.6
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 136.4,
+     "erreur_validation": 103.2
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 145.0,
+     "erreur_validation": 102.9
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 139.2,
+     "erreur_validation": 92.4
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 137.3,
+     "erreur_validation": 97.7
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 5.2,
+     "bas": 0,
+     "haut": 27.1
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 5.2,
+     "bas": 0,
+     "haut": 27.1
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 5.2,
+     "bas": 0,
+     "haut": 27.1
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 5.2,
+     "bas": 0,
+     "haut": 27.1
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 5.2,
+     "bas": 0,
+     "haut": 27.1
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 5.2,
+     "bas": 0,
+     "haut": 27.1
+    }
+   ],
+   "cumul": {
+    "quantite": 31,
+    "bas": 0,
+    "haut": 163,
+    "ventes_cad": 38879,
+    "vs_an_avant_pct": 41.8,
+    "vs_6_derniers_mois_pct": 0.6
+   },
+   "stock": 14.0,
+   "delai_semaines": 8.0,
+   "point_commande": 50,
+   "couverture_mois": 2.7,
+   "a_commander": 42,
+   "action": "Commander",
+   "action_detail": "Stock 14 sous le point de commande 50 (délai 8,0 sem.) : commander 42 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 19.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 14.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 8.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 6.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 5.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 20.0
+    }
+   ]
+  },
+  {
+   "article": "EX-VC4000",
+   "description": "Ventilo-convecteur commercial 4000 W 347 V",
+   "famille": "RSI",
+   "famille_libelle": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
+   "abc": "C",
+   "profil": "intermittent",
+   "historique_mois": 59,
+   "prix_moyen": 671.95,
+   "ventes_12m_cad": 38973,
+   "quantite_12m": 58,
+   "modele_retenu": "saison_marche",
+   "modele_retenu_libelle": "Saisonnalité + tendance du marché public",
+   "gagnant_selection": "saison_marche",
+   "bat_le_naif": true,
+   "erreur_validation": 78.9,
+   "erreur_naif": 140.8,
+   "gain_vs_naif_pct": 44,
+   "couverture_fourchette": 100,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 125.4,
+     "erreur_validation": 140.8
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 91.4,
+     "erreur_validation": 79.6
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 94.8,
+     "erreur_validation": 140.0
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 94.2,
+     "erreur_validation": 99.8
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 90.6,
+     "erreur_validation": 80.6
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 90.2,
+     "erreur_validation": 78.9
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 8.5,
+     "bas": 0,
+     "haut": 35.5
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 7.9,
+     "bas": 0,
+     "haut": 32.7
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 7.9,
+     "bas": 0,
+     "haut": 32.9
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 6.5,
+     "bas": 0,
+     "haut": 27.2
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 4.7,
+     "bas": 0,
+     "haut": 19.7
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 2.7,
+     "bas": 0,
+     "haut": 11.3
+    }
+   ],
+   "cumul": {
+    "quantite": 38,
+    "bas": 0,
+    "haut": 159,
+    "ventes_cad": 25668,
+    "vs_an_avant_pct": 12.4,
+    "vs_6_derniers_mois_pct": 59.2
+   },
+   "stock": 14.0,
+   "delai_semaines": 8.0,
+   "point_commande": 64,
+   "couverture_mois": 2.2,
+   "a_commander": 59,
+   "action": "Commander",
+   "action_detail": "Stock 14 sous le point de commande 64 (délai 8,0 sem.) : commander 59 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 1.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 8.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 3.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 13.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 14.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 12.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 6.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 2.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 4.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 5.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 15.0
+    }
+   ]
+  },
+  {
+   "article": "EX-CBDG",
+   "description": "Câble de déglaçage de toiture 240 V",
+   "famille": "CAB",
+   "famille_libelle": "Câble chauffant (plancher, déglaçage, traçage)",
+   "abc": "C",
+   "profil": "intermittent",
+   "historique_mois": 60,
+   "prix_moyen": 383.01,
+   "ventes_12m_cad": 35237,
+   "quantite_12m": 92,
+   "modele_retenu": "croston",
+   "modele_retenu_libelle": "Croston (demande intermittente)",
+   "gagnant_selection": "croston",
+   "bat_le_naif": true,
+   "erreur_validation": 141.5,
+   "erreur_naif": 176.2,
+   "gain_vs_naif_pct": 20,
+   "couverture_fourchette": 100,
+   "niveau": 80,
+   "modeles": [
+    {
+     "modele": "naif",
+     "libelle": "Naïf (le prochain mois = le dernier)",
+     "erreur_selection": 127.3,
+     "erreur_validation": 176.2
+    },
+    {
+     "modele": "saisonnier",
+     "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+     "erreur_selection": 194.2,
+     "erreur_validation": 154.3
+    },
+    {
+     "modele": "moy6",
+     "libelle": "Moyenne des 6 derniers mois",
+     "erreur_selection": 109.6,
+     "erreur_validation": 148.9
+    },
+    {
+     "modele": "croston",
+     "libelle": "Croston (demande intermittente)",
+     "erreur_selection": 106.6,
+     "erreur_validation": 141.5
+    },
+    {
+     "modele": "saison",
+     "libelle": "Niveau × saisonnalité de la famille",
+     "erreur_selection": 126.8,
+     "erreur_validation": 150.4
+    },
+    {
+     "modele": "saison_marche",
+     "libelle": "Saisonnalité + tendance du marché public",
+     "erreur_selection": 120.4,
+     "erreur_validation": 136.3
+    }
+   ],
+   "previsions": [
+    {
+     "periode": "2026-11",
+     "valeur": 7.7,
+     "bas": 0,
+     "haut": 22.0
+    },
+    {
+     "periode": "2026-12",
+     "valeur": 7.7,
+     "bas": 0,
+     "haut": 22.0
+    },
+    {
+     "periode": "2027-01",
+     "valeur": 7.7,
+     "bas": 0,
+     "haut": 22.0
+    },
+    {
+     "periode": "2027-02",
+     "valeur": 7.7,
+     "bas": 0,
+     "haut": 22.0
+    },
+    {
+     "periode": "2027-03",
+     "valeur": 7.7,
+     "bas": 0,
+     "haut": 22.0
+    },
+    {
+     "periode": "2027-04",
+     "valeur": 7.7,
+     "bas": 0,
+     "haut": 22.0
+    }
+   ],
+   "cumul": {
+    "quantite": 46,
+    "bas": 0,
+    "haut": 132,
+    "ventes_cad": 17695,
+    "vs_an_avant_pct": -23.0,
+    "vs_6_derniers_mois_pct": 44.4
+   },
+   "stock": 20.0,
+   "delai_semaines": 6.0,
+   "point_commande": 31,
+   "couverture_mois": 2.6,
+   "a_commander": 19,
+   "action": "Commander",
+   "action_detail": "Stock 20 sous le point de commande 31 (délai 6,0 sem.) : commander 19 unités.",
+   "recent": [
+    {
+     "periode": "2024-11",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2024-12",
+     "valeur": 25.0
+    },
+    {
+     "periode": "2025-01",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-02",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-03",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2025-04",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-05",
+     "valeur": 15.0
+    },
+    {
+     "periode": "2025-06",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-07",
+     "valeur": 14.0
+    },
+    {
+     "periode": "2025-08",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-09",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2025-10",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2025-11",
+     "valeur": 29.0
+    },
+    {
+     "periode": "2025-12",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-01",
+     "valeur": 22.0
+    },
+    {
+     "periode": "2026-02",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-03",
+     "valeur": 9.0
+    },
+    {
+     "periode": "2026-04",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-05",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-06",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-07",
+     "valeur": 12.0
+    },
+    {
+     "periode": "2026-08",
+     "valeur": 20.0
+    },
+    {
+     "periode": "2026-09",
+     "valeur": 0.0
+    },
+    {
+     "periode": "2026-10",
+     "valeur": 0.0
+    }
+   ]
+  }
+ ],
+ "format": {
+  "ventes.csv": "periode (AAAA-MM ou date), article, quantite ; facultatif : ventes_cad, region (ex. CA-QC)",
+  "catalogue.csv": "article, description, famille (code du pilier, ex. RSI) ; facultatif : prix_liste_cad, stock_actuel, delai_semaines",
+  "ou": "chauffage-cvac-canada/ventes-articles/prive/ (jamais publié sur GitHub)"
+ }
+}
