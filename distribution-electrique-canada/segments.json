@@ -1,12 +1,73 @@
 [
  {
+  "segment": "Transformateurs",
+  "tendance": "En hausse",
+  "detail": "Très porteur : délais de 18 à 36 mois et prix jusqu'à 20 % plus élevés ; le marché américain de l'équipement pour centres de données passerait d'environ 20 G$ à 65 G$ US d'ici 2030. Les ventes des usines canadiennes de transformateurs ne suivent pas (-1,6 % sur un an en oct. 2026, StatCan) alors que les importations montent (+7,2 % en 2025, ONU Comtrade) : la capacité locale est saturée",
+  "source": "https://www.eenews.net/articles/data-centers-to-triple-us-power-equipment-market-to-65b/",
+  "code": "ENR.DME.*.TRF",
+  "geo": "CA",
+  "marche": "DME",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Appareillage et tableaux",
+  "tendance": "En hausse",
+  "detail": "Très porteur : appareillage 15 kV à 52-80 semaines de délai contre environ 24 avant la pandémie (centres de données, stockage, réseau). Ventes des fabricants canadiens d'appareillage +4,4 % sur un an (oct. 2026, StatCan)",
+  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "code": "ENR.DME.*.APP",
+  "geo": "CA",
+  "marche": "DME",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Alimentation sans coupure (ASI)",
+  "tendance": "En hausse",
+  "detail": "Porteur : onduleurs de 500 à 1 500 kVA à 30-48 semaines de délai, même moteur que les centres de données",
+  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "code": "ENR.DME.CDD.ASI",
+  "geo": "CA",
+  "marche": "DME",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Câbles moyenne tension",
+  "tendance": "En hausse",
+  "detail": "Porteur : raccordement des parcs solaires, du stockage et des centres de données",
+  "source": "https://www.eenews.net/articles/data-centers-to-triple-us-power-equipment-market-to-65b/",
+  "code": "ENR.DME.*.CMT",
+  "geo": "CA",
+  "marche": "DME",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Contrôles d'éclairage et rénovation",
+  "tendance": "Stable",
+  "detail": "Porteur en niche : codes énergétiques et programmes d'efficacité dans les grands bâtiments commerciaux et institutionnels",
+  "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
+  "code": "ENR.DME.COM.ECL",
+  "geo": "CA",
+  "marche": "DME",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Luminaires DEL",
+  "tendance": "Stable",
+  "detail": "Mature : la NEMA note que la vigueur de nov. 2026 vient de la distribution d'énergie plutôt que de l'éclairage ; passage aux DEL presque terminé",
+  "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
+  "code": "ENR.DME.*.LUM",
+  "geo": "CA",
+  "marche": "DME",
+  "niveau": "segment"
+ },
+ {
   "segment": "Industriel",
   "tendance": "En hausse",
   "detail": "Permis industriels +7,7 % en oct. à 1,5 G$ (Ontario +271,6 M$, Québec +119,1 M$)",
   "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
   "code": "ENR.DME.IND",
   "geo": "CA",
-  "marche": "DME"
+  "marche": "DME",
+  "niveau": "vertical"
  },
  {
   "segment": "Commercial",
@@ -15,7 +76,8 @@
   "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
   "code": "ENR.DME.COM",
   "geo": "CA",
-  "marche": "DME"
+  "marche": "DME",
+  "niveau": "vertical"
  },
  {
   "segment": "Institutionnel",
@@ -24,7 +86,8 @@
   "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
   "code": "ENR.DME.INS",
   "geo": "CA",
-  "marche": "DME"
+  "marche": "DME",
+  "niveau": "vertical"
  },
  {
   "segment": "Résidentiel",
@@ -33,6 +96,7 @@
   "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
   "code": "ENR.DME.RES",
   "geo": "CA",
-  "marche": "DME"
+  "marche": "DME",
+  "niveau": "vertical"
  }
 ]

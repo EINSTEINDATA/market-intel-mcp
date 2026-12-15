@@ -13,17 +13,13 @@
    "naics": "4236",
    "nace": "G4669"
   },
-  "periode": "2026-09",
-  "valeur": 5183315.0,
-  "var_12_mois_pct": 17.9,
+  "periode": "2026-10",
+  "valeur": 5192348.0,
+  "var_12_mois_pct": 8.8,
   "var_unite": "%",
   "ref": "20100074:1.20.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 4394565.0
-   },
    {
     "periode": "2025-10",
     "valeur": 4772074.0
@@ -70,7 +66,11 @@
    },
    {
     "periode": "2026-09",
-    "valeur": 5183315.0
+    "valeur": 5208201.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 5192348.0
    }
   ]
  },
@@ -297,6 +297,622 @@
  },
  {
   "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 4271593336.029,
+  "var_12_mois_pct": 4.2,
+  "var_unite": "%",
+  "ref": "HS8544:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 2900425843.639
+   },
+   {
+    "periode": "2021",
+    "valeur": 3506792378.354
+   },
+   {
+    "periode": "2022",
+    "valeur": 4356694517.834
+   },
+   {
+    "periode": "2023",
+    "valeur": 4260010054.542
+   },
+   {
+    "periode": "2024",
+    "valeur": 4099568370.07
+   },
+   {
+    "periode": "2025",
+    "valeur": 4271593336.029
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 209949.0,
+  "var_12_mois_pct": -1.6,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 213293.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 209878.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 202151.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 183825.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 192138.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 223559.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 199630.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 208889.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 222768.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 214686.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 218416.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 244445.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 209949.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 466044.0,
+  "var_12_mois_pct": 4.4,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 446272.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 427119.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 398932.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 377103.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 410583.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 473093.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 474846.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 486465.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 494917.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 468675.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 428975.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 480590.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 466044.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_alimentation_sans_coupure",
+  "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27"
+  },
+  "periode": "2026-09",
+  "valeur": 140729.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.284.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 111371.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 125430.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 172659.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 106831.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 127337.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 148222.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 135837.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 128781.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 132403.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 121636.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 118002.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 140729.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 356223.0,
+  "var_12_mois_pct": 46.1,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.282.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 243763.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 217480.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 228636.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 229009.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 236597.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 295041.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 296065.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 288080.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 309327.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 348934.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 308793.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 353680.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 356223.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 144518.0,
+  "var_12_mois_pct": -2.6,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 148358.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 147316.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 151005.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 150506.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 162973.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 142761.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 142514.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 135148.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 150395.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 149622.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 129518.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 140317.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 144518.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 3133476788.93,
+  "var_12_mois_pct": 7.2,
+  "var_unite": "%",
+  "ref": "HS8504:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1841697605.327
+   },
+   {
+    "periode": "2021",
+    "valeur": 2176431193.792
+   },
+   {
+    "periode": "2022",
+    "valeur": 2593629919.145
+   },
+   {
+    "periode": "2023",
+    "valeur": 2767566973.63
+   },
+   {
+    "periode": "2024",
+    "valeur": 2924358127.315
+   },
+   {
+    "periode": "2025",
+    "valeur": 3133476788.93
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 2521746665.822,
+  "var_12_mois_pct": 2.4,
+  "var_unite": "%",
+  "ref": "HS8537:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1475105889.587
+   },
+   {
+    "periode": "2021",
+    "valeur": 1584734228.441
+   },
+   {
+    "periode": "2022",
+    "valeur": 1947974028.308
+   },
+   {
+    "periode": "2023",
+    "valeur": 2300269299.041
+   },
+   {
+    "periode": "2024",
+    "valeur": 2461853902.179
+   },
+   {
+    "periode": "2025",
+    "valeur": 2521746665.822
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 1981677462.028,
+  "var_12_mois_pct": 2.3,
+  "var_unite": "%",
+  "ref": "HS850440:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1303826552.064
+   },
+   {
+    "periode": "2021",
+    "valeur": 1559969645.27
+   },
+   {
+    "periode": "2022",
+    "valeur": 1812759624.201
+   },
+   {
+    "periode": "2023",
+    "valeur": 1943873730.67
+   },
+   {
+    "periode": "2024",
+    "valeur": 1936893878.037
+   },
+   {
+    "periode": "2025",
+    "valeur": 1981677462.028
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 1560342004.115,
+  "var_12_mois_pct": 1.0,
+  "var_unite": "%",
+  "ref": "HS9405:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1491608646.72
+   },
+   {
+    "periode": "2021",
+    "valeur": 1798683874.588
+   },
+   {
+    "periode": "2022",
+    "valeur": 1798957522.073
+   },
+   {
+    "periode": "2023",
+    "valeur": 1480732206.957
+   },
+   {
+    "periode": "2024",
+    "valeur": 1545213838.567
+   },
+   {
+    "periode": "2025",
+    "valeur": 1560342004.115
+   }
+  ]
+ },
+ {
+  "marche": "DME",
   "geo": "CA-QC",
   "pays": "CA",
   "id": "ventes_grossistes_elec",
@@ -309,17 +925,13 @@
    "naics": "4236",
    "nace": "G4669"
   },
-  "periode": "2026-09",
-  "valeur": 877396.0,
-  "var_12_mois_pct": 6.1,
+  "periode": "2026-10",
+  "valeur": 840947.0,
+  "var_12_mois_pct": -8.8,
   "var_unite": "%",
   "ref": "20100074:6.20.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 826621.0
-   },
    {
     "periode": "2025-10",
     "valeur": 921863.0
@@ -366,7 +978,11 @@
    },
    {
     "periode": "2026-09",
-    "valeur": 877396.0
+    "valeur": 880083.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 840947.0
    }
   ]
  },
@@ -522,6 +1138,203 @@
  },
  {
   "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 63209.0,
+  "var_12_mois_pct": -8.8,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 69310.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 70101.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 60164.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 51357.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 62468.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 64041.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 55215.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 55101.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 61603.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 65180.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 66944.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 68280.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 63209.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-09",
+  "valeur": 101989.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 119880.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 86729.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 60594.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 64214.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 82041.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 103070.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 90938.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 101989.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 65229.0,
+  "var_12_mois_pct": -19.8,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 81308.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 84143.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 74657.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 73901.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 72195.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 64798.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 74480.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 66484.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 61157.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 62510.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 65229.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
   "geo": "CA-ON",
   "pays": "CA",
   "id": "ventes_grossistes_elec",
@@ -534,17 +1347,13 @@
    "naics": "4236",
    "nace": "G4669"
   },
-  "periode": "2026-09",
-  "valeur": 2546489.0,
-  "var_12_mois_pct": 28.5,
+  "periode": "2026-10",
+  "valeur": 2582207.0,
+  "var_12_mois_pct": 15.8,
   "var_unite": "%",
   "ref": "20100074:7.20.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 1981795.0
-   },
    {
     "periode": "2025-10",
     "valeur": 2229761.0
@@ -591,7 +1400,11 @@
    },
    {
     "periode": "2026-09",
-    "valeur": 2546489.0
+    "valeur": 2539864.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 2582207.0
    }
   ]
  },
@@ -742,6 +1555,282 @@
    {
     "periode": "2026-10",
     "valeur": 3889594.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 94967.0,
+  "var_12_mois_pct": 2.9,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 92301.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 93335.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 91417.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 87742.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 85495.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 108934.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 95770.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 102774.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 107604.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 105328.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 99404.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 120296.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 94967.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-09",
+  "valeur": 258938.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 210475.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 253052.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 254145.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 236663.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 252836.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 224367.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 258938.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 199331.0,
+  "var_12_mois_pct": 44.7,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.282.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 137784.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 123544.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 126778.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 126439.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 125679.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 160661.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 142961.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 144944.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 173415.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 192833.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 168468.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 181550.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 199331.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 57850.0,
+  "var_12_mois_pct": 28.7,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 44935.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 53992.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 45974.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 50160.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 67402.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 46863.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 49601.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 45999.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 53144.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 56484.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 47400.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 56722.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 57850.0
    }
   ]
  },
@@ -1199,6 +2288,1956 @@
   "marche": "DME",
   "geo": "US",
   "pays": "US",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 2.16138195623856,
+  "var_12_mois_pct": -0.6,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:US",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 2.11783009443471
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.52381981757846
+   },
+   {
+    "periode": "2015",
+    "valeur": 2.94555045227337
+   },
+   {
+    "periode": "2016",
+    "valeur": 1.81945147909089
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.45762230126449
+   },
+   {
+    "periode": "2018",
+    "valeur": 2.96650506701943
+   },
+   {
+    "periode": "2019",
+    "valeur": 2.58382533052225
+   },
+   {
+    "periode": "2020",
+    "valeur": -2.081375977796
+   },
+   {
+    "periode": "2021",
+    "valeur": 6.15202247867526
+   },
+   {
+    "periode": "2022",
+    "valeur": 2.52421385073222
+   },
+   {
+    "periode": "2023",
+    "valeur": 2.93436322440155
+   },
+   {
+    "periode": "2024",
+    "valeur": 2.79318715363841
+   },
+   {
+    "periode": "2025",
+    "valeur": 2.16138195623856
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 36889214914.0,
+  "var_12_mois_pct": 15.3,
+  "var_unite": "%",
+  "ref": "HS8544:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 19467607726.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 24886596198.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 29930957812.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 30330726594.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 31985280871.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 36889214914.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 35389651029.0,
+  "var_12_mois_pct": 18.8,
+  "var_unite": "%",
+  "ref": "HS8504:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 16145717226.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 18972202999.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 23428787974.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 27362750372.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 29793489907.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 35389651029.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 21658562442.0,
+  "var_12_mois_pct": 7.6,
+  "var_unite": "%",
+  "ref": "HS8537:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 12445254963.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 14242553385.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 16348272548.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 18882035098.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 20128450254.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 21658562442.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 18164939378.0,
+  "var_12_mois_pct": 4.1,
+  "var_unite": "%",
+  "ref": "HS850440:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 10961650433.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 13225373551.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 16080921552.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 17950900157.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 17447188773.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 18164939378.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 8859439820.0,
+  "var_12_mois_pct": -8.6,
+  "var_unite": "%",
+  "ref": "HS9405:M:US",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=842&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 9972132580.0
+   },
+   {
+    "periode": "2021",
+    "valeur": 11905478685.0
+   },
+   {
+    "periode": "2022",
+    "valeur": 11800827136.0
+   },
+   {
+    "periode": "2023",
+    "valeur": 9290313432.0
+   },
+   {
+    "periode": "2024",
+    "valeur": 9690829358.0
+   },
+   {
+    "periode": "2025",
+    "valeur": 8859439820.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 5735.0,
+  "var_12_mois_pct": null,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.277.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2026-07",
+    "valeur": 5647.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 5709.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 5735.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 41179.0,
+  "var_12_mois_pct": 41.6,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 29084.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 45179.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 68165.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 48720.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 49402.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 50700.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 44245.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 44546.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 48222.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 41718.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 41749.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 37343.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 41179.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 17065.0,
+  "var_12_mois_pct": 1.9,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.269.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 16743.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 12328.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 16627.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 16996.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 15999.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 18816.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 18312.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 22653.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 16863.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 16759.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 17065.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.239578342117881,
+  "var_12_mois_pct": 0.7,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:DE",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 0.396995583779145
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.18018602168017
+   },
+   {
+    "periode": "2015",
+    "valeur": 1.66300602334775
+   },
+   {
+    "periode": "2016",
+    "valeur": 2.22222216259371
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.797906720551
+   },
+   {
+    "periode": "2018",
+    "valeur": 1.13569604599849
+   },
+   {
+    "periode": "2019",
+    "valeur": 0.977734697038784
+   },
+   {
+    "periode": "2020",
+    "valeur": -4.13191443239947
+   },
+   {
+    "periode": "2021",
+    "valeur": 3.90999994204108
+   },
+   {
+    "periode": "2022",
+    "valeur": 1.8092581243061
+   },
+   {
+    "periode": "2023",
+    "valeur": -0.869647578573321
+   },
+   {
+    "periode": "2024",
+    "valeur": -0.495851897260366
+   },
+   {
+    "periode": "2025",
+    "valeur": 0.239578342117881
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 17062179288.209,
+  "var_12_mois_pct": 13.7,
+  "var_unite": "%",
+  "ref": "HS8544:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 10213896874.632
+   },
+   {
+    "periode": "2021",
+    "valeur": 13035552243.783
+   },
+   {
+    "periode": "2022",
+    "valeur": 14434009249.069
+   },
+   {
+    "periode": "2023",
+    "valeur": 15321785554.499
+   },
+   {
+    "periode": "2024",
+    "valeur": 15010636868.147
+   },
+   {
+    "periode": "2025",
+    "valeur": 17062179288.209
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 104.0,
+  "var_12_mois_pct": 7.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 96.4
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 94.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 87.5
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 85.1
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 92.2
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 104.5
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 95.5
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 85.7
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 101.9
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 103.4
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 95.2
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 105.7
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 104.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 104.0,
+  "var_12_mois_pct": 7.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 96.4
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 94.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 87.5
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 85.1
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 92.2
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 104.5
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 95.5
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 85.7
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 101.9
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 103.4
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 95.2
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 105.7
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 104.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_alimentation_sans_coupure",
+  "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 98.4,
+  "var_12_mois_pct": 7.1,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 91.9
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 88.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 77.8
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 79.6
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 85.4
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 98.7
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 89.9
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 80.6
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 94.4
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 95.7
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 85.7
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 98.4
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 98.4
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 87.6,
+  "var_12_mois_pct": 8.4,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 80.8
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 76.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 57.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 75.3
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 77.5
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 90.6
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 84.3
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 75.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 84.3
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 85.7
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 77.6
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 89.1
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 87.6
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 65.3,
+  "var_12_mois_pct": -15.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 77.6
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 73.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 64.7
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 61.2
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 69.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 66.9
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 65.5
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 54.3
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 62.8
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 65.2
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 54.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 63.9
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 65.3
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 14036142513.381,
+  "var_12_mois_pct": 11.4,
+  "var_unite": "%",
+  "ref": "HS8504:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 7897780655.386
+   },
+   {
+    "periode": "2021",
+    "valeur": 10062367589.761
+   },
+   {
+    "periode": "2022",
+    "valeur": 11988261938.615
+   },
+   {
+    "periode": "2023",
+    "valeur": 14484279599.441
+   },
+   {
+    "periode": "2024",
+    "valeur": 12597349078.024
+   },
+   {
+    "periode": "2025",
+    "valeur": 14036142513.381
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 12315852709.601,
+  "var_12_mois_pct": 6.4,
+  "var_unite": "%",
+  "ref": "HS8537:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 7501707063.281
+   },
+   {
+    "periode": "2021",
+    "valeur": 8454282078.765
+   },
+   {
+    "periode": "2022",
+    "valeur": 9375195362.129
+   },
+   {
+    "periode": "2023",
+    "valeur": 11712756738.935
+   },
+   {
+    "periode": "2024",
+    "valeur": 11579468809.234
+   },
+   {
+    "periode": "2025",
+    "valeur": 12315852709.601
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 9676661739.518,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "HS850440:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 5108963091.376
+   },
+   {
+    "periode": "2021",
+    "valeur": 6550080002.959
+   },
+   {
+    "periode": "2022",
+    "valeur": 8201207014.483
+   },
+   {
+    "periode": "2023",
+    "valeur": 10185437629.999
+   },
+   {
+    "periode": "2024",
+    "valeur": 8808443229.09
+   },
+   {
+    "periode": "2025",
+    "valeur": 9676661739.518
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 3894787410.252,
+  "var_12_mois_pct": 16.4,
+  "var_unite": "%",
+  "ref": "HS9405:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 3338834791.579
+   },
+   {
+    "periode": "2021",
+    "valeur": 3953979906.273
+   },
+   {
+    "periode": "2022",
+    "valeur": 3653108342.293
+   },
+   {
+    "periode": "2023",
+    "valeur": 3084748308.16
+   },
+   {
+    "periode": "2024",
+    "valeur": 3346050711.619
+   },
+   {
+    "periode": "2025",
+    "valeur": 3894787410.252
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.840949955479587,
+  "var_12_mois_pct": -0.3,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:FR",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 0.781756446231
+   },
+   {
+    "periode": "2014",
+    "valeur": 0.997832947295251
+   },
+   {
+    "periode": "2015",
+    "valeur": 1.06675474783462
+   },
+   {
+    "periode": "2016",
+    "valeur": 0.860031075424033
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.08361485997399
+   },
+   {
+    "periode": "2018",
+    "valeur": 1.64590872395887
+   },
+   {
+    "periode": "2019",
+    "valeur": 2.02744646419237
+   },
+   {
+    "periode": "2020",
+    "valeur": -7.44064589948231
+   },
+   {
+    "periode": "2021",
+    "valeur": 6.88233783360239
+   },
+   {
+    "periode": "2022",
+    "valeur": 2.71676264185913
+   },
+   {
+    "periode": "2023",
+    "valeur": 1.43921494437743
+   },
+   {
+    "periode": "2024",
+    "valeur": 1.19046798275883
+   },
+   {
+    "periode": "2025",
+    "valeur": 0.840949955479587
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_cables",
+  "libelle": "Importations de fils et câbles électriques (SH 8544)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3359",
+   "naics": "3359",
+   "nace": "C273",
+   "citi": "2732",
+   "sh": "8544"
+  },
+  "periode": "2025",
+  "valeur": 5853904186.819,
+  "var_12_mois_pct": 10.1,
+  "var_unite": "%",
+  "ref": "HS8544:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8544&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 4036140723.639
+   },
+   {
+    "periode": "2021",
+    "valeur": 5020387200.024
+   },
+   {
+    "periode": "2022",
+    "valeur": 5295903484.802
+   },
+   {
+    "periode": "2023",
+    "valeur": 5619932655.675
+   },
+   {
+    "periode": "2024",
+    "valeur": 5318049068.666
+   },
+   {
+    "periode": "2025",
+    "valeur": 5853904186.819
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_transformateurs",
+  "libelle": "Ventes des fabricants de transformateurs (SCIAN 335311)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 115.4,
+  "var_12_mois_pct": 4.3,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 110.6
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 106.1
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 109.5
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 96.3
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 102.7
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 118.8
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 101.5
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 88.9
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 121.8
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 105.6
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 75.3
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 121.3
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 115.4
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 115.4,
+  "var_12_mois_pct": 4.3,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 110.6
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 106.1
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 109.5
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 96.3
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 102.7
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 118.8
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 101.5
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 88.9
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 121.8
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 105.6
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 75.3
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 121.3
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 115.4
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_alimentation_sans_coupure",
+  "libelle": "Ventes des autres fabricants de matériel électrique, dont les ASI (SCIAN 33599, indicateur large)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 121.3,
+  "var_12_mois_pct": 6.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 114.2
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 110.3
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 110.6
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 96.6
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 104.6
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 115.8
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 105.6
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 93.4
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 108.2
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 76.2
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 125.2
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 121.3
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_fils_et_cables",
+  "libelle": "Ventes des fabricants de fils et câbles (SCIAN 33592, dont la moyenne tension)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "33592",
+   "naics": "33592",
+   "nace": "C273"
+  },
+  "periode": "2026-10",
+  "valeur": 119.7,
+  "var_12_mois_pct": 1.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 118.3
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 109.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 122.8
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 98.2
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 112.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 119.5
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 111.7
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 100.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 128.4
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 107.4
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 77.6
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 128.7
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 119.7
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_eclairage",
+  "libelle": "Ventes des fabricants de matériel d'éclairage (SCIAN 3351)",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274"
+  },
+  "periode": "2026-10",
+  "valeur": 116.6,
+  "var_12_mois_pct": -5.9,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 123.9
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 178.2
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 103.9
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 109.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 101.8
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 99.3
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 121.7
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 101.3
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 112.8
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 105.2
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 69.7
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 110.9
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 116.6
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_transformateurs",
+  "libelle": "Importations de transformateurs et convertisseurs (SH 8504)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335311",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8504"
+  },
+  "periode": "2025",
+  "valeur": 4640353903.932,
+  "var_12_mois_pct": 11.3,
+  "var_unite": "%",
+  "ref": "HS8504:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 2411441075.852
+   },
+   {
+    "periode": "2021",
+    "valeur": 2992669997.603
+   },
+   {
+    "periode": "2022",
+    "valeur": 3703040227.157
+   },
+   {
+    "periode": "2023",
+    "valeur": 4144201505.371
+   },
+   {
+    "periode": "2024",
+    "valeur": 4169576744.37
+   },
+   {
+    "periode": "2025",
+    "valeur": 4640353903.932
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_appareillage",
+  "libelle": "Importations de tableaux et pupitres de commande (SH 8537)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271",
+   "citi": "2710",
+   "sh": "8537"
+  },
+  "periode": "2025",
+  "valeur": 2916232524.262,
+  "var_12_mois_pct": 14.2,
+  "var_unite": "%",
+  "ref": "HS8537:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1445778316.924
+   },
+   {
+    "periode": "2021",
+    "valeur": 1717349590.796
+   },
+   {
+    "periode": "2022",
+    "valeur": 2042576481.698
+   },
+   {
+    "periode": "2023",
+    "valeur": 2577348784.215
+   },
+   {
+    "periode": "2024",
+    "valeur": 2553887620.918
+   },
+   {
+    "periode": "2025",
+    "valeur": 2916232524.262
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 3339146972.69,
+  "var_12_mois_pct": 8.8,
+  "var_unite": "%",
+  "ref": "HS850440:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1640818439.298
+   },
+   {
+    "periode": "2021",
+    "valeur": 2149377454.317
+   },
+   {
+    "periode": "2022",
+    "valeur": 2737626055.872
+   },
+   {
+    "periode": "2023",
+    "valeur": 3016258278.689
+   },
+   {
+    "periode": "2024",
+    "valeur": 3069128605.246
+   },
+   {
+    "periode": "2025",
+    "valeur": 3339146972.69
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_luminaires",
+  "libelle": "Importations de luminaires (SH 9405)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "3351",
+   "naics": "3351",
+   "nace": "C274",
+   "citi": "2740",
+   "sh": "9405"
+  },
+  "periode": "2025",
+  "valeur": 2222026423.061,
+  "var_12_mois_pct": 2.6,
+  "var_unite": "%",
+  "ref": "HS9405:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=9405&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1830443129.947
+   },
+   {
+    "periode": "2021",
+    "valeur": 2359268064.936
+   },
+   {
+    "periode": "2022",
+    "valeur": 2353265151.25
+   },
+   {
+    "periode": "2023",
+    "valeur": 2161089317.379
+   },
+   {
+    "periode": "2024",
+    "valeur": 2165314200.42
+   },
+   {
+    "periode": "2025",
+    "valeur": 2222026423.061
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "seg_appareillage_de_distribution",
+  "libelle": "Ventes des fabricants d'appareillage, de tableaux et de commandes (SCIAN 335315)",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335315",
+   "naics": "33531",
+   "nace": "C271"
+  },
+  "periode": "2026-10",
+  "valeur": 47915.0,
+  "var_12_mois_pct": 6.7,
+  "var_unite": "%",
+  "ref": "16100048:9.1.1.279.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 44895.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 25318.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 20842.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 32931.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 35860.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 48010.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 48540.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 50488.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 60881.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 52832.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 46159.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 57853.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 47915.0
+   }
+  ]
+ },
+ {
+  "marche": "DME",
+  "geo": "US",
+  "pays": "US",
   "id": "ventes_grossistes_elec",
   "libelle": "Ventes des grossistes en appareils et produits électriques et électroniques (NAICS 4236, plus large : inclut l'électronique)",
   "unite": "M$US",
@@ -1267,77 +4306,6 @@
    {
     "periode": "2026-10",
     "valeur": 125575.0
-   }
-  ]
- },
- {
-  "marche": "DME",
-  "geo": "US",
-  "pays": "US",
-  "id": "croissance_pib",
-  "libelle": "Croissance du PIB réel (contexte)",
-  "unite": "%",
-  "connecteur": "banque_mondiale",
-  "agence": "Banque mondiale",
-  "classification": null,
-  "periode": "2025",
-  "valeur": 2.16138195623856,
-  "var_12_mois_pct": -0.6,
-  "var_unite": "pts",
-  "ref": "NY.GDP.MKTP.KD.ZG:US",
-  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=US",
-  "points": [
-   {
-    "periode": "2013",
-    "valeur": 2.11783009443471
-   },
-   {
-    "periode": "2014",
-    "valeur": 2.52381981757846
-   },
-   {
-    "periode": "2015",
-    "valeur": 2.94555045227337
-   },
-   {
-    "periode": "2016",
-    "valeur": 1.81945147909089
-   },
-   {
-    "periode": "2017",
-    "valeur": 2.45762230126449
-   },
-   {
-    "periode": "2018",
-    "valeur": 2.96650506701943
-   },
-   {
-    "periode": "2019",
-    "valeur": 2.58382533052225
-   },
-   {
-    "periode": "2020",
-    "valeur": -2.081375977796
-   },
-   {
-    "periode": "2021",
-    "valeur": 6.15202247867526
-   },
-   {
-    "periode": "2022",
-    "valeur": 2.52421385073222
-   },
-   {
-    "periode": "2023",
-    "valeur": 2.93436322440155
-   },
-   {
-    "periode": "2024",
-    "valeur": 2.79318715363841
-   },
-   {
-    "periode": "2025",
-    "valeur": 2.16138195623856
    }
   ]
  }

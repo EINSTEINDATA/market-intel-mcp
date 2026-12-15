@@ -146,6 +146,7 @@ const per=p=>{const m=String(p).match(/^(\d{4})-(\d{2})$/);return m?MO[+m[2]-1]+
 function sv(v,u){
   if(v==null)return['—',''];
   if(u==='k$'){const x=v*1000;return x>=1e9?[nf(1).format(x/1e9),'G$']:[nf(1).format(x/1e6),'M$']}
+  if(u==='$US'){return v>=1e9?[nf(2).format(v/1e9),'G$ US']:[nf(1).format(v/1e6),'M$ US']}
   if(u==='M$US')return v>=1000?[nf(1).format(v/1000),'G$ US']:[nf(0).format(v),'M$ US'];
   if(u==='%')return[nf(1).format(v),'%'];
   if(u==='indice')return[nf(1).format(v),'indice'];
@@ -171,7 +172,7 @@ function line(el,pts,unit,color){
     const id='g'+Math.random().toString(36).slice(2,7);
     el.innerHTML='<svg role="img" aria-label="Courbe de la série"><defs><linearGradient id="'+id+'" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="'+color+'" stop-opacity=".35"/><stop offset="1" stop-color="'+color+'" stop-opacity="0"/></linearGradient><filter id="'+id+'f"><feGaussianBlur stdDeviation="4"/></filter></defs>'+
       ticks.map(t=>'<line x1="'+p.l+'" x2="'+(w-p.r)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="#1d2535"/><text x="'+(p.l-8)+'" y="'+(y(t)+4)+'" text-anchor="end" font-size="11" fill="#8d98ad">'+E(sv(t,unit)[0])+'</text>').join('')+
-      pts.map((d,i)=>i%step&&i!==pts.length-1?'':'<text x="'+xs(i)+'" y="'+(h-8)+'" text-anchor="middle" font-size="11" fill="#8d98ad">'+E(per(d.periode))+'</text>').join('')+
+      pts.map((d,i)=>(i%step||pts.length-1-i<step*.8)&&i!==pts.length-1?'':'<text x="'+xs(i)+'" y="'+(h-8)+'" text-anchor="middle" font-size="11" fill="#8d98ad">'+E(per(d.periode))+'</text>').join('')+
       '<path d="'+area+'" fill="url(#'+id+')"/><path d="'+pth+'" fill="none" stroke="'+color+'" stroke-width="5" opacity=".5" filter="url(#'+id+'f)"/><path d="'+pth+'" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-linejoin="round"/>'+
       '<circle r="5" fill="'+color+'" stroke="#06080d" stroke-width="2" cx="'+xs(pts.length-1)+'" cy="'+y(vals[vals.length-1])+'" class="hc"/><rect x="'+p.l+'" y="0" width="'+(w-p.l-p.r)+'" height="'+h+'" fill="transparent" class="hz"/></svg><div class="tip"></div>';
     const tip=el.querySelector('.tip'),c=el.querySelector('.hc'),hz=el.querySelector('.hz');
@@ -193,13 +194,13 @@ function fchart(el,rec,prev,unit,color){
     const ticks=[mn,(mn+mx)/2,mx],step=Math.ceil(n/(w<500?4:7));
     el.innerHTML='<svg role="img" aria-label="Historique et prévision sur 6 mois avec fourchette à 80 %">'+
       ticks.map(t=>'<line x1="'+p.l+'" x2="'+(w-p.r)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="#1d2535"/><text x="'+(p.l-8)+'" y="'+(y(t)+4)+'" text-anchor="end" font-size="11" fill="#8d98ad">'+E(sv(t,unit)[0])+'</text>').join('')+
-      all.map((d,i)=>i%step&&i!==n-1?'':'<text x="'+xs(i)+'" y="'+(h-8)+'" text-anchor="middle" font-size="11" fill="#8d98ad">'+E(per(d.periode))+'</text>').join('')+
+      all.map((d,i)=>(i%step||n-1-i<step*.8)&&i!==n-1?'':'<text x="'+xs(i)+'" y="'+(h-8)+'" text-anchor="middle" font-size="11" fill="#8d98ad">'+E(per(d.periode))+'</text>').join('')+
       '<line x1="'+xs(k)+'" x2="'+xs(k)+'" y1="'+p.t+'" y2="'+(h-p.b)+'" stroke="#3a4560" stroke-dasharray="3 4"/>'+
       '<path d="'+band+'" fill="'+color+'" opacity=".16"/><path d="'+L(rec,0,d=>d.valeur)+'" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-linejoin="round"/>'+
       '<path d="'+L(pv,k,d=>d.valeur)+'" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-dasharray="6 5"/>'+
-      '<circle r="5" fill="'+color+'" stroke="#06080d" stroke-width="2" cx="-20" cy="-20" class="hc"/><rect x="'+p.l+'" y="0" width="'+(w-p.l-p.r)+'" height="'+h+'" fill="transparent" class="hz"/></svg><div class="tip"></div>';
+      '<circle r="5" fill="'+color+'" stroke="#06080d" stroke-width="2" cx="0" cy="0" class="hc" opacity="0"/><rect x="'+p.l+'" y="0" width="'+(w-p.l-p.r)+'" height="'+h+'" fill="transparent" class="hz"/></svg><div class="tip"></div>';
     const tip=el.querySelector('.tip'),c=el.querySelector('.hc');
-    const mv=e=>{const r=el.getBoundingClientRect();let i=Math.round((e.clientX-r.left-p.l)/((w-p.l-p.r)/Math.max(n-1,1)));i=Math.max(0,Math.min(n-1,i));const d=all[i],s=sv(d.valeur,unit);c.setAttribute('cx',xs(i));c.setAttribute('cy',y(d.valeur));tip.textContent=per(d.periode)+' · '+s[0]+' '+s[1]+(d.bas!=null?' (prévu, '+sv(d.bas,unit)[0]+' à '+sv(d.haut,unit)[0]+')':'');tip.style.left=Math.max(80,Math.min(w-80,xs(i)))+'px';tip.style.top=y(d.valeur)+'px';tip.style.opacity=1};
+    const mv=e=>{const r=el.getBoundingClientRect();let i=Math.round((e.clientX-r.left-p.l)/((w-p.l-p.r)/Math.max(n-1,1)));i=Math.max(0,Math.min(n-1,i));const d=all[i],s=sv(d.valeur,unit);c.setAttribute('opacity',1);c.setAttribute('cx',xs(i));c.setAttribute('cy',y(d.valeur));tip.textContent=per(d.periode)+' · '+s[0]+' '+s[1]+(d.bas!=null?' (prévu, '+sv(d.bas,unit)[0]+' à '+sv(d.haut,unit)[0]+')':'');tip.style.left=Math.max(80,Math.min(w-80,xs(i)))+'px';tip.style.top=y(d.valeur)+'px';tip.style.opacity=1};
     const hz=el.querySelector('.hz');hz.addEventListener('pointermove',mv);hz.addEventListener('pointerdown',mv);hz.addEventListener('pointerleave',()=>tip.style.opacity=0);
   };
   draw();const ro=new ResizeObserver(()=>draw());ro.observe(el);el._ro&&el._ro.disconnect();el._ro=ro;
@@ -228,7 +229,8 @@ function apercu(){
   main.innerHTML=heroH(m.titre,m.resume)+
   '<div class="grid kpis">'+k.map(r=>'<div class="card kpi"><div class="l">'+E(r.libelle)+'</div><div class="v">'+fmtI(r.valeur,r.fmt)+'<small>'+E(r.unite_aff)+'</small></div>'+(r.variation!=null?'<span class="chip '+cls(r.variation)+'">'+arrow(r.variation)+' '+(r.variation>0?'+':'')+nf(1).format(r.variation).replace(',0','')+E(r.unite_var)+'</span> ':'')+'<div class="n">'+E(r.note||r.comparaison)+'</div>'+(r.fourchette?'<div class="n">Fourchette '+E(r.fourchette.niveau)+' % : '+fmtI(r.fourchette.bas,r.fmt)+' à '+fmtI(r.fourchette.haut,r.fmt)+' '+E(r.unite_aff)+'</div>':'')+'<div style="margin:6px 0">'+QL(r.qualite)+'</div>'+(U(r.source)?'<a href="'+U(r.source)+'">'+E(host(r.source))+' ↗</a>':'')+'</div>').join('')+'</div>'+
   '<div class="grid two"><section class="card" id="vedette"><div class="hd"><div><h2>Tendance officielle</h2><p class="sub" id="vsub"></p></div>'+(ser.length?'<select id="vsel" aria-label="Série">'+ser.map(r=>'<option value="'+E(r.id+'|'+r.geo)+'"'+(r.id+'|'+r.geo===sel?' selected':'')+'>'+E(r.libelle.slice(0,48))+' · '+E(GEO[r.geo]||r.geo)+'</option>').join('')+'</select>':'')+'</div><div id="vbig"></div><div class="ch" id="vch"></div></section>'+
-  '<section class="card"><h2>Demande par segment</h2><p class="sub">Qui achète, et dans quel sens ça bouge</p>'+(sg.map(r=>'<div class="row"><div><b>'+E(r.segment)+'</b><p>'+E(r.detail)+'</p></div><span class="chip '+(tc[r.tendance]||'fl')+'">'+arrow(r.tendance==='En hausse'?1:r.tendance==='En baisse'?-1:0)+' '+E(r.tendance)+'</span></div>').join('')||'<p class="empty">Aucun segment.</p>')+'</section></div>'+
+  '<section class="card"><h2>Demande par segment</h2>'+(()=>{const rw=r=>'<div class="row"><div><b>'+E(r.segment)+'</b><p>'+E(r.detail)+(U(r.source)?' <a href="'+U(r.source)+'">'+E(host(r.source))+' ↗</a>':'')+'</p></div><span class="chip '+(tc[r.tendance]||'fl')+'">'+arrow(r.tendance==='En hausse'?1:r.tendance==='En baisse'?-1:0)+' '+E(r.tendance)+'</span></div>',pr=sg.filter(r=>r.niveau==='segment'),ve=sg.filter(r=>r.niveau!=='segment');
+    return (pr.length?'<p class="sub">Ce qu’on vend : segments porteurs</p>'+pr.map(rw).join('')+'<p class="sub" style="margin-top:14px">Qui achète : verticaux</p>':'<p class="sub">Qui achète, et dans quel sens ça bouge</p>')+(ve.map(rw).join('')||(pr.length?'':'<p class="empty">Aucun segment.</p>'))})()+'</section></div>'+
   '<div class="grid three" style="margin-top:14px"><section class="card"><h2>Signaux à surveiller</h2><p class="sub">Les plus forts en premier · <a href="#signaux">tout voir</a></p>'+sig.map(sigH).join('')+'</section>'+
   '<section class="card"><h2>Pistes prioritaires</h2><p class="sub">Analyse de Claude à valider · <a href="#pistes">tout voir</a></p>'+pi.map(r=>'<div class="row" style="grid-template-columns:auto minmax(0,1fr)"><span class="pri">'+E(r.priorite)+'</span><div><b>'+E(r.piste)+'</b><p>'+E(r.type)+' · '+E(r.horizon)+'</p></div></div>').join('')+'</section>'+
   (cf.length?'<section class="card conf"><h2>'+E(m.confiance_titre||'Confiance')+'</h2><p class="sub">Part des membres qui prévoient une hausse (vert) ou une baisse (rose)</p>'+cf.map(r=>'<div class="r"><span>'+E(r.trimestre)+'</span><div class="t" title="Hausse '+E(r.hausse)+' %, baisse '+E(r.baisse)+' %"><i style="width:'+(+r.hausse)+'%;background:var(--up)"></i><i style="width:'+(100-r.hausse-r.baisse)+'%"></i><i style="width:'+(+r.baisse)+'%;background:var(--dn)"></i></div></div>').join('')+'<p class="sub" style="margin-top:10px">Solde au dernier sondage : <b class="up">'+(cf.at(-1).hausse-cf.at(-1).baisse>0?'+':'')+(cf.at(-1).hausse-cf.at(-1).baisse)+' points</b></p></section>':
@@ -355,7 +357,7 @@ function fiabilite(){
   mo.map(r=>'<tr><td>'+E(r.libelle)+'</td><td>'+E(GEO[r.geo]||r.geo)+'</td><td>'+E(r.modele)+'</td><td>'+nf(1).format(r.erreur_moy)+' %</td><td>'+nf(1).format(r.erreur_naif)+' %</td><td class="'+(r.bat_le_naif?'up':'dn')+'">'+(r.bat_le_naif?r.gain_vs_naif_pct+' %':'aucun')+'</td><td class="'+(r.couverture>=70&&r.couverture<=92?'up':'dn')+'">'+E(r.couverture)+' %</td></tr>').join('')+'</tbody></table></div></section>':'');
 }
 const V={apercu,series,signaux,acteurs,pistes,prix,prevision,formation,fiabilite};
-function render(){T=(location.hash.slice(1)in V)?location.hash.slice(1):'apercu';head();V[T]();}
+function render(){if(!D.marches)return;T=(location.hash.slice(1)in V)?location.hash.slice(1):'apercu';head();V[T]();for(const q of ['#tabs [aria-current]','#mk [aria-pressed="true"]']){const el=document.querySelector(q),pa=el&&el.parentElement;if(pa&&pa.scrollWidth>pa.clientWidth)pa.scrollLeft=el.offsetLeft-(pa.clientWidth-el.offsetWidth)/2}}
 document.getElementById('mk').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;M=b.dataset.m;ss('m',M);F={sig:'tous',fort:false,q:'',pt:'tous'};render();window.scrollTo({top:0})});
 window.addEventListener('hashchange',()=>{render();window.scrollTo({top:0})});
 

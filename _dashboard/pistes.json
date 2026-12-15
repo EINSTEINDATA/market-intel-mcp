@@ -175,7 +175,7 @@
   "preuves": "Sondages ÉFC T3 et T4 (centres de données principal moteur de la demande) ; cadre ontarien (7 déc. 2026) ; StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.)",
   "action": "Équipe projets dédiée (distribution d'énergie, câbles, datacom), entente avec 2 ou 3 entrepreneurs spécialisés, stock de transformateurs et appareillage à long délai.",
   "suivi": "Permis non résidentiels Ontario ; projets de plus de 500 M$ dans les signaux",
-  "code": "ENR.DME.CDD.PWR",
+  "code": "ENR.DME.CDD.TRF",
   "geo": "CA-ON",
   "horizon": "6-18 mois",
   "marche": "DME",
@@ -258,7 +258,7 @@
   "preuves": "Signal du 28 nov. 2025 (demande d'électricité) ; appels d'offres Hydro-Québec (marché SOL)",
   "action": "Offre services publics (câble moyenne tension, appareillage), qualification fournisseur auprès d'Hydro-Québec et des distributeurs ontariens.",
   "suivi": "Appels d'offres des services publics dans les signaux",
-  "code": "ENR.DME.SPU.PWR",
+  "code": "ENR.DME.SPU.APP",
   "geo": "CA",
   "horizon": "12-36 mois",
   "marche": "DME",
@@ -292,6 +292,63 @@
   "code": "ENR.DME.CAB",
   "geo": "CA",
   "horizon": "0-6 mois",
+  "marche": "DME",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 1,
+  "type": "Risque",
+  "piste": "Sécuriser l'approvisionnement en transformateurs, appareillage et ASI avant les projets",
+  "pourquoi": "Les segments les plus porteurs sont aussi ceux où les délais explosent : celui qui a le stock ou la place en usine gagne le projet.",
+  "facteurs": [
+   {
+    "facteur": "Délais des transformateurs",
+    "poids": "principal",
+    "preuve": "18 à 36 mois, prix jusqu'à +20 % (Wood Mackenzie, avril 2026)"
+   },
+   {
+    "facteur": "Délais de l'appareillage moyenne tension",
+    "poids": "principal",
+    "preuve": "52 à 80 semaines contre ~24 avant la pandémie (Industrial Sage, 2026)"
+   },
+   {
+    "facteur": "Importations canadiennes de transformateurs",
+    "poids": "secondaire",
+    "preuve": "SH 8504 : 3,13 G$ US en 2025, +7 % sur un an (ONU Comtrade)"
+   }
+  ],
+  "preuves": "Wood Mackenzie via E&E News (29 avril 2026) ; Industrial Sage (délais 2026, données Terrapin) ; ONU Comtrade SH 8504 et 8537 (importations du Canada 2024-2025)",
+  "action": "Ententes d'allocation avec 2 ou 3 fabricants, commandes anticipées liées aux projets signés, offre « livrable » mise en avant auprès des entrepreneurs.",
+  "suivi": "Ventes des fabricants de transformateurs et d'appareillage (StatCan), importations SH 8504 et 8537, délais annoncés par les fabricants",
+  "code": "ENR.DME.*.TRF",
+  "geo": "CA",
+  "horizon": "0-12 mois",
+  "marche": "DME",
+  "statut": "Analyse Claude à valider"
+ },
+ {
+  "priorite": 3,
+  "type": "Défense",
+  "piste": "Réorienter l'éclairage vers les contrôles et la rénovation des grands bâtiments",
+  "pourquoi": "Le luminaire DEL est devenu un produit mature ; la valeur restante est dans les contrôles exigés par les codes et dans les programmes d'efficacité.",
+  "facteurs": [
+   {
+    "facteur": "Maturité des DEL",
+    "poids": "principal",
+    "preuve": "NEMA, déc. 2026 : vigueur tirée par la distribution d'énergie, pas l'éclairage"
+   },
+   {
+    "facteur": "Programmes d'efficacité",
+    "poids": "secondaire",
+    "preuve": "Subventions Hydro-Québec et IESO pour les contrôles"
+   }
+  ],
+  "preuves": "Sondage NEMA (inside.lighting, déc. 2026) ; ventes des fabricants de matériel d'éclairage (StatCan, SCIAN 3351)",
+  "action": "Offre de rénovation clé en main (audit, contrôles, subvention) pour les gestionnaires immobiliers commerciaux et institutionnels.",
+  "suivi": "Ventes SCIAN 3351, permis non résidentiels, programmes d'efficacité",
+  "code": "ENR.DME.COM.ECL",
+  "geo": "CA-QC",
+  "horizon": "6-18 mois",
   "marche": "DME",
   "statut": "Analyse Claude à valider"
  },
