@@ -54,6 +54,13 @@ for m in marches:
 json.dump(_art['exemple'], open(OUT + 'articles.json', 'w'), ensure_ascii=False, indent=1)
 if _art['prive']:
     json.dump(_art['prive'], open(OUT + 'articles-prive.json', 'w'), ensure_ascii=False, indent=1)
+# Radar d'approvisionnement (lancé à part : python3 -I agent/radar.py, il écrit <marché>/radar.json)
+_radar = []
+for m in marches:
+    f = os.path.join(BASE, m['dossier'], 'radar.json')
+    if os.path.exists(f):
+        _radar.append(json.load(open(f)))
+json.dump(_radar, open(OUT + 'radar.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('precision'), open(OUT + 'precision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('prevision'), open(OUT + 'prevision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)

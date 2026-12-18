@@ -205,5 +205,49 @@
   "variation de plus de 10 % des importations de serveurs ou de transformateurs",
   "délai de livraison de matériel électrique en hausse"
  ],
- "frequence": "hebdo, lundi"
+ "frequence": "hebdo, lundi",
+ "radar": {
+  "pays": "CA",
+  "annees": [
+   2019,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "produits": [
+   {
+    "segment": "SRV",
+    "libelle": "Serveurs et unités de traitement",
+    "sh": "847150",
+    "flux": "M"
+   },
+   {
+    "segment": "GEN",
+    "libelle": "Groupes électrogènes",
+    "sh": "8502",
+    "flux": "M"
+   },
+   {
+    "segment": "REF",
+    "libelle": "Refroidisseurs et matériel frigorifique",
+    "sh": "841869",
+    "flux": "M"
+   },
+   {
+    "segment": "TRF",
+    "libelle": "Transformateurs",
+    "sh": "8504",
+    "flux": "M",
+    "concept_fabrication": "seg_transformateurs"
+   },
+   {
+    "segment": "ASI",
+    "libelle": "Onduleurs et ASI",
+    "sh": "850440",
+    "flux": "M",
+    "concept_fabrication": "seg_alimentation_sans_coupure"
+   }
+  ]
+ }
 }

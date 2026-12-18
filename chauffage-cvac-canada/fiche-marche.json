@@ -467,5 +467,42 @@
    ],
    "a_suivre": "Programmes de subventions qui incluent les chauffe-eau thermodynamiques (LogisVert, Remise nationale)"
   }
+ },
+ "radar": {
+  "pays": "CA",
+  "annees": [
+   2019,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "produits": [
+   {
+    "segment": "THP",
+    "libelle": "Thermopompes",
+    "sh": "841861",
+    "flux": "M"
+   },
+   {
+    "segment": "CLI",
+    "libelle": "Climatiseurs et thermopompes murales",
+    "sh": "8415",
+    "flux": "M",
+    "concept_fabrication": "seg_fabrication_cvac"
+   },
+   {
+    "segment": "PLI",
+    "libelle": "Plinthes et convecteurs électriques",
+    "sh": "851629",
+    "flux": "M"
+   },
+   {
+    "segment": "ACC",
+    "libelle": "Radiateurs à accumulation",
+    "sh": "851621",
+    "flux": "M"
+   }
+  ]
  }
 }
