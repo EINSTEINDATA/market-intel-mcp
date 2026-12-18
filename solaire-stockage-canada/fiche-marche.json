@@ -66,5 +66,60 @@
   "fusion-acquisition",
   "changement de politique fédérale ou provinciale majeur"
  ],
- "frequence": "à la demande"
+ "frequence": "à la demande",
+ "segments_classes": {
+  "seg_batteries_et_piles": {
+   "nom": "Batteries et piles",
+   "scian": "335910",
+   "naics": "33591",
+   "nace": "C27",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  }
+ },
+ "segments_porteurs": {
+  "_lisez_moi": "Verdict par segment (déc. 2026) et ce qui le mesure. Séries : concepts de series.json.",
+  "PAN": {
+   "verdict": "En recul",
+   "pourquoi": "Importations de modules -38 % en 2025 ; peu de grands parcs et fin du programme fédéral résidentiel.",
+   "classes": {
+    "scian": "334413",
+    "naics": "334413",
+    "nace": "C26.11",
+    "sh": "854143"
+   },
+   "series": [
+    "importations_modules_pv"
+   ],
+   "a_suivre": "Appels d'offres d'Hydro-Québec et des autres provinces"
+  },
+  "OND": {
+   "verdict": "Stable",
+   "pourquoi": "Demande portée par le stockage et les centres de données plus que par le solaire.",
+   "classes": {
+    "scian": "335315",
+    "naics": "335311",
+    "nace": "C27.11",
+    "sh": "850440"
+   },
+   "series": [
+    "importations_onduleurs"
+   ],
+   "a_suivre": "Droits de douane sur l'électronique de puissance chinoise"
+  },
+  "BAT": {
+   "verdict": "Porteur, signal mitigé",
+   "pourquoi": "Installations en forte hausse (Ontario, appel d'offres d'Hydro-Québec) mais importations de lithium-ion en recul après 2024.",
+   "classes": {
+    "scian": "335910",
+    "naics": "335910",
+    "nace": "C27.20",
+    "sh": "850760"
+   },
+   "series": [
+    "importations_batteries_lithium",
+    "seg_batteries_et_piles"
+   ],
+   "a_suivre": "Prix des cellules, contrats de stockage de l'IESO"
+  }
+ }
 }

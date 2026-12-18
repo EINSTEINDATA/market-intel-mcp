@@ -165,7 +165,10 @@
   "bas": 6467.8,
   "haut": 14478.2,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 6619.234,
+  "dans_fourchette": true,
+  "erreur_pct": -36.8,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-14",
@@ -177,7 +180,10 @@
   "bas": 35124.404,
   "haut": 41961.874,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 40899.701,
+  "dans_fourchette": true,
+  "erreur_pct": 6.1,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-14",
@@ -213,7 +219,10 @@
   "bas": 4830.548,
   "haut": 7753.204,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 4815.948,
+  "dans_fourchette": false,
+  "erreur_pct": -23.5,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-14",
@@ -225,7 +234,10 @@
   "bas": 21890.23,
   "haut": 27189.33,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 23435.953,
+  "dans_fourchette": true,
+  "erreur_pct": -4.5,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-14",
@@ -236,6 +248,90 @@
   "valeur_prevue": 47.0149136749395,
   "bas": 40.3191949708493,
   "haut": 53.7106323790297,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_batteries_et_piles",
+  "geo": "CA",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 4574.0,
+  "bas": 3515.0,
+  "haut": 5633.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_batteries_et_piles",
+  "geo": "FR",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 121.3,
+  "bas": 89.5,
+  "haut": 153.1,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "production_solaire",
+  "geo": "DE",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 6619.234,
+  "bas": 4106.993,
+  "haut": 9131.475,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "production_totale",
+  "geo": "DE",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 40899.701,
+  "bas": 37299.571,
+  "haut": 44499.831,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_batteries_et_piles",
+  "geo": "DE",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 98.4,
+  "bas": 84.3,
+  "haut": 112.5,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "production_solaire",
+  "geo": "ES",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 4815.948,
+  "bas": 3675.744,
+  "haut": 5956.152,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "production_totale",
+  "geo": "ES",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 23435.953,
+  "bas": 20937.227,
+  "haut": 25934.679,
   "niveau": 80,
   "valeur_reelle": null
  }

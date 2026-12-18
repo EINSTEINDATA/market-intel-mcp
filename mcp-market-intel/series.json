@@ -344,8 +344,9 @@
   "importations_onduleurs": {
    "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
    "marches": [
+    "CDD",
     "DME",
-    "CDD"
+    "SOL"
    ],
    "classification": {
     "scian": "335999",
@@ -405,6 +406,91 @@
     "nace": "C2825",
     "citi": "2819",
     "sh": "841869"
+   }
+  },
+  "seg_thermostats_et_instruments_de_commande": {
+   "libelle": "Thermostats et instruments de commande",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "334512",
+    "naics": "33451",
+    "nace": "C26"
+   }
+  },
+  "seg_batteries_et_piles": {
+   "libelle": "Batteries et piles",
+   "marches": [
+    "SOL"
+   ],
+   "classification": {
+    "scian": "335910",
+    "naics": "33591",
+    "nace": "C27"
+   }
+  },
+  "seg_produits_hygieniques_en_papier": {
+   "libelle": "Produits hygiéniques en papier",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "322291",
+    "naics": "32229",
+    "nace": "C172"
+   }
+  },
+  "importations_thermostats": {
+   "libelle": "Importations de thermostats (SH 903210)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "334512",
+    "naics": "334512",
+    "nace": "C26.51",
+    "citi": "2651",
+    "sh": "903210"
+   }
+  },
+  "importations_chauffe_eau": {
+   "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "scian": "335220",
+    "naics": "335220",
+    "nace": "C27.51",
+    "citi": "2750",
+    "sh": "851610"
+   }
+  },
+  "importations_batteries_lithium": {
+   "libelle": "Importations de batteries lithium-ion (SH 850760)",
+   "marches": [
+    "SOL"
+   ],
+   "classification": {
+    "scian": "335910",
+    "naics": "335910",
+    "nace": "C27.20",
+    "citi": "2720",
+    "sh": "850760"
+   }
+  },
+  "exportations_pate_feuillus": {
+   "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "scian": "322111",
+    "naics": "322110",
+    "nace": "C17.11",
+    "citi": "1701",
+    "sh": "470329"
    }
   }
  },
@@ -931,6 +1017,168 @@
    "statut": "testé"
   },
   {
+   "concept": "seg_thermostats_et_instruments_de_commande",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.265.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_thermostats_et_instruments_de_commande",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.265.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-QC": 5,
+    "CA-ON": 6,
+    "CA-BC": 10,
+    "CA-AB": 9,
+    "CA-NB": 4,
+    "CA-NS": 3
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_thermostats_et_instruments_de_commande",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C26"
+   },
+   "unite": "indice",
+   "geo": {
+    "FR": "FR",
+    "DE": "DE"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_batteries_et_piles",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.281.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_batteries_et_piles",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C27"
+   },
+   "unite": "indice",
+   "geo": {
+    "FR": "FR",
+    "DE": "DE"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_produits_hygieniques_en_papier",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100047,
+   "coord_modele": "1.1.1.119.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA": 1
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_produits_hygieniques_en_papier",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 16100048,
+   "coord_modele": "{g}.1.1.119.0.0.0.0.0.0",
+   "unite": "k$",
+   "geo": {
+    "CA-ON": 6
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "seg_produits_hygieniques_en_papier",
+   "pays": "UE",
+   "connecteur": "eurostat",
+   "dataset": "sts_inpr_m",
+   "filtres": {
+    "indic_bt": "PRD",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M",
+    "nace_r2": "C172"
+   },
+   "unite": "indice",
+   "geo": {
+    "FR": "FR",
+    "DE": "DE"
+   },
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_thermostats",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "903210",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_chauffe_eau",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "851610",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "importations_batteries_lithium",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "850760",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
+   "concept": "exportations_pate_feuillus",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "470329",
+   "flux": "X",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "testé"
+  },
+  {
    "concept": "part_renouvelable_elec",
    "pays": "*",
    "connecteur": "banque_mondiale",
@@ -1234,7 +1482,11 @@
    "CA-BC",
    "CA-QC-MTL",
    "CA-QC-QUE",
-   "CA-ON-TOR"
+   "CA-ON-TOR",
+   "CA-NB",
+   "CA-NS",
+   "FR",
+   "DE"
   ],
   "CDD": [
    "CA",

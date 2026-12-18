@@ -10,8 +10,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.74268536175708,
-  "var_12_mois_pct": -0.3,
+  "valeur": 1.85340022615217,
+  "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
@@ -66,7 +66,7 @@
    },
    {
     "periode": "2025",
-    "valeur": 1.74268536175708
+    "valeur": 1.85340022615217
    }
   ]
  },
@@ -129,7 +129,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 2651331.0
+    "valeur": 2650418.0
    },
    {
     "periode": "2026-08",
@@ -204,7 +204,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 667933.0
+    "valeur": 667695.0
    },
    {
     "periode": "2026-08",
@@ -279,7 +279,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 1287457.0
+    "valeur": 1286782.0
    },
    {
     "periode": "2026-08",
@@ -354,7 +354,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 620138.0
+    "valeur": 620126.0
    },
    {
     "periode": "2026-08",
@@ -447,6 +447,228 @@
  },
  {
   "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 3622106983.834,
+  "var_12_mois_pct": -6.2,
+  "var_unite": "%",
+  "ref": "HS4703:X:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 3459884664.182
+   },
+   {
+    "periode": "2021",
+    "valeur": 4341663643.992
+   },
+   {
+    "periode": "2022",
+    "valeur": 4707176320.048
+   },
+   {
+    "periode": "2023",
+    "valeur": 3760807438.725
+   },
+   {
+    "periode": "2024",
+    "valeur": 3860900986.05
+   },
+   {
+    "periode": "2025",
+    "valeur": 3622106983.834
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 7415284109.524,
+  "var_12_mois_pct": -6.3,
+  "var_unite": "%",
+  "ref": "HS48:X:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 6410640441.074
+   },
+   {
+    "periode": "2021",
+    "valeur": 7214274309.397
+   },
+   {
+    "periode": "2022",
+    "valeur": 8462041859.961
+   },
+   {
+    "periode": "2023",
+    "valeur": 7917177262.904
+   },
+   {
+    "periode": "2024",
+    "valeur": 7914785511.648
+   },
+   {
+    "periode": "2025",
+    "valeur": 7415284109.524
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 336897.0,
+  "var_12_mois_pct": 2.9,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.119.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 327495.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 286079.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 270306.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 328797.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 274859.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 310749.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 317869.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 339139.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 325768.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 345238.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 335873.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 342732.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 336897.0
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 246897836.884,
+  "var_12_mois_pct": -8.2,
+  "var_unite": "%",
+  "ref": "HS470329:X:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 371006571.019
+   },
+   {
+    "periode": "2021",
+    "valeur": 436169493.241
+   },
+   {
+    "periode": "2022",
+    "valeur": 545507023.501
+   },
+   {
+    "periode": "2023",
+    "valeur": 298746890.993
+   },
+   {
+    "periode": "2024",
+    "valeur": 268947586.753
+   },
+   {
+    "periode": "2025",
+    "valeur": 246897836.884
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
   "geo": "CA-QC",
   "pays": "CA",
   "id": "ventes_fabrication_papier",
@@ -504,7 +726,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 901163.0
+    "valeur": 900534.0
    },
    {
     "periode": "2026-08",
@@ -579,7 +801,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 377022.0
+    "valeur": 376574.0
    },
    {
     "periode": "2026-08",
@@ -804,7 +1026,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 845667.0
+    "valeur": 845389.0
    },
    {
     "periode": "2026-08",
@@ -842,10 +1064,6 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
    {
-    "periode": "2025-09",
-    "valeur": 115944.0
-   },
-   {
     "periode": "2025-10",
     "valeur": 117924.0
    },
@@ -879,7 +1097,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 114166.0
+    "valeur": 114126.0
    },
    {
     "periode": "2026-08",
@@ -954,7 +1172,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 652039.0
+    "valeur": 651801.0
    },
    {
     "periode": "2026-08",
@@ -1029,7 +1247,7 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 296092.0
+    "valeur": 296070.0
    },
    {
     "periode": "2026-08",
@@ -1122,6 +1340,57 @@
  },
  {
   "marche": "PAP",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 180833.0,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.119.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 164574.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 153125.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 143226.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 189363.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 178500.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 185460.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 180833.0
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
   "geo": "CA-BC",
   "pays": "CA",
   "id": "ventes_fabrication_papier",
@@ -1141,10 +1410,6 @@
   "ref": "16100048:10.1.1.104.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 287463.0
-   },
    {
     "periode": "2025-10",
     "valeur": 348875.0
@@ -1196,10 +1461,6 @@
   "ref": "16100048:10.1.1.106.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 159059.0
-   },
    {
     "periode": "2025-10",
     "valeur": 210731.0
@@ -1263,10 +1524,6 @@
   "ref": "16100048:10.1.1.111.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 60336.0
-   },
    {
     "periode": "2025-10",
     "valeur": 64863.0
@@ -1362,10 +1619,6 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
    {
-    "periode": "2025-09",
-    "valeur": 44834.0
-   },
-   {
     "periode": "2025-10",
     "valeur": 48475.0
    },
@@ -1421,10 +1674,6 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
    {
-    "periode": "2025-09",
-    "valeur": 191201.0
-   },
-   {
     "periode": "2025-10",
     "valeur": 187487.0
    },
@@ -1477,7 +1726,7 @@
   "points": [
    {
     "periode": "2026-07",
-    "valeur": 169762.0
+    "valeur": 169745.0
    },
    {
     "periode": "2026-08",
@@ -1510,10 +1759,6 @@
   "ref": "16100048:9.1.1.111.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
   "points": [
-   {
-    "periode": "2025-09",
-    "valeur": 44810.0
-   },
    {
     "periode": "2025-10",
     "valeur": 49152.0
@@ -1602,7 +1847,7 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.173444509584499,
+  "valeur": 0.842841033269124,
   "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FI",
@@ -1646,19 +1891,19 @@
    },
    {
     "periode": "2022",
-    "valeur": 0.763041912763526
+    "valeur": 0.575451632724139
    },
    {
     "periode": "2023",
-    "valeur": -1.28973484453397
+    "valeur": -1.21822913823434
    },
    {
     "periode": "2024",
-    "valeur": 0.374566568538427
+    "valeur": 0.993820460428836
    },
    {
     "periode": "2025",
-    "valeur": 0.173444509584499
+    "valeur": 0.842841033269124
    }
   ]
  },
@@ -1674,7 +1919,8 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
   "periode": "2026-10",
   "valeur": 85.6,
@@ -1739,6 +1985,104 @@
  },
  {
   "marche": "PAP",
+  "geo": "FI",
+  "pays": "FI",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 2806724523.485,
+  "var_12_mois_pct": 9.0,
+  "var_unite": "%",
+  "ref": "HS4703:X:FI",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=246&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1876935438.631
+   },
+   {
+    "periode": "2021",
+    "valeur": 2651613101.417
+   },
+   {
+    "periode": "2022",
+    "valeur": 2861846554.467
+   },
+   {
+    "periode": "2023",
+    "valeur": 2828533850.022
+   },
+   {
+    "periode": "2024",
+    "valeur": 2573866268.251
+   },
+   {
+    "periode": "2025",
+    "valeur": 2806724523.485
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "FI",
+  "pays": "FI",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 7210100321.925,
+  "var_12_mois_pct": 7.7,
+  "var_unite": "%",
+  "ref": "HS48:X:FI",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=246&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 6822014818.892
+   },
+   {
+    "periode": "2021",
+    "valeur": 7902157175.602
+   },
+   {
+    "periode": "2022",
+    "valeur": 8075745442.636
+   },
+   {
+    "periode": "2023",
+    "valeur": 6815796838.303
+   },
+   {
+    "periode": "2024",
+    "valeur": 6696394568.85
+   },
+   {
+    "periode": "2025",
+    "valeur": 7210100321.925
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
   "geo": "SE",
   "pays": "SE",
   "id": "croissance_pib",
@@ -1748,8 +2092,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.54316373266217,
-  "var_12_mois_pct": 0.5,
+  "valeur": 1.39683405129519,
+  "var_12_mois_pct": -0.6,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:SE",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=SE",
@@ -1800,11 +2144,11 @@
    },
    {
     "periode": "2024",
-    "valeur": 1.01779633304398
+    "valeur": 1.99017174586122
    },
    {
     "periode": "2025",
-    "valeur": 1.54316373266217
+    "valeur": 1.39683405129519
    }
   ]
  },
@@ -1820,11 +2164,12 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
-  "periode": "2026-09",
-  "valeur": 92.5,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 90.1,
+  "var_12_mois_pct": -4.8,
   "var_unite": "%",
   "ref": "sts_inpr_m:SE",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
@@ -1867,15 +2212,166 @@
    },
    {
     "periode": "2026-07",
-    "valeur": 82.0
+    "valeur": 82.1
    },
    {
     "periode": "2026-08",
-    "valeur": 83.6
+    "valeur": 83.8
    },
    {
     "periode": "2026-09",
-    "valeur": 92.5
+    "valeur": 92.3
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 90.1
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "SE",
+  "pays": "SE",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 2292006227.897,
+  "var_12_mois_pct": 7.8,
+  "var_unite": "%",
+  "ref": "HS4703:X:SE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=752&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 2033649758.534
+   },
+   {
+    "periode": "2021",
+    "valeur": 2514205767.09
+   },
+   {
+    "periode": "2022",
+    "valeur": 2498995576.333
+   },
+   {
+    "periode": "2023",
+    "valeur": 2504561533.874
+   },
+   {
+    "periode": "2024",
+    "valeur": 2125887649.853
+   },
+   {
+    "periode": "2025",
+    "valeur": 2292006227.897
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "SE",
+  "pays": "SE",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 9417946526.566,
+  "var_12_mois_pct": -0.1,
+  "var_unite": "%",
+  "ref": "HS48:X:SE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=752&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 8313487619.442
+   },
+   {
+    "periode": "2021",
+    "valeur": 9188583588.199
+   },
+   {
+    "periode": "2022",
+    "valeur": 9843283513.424
+   },
+   {
+    "periode": "2023",
+    "valeur": 9047961493.505
+   },
+   {
+    "periode": "2024",
+    "valeur": 9427235199.822
+   },
+   {
+    "periode": "2025",
+    "valeur": 9417946526.566
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "SE",
+  "pays": "SE",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 52929580.93,
+  "var_12_mois_pct": -37.9,
+  "var_unite": "%",
+  "ref": "HS470329:X:SE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=752&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 102553463.126
+   },
+   {
+    "periode": "2021",
+    "valeur": 105178215.12
+   },
+   {
+    "periode": "2022",
+    "valeur": 96928872.152
+   },
+   {
+    "periode": "2023",
+    "valeur": 117463242.198
+   },
+   {
+    "periode": "2024",
+    "valeur": 85177410.938
+   },
+   {
+    "periode": "2025",
+    "valeur": 52929580.93
    }
   ]
  },
@@ -1890,63 +2386,63 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.239578342117881,
-  "var_12_mois_pct": 0.7,
+  "valeur": 0.228942151650855,
+  "var_12_mois_pct": 0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:DE",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
   "points": [
    {
     "periode": "2013",
-    "valeur": 0.396995583779145
+    "valeur": 0.464663897750043
    },
    {
     "periode": "2014",
-    "valeur": 2.18018602168017
+    "valeur": 2.23728096630764
    },
    {
     "periode": "2015",
-    "valeur": 1.66300602334775
+    "valeur": 1.77801147940981
    },
    {
     "periode": "2016",
-    "valeur": 2.22222216259371
+    "valeur": 2.28447393523967
    },
    {
     "periode": "2017",
-    "valeur": 2.797906720551
+    "valeur": 2.90045450938446
    },
    {
     "periode": "2018",
-    "valeur": 1.13569604599849
+    "valeur": 1.23747812950543
    },
    {
     "periode": "2019",
-    "valeur": 0.977734697038784
+    "valeur": 1.08653461751138
    },
    {
     "periode": "2020",
-    "valeur": -4.13191443239947
+    "valeur": -4.03071017274472
    },
    {
     "periode": "2021",
-    "valeur": 3.90999994204108
+    "valeur": 3.95999994249023
    },
    {
     "periode": "2022",
-    "valeur": 1.8092581243061
+    "valeur": 1.86610240340801
    },
    {
     "periode": "2023",
-    "valeur": -0.869647578573321
+    "valeur": -1.01038718484881
    },
    {
     "periode": "2024",
-    "valeur": -0.495851897260366
+    "valeur": 0
    },
    {
     "periode": "2025",
-    "valeur": 0.239578342117881
+    "valeur": 0.228942151650855
    }
   ]
  },
@@ -1962,7 +2458,8 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
   "periode": "2026-10",
   "valeur": 83.4,
@@ -2102,6 +2599,228 @@
  },
  {
   "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 875359280.728,
+  "var_12_mois_pct": 3.9,
+  "var_unite": "%",
+  "ref": "HS4703:X:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 505417941.203
+   },
+   {
+    "periode": "2021",
+    "valeur": 682227377.369
+   },
+   {
+    "periode": "2022",
+    "valeur": 830290106.417
+   },
+   {
+    "periode": "2023",
+    "valeur": 779320125.036
+   },
+   {
+    "periode": "2024",
+    "valeur": 842190889.291
+   },
+   {
+    "periode": "2025",
+    "valeur": 875359280.728
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 22012316116.178,
+  "var_12_mois_pct": 2.0,
+  "var_unite": "%",
+  "ref": "HS48:X:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 19204556813.119
+   },
+   {
+    "periode": "2021",
+    "valeur": 22710822650.256
+   },
+   {
+    "periode": "2022",
+    "valeur": 25922954583.877
+   },
+   {
+    "periode": "2023",
+    "valeur": 22036098602.187
+   },
+   {
+    "periode": "2024",
+    "valeur": 21576585983.453
+   },
+   {
+    "periode": "2025",
+    "valeur": 22012316116.178
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 84.9,
+  "var_12_mois_pct": -2.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 86.8
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 81.5
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 69.6
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 79.3
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 78.6
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 86.4
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 80.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 73.5
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 82.1
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 83.9
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 75.8
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 82.4
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 84.9
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 186739462.28,
+  "var_12_mois_pct": 4.8,
+  "var_unite": "%",
+  "ref": "HS470329:X:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 106475176.885
+   },
+   {
+    "periode": "2021",
+    "valeur": 175210722.232
+   },
+   {
+    "periode": "2022",
+    "valeur": 266989445.848
+   },
+   {
+    "periode": "2023",
+    "valeur": 142005210.201
+   },
+   {
+    "periode": "2024",
+    "valeur": 178150625.765
+   },
+   {
+    "periode": "2025",
+    "valeur": 186739462.28
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
   "geo": "FR",
   "pays": "FR",
   "id": "croissance_pib",
@@ -2111,8 +2830,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.840949955479587,
-  "var_12_mois_pct": -0.3,
+  "valeur": 0.804517938987416,
+  "var_12_mois_pct": -0.7,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FR",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
@@ -2159,15 +2878,15 @@
    },
    {
     "periode": "2023",
-    "valeur": 1.43921494437743
+    "valeur": 1.6329878323215
    },
    {
     "periode": "2024",
-    "valeur": 1.19046798275883
+    "valeur": 1.50444596263419
    },
    {
     "periode": "2025",
-    "valeur": 0.840949955479587
+    "valeur": 0.804517938987416
    }
   ]
  },
@@ -2183,7 +2902,8 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
   "periode": "2026-10",
   "valeur": 90.0,
@@ -2318,6 +3038,228 @@
    {
     "periode": "2026-10",
     "valeur": 92.8
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 256490520.197,
+  "var_12_mois_pct": -9.9,
+  "var_unite": "%",
+  "ref": "HS4703:X:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 226846019.263
+   },
+   {
+    "periode": "2021",
+    "valeur": 261025388.282
+   },
+   {
+    "periode": "2022",
+    "valeur": 285414980.315
+   },
+   {
+    "periode": "2023",
+    "valeur": 227044928.566
+   },
+   {
+    "periode": "2024",
+    "valeur": 284583560.859
+   },
+   {
+    "periode": "2025",
+    "valeur": 256490520.197
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 6828728788.2,
+  "var_12_mois_pct": 2.0,
+  "var_unite": "%",
+  "ref": "HS48:X:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 5714997679.464
+   },
+   {
+    "periode": "2021",
+    "valeur": 6916280292.281
+   },
+   {
+    "periode": "2022",
+    "valeur": 7745757815.383
+   },
+   {
+    "periode": "2023",
+    "valeur": 6732947164.334
+   },
+   {
+    "periode": "2024",
+    "valeur": 6692907670.616
+   },
+   {
+    "periode": "2025",
+    "valeur": 6828728788.2
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 92.8,
+  "var_12_mois_pct": -4.5,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 97.2
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 84.7
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 82.7
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 92.1
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 87.8
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 96.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 98.2
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 85.2
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 100.5
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 96.6
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 72.8
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 93.2
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 92.8
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 65430350.754,
+  "var_12_mois_pct": -19.9,
+  "var_unite": "%",
+  "ref": "HS470329:X:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 66249287.548
+   },
+   {
+    "periode": "2021",
+    "valeur": 72062109.669
+   },
+   {
+    "periode": "2022",
+    "valeur": 94976624.356
+   },
+   {
+    "periode": "2023",
+    "valeur": 63467284.117
+   },
+   {
+    "periode": "2024",
+    "valeur": 81683571.058
+   },
+   {
+    "periode": "2025",
+    "valeur": 65430350.754
    }
   ]
  }

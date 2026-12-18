@@ -1,12 +1,33 @@
 [
  {
+  "segment": "Thermostats et contrôles",
+  "tendance": "En hausse",
+  "detail": "Importations canadiennes de thermostats +6,2 % en 2025 (168 M$ US contre 158 M$ US), en hausse 4 années sur 5 depuis 2020. Attachement naturel à chaque thermopompe vendue. Les ventes des fabricants canadiens d'instruments de commande montent de 36 % sur un an (oct. 2026), mais ce code SCIAN 33451 inclut aussi les instruments de mesure et médicaux : signal large",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=124&Partners=0",
+  "code": "ENR.CVC.*.CTL",
+  "geo": "CA",
+  "marche": "CVC",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Chauffe-eau électriques et thermodynamiques",
+  "tendance": "Stable",
+  "detail": "Importations canadiennes de chauffe-eau électriques (y compris à thermopompe) +3,2 % en 2025 à 170 M$ US, hausse lente et continue depuis 2022 (150 M$ US). Admissibles aux mêmes subventions que les thermopompes : à suivre avec la Remise nationale de 2027",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=124&Partners=0",
+  "code": "ENR.CVC.RES.CET",
+  "geo": "CA",
+  "marche": "CVC",
+  "niveau": "segment"
+ },
+ {
   "segment": "Thermopompes résidentielles",
   "tendance": "En baisse",
   "detail": "Livraisons -31 % en cumul à la fin du T3 2026 (-48 % au T1), mini-splits -23 % ; la nouvelle Remise nationale fédérale (rétroactive au 1er nov. 2026) devrait soutenir 2027",
   "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.RES.MSP",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  },
  {
   "segment": "Thermopompes commerciales",
@@ -15,7 +36,8 @@
   "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.COM.TPC",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  },
  {
   "segment": "Fournaises résidentielles",
@@ -24,7 +46,8 @@
   "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.RES.FRN",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  },
  {
   "segment": "Construction neuve (résidentiel et multirésidentiel)",
@@ -33,7 +56,8 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "code": "ENR.CVC.*",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "vertical"
  },
  {
   "segment": "Chauffage résistif",
@@ -42,6 +66,7 @@
   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851629&Reporters=124",
   "code": "ENR.CVC.*.RSI",
   "geo": "CA-QC",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  }
 ]
