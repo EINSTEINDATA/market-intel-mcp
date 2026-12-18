@@ -54,7 +54,8 @@
   "APP": "Air d'appoint",
   "FRN": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
   "MSP": "Thermopompe murale (mini-split)",
-  "TPC": "Thermopompe centrale canalisée"
+  "TPC": "Thermopompe centrale canalisée",
+  "CET": "Chauffe-eau électriques et thermodynamiques"
  },
  "familles": {
   "Électrique terminal": [
@@ -425,5 +426,46 @@
     "libelle": "Degrés-jours de chauffage (météo)"
    }
   ]
+ },
+ "segments_classes": {
+  "seg_thermostats_et_instruments_de_commande": {
+   "nom": "Thermostats et instruments de commande",
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  }
+ },
+ "segments_porteurs": {
+  "_lisez_moi": "Verdict par segment (déc. 2026) et ce qui le mesure. Séries : concepts de series.json.",
+  "CTL": {
+   "verdict": "Porteur",
+   "pourquoi": "Importations de thermostats en hausse 4 années sur 5 ; chaque thermopompe vendue appelle un contrôle (règle d'attachement).",
+   "classes": {
+    "scian": "334512",
+    "naics": "334512",
+    "nace": "C26.51",
+    "sh": "903210"
+   },
+   "series": [
+    "importations_thermostats",
+    "seg_thermostats_et_instruments_de_commande"
+   ],
+   "a_suivre": "Série StatCan large (instruments de mesure et médicaux inclus) : préférer les importations SH 903210"
+  },
+  "CET": {
+   "verdict": "Stable, à surveiller",
+   "pourquoi": "Hausse lente des importations (+3,2 % en 2025) ; la Remise nationale fédérale de 2027 pourrait l'accélérer.",
+   "classes": {
+    "scian": "335220",
+    "naics": "335220",
+    "nace": "C27.51",
+    "sh": "851610"
+   },
+   "series": [
+    "importations_chauffe_eau"
+   ],
+   "a_suivre": "Programmes de subventions qui incluent les chauffe-eau thermodynamiques (LogisVert, Remise nationale)"
+  }
  }
 }

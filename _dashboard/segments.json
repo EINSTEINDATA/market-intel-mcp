@@ -80,13 +80,34 @@
   "marche": "CDD"
  },
  {
+  "segment": "Thermostats et contrôles",
+  "tendance": "En hausse",
+  "detail": "Importations canadiennes de thermostats +6,2 % en 2025 (168 M$ US contre 158 M$ US), en hausse 4 années sur 5 depuis 2020. Attachement naturel à chaque thermopompe vendue. Les ventes des fabricants canadiens d'instruments de commande montent de 36 % sur un an (oct. 2026), mais ce code SCIAN 33451 inclut aussi les instruments de mesure et médicaux : signal large",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=124&Partners=0",
+  "code": "ENR.CVC.*.CTL",
+  "geo": "CA",
+  "marche": "CVC",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Chauffe-eau électriques et thermodynamiques",
+  "tendance": "Stable",
+  "detail": "Importations canadiennes de chauffe-eau électriques (y compris à thermopompe) +3,2 % en 2025 à 170 M$ US, hausse lente et continue depuis 2022 (150 M$ US). Admissibles aux mêmes subventions que les thermopompes : à suivre avec la Remise nationale de 2027",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=124&Partners=0",
+  "code": "ENR.CVC.RES.CET",
+  "geo": "CA",
+  "marche": "CVC",
+  "niveau": "segment"
+ },
+ {
   "segment": "Thermopompes résidentielles",
   "tendance": "En baisse",
   "detail": "Livraisons -31 % en cumul à la fin du T3 2026 (-48 % au T1), mini-splits -23 % ; la nouvelle Remise nationale fédérale (rétroactive au 1er nov. 2026) devrait soutenir 2027",
   "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.RES.MSP",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  },
  {
   "segment": "Thermopompes commerciales",
@@ -95,7 +116,8 @@
   "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.COM.TPC",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  },
  {
   "segment": "Fournaises résidentielles",
@@ -104,7 +126,8 @@
   "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
   "code": "ENR.CVC.RES.FRN",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  },
  {
   "segment": "Construction neuve (résidentiel et multirésidentiel)",
@@ -113,7 +136,8 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "code": "ENR.CVC.*",
   "geo": "CA",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "vertical"
  },
  {
   "segment": "Chauffage résistif",
@@ -122,7 +146,8 @@
   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851629&Reporters=124",
   "code": "ENR.CVC.*.RSI",
   "geo": "CA-QC",
-  "marche": "CVC"
+  "marche": "CVC",
+  "niveau": "segment"
  },
  {
   "segment": "Transformateurs",
@@ -231,16 +256,18 @@
   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.EMB"
+  "code": "FOR.PAP.EMB",
+  "niveau": "segment"
  },
  {
   "segment": "Papiers tissu",
   "tendance": "En hausse",
-  "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne.",
+  "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne. Les ventes des fabricants canadiens de produits hygiéniques en papier tiennent : 337 M$ en oct. 2026, +2,9 % sur un an (Ontario +9,9 %, StatCan SCIAN 322291).",
   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.HYG"
+  "code": "FOR.PAP.HYG",
+  "niveau": "segment"
  },
  {
   "segment": "Impression et papier journal",
@@ -249,7 +276,8 @@
   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.IMP"
+  "code": "FOR.PAP.IMP",
+  "niveau": "segment"
  },
  {
   "segment": "Export de pâte vers la Chine",
@@ -258,7 +286,18 @@
   "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.EXP"
+  "code": "FOR.PAP.EXP",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Pâte de feuillus et pâte fluff",
+  "tendance": "En baisse",
+  "detail": "Exportations canadiennes de pâte kraft blanchie de feuillus -8,2 % en 2025 à 247 M$ US, moins de la moitié de 2022 (546 M$ US). Même repli en Suède (-38 %) et en France (-20 %) : pression mondiale des pâtes d'eucalyptus d'Amérique du Sud",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=124&Partners=0",
+  "code": "FOR.PAP.*.HWK",
+  "geo": "CA",
+  "marche": "PAP",
+  "niveau": "segment"
  },
  {
   "segment": "Transformation (boîtes, contenants, tubes et mandrins)",
@@ -267,7 +306,38 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.EMB.TRA"
+  "code": "FOR.PAP.EMB.TRA",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Panneaux solaires",
+  "tendance": "En baisse",
+  "detail": "Importations canadiennes de modules photovoltaïques -37,7 % en 2025 à 89 M$ US, après 385 M$ US en 2023 : cohérent avec les seulement 57 MW de grands parcs ajoutés en 2025 et la fin de Maisons plus vertes",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=124&Partners=0",
+  "code": "ENR.SOL.*.PAN",
+  "geo": "CA",
+  "marche": "SOL",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Onduleurs et électronique de puissance",
+  "tendance": "Stable",
+  "detail": "Importations de convertisseurs statiques +2,3 % en 2025 à 1,98 G$ US. Le code SH 850440 inclut aussi les chargeurs et les alimentations sans coupure : le solaire n'en est qu'une partie",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+  "code": "ENR.SOL.*.OND",
+  "geo": "CA",
+  "marche": "SOL",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Stockage par batteries",
+  "tendance": "Stable",
+  "detail": "Signal mitigé : le stockage installé a plus que doublé en 2025 (CanREA), mais les importations de batteries lithium-ion reculent de 31 % à 1,54 G$ US après un sommet de 2,23 G$ US en 2024 (le code inclut les batteries de véhicules). Fabrication canadienne de batteries -31 % sur un an (oct. 2026, StatCan)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124&Partners=0",
+  "code": "ENR.SOL.*.BAT",
+  "geo": "CA",
+  "marche": "SOL",
+  "niveau": "segment"
  },
  {
   "segment": "Résidentiel",
@@ -276,7 +346,8 @@
   "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
   "code": "ENR.SOL.RES",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  },
  {
   "segment": "Commercial",
@@ -285,7 +356,8 @@
   "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
   "code": "ENR.SOL.COM",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  },
  {
   "segment": "Industriel",
@@ -294,7 +366,8 @@
   "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
   "code": "ENR.SOL.IND",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  },
  {
   "segment": "Services publics",
@@ -303,6 +376,7 @@
   "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
   "code": "ENR.SOL.SPU",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  }
 ]

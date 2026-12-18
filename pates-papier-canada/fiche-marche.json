@@ -105,6 +105,44 @@
    "naics": "32221",
    "nace": "C172",
    "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  },
+  "seg_produits_hygieniques_en_papier": {
+   "nom": "Produits hygiéniques en papier",
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172",
+   "qualite_europe": "large (le code européen regroupe plus d'activités)"
+  }
+ },
+ "segments_porteurs": {
+  "_lisez_moi": "Verdict par segment (déc. 2026) et ce qui le mesure. Séries : concepts de series.json.",
+  "HWK": {
+   "verdict": "En recul",
+   "pourquoi": "Exportations de pâte de feuillus divisées par deux depuis 2022 ; concurrence de l'eucalyptus brésilien.",
+   "classes": {
+    "scian": "322111",
+    "naics": "322110",
+    "nace": "C17.11",
+    "sh": "470329"
+   },
+   "series": [
+    "exportations_pate_feuillus"
+   ],
+   "a_suivre": "Commerce mondial SH 470329 du Brésil vers la Chine (outil commerce_mondial)"
+  },
+  "TIS": {
+   "verdict": "Porteur",
+   "pourquoi": "Ventes des produits hygiéniques en papier stables à légèrement en hausse ; débouché qui résiste mieux que l'impression.",
+   "classes": {
+    "scian": "322291",
+    "naics": "322291",
+    "nace": "C17.22",
+    "sh": "4818"
+   },
+   "series": [
+    "seg_produits_hygieniques_en_papier"
+   ],
+   "a_suivre": "Prix de la NBSK, intrant principal du tissu"
   }
  }
 }

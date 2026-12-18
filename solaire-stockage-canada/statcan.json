@@ -10,8 +10,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.74268536175708,
-  "var_12_mois_pct": -0.3,
+  "valeur": 1.85340022615217,
+  "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
@@ -66,7 +66,7 @@
    },
    {
     "periode": "2025",
-    "valeur": 1.74268536175708
+    "valeur": 1.85340022615217
    }
   ]
  },
@@ -288,6 +288,220 @@
    {
     "periode": "2021",
     "valeur": 67.0163805768966
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 89151515.302,
+  "var_12_mois_pct": -37.7,
+  "var_unite": "%",
+  "ref": "HS854143:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2022",
+    "valeur": 365269410.308
+   },
+   {
+    "periode": "2023",
+    "valeur": 384899406.853
+   },
+   {
+    "periode": "2024",
+    "valeur": 143105834.604
+   },
+   {
+    "periode": "2025",
+    "valeur": 89151515.302
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 1981677462.028,
+  "var_12_mois_pct": 2.3,
+  "var_unite": "%",
+  "ref": "HS850440:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1303826552.064
+   },
+   {
+    "periode": "2021",
+    "valeur": 1559969645.27
+   },
+   {
+    "periode": "2022",
+    "valeur": 1812759624.201
+   },
+   {
+    "periode": "2023",
+    "valeur": 1943873730.67
+   },
+   {
+    "periode": "2024",
+    "valeur": 1936893878.037
+   },
+   {
+    "periode": "2025",
+    "valeur": 1981677462.028
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_batteries_et_piles",
+  "libelle": "Batteries et piles",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335910",
+   "naics": "33591",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 4574.0,
+  "var_12_mois_pct": -31.3,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.281.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 6661.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 5028.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 4923.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 4554.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 5514.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 6956.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 6088.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 6221.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 4751.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 4225.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 5113.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 4027.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 4574.0
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 1539873933.224,
+  "var_12_mois_pct": -31.0,
+  "var_unite": "%",
+  "ref": "HS850760:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 386733480.619
+   },
+   {
+    "periode": "2021",
+    "valeur": 592137641.781
+   },
+   {
+    "periode": "2022",
+    "valeur": 798158617.606
+   },
+   {
+    "periode": "2023",
+    "valeur": 1153708977.321
+   },
+   {
+    "periode": "2024",
+    "valeur": 2233194179.157
+   },
+   {
+    "periode": "2025",
+    "valeur": 1539873933.224
    }
   ]
  },
@@ -602,8 +816,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.840949955479587,
-  "var_12_mois_pct": -0.3,
+  "valeur": 0.804517938987416,
+  "var_12_mois_pct": -0.7,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FR",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
@@ -650,15 +864,15 @@
    },
    {
     "periode": "2023",
-    "valeur": 1.43921494437743
+    "valeur": 1.6329878323215
    },
    {
     "periode": "2024",
-    "valeur": 1.19046798275883
+    "valeur": 1.50444596263419
    },
    {
     "periode": "2025",
-    "valeur": 0.840949955479587
+    "valeur": 0.804517938987416
    }
   ]
  },
@@ -885,6 +1099,220 @@
  },
  {
   "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 1220667956.052,
+  "var_12_mois_pct": -7.8,
+  "var_unite": "%",
+  "ref": "HS854143:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2022",
+    "valeur": 1287142282.538
+   },
+   {
+    "periode": "2023",
+    "valeur": 1540297174.283
+   },
+   {
+    "periode": "2024",
+    "valeur": 1323364546.394
+   },
+   {
+    "periode": "2025",
+    "valeur": 1220667956.052
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 3339146972.69,
+  "var_12_mois_pct": 8.8,
+  "var_unite": "%",
+  "ref": "HS850440:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1640818439.298
+   },
+   {
+    "periode": "2021",
+    "valeur": 2149377454.317
+   },
+   {
+    "periode": "2022",
+    "valeur": 2737626055.872
+   },
+   {
+    "periode": "2023",
+    "valeur": 3016258278.689
+   },
+   {
+    "periode": "2024",
+    "valeur": 3069128605.246
+   },
+   {
+    "periode": "2025",
+    "valeur": 3339146972.69
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_batteries_et_piles",
+  "libelle": "Batteries et piles",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335910",
+   "naics": "33591",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 121.3,
+  "var_12_mois_pct": 6.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 114.2
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 110.3
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 110.6
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 96.6
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 104.6
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 115.8
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 105.6
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 93.4
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 108.2
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 76.2
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 125.2
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 121.3
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 3150306567.995,
+  "var_12_mois_pct": -8.8,
+  "var_unite": "%",
+  "ref": "HS850760:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1300142300.278
+   },
+   {
+    "periode": "2021",
+    "valeur": 1613834715.798
+   },
+   {
+    "periode": "2022",
+    "valeur": 2089145263.247
+   },
+   {
+    "periode": "2023",
+    "valeur": 3022704319.3
+   },
+   {
+    "periode": "2024",
+    "valeur": 3453509104.648
+   },
+   {
+    "periode": "2025",
+    "valeur": 3150306567.995
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
   "geo": "DE",
   "pays": "DE",
   "id": "croissance_pib",
@@ -894,63 +1322,63 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.239578342117881,
-  "var_12_mois_pct": 0.7,
+  "valeur": 0.228942151650855,
+  "var_12_mois_pct": 0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:DE",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
   "points": [
    {
     "periode": "2013",
-    "valeur": 0.396995583779145
+    "valeur": 0.464663897750043
    },
    {
     "periode": "2014",
-    "valeur": 2.18018602168017
+    "valeur": 2.23728096630764
    },
    {
     "periode": "2015",
-    "valeur": 1.66300602334775
+    "valeur": 1.77801147940981
    },
    {
     "periode": "2016",
-    "valeur": 2.22222216259371
+    "valeur": 2.28447393523967
    },
    {
     "periode": "2017",
-    "valeur": 2.797906720551
+    "valeur": 2.90045450938446
    },
    {
     "periode": "2018",
-    "valeur": 1.13569604599849
+    "valeur": 1.23747812950543
    },
    {
     "periode": "2019",
-    "valeur": 0.977734697038784
+    "valeur": 1.08653461751138
    },
    {
     "periode": "2020",
-    "valeur": -4.13191443239947
+    "valeur": -4.03071017274472
    },
    {
     "periode": "2021",
-    "valeur": 3.90999994204108
+    "valeur": 3.95999994249023
    },
    {
     "periode": "2022",
-    "valeur": 1.8092581243061
+    "valeur": 1.86610240340801
    },
    {
     "periode": "2023",
-    "valeur": -0.869647578573321
+    "valeur": -1.01038718484881
    },
    {
     "periode": "2024",
-    "valeur": -0.495851897260366
+    "valeur": 0
    },
    {
     "periode": "2025",
-    "valeur": 0.239578342117881
+    "valeur": 0.228942151650855
    }
   ]
  },
@@ -968,9 +1396,9 @@
    "naics": "221114",
    "nace": "D3511"
   },
-  "periode": "2026-09",
-  "valeur": 10473.0,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 6619.234,
+  "var_12_mois_pct": 40.5,
   "var_unite": "%",
   "ref": "nrg_cb_pem:DE",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -1022,6 +1450,10 @@
    {
     "periode": "2026-09",
     "valeur": 10473.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 6619.234
    }
   ]
  },
@@ -1039,9 +1471,9 @@
    "naics": "2211",
    "nace": "D351"
   },
-  "periode": "2026-09",
-  "valeur": 38543.139,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 40899.701,
+  "var_12_mois_pct": 1.3,
   "var_unite": "%",
   "ref": "nrg_cb_pem:DE",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -1093,6 +1525,10 @@
    {
     "periode": "2026-09",
     "valeur": 38543.139
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 40899.701
    }
   ]
  },
@@ -1169,6 +1605,220 @@
  },
  {
   "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 1977664810.069,
+  "var_12_mois_pct": -4.1,
+  "var_unite": "%",
+  "ref": "HS854143:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2022",
+    "valeur": 4337640644.965
+   },
+   {
+    "periode": "2023",
+    "valeur": 3872412836.865
+   },
+   {
+    "periode": "2024",
+    "valeur": 2061623089.467
+   },
+   {
+    "periode": "2025",
+    "valeur": 1977664810.069
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 9676661739.518,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "HS850440:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 5108963091.376
+   },
+   {
+    "periode": "2021",
+    "valeur": 6550080002.959
+   },
+   {
+    "periode": "2022",
+    "valeur": 8201207014.483
+   },
+   {
+    "periode": "2023",
+    "valeur": 10185437629.999
+   },
+   {
+    "periode": "2024",
+    "valeur": 8808443229.09
+   },
+   {
+    "periode": "2025",
+    "valeur": 9676661739.518
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_batteries_et_piles",
+  "libelle": "Batteries et piles",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335910",
+   "naics": "33591",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 98.4,
+  "var_12_mois_pct": 7.1,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 91.9
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 88.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 77.8
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 79.6
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 85.4
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 98.7
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 89.9
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 80.6
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 94.4
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 95.7
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 85.7
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 98.4
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 98.4
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 28830479555.744,
+  "var_12_mois_pct": 18.4,
+  "var_unite": "%",
+  "ref": "HS850760:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 6239602304.431
+   },
+   {
+    "periode": "2021",
+    "valeur": 10622149222.395
+   },
+   {
+    "periode": "2022",
+    "valeur": 16658015141.369
+   },
+   {
+    "periode": "2023",
+    "valeur": 27029241329.208
+   },
+   {
+    "periode": "2024",
+    "valeur": 24344063035.679
+   },
+   {
+    "periode": "2025",
+    "valeur": 28830479555.744
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
   "geo": "ES",
   "pays": "ES",
   "id": "croissance_pib",
@@ -1178,8 +1828,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 2.82495400578509,
-  "var_12_mois_pct": -0.6,
+  "valeur": 2.59201899063706,
+  "var_12_mois_pct": -1.1,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:ES",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=ES",
@@ -1226,15 +1876,15 @@
    },
    {
     "periode": "2023",
-    "valeur": 2.46085796805582
+    "valeur": 2.35995451931173
    },
    {
     "periode": "2024",
-    "valeur": 3.45525405630191
+    "valeur": 3.67197696971175
    },
    {
     "periode": "2025",
-    "valeur": 2.82495400578509
+    "valeur": 2.59201899063706
    }
   ]
  },
@@ -1252,9 +1902,9 @@
    "naics": "221114",
    "nace": "D3511"
   },
-  "periode": "2026-09",
-  "valeur": 6291.876,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 4815.948,
+  "var_12_mois_pct": 19.2,
   "var_unite": "%",
   "ref": "nrg_cb_pem:ES",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -1305,7 +1955,11 @@
    },
    {
     "periode": "2026-09",
-    "valeur": 6291.876
+    "valeur": 6319.153
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 4815.948
    }
   ]
  },
@@ -1323,9 +1977,9 @@
    "naics": "2211",
    "nace": "D351"
   },
-  "periode": "2026-09",
-  "valeur": 24539.78,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 23435.953,
+  "var_12_mois_pct": 4.2,
   "var_unite": "%",
   "ref": "nrg_cb_pem:ES",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -1376,7 +2030,11 @@
    },
    {
     "periode": "2026-09",
-    "valeur": 24539.78
+    "valeur": 24645.896
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 23435.953
    }
   ]
  },
@@ -1448,6 +2106,145 @@
    {
     "periode": "2021",
     "valeur": 47.0149136749395
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 1200849025.826,
+  "var_12_mois_pct": -30.8,
+  "var_unite": "%",
+  "ref": "HS854143:M:ES",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=724&Partners=0",
+  "points": [
+   {
+    "periode": "2022",
+    "valeur": 3555819394.342
+   },
+   {
+    "periode": "2023",
+    "valeur": 2829349635.006
+   },
+   {
+    "periode": "2024",
+    "valeur": 1735156761.142
+   },
+   {
+    "periode": "2025",
+    "valeur": 1200849025.826
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 1832948734.132,
+  "var_12_mois_pct": 13.5,
+  "var_unite": "%",
+  "ref": "HS850440:M:ES",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=724&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 1000097692.952
+   },
+   {
+    "periode": "2021",
+    "valeur": 1327809270.931
+   },
+   {
+    "periode": "2022",
+    "valeur": 1968927133.852
+   },
+   {
+    "periode": "2023",
+    "valeur": 1895997207.695
+   },
+   {
+    "periode": "2024",
+    "valeur": 1614630304.261
+   },
+   {
+    "periode": "2025",
+    "valeur": 1832948734.132
+   }
+  ]
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 2156616858.908,
+  "var_12_mois_pct": 22.2,
+  "var_unite": "%",
+  "ref": "HS850760:M:ES",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=724&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 993898333.564
+   },
+   {
+    "periode": "2021",
+    "valeur": 1484210146.619
+   },
+   {
+    "periode": "2022",
+    "valeur": 2457075968.429
+   },
+   {
+    "periode": "2023",
+    "valeur": 2854404239.611
+   },
+   {
+    "periode": "2024",
+    "valeur": 1765109828.905
+   },
+   {
+    "periode": "2025",
+    "valeur": 2156616858.908
    }
   ]
  }
