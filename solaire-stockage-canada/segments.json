@@ -1,12 +1,43 @@
 [
  {
+  "segment": "Panneaux solaires",
+  "tendance": "En baisse",
+  "detail": "Importations canadiennes de modules photovoltaïques -37,7 % en 2025 à 89 M$ US, après 385 M$ US en 2023 : cohérent avec les seulement 57 MW de grands parcs ajoutés en 2025 et la fin de Maisons plus vertes",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=124&Partners=0",
+  "code": "ENR.SOL.*.PAN",
+  "geo": "CA",
+  "marche": "SOL",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Onduleurs et électronique de puissance",
+  "tendance": "Stable",
+  "detail": "Importations de convertisseurs statiques +2,3 % en 2025 à 1,98 G$ US. Le code SH 850440 inclut aussi les chargeurs et les alimentations sans coupure : le solaire n'en est qu'une partie",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+  "code": "ENR.SOL.*.OND",
+  "geo": "CA",
+  "marche": "SOL",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Stockage par batteries",
+  "tendance": "Stable",
+  "detail": "Signal mitigé : le stockage installé a plus que doublé en 2025 (CanREA), mais les importations de batteries lithium-ion reculent de 31 % à 1,54 G$ US après un sommet de 2,23 G$ US en 2024 (le code inclut les batteries de véhicules). Fabrication canadienne de batteries -31 % sur un an (oct. 2026, StatCan)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124&Partners=0",
+  "code": "ENR.SOL.*.BAT",
+  "geo": "CA",
+  "marche": "SOL",
+  "niveau": "segment"
+ },
+ {
   "segment": "Résidentiel",
   "tendance": "En hausse",
   "detail": "Accélération en 2025 : le programme Maisons plus vertes a soutenu plus de 50 000 foyers (environ 500 MW) avant de prendre fin en octobre 2025. Hydro-Québec offre 1 000 $/kW depuis avril.",
   "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
   "code": "ENR.SOL.RES",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  },
  {
   "segment": "Commercial",
@@ -15,7 +46,8 @@
   "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
   "code": "ENR.SOL.COM",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  },
  {
   "segment": "Industriel",
@@ -24,7 +56,8 @@
   "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
   "code": "ENR.SOL.IND",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  },
  {
   "segment": "Services publics",
@@ -33,6 +66,7 @@
   "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
   "code": "ENR.SOL.SPU",
   "marche": "SOL",
-  "geo": "CA"
+  "geo": "CA",
+  "niveau": "vertical"
  }
 ]

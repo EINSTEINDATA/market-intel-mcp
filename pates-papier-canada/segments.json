@@ -6,16 +6,18 @@
   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.EMB"
+  "code": "FOR.PAP.EMB",
+  "niveau": "segment"
  },
  {
   "segment": "Papiers tissu",
   "tendance": "En hausse",
-  "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne.",
+  "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne. Les ventes des fabricants canadiens de produits hygiéniques en papier tiennent : 337 M$ en oct. 2026, +2,9 % sur un an (Ontario +9,9 %, StatCan SCIAN 322291).",
   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.HYG"
+  "code": "FOR.PAP.HYG",
+  "niveau": "segment"
  },
  {
   "segment": "Impression et papier journal",
@@ -24,7 +26,8 @@
   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.IMP"
+  "code": "FOR.PAP.IMP",
+  "niveau": "segment"
  },
  {
   "segment": "Export de pâte vers la Chine",
@@ -33,7 +36,18 @@
   "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.EXP"
+  "code": "FOR.PAP.EXP",
+  "niveau": "segment"
+ },
+ {
+  "segment": "Pâte de feuillus et pâte fluff",
+  "tendance": "En baisse",
+  "detail": "Exportations canadiennes de pâte kraft blanchie de feuillus -8,2 % en 2025 à 247 M$ US, moins de la moitié de 2022 (546 M$ US). Même repli en Suède (-38 %) et en France (-20 %) : pression mondiale des pâtes d'eucalyptus d'Amérique du Sud",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=124&Partners=0",
+  "code": "FOR.PAP.*.HWK",
+  "geo": "CA",
+  "marche": "PAP",
+  "niveau": "segment"
  },
  {
   "segment": "Transformation (boîtes, contenants, tubes et mandrins)",
@@ -42,6 +56,7 @@
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "marche": "PAP",
   "geo": "CA",
-  "code": "FOR.PAP.EMB.TRA"
+  "code": "FOR.PAP.EMB.TRA",
+  "niveau": "segment"
  }
 ]

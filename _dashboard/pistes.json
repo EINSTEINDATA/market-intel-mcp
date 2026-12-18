@@ -819,7 +819,7 @@
   "priorite": 2,
   "type": "Inter-piliers : portefeuille",
   "piste": "Portefeuille : orienter inventaire et effort de vente vers les segments en croissance",
-  "pourquoi": "En croissance structurelle : Thermopompe murale (mini-split), Thermopompe centrale canalisée, VRC / VRE, Maison connectée. En déclin : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique). Données publiques par segment manquantes pour : VRC / VRE, Maison connectée, Contrôles et thermostats programmables, Chauffage de conduit, Air d'appoint, Câble chauffant (plancher, déglaçage, traçage).",
+  "pourquoi": "En croissance structurelle : Thermopompe murale (mini-split), Thermopompe centrale canalisée, VRC / VRE, Maison connectée. En déclin : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique). Données publiques par segment manquantes pour : VRC / VRE, Maison connectée, Chauffage de conduit, Air d'appoint, Câble chauffant (plancher, déglaçage, traçage).",
   "facteurs": [
    {
     "facteur": "Thermopompe murale (mini-split)",
@@ -840,9 +840,14 @@
     "facteur": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
     "poids": "principal",
     "preuve": "déclin attendu ; observé en baisse (Fournaises résidentielles)"
+   },
+   {
+    "facteur": "Contrôles et thermostats programmables",
+    "poids": "principal",
+    "preuve": "stable ; observé en hausse (Thermostats et contrôles) : écart avec l’attendu, à expliquer"
    }
   ],
-  "preuves": "Thermopompe murale (mini-split) : croissance attendue ; observé en baisse (Thermopompes résidentielles) : écart avec l’attendu, à expliquer ; Thermopompe centrale canalisée : croissance attendue ; observé en hausse (Thermopompes commerciales) ; Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs) : déclin attendu ; observé stable (Chauffage résistif) : écart avec l’attendu, à expliquer ; Fournaise et chaudière (électrique, gaz, mazout ; hydronique) : déclin attendu ; observé en baisse (Fournaises résidentielles)",
+  "preuves": "Thermopompe murale (mini-split) : croissance attendue ; observé en baisse (Thermopompes résidentielles) : écart avec l’attendu, à expliquer ; Thermopompe centrale canalisée : croissance attendue ; observé en hausse (Thermopompes commerciales) ; Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs) : déclin attendu ; observé stable (Chauffage résistif) : écart avec l’attendu, à expliquer ; Fournaise et chaudière (électrique, gaz, mazout ; hydronique) : déclin attendu ; observé en baisse (Fournaises résidentielles) ; Contrôles et thermostats programmables : stable ; observé en hausse (Thermostats et contrôles) : écart avec l’attendu, à expliquer",
   "action": "Revoir chaque trimestre la part de l'inventaire et du temps de vente consacrée aux segments en déclin ; former l'équipe sur les segments en croissance.",
   "suivi": "Tendance de chaque segment (onglet Aperçu) ; combler les segments sans donnée publique",
   "par_client": "Part de chaque segment dans les achats de chaque client, comparée à la tendance du marché : un client resté sur les segments en déclin est à risque.",

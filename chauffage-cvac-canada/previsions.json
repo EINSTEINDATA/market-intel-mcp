@@ -33,7 +33,10 @@
   "bas": 18297.0,
   "haut": 23821.0,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 22785.0,
+  "dans_fourchette": true,
+  "erreur_pct": 8.2,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-14",
@@ -45,7 +48,10 @@
   "bas": 4110.9,
   "haut": 8911.1,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 5366.0,
+  "dans_fourchette": true,
+  "erreur_pct": -17.6,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-14",
@@ -57,7 +63,10 @@
   "bas": 2856.9,
   "haut": 6455.1,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 6907.0,
+  "dans_fourchette": false,
+  "erreur_pct": 48.3,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-15",
@@ -249,7 +258,10 @@
   "bas": 3467.0,
   "haut": 4473.0,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 5298.0,
+  "dans_fourchette": false,
+  "erreur_pct": 33.5,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-15",
@@ -297,7 +309,10 @@
   "bas": 2531.0,
   "haut": 5057.0,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 2369.0,
+  "dans_fourchette": false,
+  "erreur_pct": -37.6,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-15",
@@ -357,7 +372,10 @@
   "bas": 1975.0,
   "haut": 4355.0,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 3086.0,
+  "dans_fourchette": true,
+  "erreur_pct": -2.5,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-15",
@@ -417,7 +435,10 @@
   "bas": 1109.0,
   "haut": 2691.0,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 3339.0,
+  "dans_fourchette": false,
+  "erreur_pct": 75.7,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-15",
@@ -452,6 +473,222 @@
   "valeur_prevue": 192891,
   "bas": 156404,
   "haut": 237890,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "mises_en_chantier",
+  "geo": "CA",
+  "periode": "2026-12",
+  "modele": "naïf",
+  "valeur_prevue": 22785.0,
+  "bas": 20787.0,
+  "haut": 24783.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "CA",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 831077.0,
+  "bas": 497328.0,
+  "haut": 1164826.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC",
+  "periode": "2026-12",
+  "modele": "naïf",
+  "valeur_prevue": 5366.0,
+  "bas": 3388.0,
+  "haut": 7344.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "CA-QC",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 196555.0,
+  "bas": 109038.0,
+  "haut": 284072.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON",
+  "periode": "2026-12",
+  "modele": "naïf",
+  "valeur_prevue": 6907.0,
+  "bas": 3850.0,
+  "haut": 9964.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "CA-ON",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 420098.0,
+  "bas": 244554.0,
+  "haut": 595642.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "mises_en_chantier",
+  "geo": "CA-AB",
+  "periode": "2026-12",
+  "modele": "naïf",
+  "valeur_prevue": 5298.0,
+  "bas": 4070.0,
+  "haut": 6526.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "CA-AB",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 113568.0,
+  "bas": 85826.0,
+  "haut": 141310.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "mises_en_chantier",
+  "geo": "CA-BC",
+  "periode": "2026-12",
+  "modele": "naïf",
+  "valeur_prevue": 2369.0,
+  "bas": 1517.0,
+  "haut": 3221.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "CA-BC",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 61906.0,
+  "bas": 39692.0,
+  "haut": 84120.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "mises_en_chantier",
+  "geo": "CA-QC-MTL",
+  "periode": "2026-12",
+  "modele": "naïf",
+  "valeur_prevue": 3086.0,
+  "bas": 1925.0,
+  "haut": 4247.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "mises_en_chantier",
+  "geo": "CA-ON-TOR",
+  "periode": "2026-12",
+  "modele": "naïf",
+  "valeur_prevue": 3339.0,
+  "bas": 1637.0,
+  "haut": 5041.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "CA-NB",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 7174.0,
+  "bas": 5795.0,
+  "haut": 8553.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "CA-NS",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 28614.0,
+  "bas": 22292.0,
+  "haut": 34936.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "croissance_pib",
+  "geo": "FR",
+  "periode": "2026",
+  "modele": "naïf",
+  "valeur_prevue": 0.804517938987416,
+  "bas": -2.772658971317186,
+  "haut": 4.381694849292018,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "FR",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 131.2,
+  "bas": 92.8,
+  "haut": 169.6,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "croissance_pib",
+  "geo": "DE",
+  "periode": "2026",
+  "modele": "naïf",
+  "valeur_prevue": 0.228942151650855,
+  "bas": -2.491029026771046,
+  "haut": 2.948913330072755,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "geo": "DE",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 105.7,
+  "bas": 81.9,
+  "haut": 129.5,
   "niveau": 80,
   "valeur_reelle": null
  }

@@ -1201,8 +1201,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.74268536175708,
-  "var_12_mois_pct": -0.3,
+  "valeur": 1.85340022615217,
+  "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
@@ -1218,9 +1218,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 1.74268536175708,
-   "bas": -0.89588124919521,
-   "haut": 4.38125197270937,
+   "valeur": 1.85340022615217,
+   "bas": -0.78516638480012,
+   "haut": 4.49196683710446,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -1278,9 +1278,9 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 21059.0,
-  "var_12_mois_pct": 6.3,
+  "periode": "2026-11",
+  "valeur": 22785.0,
+  "var_12_mois_pct": 0.7,
   "var_unite": "%",
   "ref": "34100143:1.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
@@ -1295,10 +1295,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-11",
-   "valeur": 21059.0,
-   "bas": 18297.0,
-   "haut": 23821.0,
+   "periode": "2026-12",
+   "valeur": 22785.0,
+   "bas": 20787.0,
+   "haut": 24783.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -1422,6 +1422,111 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 831077.0,
+  "var_12_mois_pct": 36.0,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 831077.0,
+   "bas": 497328.0,
+   "haut": 1164826.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_chauffe_eau",
+  "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335220",
+   "naics": "335220",
+   "nace": "C27.51",
+   "citi": "2750",
+   "sh": "851610"
+  },
+  "periode": "2025",
+  "valeur": 169683547.383,
+  "var_12_mois_pct": 3.2,
+  "var_unite": "%",
+  "ref": "HS851610:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_thermostats",
+  "libelle": "Importations de thermostats (SH 903210)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334512",
+   "naics": "334512",
+   "nace": "C26.51",
+   "citi": "2651",
+   "sh": "903210"
+  },
+  "periode": "2025",
+  "valeur": 168253678.283,
+  "var_12_mois_pct": 6.2,
+  "var_unite": "%",
+  "ref": "HS903210:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-QC",
   "pays": "CA",
   "id": "permis_residentiels",
@@ -1512,9 +1617,9 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 6511.0,
-  "var_12_mois_pct": 9.9,
+  "periode": "2026-11",
+  "valeur": 5366.0,
+  "var_12_mois_pct": -17.9,
   "var_unite": "%",
   "ref": "34100143:7.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
@@ -1529,10 +1634,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-11",
-   "valeur": 6511.0,
-   "bas": 4111.0,
-   "haut": 8911.0,
+   "periode": "2026-12",
+   "valeur": 5366.0,
+   "bas": 3388.0,
+   "haut": 7344.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -1656,6 +1761,45 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 196555.0,
+  "var_12_mois_pct": 36.5,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 196555.0,
+   "bas": 109038.0,
+   "haut": 284072.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-ON",
   "pays": "CA",
   "id": "permis_residentiels",
@@ -1746,9 +1890,9 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 4656.0,
-  "var_12_mois_pct": 24.9,
+  "periode": "2026-11",
+  "valeur": 6907.0,
+  "var_12_mois_pct": 33.5,
   "var_unite": "%",
   "ref": "34100143:12.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
@@ -1763,10 +1907,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-11",
-   "valeur": 4656.0,
-   "bas": 2857.0,
-   "haut": 6455.0,
+   "periode": "2026-12",
+   "valeur": 6907.0,
+   "bas": 3850.0,
+   "haut": 9964.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -1890,6 +2034,45 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 420098.0,
+  "var_12_mois_pct": 37.6,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 420098.0,
+   "bas": 244554.0,
+   "haut": 595642.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-AB",
   "pays": "CA",
   "id": "seg_fabrication_cvac",
@@ -1941,9 +2124,9 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 3970.0,
-  "var_12_mois_pct": -17.9,
+  "periode": "2026-11",
+  "valeur": 5298.0,
+  "var_12_mois_pct": 21.0,
   "var_unite": "%",
   "ref": "34100143:19.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
@@ -1958,10 +2141,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-11",
-   "valeur": 3970.0,
-   "bas": 3467.0,
-   "haut": 4473.0,
+   "periode": "2026-12",
+   "valeur": 5298.0,
+   "bas": 4070.0,
+   "haut": 6526.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -2046,6 +2229,45 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 113568.0,
+  "var_12_mois_pct": 67.8,
+  "var_unite": "%",
+  "ref": "16100048:9.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 113568.0,
+   "bas": 85826.0,
+   "haut": 141310.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-BC",
   "pays": "CA",
   "id": "seg_fabrication_cvac",
@@ -2097,9 +2319,9 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 3794.0,
-  "var_12_mois_pct": 36.3,
+  "periode": "2026-11",
+  "valeur": 2369.0,
+  "var_12_mois_pct": -29.4,
   "var_unite": "%",
   "ref": "34100143:20.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
@@ -2114,10 +2336,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-11",
-   "valeur": 3794.0,
-   "bas": 2531.0,
-   "haut": 5057.0,
+   "periode": "2026-12",
+   "valeur": 2369.0,
+   "bas": 1517.0,
+   "haut": 3221.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -2241,6 +2463,45 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 61906.0,
+  "var_12_mois_pct": 2.9,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 61906.0,
+   "bas": 39692.0,
+   "haut": 84120.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-QC-MTL",
   "pays": "CA",
   "id": "permis_residentiels",
@@ -2292,9 +2553,9 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 3165.0,
-  "var_12_mois_pct": 11.4,
+  "periode": "2026-11",
+  "valeur": 3086.0,
+  "var_12_mois_pct": -6.2,
   "var_unite": "%",
   "ref": "34100143:8.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
@@ -2309,10 +2570,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-11",
-   "valeur": 3165.0,
-   "bas": 1975.0,
-   "haut": 4355.0,
+   "periode": "2026-12",
+   "valeur": 3086.0,
+   "bas": 1925.0,
+   "haut": 4247.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -2479,9 +2740,9 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 1900.0,
-  "var_12_mois_pct": 31.5,
+  "periode": "2026-11",
+  "valeur": 3339.0,
+  "var_12_mois_pct": 62.8,
   "var_unite": "%",
   "ref": "34100143:13.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
@@ -2496,10 +2757,10 @@
    ]
   },
   "prevision": {
-   "periode": "2026-11",
-   "valeur": 1900.0,
-   "bas": 1109.0,
-   "haut": 2691.0,
+   "periode": "2026-12",
+   "valeur": 3339.0,
+   "bas": 1637.0,
+   "haut": 5041.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -2537,6 +2798,364 @@
    "haut": 536.4,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-NB",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 7174.0,
+  "var_12_mois_pct": 2.5,
+  "var_unite": "%",
+  "ref": "16100048:4.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 7174.0,
+   "bas": 5795.0,
+   "haut": 8553.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-NS",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 28614.0,
+  "var_12_mois_pct": 17.7,
+  "var_unite": "%",
+  "ref": "16100048:3.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 28614.0,
+   "bas": 22292.0,
+   "haut": 34936.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.804517938987416,
+  "var_12_mois_pct": -0.7,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:FR",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.804517938987416,
+   "bas": -2.772658971317186,
+   "haut": 4.381694849292018,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 131.2,
+  "var_12_mois_pct": 10.5,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 131.2,
+   "bas": 92.8,
+   "haut": 169.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_thermostats",
+  "libelle": "Importations de thermostats (SH 903210)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334512",
+   "naics": "334512",
+   "nace": "C26.51",
+   "citi": "2651",
+   "sh": "903210"
+  },
+  "periode": "2025",
+  "valeur": 185041890.072,
+  "var_12_mois_pct": -12.1,
+  "var_unite": "%",
+  "ref": "HS903210:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_chauffe_eau",
+  "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335220",
+   "naics": "335220",
+   "nace": "C27.51",
+   "citi": "2750",
+   "sh": "851610"
+  },
+  "periode": "2025",
+  "valeur": 239668614.257,
+  "var_12_mois_pct": 1.7,
+  "var_unite": "%",
+  "ref": "HS851610:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.228942151650855,
+  "var_12_mois_pct": 0.2,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:DE",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
+  "qualite": {
+   "score": 88,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026",
+   "valeur": 0.228942151650855,
+   "bas": -2.491029026771046,
+   "haut": 2.948913330072755,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 105.7,
+  "var_12_mois_pct": 1.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 105.7,
+   "bas": 81.9,
+   "haut": 129.5,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_thermostats",
+  "libelle": "Importations de thermostats (SH 903210)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334512",
+   "naics": "334512",
+   "nace": "C26.51",
+   "citi": "2651",
+   "sh": "903210"
+  },
+  "periode": "2025",
+  "valeur": 445448858.493,
+  "var_12_mois_pct": -1.5,
+  "var_unite": "%",
+  "ref": "HS903210:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_chauffe_eau",
+  "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335220",
+   "naics": "335220",
+   "nace": "C27.51",
+   "citi": "2750",
+   "sh": "851610"
+  },
+  "periode": "2025",
+  "valeur": 389406042.392,
+  "var_12_mois_pct": 5.3,
+  "var_unite": "%",
+  "ref": "HS851610:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
   }
  },
  {
@@ -4972,8 +5591,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.74268536175708,
-  "var_12_mois_pct": -0.3,
+  "valeur": 1.85340022615217,
+  "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
@@ -4989,9 +5608,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 1.74268536175708,
-   "bas": -0.89588124919521,
-   "haut": 4.38125197270937,
+   "valeur": 1.85340022615217,
+   "bas": -0.78516638480012,
+   "haut": 4.49196683710446,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5193,6 +5812,144 @@
  },
  {
   "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 3622106983.834,
+  "var_12_mois_pct": -6.2,
+  "var_unite": "%",
+  "ref": "HS4703:X:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 7415284109.524,
+  "var_12_mois_pct": -6.3,
+  "var_unite": "%",
+  "ref": "HS48:X:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 336897.0,
+  "var_12_mois_pct": 2.9,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.119.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 336897.0,
+   "bas": 293183.0,
+   "haut": 380611.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 246897836.884,
+  "var_12_mois_pct": -8.2,
+  "var_unite": "%",
+  "ref": "HS470329:X:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
   "geo": "CA-QC",
   "pays": "CA",
   "id": "ventes_fabrication_papier",
@@ -5224,8 +5981,8 @@
   "prevision": {
    "periode": "2026-11",
    "valeur": 909016.0,
-   "bas": 841793.0,
-   "haut": 976239.0,
+   "bas": 841673.0,
+   "haut": 976359.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5263,8 +6020,8 @@
   "prevision": {
    "periode": "2026-11",
    "valeur": 392677.0,
-   "bas": 373459.0,
-   "haut": 411895.0,
+   "bas": 373370.0,
+   "haut": 411984.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5380,8 +6137,8 @@
   "prevision": {
    "periode": "2026-11",
    "valeur": 812983.0,
-   "bas": 753968.0,
-   "haut": 871998.0,
+   "bas": 754166.0,
+   "haut": 871800.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5412,15 +6169,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "13 périodes d’historique",
+    "12 périodes d’historique",
     "valeur mesurée"
    ]
   },
   "prevision": {
    "periode": "2026-11",
    "valeur": 91473.0,
-   "bas": 78145.0,
-   "haut": 104801.0,
+   "bas": 77920.0,
+   "haut": 105026.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5458,8 +6215,8 @@
   "prevision": {
    "periode": "2026-11",
    "valeur": 624581.0,
-   "bas": 574620.0,
-   "haut": 674542.0,
+   "bas": 574788.0,
+   "haut": 674374.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5497,8 +6254,8 @@
   "prevision": {
    "periode": "2026-11",
    "valeur": 285638.0,
-   "bas": 264423.0,
-   "haut": 306853.0,
+   "bas": 264439.0,
+   "haut": 306837.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5544,6 +6301,37 @@
  },
  {
   "marche": "PAP",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 180833.0,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.119.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "qualite": {
+   "score": 92,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "7 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
   "geo": "CA-BC",
   "pays": "CA",
   "id": "ventes_fabrication_papier",
@@ -5568,17 +6356,9 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "8 périodes d’historique seulement",
+    "7 périodes d’historique seulement",
     "valeur mesurée"
    ]
-  },
-  "prevision": {
-   "periode": "2026-11",
-   "valeur": 267704.0,
-   "bas": 214775.0,
-   "haut": 320633.0,
-   "niveau": 80,
-   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
  },
  {
@@ -5607,15 +6387,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "11 périodes d’historique seulement",
+    "10 périodes d’historique seulement",
     "valeur mesurée"
    ]
   },
   "prevision": {
    "periode": "2026-11",
    "valeur": 112584.0,
-   "bas": 94187.0,
-   "haut": 130981.0,
+   "bas": 97695.0,
+   "haut": 127473.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5646,17 +6426,9 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "8 périodes d’historique seulement",
+    "7 périodes d’historique seulement",
     "valeur mesurée"
    ]
-  },
-  "prevision": {
-   "periode": "2026-11",
-   "valeur": 65941.0,
-   "bas": 56937.0,
-   "haut": 74945.0,
-   "niveau": 80,
-   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
  },
  {
@@ -5716,15 +6488,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "9 périodes d’historique seulement",
+    "8 périodes d’historique seulement",
     "valeur mesurée"
    ]
   },
   "prevision": {
    "periode": "2026-11",
    "valeur": 47885.0,
-   "bas": 38537.0,
-   "haut": 57233.0,
+   "bas": 38207.0,
+   "haut": 57563.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5755,17 +6527,9 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "8 périodes d’historique seulement",
+    "7 périodes d’historique seulement",
     "valeur mesurée"
    ]
-  },
-  "prevision": {
-   "periode": "2026-11",
-   "valeur": 216335.0,
-   "bas": 195470.0,
-   "haut": 237200.0,
-   "niveau": 80,
-   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
  },
  {
@@ -5825,15 +6589,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "11 périodes d’historique seulement",
+    "10 périodes d’historique seulement",
     "valeur mesurée"
    ]
   },
   "prevision": {
    "periode": "2026-11",
    "valeur": 53272.0,
-   "bas": 46942.0,
-   "haut": 59602.0,
+   "bas": 46819.0,
+   "haut": 59725.0,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5880,7 +6644,7 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.173444509584499,
+  "valeur": 0.842841033269124,
   "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FI",
@@ -5897,9 +6661,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 0.173444509584499,
-   "bas": -1.93595551773845,
-   "haut": 2.282844536907448,
+   "valeur": 0.842841033269124,
+   "bas": -1.348877133358911,
+   "haut": 3.034559199897159,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5916,7 +6680,8 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
   "periode": "2026-10",
   "valeur": 85.6,
@@ -5945,6 +6710,72 @@
  },
  {
   "marche": "PAP",
+  "geo": "FI",
+  "pays": "FI",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 2806724523.485,
+  "var_12_mois_pct": 9.0,
+  "var_unite": "%",
+  "ref": "HS4703:X:FI",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=246&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "FI",
+  "pays": "FI",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 7210100321.925,
+  "var_12_mois_pct": 7.7,
+  "var_unite": "%",
+  "ref": "HS48:X:FI",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=246&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
   "geo": "SE",
   "pays": "SE",
   "id": "croissance_pib",
@@ -5954,8 +6785,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.54316373266217,
-  "var_12_mois_pct": 0.5,
+  "valeur": 1.39683405129519,
+  "var_12_mois_pct": -0.6,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:SE",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=SE",
@@ -5971,9 +6802,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 1.54316373266217,
-   "bas": -2.08459226382802,
-   "haut": 5.17091972915236,
+   "valeur": 1.39683405129519,
+   "bas": -2.230921945195,
+   "haut": 5.02459004778538,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -5990,11 +6821,12 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
-  "periode": "2026-09",
-  "valeur": 92.5,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 90.1,
+  "var_12_mois_pct": -4.8,
   "var_unite": "%",
   "ref": "sts_inpr_m:SE",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
@@ -6004,17 +6836,116 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "12 périodes d’historique",
+    "13 périodes d’historique",
     "valeur mesurée"
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 92.5,
-   "bas": 82.7,
-   "haut": 102.3,
+   "periode": "2026-11",
+   "valeur": 90.1,
+   "bas": 80.7,
+   "haut": 99.5,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "SE",
+  "pays": "SE",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 2292006227.897,
+  "var_12_mois_pct": 7.8,
+  "var_unite": "%",
+  "ref": "HS4703:X:SE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=752&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "SE",
+  "pays": "SE",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 9417946526.566,
+  "var_12_mois_pct": -0.1,
+  "var_unite": "%",
+  "ref": "HS48:X:SE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=752&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "SE",
+  "pays": "SE",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 52929580.93,
+  "var_12_mois_pct": -37.9,
+  "var_unite": "%",
+  "ref": "HS470329:X:SE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=752&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
   }
  },
  {
@@ -6028,8 +6959,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.239578342117881,
-  "var_12_mois_pct": 0.7,
+  "valeur": 0.228942151650855,
+  "var_12_mois_pct": 0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:DE",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
@@ -6045,9 +6976,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 0.239578342117881,
-   "bas": -2.323694583732652,
-   "haut": 2.802851267968414,
+   "valeur": 0.228942151650855,
+   "bas": -2.491029026771046,
+   "haut": 2.948913330072755,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6064,7 +6995,8 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
   "periode": "2026-10",
   "valeur": 83.4,
@@ -6132,6 +7064,144 @@
  },
  {
   "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 875359280.728,
+  "var_12_mois_pct": 3.9,
+  "var_unite": "%",
+  "ref": "HS4703:X:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 22012316116.178,
+  "var_12_mois_pct": 2.0,
+  "var_unite": "%",
+  "ref": "HS48:X:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 84.9,
+  "var_12_mois_pct": -2.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 84.9,
+   "bas": 75.3,
+   "haut": 94.5,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 186739462.28,
+  "var_12_mois_pct": 4.8,
+  "var_unite": "%",
+  "ref": "HS470329:X:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
   "geo": "FR",
   "pays": "FR",
   "id": "croissance_pib",
@@ -6141,8 +7211,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.840949955479587,
-  "var_12_mois_pct": -0.3,
+  "valeur": 0.804517938987416,
+  "var_12_mois_pct": -0.7,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FR",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
@@ -6158,9 +7228,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 0.840949955479587,
-   "bas": -2.747019737411363,
-   "haut": 4.428919648370537,
+   "valeur": 0.804517938987416,
+   "bas": -2.772658971317186,
+   "haut": 4.381694849292018,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6177,7 +7247,8 @@
   "classification": {
    "scian": "322",
    "naics": "322",
-   "nace": "C17"
+   "nace": "C17",
+   "citi": "170"
   },
   "periode": "2026-10",
   "valeur": 90.0,
@@ -6244,6 +7315,144 @@
   }
  },
  {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "exportations_pate_kraft",
+  "libelle": "Exportations de pâte kraft (SH 4703), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "32211",
+   "naics": "32211",
+   "nace": "C1711",
+   "citi": "1701",
+   "sh": "4703"
+  },
+  "periode": "2025",
+  "valeur": 256490520.197,
+  "var_12_mois_pct": -9.9,
+  "var_unite": "%",
+  "ref": "HS4703:X:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "exportations_papier_carton",
+  "libelle": "Exportations de papier et carton (SH 48), vers le monde",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322",
+   "naics": "322",
+   "nace": "C17",
+   "citi": "170",
+   "sh": "48"
+  },
+  "periode": "2025",
+  "valeur": 6828728788.2,
+  "var_12_mois_pct": 2.0,
+  "var_unite": "%",
+  "ref": "HS48:X:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=48&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_produits_hygieniques_en_papier",
+  "libelle": "Produits hygiéniques en papier",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "322291",
+   "naics": "32229",
+   "nace": "C172"
+  },
+  "periode": "2026-10",
+  "valeur": 92.8,
+  "var_12_mois_pct": -4.5,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 92.8,
+   "bas": 77.0,
+   "haut": 108.6,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "PAP",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "exportations_pate_feuillus",
+  "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "322111",
+   "naics": "322110",
+   "nace": "C17.11",
+   "citi": "1701",
+   "sh": "470329"
+  },
+  "periode": "2025",
+  "valeur": 65430350.754,
+  "var_12_mois_pct": -19.9,
+  "var_unite": "%",
+  "ref": "HS470329:X:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
   "marche": "SOL",
   "geo": "CA",
   "pays": "CA",
@@ -6254,8 +7463,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.74268536175708,
-  "var_12_mois_pct": -0.3,
+  "valeur": 1.85340022615217,
+  "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
@@ -6271,9 +7480,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 1.74268536175708,
-   "bas": -0.89588124919521,
-   "haut": 4.38125197270937,
+   "valeur": 1.85340022615217,
+   "bas": -0.78516638480012,
+   "haut": 4.49196683710446,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6389,6 +7598,144 @@
    "haut": 68.2286045872656,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 89151515.302,
+  "var_12_mois_pct": -37.7,
+  "var_unite": "%",
+  "ref": "HS854143:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "historique court (4 périodes)",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 1981677462.028,
+  "var_12_mois_pct": 2.3,
+  "var_unite": "%",
+  "ref": "HS850440:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_batteries_et_piles",
+  "libelle": "Batteries et piles",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "335910",
+   "naics": "33591",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 4574.0,
+  "var_12_mois_pct": -31.3,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.281.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 4574.0,
+   "bas": 3515.0,
+   "haut": 5633.0,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 1539873933.224,
+  "var_12_mois_pct": -31.0,
+  "var_unite": "%",
+  "ref": "HS850760:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
   }
  },
  {
@@ -6558,8 +7905,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.840949955479587,
-  "var_12_mois_pct": -0.3,
+  "valeur": 0.804517938987416,
+  "var_12_mois_pct": -0.7,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:FR",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
@@ -6575,9 +7922,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 0.840949955479587,
-   "bas": -2.747019737411363,
-   "haut": 4.428919648370537,
+   "valeur": 0.804517938987416,
+   "bas": -2.772658971317186,
+   "haut": 4.381694849292018,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6697,6 +8044,144 @@
  },
  {
   "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 1220667956.052,
+  "var_12_mois_pct": -7.8,
+  "var_unite": "%",
+  "ref": "HS854143:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "historique court (4 périodes)",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 3339146972.69,
+  "var_12_mois_pct": 8.8,
+  "var_unite": "%",
+  "ref": "HS850440:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_batteries_et_piles",
+  "libelle": "Batteries et piles",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335910",
+   "naics": "33591",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 121.3,
+  "var_12_mois_pct": 6.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 121.3,
+   "bas": 89.5,
+   "haut": 153.1,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 3150306567.995,
+  "var_12_mois_pct": -8.8,
+  "var_unite": "%",
+  "ref": "HS850760:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=251&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
   "geo": "DE",
   "pays": "DE",
   "id": "croissance_pib",
@@ -6706,8 +8191,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 0.239578342117881,
-  "var_12_mois_pct": 0.7,
+  "valeur": 0.228942151650855,
+  "var_12_mois_pct": 0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:DE",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
@@ -6723,9 +8208,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 0.239578342117881,
-   "bas": -2.323694583732652,
-   "haut": 2.802851267968414,
+   "valeur": 0.228942151650855,
+   "bas": -2.491029026771046,
+   "haut": 2.948913330072755,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6744,9 +8229,9 @@
    "naics": "221114",
    "nace": "D3511"
   },
-  "periode": "2026-09",
-  "valeur": 10473.0,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 6619.234,
+  "var_12_mois_pct": 40.5,
   "var_unite": "%",
   "ref": "nrg_cb_pem:DE",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -6756,15 +8241,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "12 périodes d’historique",
+    "13 périodes d’historique",
     "valeur mesurée"
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 10473.0,
-   "bas": 6468.0,
-   "haut": 14478.0,
+   "periode": "2026-11",
+   "valeur": 6619.234,
+   "bas": 4106.993,
+   "haut": 9131.475,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6783,9 +8268,9 @@
    "naics": "2211",
    "nace": "D351"
   },
-  "periode": "2026-09",
-  "valeur": 38543.139,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 40899.701,
+  "var_12_mois_pct": 1.3,
   "var_unite": "%",
   "ref": "nrg_cb_pem:DE",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -6795,15 +8280,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "12 périodes d’historique",
+    "13 périodes d’historique",
     "valeur mesurée"
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 38543.139,
-   "bas": 35124.404,
-   "haut": 41961.874,
+   "periode": "2026-11",
+   "valeur": 40899.701,
+   "bas": 37299.571,
+   "haut": 44499.831,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6845,6 +8330,144 @@
  },
  {
   "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 1977664810.069,
+  "var_12_mois_pct": -4.1,
+  "var_unite": "%",
+  "ref": "HS854143:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "historique court (4 périodes)",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 9676661739.518,
+  "var_12_mois_pct": 9.9,
+  "var_unite": "%",
+  "ref": "HS850440:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_batteries_et_piles",
+  "libelle": "Batteries et piles",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "335910",
+   "naics": "33591",
+   "nace": "C27"
+  },
+  "periode": "2026-10",
+  "valeur": 98.4,
+  "var_12_mois_pct": 7.1,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "qualite": {
+   "score": 100,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "13 périodes d’historique",
+    "valeur mesurée"
+   ]
+  },
+  "prevision": {
+   "periode": "2026-11",
+   "valeur": 98.4,
+   "bas": 84.3,
+   "haut": 112.5,
+   "niveau": 80,
+   "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 28830479555.744,
+  "var_12_mois_pct": 18.4,
+  "var_unite": "%",
+  "ref": "HS850760:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=276&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
   "geo": "ES",
   "pays": "ES",
   "id": "croissance_pib",
@@ -6854,8 +8477,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 2.82495400578509,
-  "var_12_mois_pct": -0.6,
+  "valeur": 2.59201899063706,
+  "var_12_mois_pct": -1.1,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:ES",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=ES",
@@ -6871,9 +8494,9 @@
   },
   "prevision": {
    "periode": "2026",
-   "valeur": 2.82495400578509,
-   "bas": -0.89217495361678,
-   "haut": 6.54208296518696,
+   "valeur": 2.59201899063706,
+   "bas": -1.20583272776008,
+   "haut": 6.3898707090342,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6892,9 +8515,9 @@
    "naics": "221114",
    "nace": "D3511"
   },
-  "periode": "2026-09",
-  "valeur": 6291.876,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 4815.948,
+  "var_12_mois_pct": 19.2,
   "var_unite": "%",
   "ref": "nrg_cb_pem:ES",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -6904,15 +8527,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "12 périodes d’historique",
+    "13 périodes d’historique",
     "valeur mesurée"
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 6291.876,
-   "bas": 4830.548,
-   "haut": 7753.204,
+   "periode": "2026-11",
+   "valeur": 4815.948,
+   "bas": 3675.744,
+   "haut": 5956.152,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6931,9 +8554,9 @@
    "naics": "2211",
    "nace": "D351"
   },
-  "periode": "2026-09",
-  "valeur": 24539.78,
-  "var_12_mois_pct": null,
+  "periode": "2026-10",
+  "valeur": 23435.953,
+  "var_12_mois_pct": 4.2,
   "var_unite": "%",
   "ref": "nrg_cb_pem:ES",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=fr",
@@ -6943,15 +8566,15 @@
    "raisons": [
     "source officielle (agence statistique, gouvernement ou régulateur)",
     "donnée récente (3 mois ou moins)",
-    "12 périodes d’historique",
+    "13 périodes d’historique",
     "valeur mesurée"
    ]
   },
   "prevision": {
-   "periode": "2026-10",
-   "valeur": 24539.78,
-   "bas": 21890.23,
-   "haut": 27189.33,
+   "periode": "2026-11",
+   "valeur": 23435.953,
+   "bas": 20937.227,
+   "haut": 25934.679,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
   }
@@ -6989,6 +8612,105 @@
    "haut": 53.7106323790297,
    "niveau": 80,
    "methode": "Modèle naïf (dernière valeur) ; fourchette = écarts passés de la série"
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "importations_modules_pv",
+  "libelle": "Importations de modules photovoltaïques (SH 854143)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334413",
+   "naics": "334413",
+   "nace": "C2611",
+   "citi": "2610",
+   "sh": "854143"
+  },
+  "periode": "2025",
+  "valeur": 1200849025.826,
+  "var_12_mois_pct": -30.8,
+  "var_unite": "%",
+  "ref": "HS854143:M:ES",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=724&Partners=0",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "historique court (4 périodes)",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "importations_onduleurs",
+  "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335999",
+   "naics": "33599",
+   "nace": "C279",
+   "citi": "2790",
+   "sh": "850440"
+  },
+  "periode": "2025",
+  "valeur": 1832948734.132,
+  "var_12_mois_pct": 13.5,
+  "var_unite": "%",
+  "ref": "HS850440:M:ES",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=724&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "marche": "SOL",
+  "geo": "ES",
+  "pays": "ES",
+  "id": "importations_batteries_lithium",
+  "libelle": "Importations de batteries lithium-ion (SH 850760)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335910",
+   "naics": "335910",
+   "nace": "C27.20",
+   "citi": "2720",
+   "sh": "850760"
+  },
+  "periode": "2025",
+  "valeur": 2156616858.908,
+  "var_12_mois_pct": 22.2,
+  "var_unite": "%",
+  "ref": "HS850760:M:ES",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=724&Partners=0",
+  "qualite": {
+   "score": 80,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "6 périodes d’historique seulement",
+    "valeur mesurée"
+   ]
   }
  }
 ]

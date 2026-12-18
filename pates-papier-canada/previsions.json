@@ -309,7 +309,10 @@
   "bas": 82.7,
   "haut": 102.3,
   "niveau": 80,
-  "valeur_reelle": null
+  "valeur_reelle": 90.1,
+  "dans_fourchette": true,
+  "erreur_pct": -2.6,
+  "verifie_le": "2026-12-18"
  },
  {
   "cree_le": "2026-12-14",
@@ -374,6 +377,54 @@
  {
   "cree_le": "2026-12-14",
   "id": "seg_boites_en_carton_ondule",
+  "geo": "FR",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 92.8,
+  "bas": 77.0,
+  "haut": 108.6,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_produits_hygieniques_en_papier",
+  "geo": "CA",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 336897.0,
+  "bas": 293183.0,
+  "haut": 380611.0,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "production_papier_indice",
+  "geo": "SE",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 90.1,
+  "bas": 80.7,
+  "haut": 99.5,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_produits_hygieniques_en_papier",
+  "geo": "DE",
+  "periode": "2026-11",
+  "modele": "naïf",
+  "valeur_prevue": 84.9,
+  "bas": 75.3,
+  "haut": 94.5,
+  "niveau": 80,
+  "valeur_reelle": null
+ },
+ {
+  "cree_le": "2026-12-18",
+  "id": "seg_produits_hygieniques_en_papier",
   "geo": "FR",
   "periode": "2026-11",
   "modele": "naïf",

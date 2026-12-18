@@ -85,8 +85,8 @@
   "agence": "Banque mondiale",
   "classification": null,
   "periode": "2025",
-  "valeur": 1.74268536175708,
-  "var_12_mois_pct": -0.3,
+  "valeur": 1.85340022615217,
+  "var_12_mois_pct": -0.2,
   "var_unite": "pts",
   "ref": "NY.GDP.MKTP.KD.ZG:CA",
   "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=CA",
@@ -141,7 +141,7 @@
    },
    {
     "periode": "2025",
-    "valeur": 1.74268536175708
+    "valeur": 1.85340022615217
    }
   ]
  },
@@ -234,17 +234,13 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 21059.0,
-  "var_12_mois_pct": 6.3,
+  "periode": "2026-11",
+  "valeur": 22785.0,
+  "var_12_mois_pct": 0.7,
   "var_unite": "%",
   "ref": "34100143:1.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "points": [
-   {
-    "periode": "2025-10",
-    "valeur": 19806.0
-   },
    {
     "periode": "2025-11",
     "valeur": 22616.0
@@ -292,6 +288,10 @@
    {
     "periode": "2026-10",
     "valeur": 21059.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 22785.0
    }
   ]
  },
@@ -522,6 +522,179 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 831077.0,
+  "var_12_mois_pct": 36.0,
+  "var_unite": "%",
+  "ref": "16100047:1.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 611038.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 654888.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 856641.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 567598.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 629729.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 913665.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 672131.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 669620.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 965676.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 672187.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 669345.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 948883.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 831077.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_chauffe_eau",
+  "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335220",
+   "naics": "335220",
+   "nace": "C27.51",
+   "citi": "2750",
+   "sh": "851610"
+  },
+  "periode": "2025",
+  "valeur": 169683547.383,
+  "var_12_mois_pct": 3.2,
+  "var_unite": "%",
+  "ref": "HS851610:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 104470862.873
+   },
+   {
+    "periode": "2021",
+    "valeur": 128436270.61
+   },
+   {
+    "periode": "2022",
+    "valeur": 149637669.487
+   },
+   {
+    "periode": "2023",
+    "valeur": 153336225.88
+   },
+   {
+    "periode": "2024",
+    "valeur": 164381068.733
+   },
+   {
+    "periode": "2025",
+    "valeur": 169683547.383
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA",
+  "pays": "CA",
+  "id": "importations_thermostats",
+  "libelle": "Importations de thermostats (SH 903210)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334512",
+   "naics": "334512",
+   "nace": "C26.51",
+   "citi": "2651",
+   "sh": "903210"
+  },
+  "periode": "2025",
+  "valeur": 168253678.283,
+  "var_12_mois_pct": 6.2,
+  "var_unite": "%",
+  "ref": "HS903210:M:CA",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=124&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 119175149.905
+   },
+   {
+    "periode": "2021",
+    "valeur": 131306398.43
+   },
+   {
+    "periode": "2022",
+    "valeur": 150296357.092
+   },
+   {
+    "periode": "2023",
+    "valeur": 146729597.328
+   },
+   {
+    "periode": "2024",
+    "valeur": 158399047.383
+   },
+   {
+    "periode": "2025",
+    "valeur": 168253678.283
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-QC",
   "pays": "CA",
   "id": "permis_residentiels",
@@ -684,17 +857,13 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 6511.0,
-  "var_12_mois_pct": 9.9,
+  "periode": "2026-11",
+  "valeur": 5366.0,
+  "var_12_mois_pct": -17.9,
   "var_unite": "%",
   "ref": "34100143:7.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "points": [
-   {
-    "periode": "2025-10",
-    "valeur": 5926.0
-   },
    {
     "periode": "2025-11",
     "valeur": 6537.0
@@ -742,6 +911,10 @@
    {
     "periode": "2026-10",
     "valeur": 6511.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 5366.0
    }
   ]
  },
@@ -972,6 +1145,81 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-QC",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 196555.0,
+  "var_12_mois_pct": 36.5,
+  "var_unite": "%",
+  "ref": "16100048:5.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 144015.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 138915.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 198897.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 120932.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 136213.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 232143.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 127999.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 163471.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 269440.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 170446.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 186358.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 216519.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 196555.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-ON",
   "pays": "CA",
   "id": "permis_residentiels",
@@ -1134,17 +1382,13 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 4656.0,
-  "var_12_mois_pct": 24.9,
+  "periode": "2026-11",
+  "valeur": 6907.0,
+  "var_12_mois_pct": 33.5,
   "var_unite": "%",
   "ref": "34100143:12.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "points": [
-   {
-    "periode": "2025-10",
-    "valeur": 3728.0
-   },
    {
     "periode": "2025-11",
     "valeur": 5175.0
@@ -1192,6 +1436,10 @@
    {
     "periode": "2026-10",
     "valeur": 4656.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 6907.0
    }
   ]
  },
@@ -1422,6 +1670,81 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-ON",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 420098.0,
+  "var_12_mois_pct": 37.6,
+  "var_unite": "%",
+  "ref": "16100048:6.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 305344.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 373565.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 481230.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 279142.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 322870.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 455106.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 333408.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 314259.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 468408.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 331668.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 333146.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 524097.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 420098.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-AB",
   "pays": "CA",
   "id": "seg_fabrication_cvac",
@@ -1509,17 +1832,13 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 3970.0,
-  "var_12_mois_pct": -17.9,
+  "periode": "2026-11",
+  "valeur": 5298.0,
+  "var_12_mois_pct": 21.0,
   "var_unite": "%",
   "ref": "34100143:19.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "points": [
-   {
-    "periode": "2025-10",
-    "valeur": 4834.0
-   },
    {
     "periode": "2025-11",
     "valeur": 4380.0
@@ -1567,6 +1886,10 @@
    {
     "periode": "2026-10",
     "valeur": 3970.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 5298.0
    }
   ]
  },
@@ -1722,6 +2045,81 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-AB",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 113568.0,
+  "var_12_mois_pct": 67.8,
+  "var_unite": "%",
+  "ref": "16100048:9.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 67686.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 58120.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 71531.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 70205.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 69564.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 86792.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 93723.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 68482.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 74221.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 75927.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 68495.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 97734.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 113568.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-BC",
   "pays": "CA",
   "id": "seg_fabrication_cvac",
@@ -1809,17 +2207,13 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 3794.0,
-  "var_12_mois_pct": 36.3,
+  "periode": "2026-11",
+  "valeur": 2369.0,
+  "var_12_mois_pct": -29.4,
   "var_unite": "%",
   "ref": "34100143:20.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "points": [
-   {
-    "periode": "2025-10",
-    "valeur": 2784.0
-   },
    {
     "periode": "2025-11",
     "valeur": 3357.0
@@ -1867,6 +2261,10 @@
    {
     "periode": "2026-10",
     "valeur": 3794.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 2369.0
    }
   ]
  },
@@ -2097,6 +2495,81 @@
  },
  {
   "marche": "CVC",
+  "geo": "CA-BC",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 61906.0,
+  "var_12_mois_pct": 2.9,
+  "var_unite": "%",
+  "ref": "16100048:10.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 60179.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 54230.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 69118.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 62237.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 63758.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 90789.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 71592.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 72966.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 89063.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 55227.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 46092.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 68804.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 61906.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
   "geo": "CA-QC-MTL",
   "pays": "CA",
   "id": "permis_residentiels",
@@ -2184,17 +2657,13 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 3165.0,
-  "var_12_mois_pct": 11.4,
+  "periode": "2026-11",
+  "valeur": 3086.0,
+  "var_12_mois_pct": -6.2,
   "var_unite": "%",
   "ref": "34100143:8.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "points": [
-   {
-    "periode": "2025-10",
-    "valeur": 2842.0
-   },
    {
     "periode": "2025-11",
     "valeur": 3289.0
@@ -2242,6 +2711,10 @@
    {
     "periode": "2026-10",
     "valeur": 3165.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 3086.0
    }
   ]
  },
@@ -2551,17 +3024,13 @@
    "naics": "2361",
    "nace": "F41"
   },
-  "periode": "2026-10",
-  "valeur": 1900.0,
-  "var_12_mois_pct": 31.5,
+  "periode": "2026-11",
+  "valeur": 3339.0,
+  "var_12_mois_pct": 62.8,
   "var_unite": "%",
   "ref": "34100143:13.1.1.0.0.0.0.0.0.0",
   "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410014301",
   "points": [
-   {
-    "periode": "2025-10",
-    "valeur": 1445.0
-   },
    {
     "periode": "2025-11",
     "valeur": 2051.0
@@ -2609,6 +3078,10 @@
    {
     "periode": "2026-10",
     "valeur": 1900.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 3339.0
    }
   ]
  },
@@ -2680,6 +3153,644 @@
    {
     "periode": "2026-11",
     "valeur": 273.7
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-NB",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 7174.0,
+  "var_12_mois_pct": 2.5,
+  "var_unite": "%",
+  "ref": "16100048:4.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 7000.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 6481.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 7756.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 8097.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 7871.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 9658.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 9150.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 9768.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 10485.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 8659.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 8319.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 6630.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 7174.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "CA-NS",
+  "pays": "CA",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "k$",
+  "connecteur": "statcan",
+  "agence": "Statistique Canada",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 28614.0,
+  "var_12_mois_pct": 17.7,
+  "var_unite": "%",
+  "ref": "16100048:3.1.1.265.0.0.0.0.0.0",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004801",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 24309.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 20691.0
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 21420.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 24788.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 26997.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 34177.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 35136.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 37314.0
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 36673.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 27801.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 23713.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 29330.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 28614.0
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.804517938987416,
+  "var_12_mois_pct": -0.7,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:FR",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=FR",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 0.781756446231
+   },
+   {
+    "periode": "2014",
+    "valeur": 0.997832947295251
+   },
+   {
+    "periode": "2015",
+    "valeur": 1.06675474783462
+   },
+   {
+    "periode": "2016",
+    "valeur": 0.860031075424033
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.08361485997399
+   },
+   {
+    "periode": "2018",
+    "valeur": 1.64590872395887
+   },
+   {
+    "periode": "2019",
+    "valeur": 2.02744646419237
+   },
+   {
+    "periode": "2020",
+    "valeur": -7.44064589948231
+   },
+   {
+    "periode": "2021",
+    "valeur": 6.88233783360239
+   },
+   {
+    "periode": "2022",
+    "valeur": 2.71676264185913
+   },
+   {
+    "periode": "2023",
+    "valeur": 1.6329878323215
+   },
+   {
+    "periode": "2024",
+    "valeur": 1.50444596263419
+   },
+   {
+    "periode": "2025",
+    "valeur": 0.804517938987416
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 131.2,
+  "var_12_mois_pct": 10.5,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:FR",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 118.7
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 119.4
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 141.3
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 99.4
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 110.1
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 140.5
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 112.8
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 97.9
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 144.0
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 109.7
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 94.3
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 135.2
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 131.2
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_thermostats",
+  "libelle": "Importations de thermostats (SH 903210)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334512",
+   "naics": "334512",
+   "nace": "C26.51",
+   "citi": "2651",
+   "sh": "903210"
+  },
+  "periode": "2025",
+  "valeur": 185041890.072,
+  "var_12_mois_pct": -12.1,
+  "var_unite": "%",
+  "ref": "HS903210:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 175026363.515
+   },
+   {
+    "periode": "2021",
+    "valeur": 234874540.925
+   },
+   {
+    "periode": "2022",
+    "valeur": 241456095.706
+   },
+   {
+    "periode": "2023",
+    "valeur": 250728432.573
+   },
+   {
+    "periode": "2024",
+    "valeur": 210592079.156
+   },
+   {
+    "periode": "2025",
+    "valeur": 185041890.072
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "FR",
+  "pays": "FR",
+  "id": "importations_chauffe_eau",
+  "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335220",
+   "naics": "335220",
+   "nace": "C27.51",
+   "citi": "2750",
+   "sh": "851610"
+  },
+  "periode": "2025",
+  "valeur": 239668614.257,
+  "var_12_mois_pct": 1.7,
+  "var_unite": "%",
+  "ref": "HS851610:M:FR",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=251&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 158848820.07
+   },
+   {
+    "periode": "2021",
+    "valeur": 225618354.926
+   },
+   {
+    "periode": "2022",
+    "valeur": 227019432.487
+   },
+   {
+    "periode": "2023",
+    "valeur": 229756324.763
+   },
+   {
+    "periode": "2024",
+    "valeur": 235638425.778
+   },
+   {
+    "periode": "2025",
+    "valeur": 239668614.257
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "croissance_pib",
+  "libelle": "Croissance du PIB réel (contexte)",
+  "unite": "%",
+  "connecteur": "banque_mondiale",
+  "agence": "Banque mondiale",
+  "classification": null,
+  "periode": "2025",
+  "valeur": 0.228942151650855,
+  "var_12_mois_pct": 0.2,
+  "var_unite": "pts",
+  "ref": "NY.GDP.MKTP.KD.ZG:DE",
+  "source": "https://donnees.banquemondiale.org/indicateur/NY.GDP.MKTP.KD.ZG?locations=DE",
+  "points": [
+   {
+    "periode": "2013",
+    "valeur": 0.464663897750043
+   },
+   {
+    "periode": "2014",
+    "valeur": 2.23728096630764
+   },
+   {
+    "periode": "2015",
+    "valeur": 1.77801147940981
+   },
+   {
+    "periode": "2016",
+    "valeur": 2.28447393523967
+   },
+   {
+    "periode": "2017",
+    "valeur": 2.90045450938446
+   },
+   {
+    "periode": "2018",
+    "valeur": 1.23747812950543
+   },
+   {
+    "periode": "2019",
+    "valeur": 1.08653461751138
+   },
+   {
+    "periode": "2020",
+    "valeur": -4.03071017274472
+   },
+   {
+    "periode": "2021",
+    "valeur": 3.95999994249023
+   },
+   {
+    "periode": "2022",
+    "valeur": 1.86610240340801
+   },
+   {
+    "periode": "2023",
+    "valeur": -1.01038718484881
+   },
+   {
+    "periode": "2024",
+    "valeur": 0
+   },
+   {
+    "periode": "2025",
+    "valeur": 0.228942151650855
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "seg_thermostats_et_instruments_de_commande",
+  "libelle": "Thermostats et instruments de commande",
+  "unite": "indice",
+  "connecteur": "eurostat",
+  "agence": "Eurostat",
+  "classification": {
+   "scian": "334512",
+   "naics": "33451",
+   "nace": "C26"
+  },
+  "periode": "2026-10",
+  "valeur": 105.7,
+  "var_12_mois_pct": 1.2,
+  "var_unite": "%",
+  "ref": "sts_inpr_m:DE",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=fr",
+  "points": [
+   {
+    "periode": "2025-10",
+    "valeur": 104.4
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 104.7
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 115.2
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 88.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 90.7
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 113.6
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 97.5
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 92.2
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 112.5
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 108.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 96.7
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 118.6
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 105.7
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_thermostats",
+  "libelle": "Importations de thermostats (SH 903210)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "334512",
+   "naics": "334512",
+   "nace": "C26.51",
+   "citi": "2651",
+   "sh": "903210"
+  },
+  "periode": "2025",
+  "valeur": 445448858.493,
+  "var_12_mois_pct": -1.5,
+  "var_unite": "%",
+  "ref": "HS903210:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 400115007.806
+   },
+   {
+    "periode": "2021",
+    "valeur": 516039737.724
+   },
+   {
+    "periode": "2022",
+    "valeur": 524859519.88
+   },
+   {
+    "periode": "2023",
+    "valeur": 472442061.372
+   },
+   {
+    "periode": "2024",
+    "valeur": 452304164.77
+   },
+   {
+    "periode": "2025",
+    "valeur": 445448858.493
+   }
+  ]
+ },
+ {
+  "marche": "CVC",
+  "geo": "DE",
+  "pays": "DE",
+  "id": "importations_chauffe_eau",
+  "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
+  "unite": "$US",
+  "connecteur": "comtrade",
+  "agence": "ONU Comtrade",
+  "classification": {
+   "scian": "335220",
+   "naics": "335220",
+   "nace": "C27.51",
+   "citi": "2750",
+   "sh": "851610"
+  },
+  "periode": "2025",
+  "valeur": 389406042.392,
+  "var_12_mois_pct": 5.3,
+  "var_unite": "%",
+  "ref": "HS851610:M:DE",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=276&Partners=0",
+  "points": [
+   {
+    "periode": "2020",
+    "valeur": 253906412.472
+   },
+   {
+    "periode": "2021",
+    "valeur": 324314053.853
+   },
+   {
+    "periode": "2022",
+    "valeur": 329101203.079
+   },
+   {
+    "periode": "2023",
+    "valeur": 296017840.051
+   },
+   {
+    "periode": "2024",
+    "valeur": 369707218.457
+   },
+   {
+    "periode": "2025",
+    "valeur": 389406042.392
    }
   ]
  }
