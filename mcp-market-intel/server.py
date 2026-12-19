@@ -9,6 +9,7 @@ import json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from connecteurs import CONNECTEURS
+import catalogue as CAT
 
 ICI = Path(__file__).resolve().parent
 CONF = json.loads((ICI / "series.json").read_text(encoding="utf-8"))
@@ -47,7 +48,13 @@ def _ecart(pts, unite):
 def _connecteur(nom):
     if nom not in CONNECTEURS:
         raise ValueError(f"connecteur inconnu : {nom}. Choix : {', '.join(CONNECTEURS)}")
+    if not CAT.connecteur_autorise(nom):   # garde-fou : seules les sources revendables sont servies
+        raise PermissionError(f"{nom} : la licence de cette source ne permet pas la revente (voir sources-catalogue.json)")
     return CONNECTEURS[nom]
+
+def _agence(s):
+    """Nom à citer : l'organisme qui produit la donnée (ex. SCHL), même quand elle passe par StatCan."""
+    return s.get("agence_origine") or _connecteur(s["connecteur"]).NOM
 
 # ---------------- outils ----------------
 def sources_disponibles() -> dict:
@@ -67,7 +74,8 @@ def marches_disponibles() -> dict:
     return out
 
 def chercher_tableaux(mots: str, source: str = "statcan", max_resultats: int = 15) -> list:
-    """Cherche un tableau par mots du titre dans une source (statcan, eurostat, banque_mondiale, census_us, comtrade = codes SH, ibge)."""
+    """Cherche un tableau par mots du titre dans une source (statcan, eurostat, banque_mondiale, census_us, comtrade = codes SH, ibge,
+    eia = routes de l'API, bls = séries de prix connues, ember = jeux, appels_offres = avis CanadaBuys)."""
     return _connecteur(source).chercher(mots, max_resultats)
 
 def metadonnees_tableau(ref: str, source: str = "statcan") -> dict:
@@ -94,7 +102,7 @@ def indicateurs_marche(marche: str, geo: str = "CA", n: int = 13) -> list:
                 continue
             ligne = {"marche": marche.upper(), "geo": geo, "pays": _pays_de(geo), "id": cid,
                      "libelle": s.get("libelle_local", c["libelle"]), "unite": s["unite"], "connecteur": s["connecteur"],
-                     "agence": _connecteur(s["connecteur"]).NOM, "classification": c.get("classification")}
+                     "agence": _agence(s), "classification": c.get("classification")}
             try:
                 r = _connecteur(s["connecteur"]).serie(s, code, n)
             except Exception as e:
@@ -117,7 +125,7 @@ def historique(concept: str, geo: str = "CA", n: int = 144) -> dict:
             continue
         r = _connecteur(s["connecteur"]).serie(s, code, n)
         if r:
-            return {"concept": concept, "geo": geo, "unite": s["unite"], "agence": _connecteur(s["connecteur"]).NOM,
+            return {"concept": concept, "geo": geo, "unite": s["unite"], "agence": _agence(s),
                     "source": r["url"], "ref": r["ref"], "points": r["points"]}
     return {"concept": concept, "geo": geo, "erreur": "aucune série pour ce concept et cette géo"}
 
@@ -264,6 +272,33 @@ def commerce_mondial(sh: str, pays: str, flux: str = "X", annee: int = None, n: 
     flux X = à qui le pays vend, M = de qui il achète. Source ONU Comtrade, valeurs en $US. Sert au développement de marché."""
     return CONNECTEURS["comtrade"].partenaires(str(sh), pays, flux.upper(), annee, n)
 
+def appels_offres(mots: str, source: str = "canadabuys", n: int = 20) -> list:
+    """Appels d'offres publics récents qui contiennent un des mots (séparés par des virgules, ex. « thermopompe, heat pump »).
+    source = canadabuys (fédéral) ou seao (Québec). Sert aux pistes d'action : qui achète quoi, où et pour quand."""
+    return _connecteur("appels_offres").avis(mots, source, n)
+
+def catalogue_sources(marche: str = "", segment: str = "", revente: str = "") -> list:
+    """Veille mondiale des bases gratuites : licence, droit de revente, API, fraîcheur et état (branchée, candidate, interdite).
+    Filtre par marché (CVC, DME, SOL, PAP, CDD), par segment (ex. ENR.DME.*.TRF) ou par droit de revente (oui, non, a_confirmer)."""
+    return CAT.catalogue_sources(marche, segment, revente)
+
+def couverture_segments(marche: str = "") -> list:
+    """Pour chaque segment de l'app : codes SH, séries de prix, sources revendables branchées, candidates, et trou qui reste."""
+    return CAT.couverture_segments(marche)
+
+def brancher_segment(segment: str, ecrire: bool = False) -> dict:
+    """Branche toutes les sources revendables d'un segment qui ont un connecteur générique (commerce mondial par code SH,
+    prix BLS). Sans ecrire, montre seulement ce qui serait ajouté. Les sources non revendables ne sont jamais branchées."""
+    r = CAT.brancher_segment(segment, ecrire)
+    if r.get("ecrit"):
+        CONF.update(json.loads((ICI / "series.json").read_text(encoding="utf-8")))
+    return r
+
+def veille_sources(ecrire: bool = False) -> dict:
+    """La veille : pages de licence qui ont changé, licences à revérifier, et nouveaux jeux ouverts trouvés pour les segments
+    (Gouvernement ouvert Canada, Données Québec), classés selon que leur licence permet la revente ou non."""
+    return CAT.veille(ecrire)
+
 def questions_types() -> list:
     """Exemples de questions auxquelles l'app sait répondre, avec les outils à utiliser."""
     return [
@@ -278,9 +313,14 @@ def questions_types() -> list:
      {"question": "À qui le Brésil vend-il sa pâte kraft ?", "outils": "commerce_mondial(4703, BR, X)"},
      {"question": "Compare la production de papier du Brésil et du Canada.", "outils": "indicateurs_marche(PAP, BR) et indicateurs_marche(PAP, CA)"},
      {"question": "Qu'est-ce qui a changé depuis la dernière mise à jour ?", "outils": "lire_donnees(<marché>, historique)"},
-     {"question": "Quel indicateur suivre pour savoir si la piste X se confirme ?", "outils": "lire_donnees(<marché>, pistes, X) champ suivi, puis indicateurs_marche"}]
+     {"question": "Quel indicateur suivre pour savoir si la piste X se confirme ?", "outils": "lire_donnees(<marché>, pistes, X) champ suivi, puis indicateurs_marche"},
+     {"question": "Quels appels d'offres pour des thermopompes sont ouverts au Québec ?", "outils": "appels_offres(thermopompe, seao)"},
+     {"question": "Quelles bases gratuites couvrent les transformateurs, et peut-on les revendre ?", "outils": "catalogue_sources(segment=ENR.DME.*.TRF)"},
+     {"question": "Quels segments n'ont encore aucune source publique ?", "outils": "couverture_segments() puis champ trou"},
+     {"question": "Y a-t-il de nouvelles bases ou des licences qui ont changé ?", "outils": "veille_sources()"}]
 
-OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, lire_donnees, commerce_mondial, historique, questions_types)
+OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, lire_donnees, commerce_mondial, historique,
+          appels_offres, catalogue_sources, couverture_segments, brancher_segment, veille_sources, questions_types)
 
 def _serveur():
     try:
@@ -288,7 +328,8 @@ def _serveur():
     except ImportError:
         from mcp.server.fastmcp import FastMCP as S       # SDK mcp 1.x
     app = S("market-intel-data", instructions=(
-        "Données officielles (Statistique Canada, Eurostat, US Census, IBGE Brésil, ONU Comtrade, Banque mondiale) pour l'app market intel. "
+        "Données officielles (Statistique Canada, SCHL, Eurostat, US Census, EIA, BLS, Ember, IBGE Brésil, ONU Comtrade, Banque mondiale) "
+        "et appels d'offres publics (CanadaBuys, SEAO) pour l'app market intel. Seules les sources dont la licence permet la revente sont servies. "
         "Commence par sources_disponibles ou marches_disponibles, puis indicateurs_marche(marche, geo). "
         "Pour répondre à une question en langage naturel sur un marché, lis les données avec lire_donnees "
         "et cite toujours la source (URL) de chaque chiffre. Les pistes sont des analyses à valider, pas des faits."))

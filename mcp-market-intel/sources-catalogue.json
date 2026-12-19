@@ -1,0 +1,1242 @@
+{
+ "_lisez_moi": "Catalogue de la veille des bases gratuites (mondiale). revente : oui = licence qui permet de mettre les données dans l'app vendue ; conditionnelle = oui sous les conditions de la note ; a_confirmer = licence pas encore lue en entier ; a_demander = permission écrite nécessaire ; non = usage commercial interdit. Seules les sources « oui » ou « conditionnelle » peuvent être branchées (garde-fou dans catalogue.py). Mis à jour par la veille (catalogue.py --veille) et à la main.",
+ "mis_a_jour_le": "2026-12-19",
+ "sources": {
+  "statcan": {
+   "nom": "Statistique Canada",
+   "region": "Canada",
+   "licence": "Licence ouverte de Statistique Canada",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "statcan"
+  },
+  "eurostat": {
+   "nom": "Eurostat (dont Prodcom)",
+   "region": "Europe",
+   "licence": "Réutilisation permise avec mention (décision 2011/833/UE)",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "eurostat"
+  },
+  "banque_mondiale": {
+   "nom": "Banque mondiale",
+   "region": "Monde",
+   "licence": "CC BY 4.0",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "annuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "banque_mondiale"
+  },
+  "census_us": {
+   "nom": "US Census Bureau",
+   "region": "États-Unis",
+   "licence": "Domaine public",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui (clé gratuite)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "census_us"
+  },
+  "comtrade": {
+   "nom": "ONU Comtrade",
+   "region": "Monde",
+   "licence": "Licence Comtrade",
+   "revente": "conditionnelle",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://comtradewiki.azurewebsites.net/?p=893",
+   "api": "oui",
+   "fraicheur": "annuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "comtrade",
+   "note": "Moins de 100 000 lignes brutes dans un produit payant, et pas d'API exposée aux clients ; les indicateurs calculés sont libres."
+  },
+  "ibge": {
+   "nom": "IBGE (Brésil)",
+   "region": "Amérique latine",
+   "licence": "Données publiques, mention obligatoire",
+   "revente": "conditionnelle",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "ibge",
+   "note": "Reproduction permise avec citation de la source ; licence complète à relire avant la vente."
+  },
+  "eccc": {
+   "nom": "Environnement et Changement climatique Canada",
+   "region": "Canada",
+   "licence": "OGL-Canada",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "quotidien",
+   "marches": [
+    "CVC"
+   ],
+   "connecteur": "eccc"
+  },
+  "schl": {
+   "nom": "SCHL : mises en chantier (par les tableaux StatCan 34-10-0156 et 34-10-0143)",
+   "region": "Canada",
+   "licence": "Licence SCHL d'utilisation des données",
+   "revente": "oui",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/housing-data/cmhc-licence-agreement-use-of-data",
+   "api": "oui (par StatCan)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "CVC",
+    "DME",
+    "SOL"
+   ],
+   "connecteur": "statcan",
+   "note": "Mention exigée : « Source : Société canadienne d'hypothèques et de logement (SCHL) » ; « Adapté de » pour un produit dérivé."
+  },
+  "eia": {
+   "nom": "U.S. Energy Information Administration",
+   "region": "États-Unis",
+   "licence": "Domaine public",
+   "revente": "oui",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://www.eia.gov/about/copyrights_reuse.php",
+   "api": "oui (clé gratuite EIA_API_KEY)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "DME",
+    "SOL",
+    "CDD",
+    "CVC"
+   ],
+   "connecteur": "eia"
+  },
+  "canadabuys": {
+   "nom": "CanadaBuys (appels d'offres fédéraux)",
+   "region": "Canada",
+   "licence": "OGL-Canada",
+   "revente": "oui",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://open.canada.ca/data/en/dataset/6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2",
+   "api": "fichier CSV",
+   "fraicheur": "chaque matin",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "appels_offres"
+  },
+  "seao": {
+   "nom": "SEAO (appels d'offres du Québec)",
+   "region": "Canada",
+   "licence": "CC BY 4.0",
+   "revente": "oui",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://www.donneesquebec.ca/recherche/dataset/systeme-electronique-dappel-doffres-seao",
+   "api": "fichier JSON",
+   "fraicheur": "hebdomadaire",
+   "marches": [
+    "*"
+   ],
+   "connecteur": "appels_offres"
+  },
+  "ember": {
+   "nom": "Ember (électricité mondiale)",
+   "region": "Monde",
+   "licence": "CC BY 4.0",
+   "revente": "oui",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://ember-energy.org/data/api",
+   "api": "oui (clé gratuite EMBER_API_KEY)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "SOL",
+    "DME",
+    "CDD"
+   ],
+   "connecteur": "ember"
+  },
+  "bls": {
+   "nom": "U.S. Bureau of Labor Statistics (indices des prix à la production)",
+   "region": "États-Unis",
+   "licence": "Domaine public",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui (clé gratuite facultative BLS_API_KEY)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "CVC",
+    "DME",
+    "SOL",
+    "PAP",
+    "CDD"
+   ],
+   "connecteur": "bls",
+   "note": "Identifiants de séries à valider en direct au premier appel.",
+   "series_connues": {
+    "PCU335311335311": "Transformateurs de puissance et de distribution (transformer)",
+    "PCU335313335313": "Appareillage et tableaux de distribution (switchgear)",
+    "PCU335929335929": "Fils et câbles d'énergie (wire cable)",
+    "PCU335132335132": "Luminaires commerciaux et industriels (lighting)",
+    "PCU335999335999": "Autre équipement électrique, dont alimentation sans coupure (ups)",
+    "PCU335312335312": "Moteurs et génératrices (generator)",
+    "PCU333415333415": "Équipement de climatisation, réfrigération et chauffage à air pulsé (hvac heat pump furnace)",
+    "PCU333414333414": "Équipement de chauffage sauf fournaises à air chaud (heating electric)",
+    "PCU334512334512": "Commandes automatiques de l'environnement (thermostat controls)",
+    "PCU335911335911": "Batteries d'accumulateurs (battery)",
+    "PCU334413334413": "Semi-conducteurs, dont cellules solaires (solar semiconductor)",
+    "PCU322211322211": "Boîtes en carton ondulé (corrugated box)",
+    "PCU322291322291": "Produits hygiéniques en papier (tissue sanitary)",
+    "PCU322121322121": "Usines de papier sauf papier journal (paper mill)",
+    "WPU0911": "Pâte de bois (wood pulp)"
+   }
+  },
+  "ocde": {
+   "nom": "OCDE",
+   "region": "Monde",
+   "licence": "CC BY 4.0 depuis juillet 2024",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui (SDMX)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "faostat": {
+   "nom": "FAOSTAT produits forestiers",
+   "region": "Monde",
+   "licence": "Probablement CC BY 4.0",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "annuel",
+   "marches": [
+    "PAP"
+   ],
+   "connecteur": null
+  },
+  "gem": {
+   "nom": "Global Energy Monitor",
+   "region": "Monde",
+   "licence": "Probablement CC BY 4.0",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "semestriel",
+   "marches": [
+    "SOL",
+    "DME"
+   ],
+   "connecteur": null
+  },
+  "bm_prix": {
+   "nom": "Banque mondiale : prix des matières premières (Pink Sheet)",
+   "region": "Monde",
+   "licence": "CC BY 4.0",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "mensuel",
+   "marches": [
+    "DME",
+    "CDD"
+   ],
+   "connecteur": null
+  },
+  "copernicus": {
+   "nom": "Copernicus ERA5 : degrés-jours mondiaux",
+   "region": "Monde",
+   "licence": "Licence Copernicus",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "CVC"
+   ],
+   "connecteur": null
+  },
+  "cer": {
+   "nom": "Régie de l'énergie du Canada : Avenir énergétique",
+   "region": "Canada",
+   "licence": "OGL-Canada",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "annuel",
+   "marches": [
+    "DME",
+    "SOL",
+    "CDD"
+   ],
+   "connecteur": null
+  },
+  "ised": {
+   "nom": "ISED : Statistiques relatives à l'industrie canadienne",
+   "region": "Canada",
+   "licence": "OGL-Canada",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "annuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "corporations_canada": {
+   "nom": "Corporations Canada",
+   "region": "Canada",
+   "licence": "OGL-Canada",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "hebdomadaire",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "abs": {
+   "nom": "Australian Bureau of Statistics",
+   "region": "Océanie",
+   "licence": "CC BY 4.0",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "statsnz": {
+   "nom": "Stats NZ",
+   "region": "Océanie",
+   "licence": "CC BY 4.0",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "inegi": {
+   "nom": "INEGI (Mexique)",
+   "region": "Amérique latine",
+   "licence": "Términos de libre uso",
+   "revente": "oui",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://en.www.inegi.org.mx/inegi/terminos.html",
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "gleif": {
+   "nom": "GLEIF (identifiants LEI)",
+   "region": "Monde",
+   "licence": "CC0",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "quotidien",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "ted": {
+   "nom": "TED, appels d'offres de l'UE",
+   "region": "Europe",
+   "licence": "Réutilisation permise avec mention",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "quotidien",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "sam_gov": {
+   "nom": "SAM.gov et USAspending",
+   "region": "États-Unis",
+   "licence": "Domaine public",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "quotidien",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "noaa": {
+   "nom": "NOAA : degrés-jours",
+   "region": "États-Unis",
+   "licence": "Domaine public",
+   "revente": "oui",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "hebdomadaire",
+   "marches": [
+    "CVC"
+   ],
+   "connecteur": null
+  },
+  "estat_jp": {
+   "nom": "e-Stat (Japon)",
+   "region": "Asie",
+   "licence": "Mention obligatoire",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui (clé gratuite)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "kosis": {
+   "nom": "KOSIS (Corée du Sud)",
+   "region": "Asie",
+   "licence": "À lire",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui (clé gratuite)",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "mospi": {
+   "nom": "MOSPI (Inde)",
+   "region": "Asie",
+   "licence": "Licence nationale de données ouvertes",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "mensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "bad_asie": {
+   "nom": "Banque asiatique de développement",
+   "region": "Asie",
+   "licence": "Probablement CC BY 3.0 IGO",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "annuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "banque_canada": {
+   "nom": "Banque du Canada (Valet)",
+   "region": "Canada",
+   "licence": "À lire",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "oui",
+   "fraicheur": "quotidien",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "ieso": {
+   "nom": "IESO (Ontario)",
+   "region": "Canada",
+   "licence": "À lire",
+   "revente": "a_confirmer",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "fichier",
+   "fraicheur": "horaire",
+   "marches": [
+    "DME",
+    "SOL",
+    "CDD"
+   ],
+   "connecteur": null
+  },
+  "fmi": {
+   "nom": "FMI",
+   "region": "Monde",
+   "licence": "Conditions du FMI",
+   "revente": "a_demander",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://www.imf.org/en/About/copyright-and-terms",
+   "api": "oui",
+   "fraicheur": "semestriel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null,
+   "note": "Usage commercial sur permission écrite (copyright@imf.org)."
+  },
+  "fred": {
+   "nom": "FRED",
+   "region": "États-Unis",
+   "licence": "Conditions FRED",
+   "revente": "a_demander",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://fred.stlouisfed.org/docs/api/terms_of_use.html",
+   "api": "oui",
+   "fraicheur": "variable",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null,
+   "note": "Les séries marquées Copyright exigent la permission de leur propriétaire : prendre BLS, Census et EIA à la source."
+  },
+  "hydro_quebec": {
+   "nom": "Hydro-Québec : données ouvertes",
+   "region": "Canada",
+   "licence": "CC BY-NC 4.0",
+   "revente": "non",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://hydroquebec.com/documents-data/open-data/licence.html",
+   "api": "fichier",
+   "fraicheur": "quotidien",
+   "marches": [
+    "DME",
+    "SOL",
+    "CDD"
+   ],
+   "connecteur": null
+  },
+  "req": {
+   "nom": "Registre des entreprises du Québec",
+   "region": "Canada",
+   "licence": "CC BY-NC-SA 4.0",
+   "revente": "non",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://donneesquebec.ca/recherche/dataset/registre-des-entreprises",
+   "api": "fichier",
+   "fraicheur": "bimensuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "crea_hpi": {
+   "nom": "ACI : Indice des prix MLS",
+   "region": "Canada",
+   "licence": "Réservé aux courtiers",
+   "revente": "non",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://www.crea.ca/housing-market-stats/mls-home-price-index/",
+   "api": "non",
+   "fraicheur": "mensuel",
+   "marches": [
+    "CVC"
+   ],
+   "connecteur": null
+  },
+  "omc": {
+   "nom": "OMC",
+   "region": "Monde",
+   "licence": "Usage non commercial",
+   "revente": "non",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://ttd.wto.org/docs/Terms_of_Use_WTO_Tariff_and_Trade_Data.pdf",
+   "api": "oui",
+   "fraicheur": "annuel",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "entsoe": {
+   "nom": "ENTSO-E",
+   "region": "Europe",
+   "licence": "Accord du propriétaire de chaque donnée",
+   "revente": "non",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://open-power-system-data.org/legal",
+   "api": "oui",
+   "fraicheur": "horaire",
+   "marches": [
+    "DME",
+    "SOL"
+   ],
+   "connecteur": null
+  },
+  "aie": {
+   "nom": "Agence internationale de l'énergie",
+   "region": "Monde",
+   "licence": "Licence payante pour l'usage commercial",
+   "revente": "non",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "non",
+   "fraicheur": "annuel",
+   "marches": [
+    "SOL",
+    "DME",
+    "CDD"
+   ],
+   "connecteur": null
+  },
+  "opencorporates": {
+   "nom": "OpenCorporates",
+   "region": "Monde",
+   "licence": "ODbL (partage à l'identique) ou contrat payant",
+   "revente": "non",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://opencorporates.com/terms-of-use-2/",
+   "api": "oui",
+   "fraicheur": "quotidien",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  },
+  "peeringdb": {
+   "nom": "PeeringDB",
+   "region": "Monde",
+   "licence": "Réservé à l'exploitation d'Internet",
+   "revente": "non",
+   "licence_verifiee_le": "2026-12-19",
+   "url_licence": "https://PeeringDB.com/aup",
+   "api": "oui",
+   "fraicheur": "quotidien",
+   "marches": [
+    "CDD"
+   ],
+   "connecteur": null
+  },
+  "merx": {
+   "nom": "MERX",
+   "region": "Canada",
+   "licence": "Service payant et propriétaire",
+   "revente": "non",
+   "licence_verifiee_le": null,
+   "url_licence": null,
+   "api": "non",
+   "fraicheur": "quotidien",
+   "marches": [
+    "*"
+   ],
+   "connecteur": null
+  }
+ },
+ "segments": {
+  "ENR.DME.*.TRF": {
+   "nom": "Transformateurs",
+   "marche": "DME",
+   "sh": [
+    "8504"
+   ],
+   "bls": [
+    "PCU335311335311"
+   ],
+   "sources": [
+    "statcan",
+    "comtrade",
+    "bls",
+    "eurostat"
+   ],
+   "trou": "Délais de livraison : sondages privés seulement"
+  },
+  "ENR.DME.*.APP": {
+   "nom": "Appareillage",
+   "marche": "DME",
+   "sh": [
+    "8535",
+    "8537"
+   ],
+   "bls": [
+    "PCU335313335313"
+   ],
+   "sources": [
+    "statcan",
+    "comtrade",
+    "bls",
+    "eurostat"
+   ],
+   "trou": "Délais de livraison"
+  },
+  "ENR.DME.CDD.ASI": {
+   "nom": "Alimentation sans coupure",
+   "marche": "DME",
+   "sh": [
+    "850440"
+   ],
+   "bls": [
+    "PCU335999335999"
+   ],
+   "sources": [
+    "comtrade",
+    "eurostat",
+    "bls"
+   ],
+   "trou": "Pas de code propre : le SH mêle chargeurs et onduleurs"
+  },
+  "ENR.DME.*.CMT": {
+   "nom": "Câbles et fils",
+   "marche": "DME",
+   "sh": [
+    "8544"
+   ],
+   "bls": [
+    "PCU335929335929"
+   ],
+   "sources": [
+    "statcan",
+    "comtrade",
+    "bls",
+    "bm_prix"
+   ],
+   "trou": null
+  },
+  "ENR.DME.COM.ECL": {
+   "nom": "Éclairage commercial",
+   "marche": "DME",
+   "sh": [
+    "9405",
+    "8539"
+   ],
+   "bls": [
+    "PCU335132335132"
+   ],
+   "sources": [
+    "comtrade",
+    "statcan",
+    "bls"
+   ],
+   "trou": "Rénovations et programmes d'efficacité dispersés"
+  },
+  "ENR.DME.*.LUM": {
+   "nom": "Luminaires",
+   "marche": "DME",
+   "sh": [
+    "9405"
+   ],
+   "bls": [
+    "PCU335132335132"
+   ],
+   "sources": [
+    "statcan",
+    "comtrade",
+    "bls"
+   ],
+   "trou": null
+  },
+  "ENR.DME.IND": {
+   "nom": "Industriel",
+   "marche": "DME",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "statcan",
+    "census_us",
+    "ocde",
+    "canadabuys",
+    "seao"
+   ],
+   "trou": "Projets nommés du privé"
+  },
+  "ENR.DME.COM": {
+   "nom": "Commercial",
+   "marche": "DME",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "statcan",
+    "census_us",
+    "eurostat"
+   ],
+   "trou": null
+  },
+  "ENR.DME.INS": {
+   "nom": "Institutionnel",
+   "marche": "DME",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "statcan",
+    "canadabuys",
+    "seao"
+   ],
+   "trou": null
+  },
+  "ENR.DME.RES": {
+   "nom": "Résidentiel",
+   "marche": "DME",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "schl",
+    "statcan",
+    "census_us",
+    "abs",
+    "statsnz"
+   ],
+   "trou": "Rénovation : annuel seulement"
+  },
+  "ENR.CVC.*": {
+   "nom": "Ensemble du marché CVAC",
+   "marche": "CVC",
+   "sh": [],
+   "bls": [
+    "PCU333415333415"
+   ],
+   "sources": [
+    "schl",
+    "eccc",
+    "noaa",
+    "copernicus",
+    "bls"
+   ],
+   "trou": null
+  },
+  "ENR.CVC.*.CTL": {
+   "nom": "Thermostats et contrôles",
+   "marche": "CVC",
+   "sh": [
+    "903210"
+   ],
+   "bls": [
+    "PCU334512334512"
+   ],
+   "sources": [
+    "comtrade",
+    "statcan",
+    "bls"
+   ],
+   "trou": "Pas de série canadienne propre"
+  },
+  "ENR.CVC.RES.CET": {
+   "nom": "Chauffe-eau",
+   "marche": "CVC",
+   "sh": [
+    "851610"
+   ],
+   "bls": [],
+   "sources": [
+    "comtrade"
+   ],
+   "trou": "Livraisons canadiennes : association privée"
+  },
+  "ENR.CVC.RES.MSP": {
+   "nom": "Thermopompes résidentielles et mini-splits",
+   "marche": "CVC",
+   "sh": [
+    "841581",
+    "841582"
+   ],
+   "bls": [
+    "PCU333415333415"
+   ],
+   "sources": [
+    "comtrade",
+    "eurostat",
+    "bls"
+   ],
+   "trou": "TROU : livraisons canadiennes (association privée)"
+  },
+  "ENR.CVC.COM.TPC": {
+   "nom": "Thermopompes commerciales",
+   "marche": "CVC",
+   "sh": [
+    "841582"
+   ],
+   "bls": [
+    "PCU333415333415"
+   ],
+   "sources": [
+    "comtrade",
+    "statcan",
+    "bls"
+   ],
+   "trou": "TROU : livraisons canadiennes"
+  },
+  "ENR.CVC.RES.FRN": {
+   "nom": "Fournaises",
+   "marche": "CVC",
+   "sh": [],
+   "bls": [
+    "PCU333415333415"
+   ],
+   "sources": [
+    "bls"
+   ],
+   "trou": "TROU : livraisons canadiennes"
+  },
+  "ENR.CVC.*.RSI": {
+   "nom": "Chauffage électrique (plinthes, convecteurs)",
+   "marche": "CVC",
+   "sh": [
+    "851629"
+   ],
+   "bls": [
+    "PCU333414333414"
+   ],
+   "sources": [
+    "comtrade",
+    "schl",
+    "bls"
+   ],
+   "trou": "Ventes canadiennes par produit"
+  },
+  "ENR.SOL.*.PAN": {
+   "nom": "Panneaux",
+   "marche": "SOL",
+   "sh": [
+    "854143"
+   ],
+   "bls": [
+    "PCU334413334413"
+   ],
+   "sources": [
+    "comtrade",
+    "ember",
+    "eia",
+    "gem",
+    "bls"
+   ],
+   "trou": "Prix des modules : sources privées"
+  },
+  "ENR.SOL.*.OND": {
+   "nom": "Onduleurs",
+   "marche": "SOL",
+   "sh": [
+    "850440"
+   ],
+   "bls": [],
+   "sources": [
+    "comtrade"
+   ],
+   "trou": "Pas de code propre"
+  },
+  "ENR.SOL.*.BAT": {
+   "nom": "Batteries",
+   "marche": "SOL",
+   "sh": [
+    "850760"
+   ],
+   "bls": [
+    "PCU335911335911"
+   ],
+   "sources": [
+    "comtrade",
+    "eia",
+    "bls"
+   ],
+   "trou": "Stockage installé au Canada : association privée"
+  },
+  "ENR.SOL.RES": {
+   "nom": "Résidentiel",
+   "marche": "SOL",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "eia",
+    "abs"
+   ],
+   "trou": "Installations canadiennes : pas de série publique"
+  },
+  "ENR.SOL.COM": {
+   "nom": "Commercial",
+   "marche": "SOL",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "eia"
+   ],
+   "trou": "TROU au Canada"
+  },
+  "ENR.SOL.IND": {
+   "nom": "Industriel",
+   "marche": "SOL",
+   "sh": [],
+   "bls": [],
+   "sources": [],
+   "trou": "TROU partout"
+  },
+  "ENR.SOL.SPU": {
+   "nom": "Grands parcs",
+   "marche": "SOL",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "eia",
+    "ember",
+    "gem",
+    "seao",
+    "canadabuys",
+    "cer"
+   ],
+   "trou": null
+  },
+  "FOR.PAP.EMB": {
+   "nom": "Emballage",
+   "marche": "PAP",
+   "sh": [
+    "4819",
+    "4804"
+   ],
+   "bls": [
+    "PCU322211322211"
+   ],
+   "sources": [
+    "statcan",
+    "faostat",
+    "eurostat",
+    "bls"
+   ],
+   "trou": null
+  },
+  "FOR.PAP.HYG": {
+   "nom": "Papiers hygiéniques",
+   "marche": "PAP",
+   "sh": [
+    "4818",
+    "4803"
+   ],
+   "bls": [
+    "PCU322291322291"
+   ],
+   "sources": [
+    "statcan",
+    "faostat",
+    "bls"
+   ],
+   "trou": null
+  },
+  "FOR.PAP.IMP": {
+   "nom": "Papiers d'impression",
+   "marche": "PAP",
+   "sh": [
+    "4801",
+    "4802"
+   ],
+   "bls": [
+    "PCU322121322121"
+   ],
+   "sources": [
+    "statcan",
+    "faostat",
+    "bls"
+   ],
+   "trou": null
+  },
+  "FOR.PAP.EXP": {
+   "nom": "Pâte d'exportation",
+   "marche": "PAP",
+   "sh": [
+    "4703"
+   ],
+   "bls": [
+    "WPU0911"
+   ],
+   "sources": [
+    "comtrade",
+    "faostat",
+    "statcan",
+    "bls"
+   ],
+   "trou": "TROU : prix de la pâte (indices privés) ; BLS en substitut"
+  },
+  "FOR.PAP.*.HWK": {
+   "nom": "Pâte de feuillus",
+   "marche": "PAP",
+   "sh": [
+    "470329"
+   ],
+   "bls": [
+    "WPU0911"
+   ],
+   "sources": [
+    "comtrade",
+    "faostat",
+    "bls"
+   ],
+   "trou": "TROU : prix"
+  },
+  "FOR.PAP.EMB.TRA": {
+   "nom": "Transformation (boîtes, contenants)",
+   "marche": "PAP",
+   "sh": [
+    "4819"
+   ],
+   "bls": [
+    "PCU322211322211"
+   ],
+   "sources": [
+    "statcan",
+    "census_us",
+    "eurostat",
+    "bls"
+   ],
+   "trou": null
+  },
+  "ENR.CDD.*.TRF": {
+   "nom": "Transformateurs pour centres de données",
+   "marche": "CDD",
+   "sh": [
+    "8504"
+   ],
+   "bls": [
+    "PCU335311335311"
+   ],
+   "sources": [
+    "statcan",
+    "comtrade",
+    "bls"
+   ],
+   "trou": "Part qui va aux centres de données"
+  },
+  "ENR.CDD.*.ASI": {
+   "nom": "Alimentation sans coupure",
+   "marche": "CDD",
+   "sh": [
+    "850440"
+   ],
+   "bls": [
+    "PCU335999335999"
+   ],
+   "sources": [
+    "comtrade",
+    "bls"
+   ],
+   "trou": "Part qui va aux centres de données"
+  },
+  "ENR.CDD.*.GEN": {
+   "nom": "Génératrices",
+   "marche": "CDD",
+   "sh": [
+    "8502"
+   ],
+   "bls": [
+    "PCU335312335312"
+   ],
+   "sources": [
+    "comtrade",
+    "bls"
+   ],
+   "trou": "Part qui va aux centres de données"
+  },
+  "ENR.CDD.IAC.LIQ": {
+   "nom": "Refroidissement liquide",
+   "marche": "CDD",
+   "sh": [],
+   "bls": [],
+   "sources": [],
+   "trou": "TROU partout"
+  },
+  "ENR.CDD.*.REF": {
+   "nom": "Refroidissement",
+   "marche": "CDD",
+   "sh": [
+    "841869"
+   ],
+   "bls": [
+    "PCU333415333415"
+   ],
+   "sources": [
+    "comtrade",
+    "eurostat",
+    "bls"
+   ],
+   "trou": "Pas de code propre"
+  },
+  "ENR.CDD.HYP": {
+   "nom": "Hyperscale",
+   "marche": "CDD",
+   "sh": [
+    "8471"
+   ],
+   "bls": [],
+   "sources": [
+    "census_us",
+    "eia",
+    "canadabuys"
+   ],
+   "trou": "TROU : MW par site au Canada"
+  },
+  "ENR.CDD.IAC": {
+   "nom": "Campus IA",
+   "marche": "CDD",
+   "sh": [
+    "8471"
+   ],
+   "bls": [],
+   "sources": [
+    "census_us",
+    "eia",
+    "seao"
+   ],
+   "trou": "TROU : MW par site"
+  },
+  "ENR.CDD.COL": {
+   "nom": "Colocation",
+   "marche": "CDD",
+   "sh": [],
+   "bls": [],
+   "sources": [
+    "census_us",
+    "eia"
+   ],
+   "trou": "TROU : MW par site"
+  }
+ }
+}
