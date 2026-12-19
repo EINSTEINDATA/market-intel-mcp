@@ -252,5 +252,52 @@
   "fermeture ou ouverture de plus de 5 succursales",
   "grand projet de plus de 500 M$ (centre de données, usine, réseau)"
  ],
- "frequence": "hebdo, lundi"
+ "frequence": "hebdo, lundi",
+ "radar": {
+  "pays": "CA",
+  "annees": [
+   2019,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "produits": [
+   {
+    "segment": "TRF",
+    "libelle": "Transformateurs",
+    "sh": "8504",
+    "flux": "M",
+    "concept_fabrication": "seg_transformateurs"
+   },
+   {
+    "segment": "APP",
+    "libelle": "Appareillage et tableaux",
+    "sh": "8537",
+    "flux": "M",
+    "concept_fabrication": "seg_appareillage_de_distribution"
+   },
+   {
+    "segment": "ASI",
+    "libelle": "Onduleurs et ASI",
+    "sh": "850440",
+    "flux": "M",
+    "concept_fabrication": "seg_alimentation_sans_coupure"
+   },
+   {
+    "segment": "CAB",
+    "libelle": "Fils et câbles",
+    "sh": "8544",
+    "flux": "M",
+    "concept_fabrication": "seg_fils_et_cables"
+   },
+   {
+    "segment": "ECL",
+    "libelle": "Luminaires",
+    "sh": "9405",
+    "flux": "M",
+    "concept_fabrication": "seg_eclairage"
+   }
+  ]
+ }
 }

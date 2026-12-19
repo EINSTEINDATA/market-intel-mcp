@@ -121,5 +121,35 @@
    ],
    "a_suivre": "Prix des cellules, contrats de stockage de l'IESO"
   }
+ },
+ "radar": {
+  "pays": "CA",
+  "annees": [
+   2019,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "produits": [
+   {
+    "segment": "PV",
+    "libelle": "Modules photovoltaïques",
+    "sh": "854143",
+    "flux": "M"
+   },
+   {
+    "segment": "BAT",
+    "libelle": "Batteries lithium-ion",
+    "sh": "850760",
+    "flux": "M"
+   },
+   {
+    "segment": "OND",
+    "libelle": "Onduleurs",
+    "sh": "850440",
+    "flux": "M"
+   }
+  ]
  }
 }

@@ -144,5 +144,36 @@
    ],
    "a_suivre": "Prix de la NBSK, intrant principal du tissu"
   }
+ },
+ "radar": {
+  "pays": "CA",
+  "annees": [
+   2019,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "produits": [
+   {
+    "segment": "PATE",
+    "libelle": "Pâte kraft (exportations)",
+    "sh": "4703",
+    "flux": "X"
+   },
+   {
+    "segment": "PAP",
+    "libelle": "Papier et carton (exportations)",
+    "sh": "48",
+    "flux": "X"
+   },
+   {
+    "segment": "PAPM",
+    "libelle": "Papier et carton (importations)",
+    "sh": "48",
+    "flux": "M",
+    "concept_fabrication": "ventes_fabrication_papier"
+   }
+  ]
  }
 }

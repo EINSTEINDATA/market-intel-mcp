@@ -1,0 +1,891 @@
+{
+ "marche": "SOL",
+ "pays": "CA",
+ "genere_le": "2026-12-18",
+ "methode": "Parts par pays et HHI : ONU Comtrade (valeurs $US). Prix implicite = valeur ÷ poids net des lignes qui déclarent un poids (au moins 50 % de la valeur). Pénétration = importations converties au taux annuel de la Banque mondiale ÷ ventes des fabricants canadiens (StatCan). Les codes SH sont plus larges que les segments : lire les ratios comme des tendances.",
+ "produits": [
+  {
+   "segment": "PV",
+   "libelle": "Modules photovoltaïques",
+   "sh": "854143",
+   "flux": "M",
+   "pays_declarant": "CA",
+   "annees": [
+    {
+     "annee": 2022,
+     "total_musd": 365.3,
+     "hhi": 5635,
+     "usd_kg": 5.85,
+     "couverture_poids_pct": 100,
+     "chine_pct": 6.3,
+     "top": [
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 74.3,
+       "valeur_musd": 271.5
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 6.3,
+       "valeur_musd": 22.9
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 5.4,
+       "valeur_musd": 19.8
+      },
+      {
+       "iso2": "JO",
+       "pays": "Jordan",
+       "part_pct": 4.9,
+       "valeur_musd": 17.8
+      },
+      {
+       "iso2": "TH",
+       "pays": "Thaïlande",
+       "part_pct": 3.3,
+       "valeur_musd": 11.9
+      },
+      {
+       "iso2": "HR",
+       "pays": "Croatia",
+       "part_pct": 1.7,
+       "valeur_musd": 6.1
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 1.1,
+       "valeur_musd": 4.0
+      },
+      {
+       "iso2": "KR",
+       "pays": "Corée du Sud",
+       "part_pct": 0.9,
+       "valeur_musd": 3.1
+      }
+     ]
+    },
+    {
+     "annee": 2023,
+     "total_musd": 384.9,
+     "hhi": 5375,
+     "usd_kg": 4.91,
+     "couverture_poids_pct": 100,
+     "chine_pct": 4.1,
+     "top": [
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 72.1,
+       "valeur_musd": 277.4
+      },
+      {
+       "iso2": "TH",
+       "pays": "Thaïlande",
+       "part_pct": 10.4,
+       "valeur_musd": 40.1
+      },
+      {
+       "iso2": "JO",
+       "pays": "Jordan",
+       "part_pct": 6.9,
+       "valeur_musd": 26.5
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 4.1,
+       "valeur_musd": 15.7
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 1.4,
+       "valeur_musd": 5.5
+      },
+      {
+       "iso2": "KH",
+       "pays": "Cambodge",
+       "part_pct": 1.3,
+       "valeur_musd": 4.8
+      },
+      {
+       "iso2": "HK",
+       "pays": "Hong Kong",
+       "part_pct": 1.3,
+       "valeur_musd": 5.1
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 1.1,
+       "valeur_musd": 4.4
+      }
+     ]
+    },
+    {
+     "annee": 2024,
+     "total_musd": 143.1,
+     "hhi": 4893,
+     "usd_kg": 2.84,
+     "couverture_poids_pct": 100,
+     "chine_pct": 8.0,
+     "top": [
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 68.2,
+       "valeur_musd": 97.6
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 10.9,
+       "valeur_musd": 15.6
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 8.0,
+       "valeur_musd": 11.5
+      },
+      {
+       "iso2": "TH",
+       "pays": "Thaïlande",
+       "part_pct": 7.2,
+       "valeur_musd": 10.3
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 2.1,
+       "valeur_musd": 3.0
+      },
+      {
+       "iso2": "IN",
+       "pays": "Inde",
+       "part_pct": 1.3,
+       "valeur_musd": 1.8
+      },
+      {
+       "iso2": "HK",
+       "pays": "Hong Kong",
+       "part_pct": 0.5,
+       "valeur_musd": 0.7
+      },
+      {
+       "iso2": "CA",
+       "pays": "Canada",
+       "part_pct": 0.3,
+       "valeur_musd": 0.4
+      }
+     ]
+    },
+    {
+     "annee": 2025,
+     "total_musd": 89.2,
+     "hhi": 2329,
+     "usd_kg": 2.18,
+     "couverture_poids_pct": 100,
+     "chine_pct": 10.6,
+     "top": [
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 32.9,
+       "valeur_musd": 29.3
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 30.6,
+       "valeur_musd": 27.2
+      },
+      {
+       "iso2": "ID",
+       "pays": "Indonésie",
+       "part_pct": 11.7,
+       "valeur_musd": 10.4
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 10.6,
+       "valeur_musd": 9.5
+      },
+      {
+       "iso2": "TH",
+       "pays": "Thaïlande",
+       "part_pct": 6.5,
+       "valeur_musd": 5.8
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 4.7,
+       "valeur_musd": 4.2
+      },
+      {
+       "iso2": "IT",
+       "pays": "Italie",
+       "part_pct": 0.6,
+       "valeur_musd": 0.5
+      },
+      {
+       "iso2": "JO",
+       "pays": "Jordan",
+       "part_pct": 0.4,
+       "valeur_musd": 0.3
+      }
+     ]
+    }
+   ],
+   "derniere_annee": 2025,
+   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=124",
+   "variation_chine_pts": 4.3,
+   "annee_reference": 2022,
+   "prix_kg_depuis": {
+    "annee": 2022,
+    "variation_pct": -62.7
+   },
+   "prix_kg_1an_pct": -23.2,
+   "alertes": []
+  },
+  {
+   "segment": "BAT",
+   "libelle": "Batteries lithium-ion",
+   "sh": "850760",
+   "flux": "M",
+   "pays_declarant": "CA",
+   "annees": [
+    {
+     "annee": 2019,
+     "total_musd": 273.4,
+     "hhi": 2387,
+     "usd_kg": 60.98,
+     "couverture_poids_pct": 100,
+     "chine_pct": 36.9,
+     "top": [
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 36.9,
+       "valeur_musd": 100.9
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 27.2,
+       "valeur_musd": 74.3
+      },
+      {
+       "iso2": "KR",
+       "pays": "Corée du Sud",
+       "part_pct": 14.3,
+       "valeur_musd": 39.2
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 7.6,
+       "valeur_musd": 20.6
+      },
+      {
+       "iso2": "JP",
+       "pays": "Japon",
+       "part_pct": 2.5,
+       "valeur_musd": 6.8
+      },
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 2.3,
+       "valeur_musd": 6.4
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 2.2,
+       "valeur_musd": 6.0
+      },
+      {
+       "iso2": "PL",
+       "pays": "Pologne",
+       "part_pct": 1.8,
+       "valeur_musd": 4.9
+      }
+     ]
+    },
+    {
+     "annee": 2022,
+     "total_musd": 798.2,
+     "hhi": 2639,
+     "usd_kg": 59.46,
+     "couverture_poids_pct": 100,
+     "chine_pct": 31.1,
+     "top": [
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 39.3,
+       "valeur_musd": 313.5
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 31.1,
+       "valeur_musd": 247.8
+      },
+      {
+       "iso2": "DE",
+       "pays": "Allemagne",
+       "part_pct": 6.9,
+       "valeur_musd": 55.2
+      },
+      {
+       "iso2": "KR",
+       "pays": "Corée du Sud",
+       "part_pct": 6.7,
+       "valeur_musd": 53.4
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 4.0,
+       "valeur_musd": 32.0
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 3.9,
+       "valeur_musd": 31.0
+      },
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 1.6,
+       "valeur_musd": 12.9
+      },
+      {
+       "iso2": "PL",
+       "pays": "Pologne",
+       "part_pct": 1.4,
+       "valeur_musd": 10.8
+      }
+     ]
+    },
+    {
+     "annee": 2023,
+     "total_musd": 1153.7,
+     "hhi": 3742,
+     "usd_kg": 57.3,
+     "couverture_poids_pct": 100,
+     "chine_pct": 28.5,
+     "top": [
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 53.8,
+       "valeur_musd": 620.5
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 28.5,
+       "valeur_musd": 328.5
+      },
+      {
+       "iso2": "KR",
+       "pays": "Corée du Sud",
+       "part_pct": 3.7,
+       "valeur_musd": 43.1
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 3.3,
+       "valeur_musd": 37.8
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 2.6,
+       "valeur_musd": 30.3
+      },
+      {
+       "iso2": "DE",
+       "pays": "Allemagne",
+       "part_pct": 1.5,
+       "valeur_musd": 17.4
+      },
+      {
+       "iso2": "PL",
+       "pays": "Pologne",
+       "part_pct": 1.4,
+       "valeur_musd": 16.6
+      },
+      {
+       "iso2": "MX",
+       "pays": "Mexique",
+       "part_pct": 1.1,
+       "valeur_musd": 12.8
+      }
+     ]
+    },
+    {
+     "annee": 2024,
+     "total_musd": 2233.2,
+     "hhi": 3674,
+     "usd_kg": 51.19,
+     "couverture_poids_pct": 100,
+     "chine_pct": 18.5,
+     "top": [
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 56.5,
+       "valeur_musd": 1260.7
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 18.5,
+       "valeur_musd": 413.4
+      },
+      {
+       "iso2": "PL",
+       "pays": "Pologne",
+       "part_pct": 10.7,
+       "valeur_musd": 238.9
+      },
+      {
+       "iso2": "HU",
+       "pays": "Hongrie",
+       "part_pct": 3.9,
+       "valeur_musd": 87.4
+      },
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 2.7,
+       "valeur_musd": 59.9
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 1.6,
+       "valeur_musd": 36.4
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 1.3,
+       "valeur_musd": 28.2
+      },
+      {
+       "iso2": "KR",
+       "pays": "Corée du Sud",
+       "part_pct": 1.1,
+       "valeur_musd": 23.7
+      }
+     ]
+    },
+    {
+     "annee": 2025,
+     "total_musd": 1539.9,
+     "hhi": 2820,
+     "usd_kg": 41.68,
+     "couverture_poids_pct": 100,
+     "chine_pct": 34.8,
+     "top": [
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 38.6,
+       "valeur_musd": 594.2
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 34.8,
+       "valeur_musd": 535.4
+      },
+      {
+       "iso2": "PL",
+       "pays": "Pologne",
+       "part_pct": 8.7,
+       "valeur_musd": 134.7
+      },
+      {
+       "iso2": "HU",
+       "pays": "Hongrie",
+       "part_pct": 4.5,
+       "valeur_musd": 68.9
+      },
+      {
+       "iso2": "MY",
+       "pays": "Malaisie",
+       "part_pct": 4.0,
+       "valeur_musd": 62.3
+      },
+      {
+       "iso2": "KR",
+       "pays": "Corée du Sud",
+       "part_pct": 1.5,
+       "valeur_musd": 23.1
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 1.3,
+       "valeur_musd": 20.7
+      },
+      {
+       "iso2": "DE",
+       "pays": "Allemagne",
+       "part_pct": 1.2,
+       "valeur_musd": 18.6
+      }
+     ]
+    }
+   ],
+   "derniere_annee": 2025,
+   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124",
+   "variation_chine_pts": 3.7,
+   "annee_reference": 2022,
+   "prix_kg_depuis": {
+    "annee": 2019,
+    "variation_pct": -31.6
+   },
+   "prix_kg_1an_pct": -18.6,
+   "alertes": [
+    {
+     "niveau": "moyen",
+     "texte": "Batteries lithium-ion : la Chine fournit 34,8 % des importations (2025), +3,7 pts depuis 2022. Exposition aux surtaxes."
+    },
+    {
+     "niveau": "moyen",
+     "texte": "Batteries lithium-ion : fournisseurs très concentrés (HHI 2820, très concentré au-delà de 2 500)."
+    }
+   ]
+  },
+  {
+   "segment": "OND",
+   "libelle": "Onduleurs",
+   "sh": "850440",
+   "flux": "M",
+   "pays_declarant": "CA",
+   "annees": [
+    {
+     "annee": 2019,
+     "total_musd": 1409.5,
+     "hhi": 1940,
+     "usd_kg": 49.76,
+     "couverture_poids_pct": 100,
+     "chine_pct": 31.0,
+     "top": [
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 31.0,
+       "valeur_musd": 437.4
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 25.8,
+       "valeur_musd": 364.0
+      },
+      {
+       "iso2": "JP",
+       "pays": "Japon",
+       "part_pct": 15.5,
+       "valeur_musd": 218.7
+      },
+      {
+       "iso2": "MX",
+       "pays": "Mexique",
+       "part_pct": 5.4,
+       "valeur_musd": 76.7
+      },
+      {
+       "iso2": "PH",
+       "pays": "Philippines",
+       "part_pct": 3.5,
+       "valeur_musd": 49.5
+      },
+      {
+       "iso2": "DE",
+       "pays": "Allemagne",
+       "part_pct": 3.2,
+       "valeur_musd": 45.0
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 3.1,
+       "valeur_musd": 43.1
+      },
+      {
+       "iso2": "TH",
+       "pays": "Thaïlande",
+       "part_pct": 1.1,
+       "valeur_musd": 15.2
+      }
+     ]
+    },
+    {
+     "annee": 2022,
+     "total_musd": 1812.8,
+     "hhi": 1692,
+     "usd_kg": 61.86,
+     "couverture_poids_pct": 100,
+     "chine_pct": 32.4,
+     "top": [
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 32.4,
+       "valeur_musd": 587.0
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 21.5,
+       "valeur_musd": 389.5
+      },
+      {
+       "iso2": "JP",
+       "pays": "Japon",
+       "part_pct": 8.6,
+       "valeur_musd": 155.0
+      },
+      {
+       "iso2": "MX",
+       "pays": "Mexique",
+       "part_pct": 5.7,
+       "valeur_musd": 103.1
+      },
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 4.9,
+       "valeur_musd": 88.3
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 3.8,
+       "valeur_musd": 68.0
+      },
+      {
+       "iso2": "SE",
+       "pays": "Suède",
+       "part_pct": 2.7,
+       "valeur_musd": 48.4
+      },
+      {
+       "iso2": "IT",
+       "pays": "Italie",
+       "part_pct": 2.5,
+       "valeur_musd": 45.3
+      }
+     ]
+    },
+    {
+     "annee": 2023,
+     "total_musd": 1943.9,
+     "hhi": 1545,
+     "usd_kg": 66.18,
+     "couverture_poids_pct": 100,
+     "chine_pct": 26.6,
+     "top": [
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 26.6,
+       "valeur_musd": 517.6
+      },
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 24.4,
+       "valeur_musd": 473.7
+      },
+      {
+       "iso2": "JP",
+       "pays": "Japon",
+       "part_pct": 11.6,
+       "valeur_musd": 224.6
+      },
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 5.5,
+       "valeur_musd": 106.6
+      },
+      {
+       "iso2": "MX",
+       "pays": "Mexique",
+       "part_pct": 4.8,
+       "valeur_musd": 94.1
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 3.9,
+       "valeur_musd": 76.4
+      },
+      {
+       "iso2": "DE",
+       "pays": "Allemagne",
+       "part_pct": 3.0,
+       "valeur_musd": 58.5
+      },
+      {
+       "iso2": "IT",
+       "pays": "Italie",
+       "part_pct": 2.9,
+       "valeur_musd": 55.8
+      }
+     ]
+    },
+    {
+     "annee": 2024,
+     "total_musd": 1936.9,
+     "hhi": 1511,
+     "usd_kg": 66.87,
+     "couverture_poids_pct": 100,
+     "chine_pct": 23.8,
+     "top": [
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 26.2,
+       "valeur_musd": 506.8
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 23.8,
+       "valeur_musd": 460.4
+      },
+      {
+       "iso2": "JP",
+       "pays": "Japon",
+       "part_pct": 11.6,
+       "valeur_musd": 225.1
+      },
+      {
+       "iso2": "MX",
+       "pays": "Mexique",
+       "part_pct": 6.4,
+       "valeur_musd": 124.6
+      },
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 5.9,
+       "valeur_musd": 114.7
+      },
+      {
+       "iso2": "TH",
+       "pays": "Thaïlande",
+       "part_pct": 3.4,
+       "valeur_musd": 66.1
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 3.0,
+       "valeur_musd": 59.0
+      },
+      {
+       "iso2": "DE",
+       "pays": "Allemagne",
+       "part_pct": 2.9,
+       "valeur_musd": 56.1
+      }
+     ]
+    },
+    {
+     "annee": 2025,
+     "total_musd": 1981.7,
+     "hhi": 1387,
+     "usd_kg": 63.26,
+     "couverture_poids_pct": 100,
+     "chine_pct": 22.9,
+     "top": [
+      {
+       "iso2": "US",
+       "pays": "États-Unis",
+       "part_pct": 26.0,
+       "valeur_musd": 515.0
+      },
+      {
+       "iso2": "CN",
+       "pays": "Chine",
+       "part_pct": 22.9,
+       "valeur_musd": 453.6
+      },
+      {
+       "iso2": "MX",
+       "pays": "Mexique",
+       "part_pct": 6.9,
+       "valeur_musd": 135.9
+      },
+      {
+       "iso2": "VN",
+       "pays": "Vietnam",
+       "part_pct": 6.6,
+       "valeur_musd": 131.2
+      },
+      {
+       "iso2": "IT",
+       "pays": "Italie",
+       "part_pct": 5.1,
+       "valeur_musd": 100.3
+      },
+      {
+       "iso2": "PH",
+       "pays": "Philippines",
+       "part_pct": 3.9,
+       "valeur_musd": 77.8
+      },
+      {
+       "iso2": "JP",
+       "pays": "Japon",
+       "part_pct": 3.5,
+       "valeur_musd": 70.0
+      },
+      {
+       "iso2": "490",
+       "pays": "Other Asia, nes",
+       "part_pct": 3.0,
+       "valeur_musd": 58.7
+      }
+     ]
+    }
+   ],
+   "derniere_annee": 2025,
+   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124",
+   "variation_chine_pts": -9.5,
+   "annee_reference": 2022,
+   "prix_kg_depuis": {
+    "annee": 2019,
+    "variation_pct": 27.1
+   },
+   "prix_kg_1an_pct": -5.4,
+   "alertes": [
+    {
+     "niveau": "moyen",
+     "texte": "Onduleurs : la Chine fournit 22,9 % des importations (2025), -9,5 pts depuis 2022. Exposition aux surtaxes."
+    }
+   ]
+  }
+ ]
+}
