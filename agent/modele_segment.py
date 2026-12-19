@@ -198,9 +198,10 @@ def admissibles(p, freq):
     regle('moy', True, '')
     regle('ses', n >= 8, 'moins de 8 points')
     regle('holt', n >= 8 and ft >= 0.2, 'moins de 8 points' if n < 8 else f'tendance trop faible (force {fr(ft, 2)} < 0,20)')
-    regle('hw', mens and n >= 48 and fs >= 0.3,
-          'série annuelle : pas de saison' if not mens else ('moins de 4 ans d\'historique' if n < 48 else f'saison trop faible (force {fr(fs, 2)} < 0,30)'))
-    regle('theta', mens and n >= 36, 'série annuelle trop courte pour désaisonnaliser et lisser' if not mens else 'moins de 3 ans')
+    # un modèle n'est admis que s'il reste au moins 18 origines de test après sa période d'estimation
+    regle('hw', mens and n >= 66 and fs >= 0.3,
+          'série annuelle : pas de saison' if not mens else ('il faut 5 ans et demi d\'historique (4 ans pour l\'estimer + 18 mois de test)' if n < 66 else f'saison trop faible (force {fr(fs, 2)} < 0,30)'))
+    regle('theta', mens and n >= 54, 'série annuelle trop courte pour désaisonnaliser et lisser' if not mens else 'il faut 4 ans et demi d\'historique (3 ans + 18 mois de test)')
     regle('ar', mens and n >= 60, 'trop peu de points pour estimer une inertie fiable (60 mois au moins)')
     ecartes.append({'modele': 'croston', 'libelle': LIBELLES['croston'], 'raison': 'aucune période à zéro : la demande n\'est pas intermittente'})
     return admis, ecartes
@@ -354,6 +355,8 @@ def concours(y, freq, admis, H, conf):
         S = max(2, round(O * 0.6))
     debut = max(mini, n - 1 - O)
     origines = list(range(debut, n - 1))
+    if freq == 'M':
+        S = min(S, round(len(origines) * 0.6))
     S = min(S, max(1, len(origines) - 2))
     prev = {m: {} for m in admis}
     for t in origines:
