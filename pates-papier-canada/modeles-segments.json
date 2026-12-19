@@ -1,0 +1,613 @@
+{
+ "marche": "PAP",
+ "genere_le": "2026-12-19",
+ "methode": "Pour chaque série : diagnostic (fréquence, saison, tendance, volatilité, zéros), modèles admis selon ce profil, concours à origine glissante (mensuel : choix sur 24 origines, test sur 18 ; annuel : choix sur 60 % des origines, test sur le reste). Retenu seulement s'il bat le naïf en test. Erreur pondérée sur le niveau (somme des écarts / somme du réel). Fourchette à 80 % tirée des erreurs passées du modèle retenu.",
+ "segments": [
+  {
+   "segment": "HWK",
+   "nom": "HWK",
+   "verdict": "En recul",
+   "serie_pilote": "exportations_pate_feuillus",
+   "series": [
+    {
+     "frequence": "A",
+     "periodes": "2011 à 2025",
+     "derniere_periode": "2025",
+     "derniere_valeur": 246897836.884,
+     "profil": {
+      "frequence": "annuelle",
+      "n": 15,
+      "part_zeros_pct": 0,
+      "force_saison": null,
+      "force_tendance": 0.68,
+      "volatilite_pct": 24.3,
+      "croissance_recente_pct": -8.2,
+      "regime": "courte"
+     },
+     "admis": [
+      "naif",
+      "derive",
+      "moy",
+      "ses",
+      "holt"
+     ],
+     "ecartes": [
+      {
+       "modele": "saisonnier",
+       "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+       "raison": "série annuelle : pas de saison"
+      },
+      {
+       "modele": "hw",
+       "libelle": "Holt-Winters amorti (niveau + tendance + saison)",
+       "raison": "série annuelle : pas de saison"
+      },
+      {
+       "modele": "theta",
+       "libelle": "Thêta sur série désaisonnalisée",
+       "raison": "série annuelle trop courte pour désaisonnaliser et lisser"
+      },
+      {
+       "modele": "ar",
+       "libelle": "Autorégressif AR(p) sur les variations",
+       "raison": "trop peu de points pour estimer une inertie fiable (60 mois au moins)"
+      },
+      {
+       "modele": "croston",
+       "libelle": "Croston SBA (demande intermittente)",
+       "raison": "aucune période à zéro : la demande n'est pas intermittente"
+      }
+     ],
+     "combinaison_de": [
+      "moy",
+      "derive",
+      "ses"
+     ],
+     "modeles": [
+      {
+       "modele": "naif",
+       "libelle": "Naïf (la prochaine période = la dernière)",
+       "erreur_selection": 25.5,
+       "erreur_validation": 47.1,
+       "par_horizon": [
+        36.7,
+        63.7
+       ]
+      },
+      {
+       "modele": "derive",
+       "libelle": "Dérive (prolonge la pente moyenne de tout l'historique)",
+       "erreur_selection": 24.2,
+       "erreur_validation": 37.8,
+       "par_horizon": [
+        29.9,
+        50.3
+       ]
+      },
+      {
+       "modele": "moy",
+       "libelle": "Moyenne mobile des dernières périodes",
+       "erreur_selection": 23.0,
+       "erreur_validation": 55.7,
+       "par_horizon": [
+        48.8,
+        66.6
+       ]
+      },
+      {
+       "modele": "ses",
+       "libelle": "Lissage exponentiel simple",
+       "erreur_selection": 25.3,
+       "erreur_validation": 56.0,
+       "par_horizon": [
+        45.2,
+        72.9
+       ]
+      },
+      {
+       "modele": "holt",
+       "libelle": "Holt amorti (niveau + tendance qui s'essouffle)",
+       "erreur_selection": 27.1,
+       "erreur_validation": 55.7,
+       "par_horizon": [
+        45.5,
+        71.8
+       ]
+      },
+      {
+       "modele": "combinaison",
+       "libelle": "Combinaison des trois meilleurs modèles",
+       "erreur_selection": 23.5,
+       "erreur_validation": 48.5,
+       "par_horizon": [
+        40.1,
+        61.7
+       ]
+      }
+     ],
+     "gagnant_selection": "moy",
+     "modele_retenu": "naif",
+     "modele_retenu_libelle": "Naïf (la prochaine période = la dernière)",
+     "pourquoi_modele": "référence : tout modèle doit faire mieux que lui pour être retenu",
+     "bat_le_naif": false,
+     "gain_vs_naif_pct": 0,
+     "erreur_validation": 47.1,
+     "erreur_naif": 47.1,
+     "origines": {
+      "selection": 5,
+      "validation": 3
+     },
+     "horizon": 2,
+     "fiabilite": "faible",
+     "previsions": [
+      {
+       "periode": "2026",
+       "horizon": 1,
+       "valeur": 246897836.88,
+       "bas": 183077965.65,
+       "haut": 332964929.13
+      },
+      {
+       "periode": "2027",
+       "horizon": 2,
+       "valeur": 246897836.88,
+       "bas": 149923152.21,
+       "haut": 406598587.07
+      }
+     ],
+     "vs_dernieres_periodes_pct": -4.3,
+     "recent": [
+      {
+       "periode": "2011",
+       "valeur": 727165764.0
+      },
+      {
+       "periode": "2012",
+       "valeur": 560718065.0
+      },
+      {
+       "periode": "2013",
+       "valeur": 610349235.0
+      },
+      {
+       "periode": "2014",
+       "valeur": 561105934.0
+      },
+      {
+       "periode": "2015",
+       "valeur": 556087274.362
+      },
+      {
+       "periode": "2016",
+       "valeur": 498981597.436
+      },
+      {
+       "periode": "2017",
+       "valeur": 607488741.745
+      },
+      {
+       "periode": "2018",
+       "valeur": 628546830.131
+      },
+      {
+       "periode": "2019",
+       "valeur": 526122538.427
+      },
+      {
+       "periode": "2020",
+       "valeur": 371006571.019
+      },
+      {
+       "periode": "2021",
+       "valeur": 436169493.241
+      },
+      {
+       "periode": "2022",
+       "valeur": 545507023.501
+      },
+      {
+       "periode": "2023",
+       "valeur": 298746890.993
+      },
+      {
+       "periode": "2024",
+       "valeur": 268947586.753
+      },
+      {
+       "periode": "2025",
+       "valeur": 246897836.884
+      }
+     ],
+     "concept": "exportations_pate_feuillus",
+     "geo": "CA",
+     "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
+     "unite": "$US",
+     "agence": "ONU Comtrade",
+     "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=124&Partners=0",
+     "lecture": "Série annuelle de 15 ans, courte (tendance 0,68). 5 modèles admis, 5 écartés. Aucun modèle ne bat le naïf en test : on garde le naïf (moyenne mobile des dernières périodes gagnait la sélection mais n'a pas tenu sur les périodes de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+    }
+   ]
+  },
+  {
+   "segment": "TIS",
+   "nom": "TIS",
+   "verdict": "Porteur",
+   "serie_pilote": "seg_produits_hygieniques_en_papier",
+   "series": [
+    {
+     "frequence": "M",
+     "periodes": "2014-11 à 2026-10",
+     "derniere_periode": "2026-10",
+     "derniere_valeur": 336897.0,
+     "profil": {
+      "frequence": "mensuelle",
+      "n": 144,
+      "part_zeros_pct": 0,
+      "force_saison": 0.2,
+      "force_tendance": 0.96,
+      "volatilite_pct": 7.9,
+      "croissance_recente_pct": 2.9,
+      "regime": "tendancielle"
+     },
+     "admis": [
+      "naif",
+      "derive",
+      "moy",
+      "ses",
+      "holt",
+      "theta",
+      "ar"
+     ],
+     "ecartes": [
+      {
+       "modele": "saisonnier",
+       "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+       "raison": "saison trop faible (force 0,20 < 0,30)"
+      },
+      {
+       "modele": "hw",
+       "libelle": "Holt-Winters amorti (niveau + tendance + saison)",
+       "raison": "saison trop faible (force 0,20 < 0,30)"
+      },
+      {
+       "modele": "croston",
+       "libelle": "Croston SBA (demande intermittente)",
+       "raison": "aucune période à zéro : la demande n'est pas intermittente"
+      }
+     ],
+     "combinaison_de": [
+      "ses",
+      "holt",
+      "derive"
+     ],
+     "modeles": [
+      {
+       "modele": "naif",
+       "libelle": "Naïf (la prochaine période = la dernière)",
+       "erreur_selection": 4.5,
+       "erreur_validation": 7.5,
+       "par_horizon": [
+        5.8,
+        5.7,
+        7.2,
+        8.6,
+        8.9,
+        9.9
+       ]
+      },
+      {
+       "modele": "derive",
+       "libelle": "Dérive (prolonge la pente moyenne de tout l'historique)",
+       "erreur_selection": 4.3,
+       "erreur_validation": 7.2,
+       "par_horizon": [
+        5.8,
+        5.5,
+        7.0,
+        7.6,
+        9.2,
+        9.2
+       ]
+      },
+      {
+       "modele": "moy",
+       "libelle": "Moyenne mobile des dernières périodes",
+       "erreur_selection": 4.3,
+       "erreur_validation": 7.5,
+       "par_horizon": [
+        6.1,
+        6.8,
+        7.6,
+        8.2,
+        8.3,
+        8.2
+       ]
+      },
+      {
+       "modele": "ses",
+       "libelle": "Lissage exponentiel simple",
+       "erreur_selection": 4.0,
+       "erreur_validation": 7.4,
+       "par_horizon": [
+        5.2,
+        5.7,
+        7.2,
+        8.7,
+        9.0,
+        9.7
+       ]
+      },
+      {
+       "modele": "holt",
+       "libelle": "Holt amorti (niveau + tendance qui s'essouffle)",
+       "erreur_selection": 4.0,
+       "erreur_validation": 7.3,
+       "par_horizon": [
+        5.2,
+        5.3,
+        6.9,
+        8.5,
+        8.9,
+        10.0
+       ]
+      },
+      {
+       "modele": "theta",
+       "libelle": "Thêta sur série désaisonnalisée",
+       "erreur_selection": 4.6,
+       "erreur_validation": 6.8,
+       "par_horizon": [
+        4.9,
+        5.9,
+        6.6,
+        7.7,
+        8.1,
+        8.4
+       ]
+      },
+      {
+       "modele": "ar",
+       "libelle": "Autorégressif AR(p) sur les variations",
+       "erreur_selection": 4.8,
+       "erreur_validation": 6.8,
+       "par_horizon": [
+        4.9,
+        5.9,
+        6.6,
+        7.8,
+        8.3,
+        8.3
+       ]
+      },
+      {
+       "modele": "combinaison",
+       "libelle": "Combinaison des trois meilleurs modèles",
+       "erreur_selection": 3.9,
+       "erreur_validation": 7.1,
+       "par_horizon": [
+        5.3,
+        5.3,
+        6.7,
+        8.1,
+        8.4,
+        9.7
+       ]
+      }
+     ],
+     "gagnant_selection": "combinaison",
+     "modele_retenu": "combinaison",
+     "modele_retenu_libelle": "Combinaison des trois meilleurs modèles",
+     "pourquoi_modele": "aucun modèle ne domine : leur moyenne réduit le risque de se tromper",
+     "bat_le_naif": true,
+     "gain_vs_naif_pct": 5,
+     "erreur_validation": 7.1,
+     "erreur_naif": 7.5,
+     "origines": {
+      "selection": 24,
+      "validation": 18
+     },
+     "horizon": 6,
+     "fiabilite": "bonne",
+     "previsions": [
+      {
+       "periode": "2026-11",
+       "horizon": 1,
+       "valeur": 338702.58,
+       "bas": 314712.9,
+       "haut": 364520.92
+      },
+      {
+       "periode": "2026-12",
+       "horizon": 2,
+       "valeur": 339617.52,
+       "bas": 314998.41,
+       "haut": 366160.76
+      },
+      {
+       "periode": "2027-01",
+       "horizon": 3,
+       "valeur": 340513.06,
+       "bas": 319681.41,
+       "haut": 362702.18
+      },
+      {
+       "periode": "2027-02",
+       "horizon": 4,
+       "valeur": 341393.43,
+       "bas": 308051.24,
+       "haut": 378344.43
+      },
+      {
+       "periode": "2027-03",
+       "horizon": 5,
+       "valeur": 342262.0,
+       "bas": 316826.5,
+       "haut": 369739.52
+      },
+      {
+       "periode": "2027-04",
+       "horizon": 6,
+       "valeur": 343121.5,
+       "bas": 312526.7,
+       "haut": 376711.38
+      }
+     ],
+     "vs_dernieres_periodes_pct": 1.0,
+     "recent": [
+      {
+       "periode": "2023-11",
+       "valeur": 272094.0
+      },
+      {
+       "periode": "2023-12",
+       "valeur": 255256.0
+      },
+      {
+       "periode": "2024-01",
+       "valeur": 275039.0
+      },
+      {
+       "periode": "2024-02",
+       "valeur": 273281.0
+      },
+      {
+       "periode": "2024-03",
+       "valeur": 270708.0
+      },
+      {
+       "periode": "2024-04",
+       "valeur": 288731.0
+      },
+      {
+       "periode": "2024-05",
+       "valeur": 287560.0
+      },
+      {
+       "periode": "2024-06",
+       "valeur": 267162.0
+      },
+      {
+       "periode": "2024-07",
+       "valeur": 290081.0
+      },
+      {
+       "periode": "2024-08",
+       "valeur": 294648.0
+      },
+      {
+       "periode": "2024-09",
+       "valeur": 282724.0
+      },
+      {
+       "periode": "2024-10",
+       "valeur": 304066.0
+      },
+      {
+       "periode": "2024-11",
+       "valeur": 295484.0
+      },
+      {
+       "periode": "2024-12",
+       "valeur": 292956.0
+      },
+      {
+       "periode": "2025-01",
+       "valeur": 321126.0
+      },
+      {
+       "periode": "2025-02",
+       "valeur": 294779.0
+      },
+      {
+       "periode": "2025-03",
+       "valeur": 316834.0
+      },
+      {
+       "periode": "2025-04",
+       "valeur": 301632.0
+      },
+      {
+       "periode": "2025-05",
+       "valeur": 307331.0
+      },
+      {
+       "periode": "2025-06",
+       "valeur": 302546.0
+      },
+      {
+       "periode": "2025-07",
+       "valeur": 312993.0
+      },
+      {
+       "periode": "2025-08",
+       "valeur": 328798.0
+      },
+      {
+       "periode": "2025-09",
+       "valeur": 325120.0
+      },
+      {
+       "periode": "2025-10",
+       "valeur": 327495.0
+      },
+      {
+       "periode": "2025-11",
+       "valeur": 286079.0
+      },
+      {
+       "periode": "2025-12",
+       "valeur": 270306.0
+      },
+      {
+       "periode": "2026-01",
+       "valeur": 328797.0
+      },
+      {
+       "periode": "2026-02",
+       "valeur": 274859.0
+      },
+      {
+       "periode": "2026-03",
+       "valeur": 310749.0
+      },
+      {
+       "periode": "2026-04",
+       "valeur": 317869.0
+      },
+      {
+       "periode": "2026-05",
+       "valeur": 339139.0
+      },
+      {
+       "periode": "2026-06",
+       "valeur": 325768.0
+      },
+      {
+       "periode": "2026-07",
+       "valeur": 345238.0
+      },
+      {
+       "periode": "2026-08",
+       "valeur": 335873.0
+      },
+      {
+       "periode": "2026-09",
+       "valeur": 342732.0
+      },
+      {
+       "periode": "2026-10",
+       "valeur": 336897.0
+      }
+     ],
+     "concept": "seg_produits_hygieniques_en_papier",
+     "geo": "CA",
+     "libelle": "Produits hygiéniques en papier",
+     "unite": "k$",
+     "agence": "Statistique Canada",
+     "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+     "lecture": "Série mensuelle de 144 mois, tendancielle (saison 0,20, tendance 0,96). 7 modèles admis, 3 écartés. Retenu : combinaison des trois meilleurs modèles (lissage exponentiel simple, holt amorti, dérive), car aucun modèle ne domine : leur moyenne réduit le risque de se tromper. Erreur en test 7,1 % contre 7,5 % pour le naïf (5 % plus précis, 18 origines de test)."
+    }
+   ]
+  }
+ ]
+}

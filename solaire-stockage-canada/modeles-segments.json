@@ -1,0 +1,855 @@
+{
+ "marche": "SOL",
+ "genere_le": "2026-12-19",
+ "methode": "Pour chaque série : diagnostic (fréquence, saison, tendance, volatilité, zéros), modèles admis selon ce profil, concours à origine glissante (mensuel : choix sur 24 origines, test sur 18 ; annuel : choix sur 60 % des origines, test sur le reste). Retenu seulement s'il bat le naïf en test. Erreur pondérée sur le niveau (somme des écarts / somme du réel). Fourchette à 80 % tirée des erreurs passées du modèle retenu.",
+ "segments": [
+  {
+   "segment": "PAN",
+   "nom": "PAN",
+   "verdict": "En recul",
+   "serie_pilote": null,
+   "series": [
+    {
+     "periodes": "2022 à 2025",
+     "profil": {
+      "frequence": "annuelle",
+      "n": 4,
+      "part_zeros_pct": 0,
+      "force_saison": null,
+      "force_tendance": 0.88,
+      "volatilite_pct": 53.0,
+      "croissance_recente_pct": -37.7,
+      "regime": "courte"
+     },
+     "erreur": "4 points seulement : trop court pour tester un modèle. On attend plus d'historique.",
+     "concept": "importations_modules_pv",
+     "geo": "CA",
+     "libelle": "Importations de modules photovoltaïques (SH 854143)",
+     "unite": "$US",
+     "agence": "ONU Comtrade",
+     "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=124&Partners=0",
+     "lecture": "4 points seulement : trop court pour tester un modèle. On attend plus d'historique."
+    }
+   ]
+  },
+  {
+   "segment": "OND",
+   "nom": "OND",
+   "verdict": "Stable",
+   "serie_pilote": "importations_onduleurs",
+   "series": [
+    {
+     "frequence": "A",
+     "periodes": "2011 à 2025",
+     "derniere_periode": "2025",
+     "derniere_valeur": 1981677462.028,
+     "profil": {
+      "frequence": "annuelle",
+      "n": 15,
+      "part_zeros_pct": 0,
+      "force_saison": null,
+      "force_tendance": 0.86,
+      "volatilite_pct": 7.7,
+      "croissance_recente_pct": 2.3,
+      "regime": "courte"
+     },
+     "admis": [
+      "naif",
+      "derive",
+      "moy",
+      "ses",
+      "holt"
+     ],
+     "ecartes": [
+      {
+       "modele": "saisonnier",
+       "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+       "raison": "série annuelle : pas de saison"
+      },
+      {
+       "modele": "hw",
+       "libelle": "Holt-Winters amorti (niveau + tendance + saison)",
+       "raison": "série annuelle : pas de saison"
+      },
+      {
+       "modele": "theta",
+       "libelle": "Thêta sur série désaisonnalisée",
+       "raison": "série annuelle trop courte pour désaisonnaliser et lisser"
+      },
+      {
+       "modele": "ar",
+       "libelle": "Autorégressif AR(p) sur les variations",
+       "raison": "trop peu de points pour estimer une inertie fiable (60 mois au moins)"
+      },
+      {
+       "modele": "croston",
+       "libelle": "Croston SBA (demande intermittente)",
+       "raison": "aucune période à zéro : la demande n'est pas intermittente"
+      }
+     ],
+     "combinaison_de": [
+      "derive",
+      "holt",
+      "ses"
+     ],
+     "modeles": [
+      {
+       "modele": "naif",
+       "libelle": "Naïf (la prochaine période = la dernière)",
+       "erreur_selection": 13.5,
+       "erreur_validation": 3.5,
+       "par_horizon": [
+        3.1,
+        4.1
+       ]
+      },
+      {
+       "modele": "derive",
+       "libelle": "Dérive (prolonge la pente moyenne de tout l'historique)",
+       "erreur_selection": 11.6,
+       "erreur_validation": 3.8,
+       "par_horizon": [
+        3.2,
+        4.8
+       ]
+      },
+      {
+       "modele": "moy",
+       "libelle": "Moyenne mobile des dernières périodes",
+       "erreur_selection": 16.1,
+       "erreur_validation": 12.9,
+       "par_horizon": [
+        11.2,
+        15.5
+       ]
+      },
+      {
+       "modele": "ses",
+       "libelle": "Lissage exponentiel simple",
+       "erreur_selection": 15.2,
+       "erreur_validation": 4.4,
+       "par_horizon": [
+        3.7,
+        5.3
+       ]
+      },
+      {
+       "modele": "holt",
+       "libelle": "Holt amorti (niveau + tendance qui s'essouffle)",
+       "erreur_selection": 13.4,
+       "erreur_validation": 7.1,
+       "par_horizon": [
+        6.0,
+        8.9
+       ]
+      },
+      {
+       "modele": "combinaison",
+       "libelle": "Combinaison des trois meilleurs modèles",
+       "erreur_selection": 13.3,
+       "erreur_validation": 3.5,
+       "par_horizon": [
+        3.6,
+        3.4
+       ]
+      }
+     ],
+     "gagnant_selection": "derive",
+     "modele_retenu": "naif",
+     "modele_retenu_libelle": "Naïf (la prochaine période = la dernière)",
+     "pourquoi_modele": "référence : tout modèle doit faire mieux que lui pour être retenu",
+     "bat_le_naif": false,
+     "gain_vs_naif_pct": 0,
+     "erreur_validation": 3.5,
+     "erreur_naif": 3.5,
+     "origines": {
+      "selection": 5,
+      "validation": 3
+     },
+     "horizon": 2,
+     "fiabilite": "faible",
+     "previsions": [
+      {
+       "periode": "2026",
+       "horizon": 1,
+       "valeur": 1981677462.03,
+       "bas": 1751333066.64,
+       "haut": 2242317945.29
+      },
+      {
+       "periode": "2027",
+       "horizon": 2,
+       "valeur": 1981677462.03,
+       "bas": 1609597810.8,
+       "haut": 2439768206.17
+      }
+     ],
+     "vs_dernieres_periodes_pct": 1.1,
+     "recent": [
+      {
+       "periode": "2011",
+       "valeur": 1125362233.0
+      },
+      {
+       "periode": "2012",
+       "valeur": 1108793031.0
+      },
+      {
+       "periode": "2013",
+       "valeur": 1171245022.0
+      },
+      {
+       "periode": "2014",
+       "valeur": 1256142845.0
+      },
+      {
+       "periode": "2015",
+       "valeur": 1135544904.744
+      },
+      {
+       "periode": "2016",
+       "valeur": 1203266755.49
+      },
+      {
+       "periode": "2017",
+       "valeur": 1201455774.623
+      },
+      {
+       "periode": "2018",
+       "valeur": 1296443860.195
+      },
+      {
+       "periode": "2019",
+       "valeur": 1409542463.335
+      },
+      {
+       "periode": "2020",
+       "valeur": 1303826552.064
+      },
+      {
+       "periode": "2021",
+       "valeur": 1559969645.27
+      },
+      {
+       "periode": "2022",
+       "valeur": 1812759624.201
+      },
+      {
+       "periode": "2023",
+       "valeur": 1943873730.67
+      },
+      {
+       "periode": "2024",
+       "valeur": 1936893878.037
+      },
+      {
+       "periode": "2025",
+       "valeur": 1981677462.028
+      }
+     ],
+     "concept": "importations_onduleurs",
+     "geo": "CA",
+     "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
+     "unite": "$US",
+     "agence": "ONU Comtrade",
+     "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
+     "lecture": "Série annuelle de 15 ans, courte (tendance 0,86). 5 modèles admis, 5 écartés. Aucun modèle ne bat le naïf en test : on garde le naïf (dérive (prolonge la pente moyenne de tout l'historique) gagnait la sélection mais n'a pas tenu sur les périodes de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+    }
+   ]
+  },
+  {
+   "segment": "BAT",
+   "nom": "BAT",
+   "verdict": "Porteur, signal mitigé",
+   "serie_pilote": "seg_batteries_et_piles",
+   "series": [
+    {
+     "frequence": "A",
+     "periodes": "2012 à 2025",
+     "derniere_periode": "2025",
+     "derniere_valeur": 1539873933.224,
+     "profil": {
+      "frequence": "annuelle",
+      "n": 14,
+      "part_zeros_pct": 0,
+      "force_saison": null,
+      "force_tendance": 0.97,
+      "volatilite_pct": 32.4,
+      "croissance_recente_pct": -31.0,
+      "regime": "courte"
+     },
+     "admis": [
+      "naif",
+      "derive",
+      "moy",
+      "ses",
+      "holt"
+     ],
+     "ecartes": [
+      {
+       "modele": "saisonnier",
+       "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+       "raison": "série annuelle : pas de saison"
+      },
+      {
+       "modele": "hw",
+       "libelle": "Holt-Winters amorti (niveau + tendance + saison)",
+       "raison": "série annuelle : pas de saison"
+      },
+      {
+       "modele": "theta",
+       "libelle": "Thêta sur série désaisonnalisée",
+       "raison": "série annuelle trop courte pour désaisonnaliser et lisser"
+      },
+      {
+       "modele": "ar",
+       "libelle": "Autorégressif AR(p) sur les variations",
+       "raison": "trop peu de points pour estimer une inertie fiable (60 mois au moins)"
+      },
+      {
+       "modele": "croston",
+       "libelle": "Croston SBA (demande intermittente)",
+       "raison": "aucune période à zéro : la demande n'est pas intermittente"
+      }
+     ],
+     "combinaison_de": [
+      "derive",
+      "holt",
+      "ses"
+     ],
+     "modeles": [
+      {
+       "modele": "naif",
+       "libelle": "Naïf (la prochaine période = la dernière)",
+       "erreur_selection": 39.4,
+       "erreur_validation": 45.4,
+       "par_horizon": [
+        43.2,
+        48.3
+       ]
+      },
+      {
+       "modele": "derive",
+       "libelle": "Dérive (prolonge la pente moyenne de tout l'historique)",
+       "erreur_selection": 13.4,
+       "erreur_validation": 42.3,
+       "par_horizon": [
+        47.2,
+        35.8
+       ]
+      },
+      {
+       "modele": "moy",
+       "libelle": "Moyenne mobile des dernières périodes",
+       "erreur_selection": 54.9,
+       "erreur_validation": 53.6,
+       "par_horizon": [
+        46.1,
+        63.3
+       ]
+      },
+      {
+       "modele": "ses",
+       "libelle": "Lissage exponentiel simple",
+       "erreur_selection": 41.4,
+       "erreur_validation": 45.3,
+       "par_horizon": [
+        41.6,
+        50.2
+       ]
+      },
+      {
+       "modele": "holt",
+       "libelle": "Holt amorti (niveau + tendance qui s'essouffle)",
+       "erreur_selection": 31.7,
+       "erreur_validation": 42.5,
+       "par_horizon": [
+        50.9,
+        31.6
+       ]
+      },
+      {
+       "modele": "combinaison",
+       "libelle": "Combinaison des trois meilleurs modèles",
+       "erreur_selection": 28.9,
+       "erreur_validation": 39.8,
+       "par_horizon": [
+        46.2,
+        31.4
+       ]
+      }
+     ],
+     "gagnant_selection": "derive",
+     "modele_retenu": "derive",
+     "modele_retenu_libelle": "Dérive (prolonge la pente moyenne de tout l'historique)",
+     "pourquoi_modele": "la série suit une pente régulière depuis longtemps",
+     "bat_le_naif": true,
+     "gain_vs_naif_pct": 7,
+     "erreur_validation": 42.3,
+     "erreur_naif": 45.4,
+     "origines": {
+      "selection": 4,
+      "validation": 3
+     },
+     "horizon": 2,
+     "fiabilite": "faible",
+     "previsions": [
+      {
+       "periode": "2026",
+       "horizon": 1,
+       "valeur": 2015487871.7,
+       "bas": 1434044634.93,
+       "haut": 2832681258.31
+      },
+      {
+       "periode": "2027",
+       "horizon": 2,
+       "valeur": 2638002548.98,
+       "bas": 1964105279.69,
+       "haut": 3543118345.24
+      }
+     ],
+     "vs_dernieres_periodes_pct": 23.3,
+     "recent": [
+      {
+       "periode": "2012",
+       "valeur": 46542519.0
+      },
+      {
+       "periode": "2013",
+       "valeur": 93710963.0
+      },
+      {
+       "periode": "2014",
+       "valeur": 96116708.0
+      },
+      {
+       "periode": "2015",
+       "valeur": 99739431.817
+      },
+      {
+       "periode": "2016",
+       "valeur": 119459898.2
+      },
+      {
+       "periode": "2017",
+       "valeur": 201700926.551
+      },
+      {
+       "periode": "2018",
+       "valeur": 257986911.074
+      },
+      {
+       "periode": "2019",
+       "valeur": 273394775.746
+      },
+      {
+       "periode": "2020",
+       "valeur": 386733480.619
+      },
+      {
+       "periode": "2021",
+       "valeur": 592137641.781
+      },
+      {
+       "periode": "2022",
+       "valeur": 798158617.606
+      },
+      {
+       "periode": "2023",
+       "valeur": 1153708977.321
+      },
+      {
+       "periode": "2024",
+       "valeur": 2233194179.157
+      },
+      {
+       "periode": "2025",
+       "valeur": 1539873933.224
+      }
+     ],
+     "concept": "importations_batteries_lithium",
+     "geo": "CA",
+     "libelle": "Importations de batteries lithium-ion (SH 850760)",
+     "unite": "$US",
+     "agence": "ONU Comtrade",
+     "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124&Partners=0",
+     "lecture": "Série annuelle de 14 ans, courte (tendance 0,97). 5 modèles admis, 5 écartés. Retenu : dérive (prolonge la pente moyenne de tout l'historique), car la série suit une pente régulière depuis longtemps. Erreur en test 42,3 % contre 45,4 % pour le naïf (7 % plus précis, 3 origines de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+    },
+    {
+     "frequence": "M",
+     "periodes": "2014-11 à 2026-10",
+     "derniere_periode": "2026-10",
+     "derniere_valeur": 4574.0,
+     "profil": {
+      "frequence": "mensuelle",
+      "n": 136,
+      "part_zeros_pct": 0,
+      "force_saison": 0.1,
+      "force_tendance": 0.52,
+      "volatilite_pct": 35.4,
+      "croissance_recente_pct": -31.3,
+      "regime": "tendancielle"
+     },
+     "admis": [
+      "naif",
+      "derive",
+      "moy",
+      "ses",
+      "holt",
+      "theta",
+      "ar"
+     ],
+     "ecartes": [
+      {
+       "modele": "saisonnier",
+       "libelle": "Naïf saisonnier (= même mois l'an dernier)",
+       "raison": "saison trop faible (force 0,10 < 0,30)"
+      },
+      {
+       "modele": "hw",
+       "libelle": "Holt-Winters amorti (niveau + tendance + saison)",
+       "raison": "saison trop faible (force 0,10 < 0,30)"
+      },
+      {
+       "modele": "croston",
+       "libelle": "Croston SBA (demande intermittente)",
+       "raison": "aucune période à zéro : la demande n'est pas intermittente"
+      }
+     ],
+     "combinaison_de": [
+      "ses",
+      "moy",
+      "holt"
+     ],
+     "modeles": [
+      {
+       "modele": "naif",
+       "libelle": "Naïf (la prochaine période = la dernière)",
+       "erreur_selection": 16.4,
+       "erreur_validation": 19.1,
+       "par_horizon": [
+        15.0,
+        17.1,
+        19.1,
+        23.7,
+        21.0,
+        20.0
+       ]
+      },
+      {
+       "modele": "derive",
+       "libelle": "Dérive (prolonge la pente moyenne de tout l'historique)",
+       "erreur_selection": 16.7,
+       "erreur_validation": 19.2,
+       "par_horizon": [
+        15.1,
+        17.2,
+        19.3,
+        23.9,
+        21.2,
+        20.0
+       ]
+      },
+      {
+       "modele": "moy",
+       "libelle": "Moyenne mobile des dernières périodes",
+       "erreur_selection": 13.8,
+       "erreur_validation": 16.2,
+       "par_horizon": [
+        15.3,
+        16.8,
+        18.0,
+        16.8,
+        15.0,
+        15.0
+       ]
+      },
+      {
+       "modele": "ses",
+       "libelle": "Lissage exponentiel simple",
+       "erreur_selection": 13.7,
+       "erreur_validation": 16.2,
+       "par_horizon": [
+        13.6,
+        15.6,
+        18.2,
+        18.4,
+        16.1,
+        15.9
+       ]
+      },
+      {
+       "modele": "holt",
+       "libelle": "Holt amorti (niveau + tendance qui s'essouffle)",
+       "erreur_selection": 14.6,
+       "erreur_validation": 17.5,
+       "par_horizon": [
+        13.6,
+        16.1,
+        19.3,
+        21.5,
+        17.8,
+        17.7
+       ]
+      },
+      {
+       "modele": "theta",
+       "libelle": "Thêta sur série désaisonnalisée",
+       "erreur_selection": 16.3,
+       "erreur_validation": 19.5,
+       "par_horizon": [
+        15.6,
+        18.9,
+        21.8,
+        22.1,
+        20.4,
+        19.1
+       ]
+      },
+      {
+       "modele": "ar",
+       "libelle": "Autorégressif AR(p) sur les variations",
+       "erreur_selection": 18.1,
+       "erreur_validation": 20.8,
+       "par_horizon": [
+        14.6,
+        17.3,
+        22.9,
+        25.5,
+        25.4,
+        21.7
+       ]
+      },
+      {
+       "modele": "combinaison",
+       "libelle": "Combinaison des trois meilleurs modèles",
+       "erreur_selection": 13.8,
+       "erreur_validation": 16.4,
+       "par_horizon": [
+        13.9,
+        15.9,
+        18.4,
+        18.7,
+        16.1,
+        16.0
+       ]
+      }
+     ],
+     "gagnant_selection": "ses",
+     "modele_retenu": "ses",
+     "modele_retenu_libelle": "Lissage exponentiel simple",
+     "pourquoi_modele": "le niveau bouge lentement, sans tendance ni saison exploitables",
+     "bat_le_naif": true,
+     "gain_vs_naif_pct": 15,
+     "erreur_validation": 16.2,
+     "erreur_naif": 19.1,
+     "origines": {
+      "selection": 24,
+      "validation": 18
+     },
+     "horizon": 6,
+     "fiabilite": "bonne",
+     "previsions": [
+      {
+       "periode": "2026-11",
+       "horizon": 1,
+       "valeur": 4706.94,
+       "bas": 3758.32,
+       "haut": 5895.01
+      },
+      {
+       "periode": "2026-12",
+       "horizon": 2,
+       "valeur": 4706.94,
+       "bas": 3757.88,
+       "haut": 5895.7
+      },
+      {
+       "periode": "2027-01",
+       "horizon": 3,
+       "valeur": 4706.94,
+       "bas": 3737.73,
+       "haut": 5927.47
+      },
+      {
+       "periode": "2027-02",
+       "horizon": 4,
+       "valeur": 4706.94,
+       "bas": 3679.88,
+       "haut": 6020.66
+      },
+      {
+       "periode": "2027-03",
+       "horizon": 5,
+       "valeur": 4706.94,
+       "bas": 3706.15,
+       "haut": 5977.99
+      },
+      {
+       "periode": "2027-04",
+       "horizon": 6,
+       "valeur": 4706.94,
+       "bas": 3753.77,
+       "haut": 5902.14
+      }
+     ],
+     "vs_dernieres_periodes_pct": -2.3,
+     "recent": [
+      {
+       "periode": "2023-11",
+       "valeur": 5822.0
+      },
+      {
+       "periode": "2023-12",
+       "valeur": 5266.0
+      },
+      {
+       "periode": "2024-01",
+       "valeur": 3970.0
+      },
+      {
+       "periode": "2024-02",
+       "valeur": 4299.0
+      },
+      {
+       "periode": "2024-03",
+       "valeur": 3921.0
+      },
+      {
+       "periode": "2024-04",
+       "valeur": 4578.0
+      },
+      {
+       "periode": "2024-05",
+       "valeur": 5309.0
+      },
+      {
+       "periode": "2024-06",
+       "valeur": 4074.0
+      },
+      {
+       "periode": "2024-07",
+       "valeur": 5655.0
+      },
+      {
+       "periode": "2024-08",
+       "valeur": 5902.0
+      },
+      {
+       "periode": "2024-09",
+       "valeur": 5331.0
+      },
+      {
+       "periode": "2024-10",
+       "valeur": 5251.0
+      },
+      {
+       "periode": "2024-11",
+       "valeur": 5217.0
+      },
+      {
+       "periode": "2024-12",
+       "valeur": 4637.0
+      },
+      {
+       "periode": "2025-01",
+       "valeur": 5336.0
+      },
+      {
+       "periode": "2025-02",
+       "valeur": 4901.0
+      },
+      {
+       "periode": "2025-03",
+       "valeur": 5185.0
+      },
+      {
+       "periode": "2025-04",
+       "valeur": 6402.0
+      },
+      {
+       "periode": "2025-05",
+       "valeur": 6074.0
+      },
+      {
+       "periode": "2025-06",
+       "valeur": 5447.0
+      },
+      {
+       "periode": "2025-07",
+       "valeur": 6965.0
+      },
+      {
+       "periode": "2025-08",
+       "valeur": 6520.0
+      },
+      {
+       "periode": "2025-09",
+       "valeur": 5613.0
+      },
+      {
+       "periode": "2025-10",
+       "valeur": 6661.0
+      },
+      {
+       "periode": "2025-11",
+       "valeur": 5028.0
+      },
+      {
+       "periode": "2025-12",
+       "valeur": 4923.0
+      },
+      {
+       "periode": "2026-01",
+       "valeur": 4554.0
+      },
+      {
+       "periode": "2026-02",
+       "valeur": 5514.0
+      },
+      {
+       "periode": "2026-03",
+       "valeur": 6956.0
+      },
+      {
+       "periode": "2026-04",
+       "valeur": 6088.0
+      },
+      {
+       "periode": "2026-05",
+       "valeur": 6221.0
+      },
+      {
+       "periode": "2026-06",
+       "valeur": 4751.0
+      },
+      {
+       "periode": "2026-07",
+       "valeur": 4225.0
+      },
+      {
+       "periode": "2026-08",
+       "valeur": 5113.0
+      },
+      {
+       "periode": "2026-09",
+       "valeur": 4027.0
+      },
+      {
+       "periode": "2026-10",
+       "valeur": 4574.0
+      }
+     ],
+     "concept": "seg_batteries_et_piles",
+     "geo": "CA",
+     "libelle": "Batteries et piles",
+     "unite": "k$",
+     "agence": "Statistique Canada",
+     "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
+     "lecture": "Série mensuelle de 136 mois, tendancielle (saison 0,10, tendance 0,52). 7 modèles admis, 3 écartés. Retenu : lissage exponentiel simple, car le niveau bouge lentement, sans tendance ni saison exploitables. Erreur en test 16,2 % contre 19,1 % pour le naïf (15 % plus précis, 18 origines de test)."
+    }
+   ]
+  }
+ ]
+}

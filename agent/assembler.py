@@ -61,6 +61,10 @@ for m in marches:
     if os.path.exists(f):
         _radar.append(json.load(open(f)))
 json.dump(_radar, open(OUT + 'radar.json', 'w'), ensure_ascii=False, indent=1)
+# Choix du modèle par segment (lancé à part : python3 -I agent/modele_segment.py, écrit <marché>/modeles-segments.json)
+_mod = [json.load(open(os.path.join(BASE, m['dossier'], 'modeles-segments.json'))) for m in marches
+        if os.path.exists(os.path.join(BASE, m['dossier'], 'modeles-segments.json'))]
+json.dump(_mod, open(OUT + 'modeles.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('precision'), open(OUT + 'precision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('prevision'), open(OUT + 'prevision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)
