@@ -694,7 +694,11 @@
     "bls",
     "eurostat"
    ],
-   "trou": "Délais de livraison : sondages privés seulement"
+   "trou": "Délais de livraison : sondages privés seulement",
+   "mots_veille": [
+    "transformateur",
+    "transformer"
+   ]
   },
   "ENR.DME.*.APP": {
    "nom": "Appareillage",
@@ -712,7 +716,11 @@
     "bls",
     "eurostat"
    ],
-   "trou": "Délais de livraison"
+   "trou": "Délais de livraison",
+   "mots_veille": [
+    "appareillage",
+    "switchgear"
+   ]
   },
   "ENR.DME.CDD.ASI": {
    "nom": "Alimentation sans coupure",
@@ -728,7 +736,11 @@
     "eurostat",
     "bls"
    ],
-   "trou": "Pas de code propre : le SH mêle chargeurs et onduleurs"
+   "trou": "Pas de code propre : le SH mêle chargeurs et onduleurs",
+   "mots_veille": [
+    "alimentation sans coupure",
+    "uninterruptible power"
+   ]
   },
   "ENR.DME.*.CMT": {
    "nom": "Câbles et fils",
@@ -745,7 +757,12 @@
     "bls",
     "bm_prix"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": [
+    "câble électrique",
+    "electrical cable",
+    "wire and cable"
+   ]
   },
   "ENR.DME.COM.ECL": {
    "nom": "Éclairage commercial",
@@ -762,7 +779,11 @@
     "statcan",
     "bls"
    ],
-   "trou": "Rénovations et programmes d'efficacité dispersés"
+   "trou": "Rénovations et programmes d'efficacité dispersés",
+   "mots_veille": [
+    "éclairage",
+    "lighting"
+   ]
   },
   "ENR.DME.*.LUM": {
    "nom": "Luminaires",
@@ -778,7 +799,10 @@
     "comtrade",
     "bls"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": [
+    "luminaire"
+   ]
   },
   "ENR.DME.IND": {
    "nom": "Industriel",
@@ -792,7 +816,8 @@
     "canadabuys",
     "seao"
    ],
-   "trou": "Projets nommés du privé"
+   "trou": "Projets nommés du privé",
+   "mots_veille": []
   },
   "ENR.DME.COM": {
    "nom": "Commercial",
@@ -804,7 +829,8 @@
     "census_us",
     "eurostat"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": []
   },
   "ENR.DME.INS": {
    "nom": "Institutionnel",
@@ -816,7 +842,8 @@
     "canadabuys",
     "seao"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": []
   },
   "ENR.DME.RES": {
    "nom": "Résidentiel",
@@ -830,7 +857,8 @@
     "abs",
     "statsnz"
    ],
-   "trou": "Rénovation : annuel seulement"
+   "trou": "Rénovation : annuel seulement",
+   "mots_veille": []
   },
   "ENR.CVC.*": {
    "nom": "Ensemble du marché CVAC",
@@ -846,7 +874,8 @@
     "copernicus",
     "bls"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": []
   },
   "ENR.CVC.*.CTL": {
    "nom": "Thermostats et contrôles",
@@ -862,7 +891,10 @@
     "statcan",
     "bls"
    ],
-   "trou": "Pas de série canadienne propre"
+   "trou": "Pas de série canadienne propre",
+   "mots_veille": [
+    "thermostat"
+   ]
   },
   "ENR.CVC.RES.CET": {
    "nom": "Chauffe-eau",
@@ -874,7 +906,11 @@
    "sources": [
     "comtrade"
    ],
-   "trou": "Livraisons canadiennes : association privée"
+   "trou": "Livraisons canadiennes : association privée",
+   "mots_veille": [
+    "chauffe-eau",
+    "water heater"
+   ]
   },
   "ENR.CVC.RES.MSP": {
    "nom": "Thermopompes résidentielles et mini-splits",
@@ -891,7 +927,11 @@
     "eurostat",
     "bls"
    ],
-   "trou": "TROU : livraisons canadiennes (association privée)"
+   "trou": "TROU : livraisons canadiennes (association privée)",
+   "mots_veille": [
+    "thermopompe",
+    "heat pump"
+   ]
   },
   "ENR.CVC.COM.TPC": {
    "nom": "Thermopompes commerciales",
@@ -907,7 +947,11 @@
     "statcan",
     "bls"
    ],
-   "trou": "TROU : livraisons canadiennes"
+   "trou": "TROU : livraisons canadiennes",
+   "mots_veille": [
+    "thermopompe",
+    "heat pump"
+   ]
   },
   "ENR.CVC.RES.FRN": {
    "nom": "Fournaises",
@@ -919,7 +963,11 @@
    "sources": [
     "bls"
    ],
-   "trou": "TROU : livraisons canadiennes"
+   "trou": "TROU : livraisons canadiennes",
+   "mots_veille": [
+    "fournaise",
+    "furnace"
+   ]
   },
   "ENR.CVC.*.RSI": {
    "nom": "Chauffage électrique (plinthes, convecteurs)",
@@ -935,7 +983,11 @@
     "schl",
     "bls"
    ],
-   "trou": "Ventes canadiennes par produit"
+   "trou": "Ventes canadiennes par produit",
+   "mots_veille": [
+    "chauffage électrique",
+    "electric heating"
+   ]
   },
   "ENR.SOL.*.PAN": {
    "nom": "Panneaux",
@@ -953,7 +1005,12 @@
     "gem",
     "bls"
    ],
-   "trou": "Prix des modules : sources privées"
+   "trou": "Prix des modules : sources privées",
+   "mots_veille": [
+    "photovoltaïque",
+    "photovoltaic",
+    "solar"
+   ]
   },
   "ENR.SOL.*.OND": {
    "nom": "Onduleurs",
@@ -965,7 +1022,11 @@
    "sources": [
     "comtrade"
    ],
-   "trou": "Pas de code propre"
+   "trou": "Pas de code propre",
+   "mots_veille": [
+    "onduleur",
+    "inverter"
+   ]
   },
   "ENR.SOL.*.BAT": {
    "nom": "Batteries",
@@ -981,7 +1042,12 @@
     "eia",
     "bls"
    ],
-   "trou": "Stockage installé au Canada : association privée"
+   "trou": "Stockage installé au Canada : association privée",
+   "mots_veille": [
+    "stockage d'énergie",
+    "energy storage",
+    "battery"
+   ]
   },
   "ENR.SOL.RES": {
    "nom": "Résidentiel",
@@ -992,7 +1058,11 @@
     "eia",
     "abs"
    ],
-   "trou": "Installations canadiennes : pas de série publique"
+   "trou": "Installations canadiennes : pas de série publique",
+   "mots_veille": [
+    "solaire",
+    "solar"
+   ]
   },
   "ENR.SOL.COM": {
    "nom": "Commercial",
@@ -1002,7 +1072,11 @@
    "sources": [
     "eia"
    ],
-   "trou": "TROU au Canada"
+   "trou": "TROU au Canada",
+   "mots_veille": [
+    "solaire",
+    "solar"
+   ]
   },
   "ENR.SOL.IND": {
    "nom": "Industriel",
@@ -1010,7 +1084,11 @@
    "sh": [],
    "bls": [],
    "sources": [],
-   "trou": "TROU partout"
+   "trou": "TROU partout",
+   "mots_veille": [
+    "solaire",
+    "solar"
+   ]
   },
   "ENR.SOL.SPU": {
    "nom": "Grands parcs",
@@ -1025,7 +1103,11 @@
     "canadabuys",
     "cer"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": [
+    "solaire",
+    "solar"
+   ]
   },
   "FOR.PAP.EMB": {
    "nom": "Emballage",
@@ -1043,7 +1125,12 @@
     "eurostat",
     "bls"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": [
+    "carton",
+    "paperboard",
+    "packaging"
+   ]
   },
   "FOR.PAP.HYG": {
    "nom": "Papiers hygiéniques",
@@ -1060,7 +1147,11 @@
     "faostat",
     "bls"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": [
+    "papier hygiénique",
+    "tissue"
+   ]
   },
   "FOR.PAP.IMP": {
    "nom": "Papiers d'impression",
@@ -1077,7 +1168,11 @@
     "faostat",
     "bls"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": [
+    "papier journal",
+    "newsprint"
+   ]
   },
   "FOR.PAP.EXP": {
    "nom": "Pâte d'exportation",
@@ -1094,7 +1189,11 @@
     "statcan",
     "bls"
    ],
-   "trou": "TROU : prix de la pâte (indices privés) ; BLS en substitut"
+   "trou": "TROU : prix de la pâte (indices privés) ; BLS en substitut",
+   "mots_veille": [
+    "pâte",
+    "pulp"
+   ]
   },
   "FOR.PAP.*.HWK": {
    "nom": "Pâte de feuillus",
@@ -1110,7 +1209,11 @@
     "faostat",
     "bls"
    ],
-   "trou": "TROU : prix"
+   "trou": "TROU : prix",
+   "mots_veille": [
+    "pâte",
+    "pulp"
+   ]
   },
   "FOR.PAP.EMB.TRA": {
    "nom": "Transformation (boîtes, contenants)",
@@ -1127,7 +1230,11 @@
     "eurostat",
     "bls"
    ],
-   "trou": null
+   "trou": null,
+   "mots_veille": [
+    "carton ondulé",
+    "corrugated"
+   ]
   },
   "ENR.CDD.*.TRF": {
    "nom": "Transformateurs pour centres de données",
@@ -1143,7 +1250,11 @@
     "comtrade",
     "bls"
    ],
-   "trou": "Part qui va aux centres de données"
+   "trou": "Part qui va aux centres de données",
+   "mots_veille": [
+    "centre de données",
+    "data centre"
+   ]
   },
   "ENR.CDD.*.ASI": {
    "nom": "Alimentation sans coupure",
@@ -1158,7 +1269,11 @@
     "comtrade",
     "bls"
    ],
-   "trou": "Part qui va aux centres de données"
+   "trou": "Part qui va aux centres de données",
+   "mots_veille": [
+    "centre de données",
+    "data centre"
+   ]
   },
   "ENR.CDD.*.GEN": {
    "nom": "Génératrices",
@@ -1173,7 +1288,11 @@
     "comtrade",
     "bls"
    ],
-   "trou": "Part qui va aux centres de données"
+   "trou": "Part qui va aux centres de données",
+   "mots_veille": [
+    "génératrice",
+    "generator"
+   ]
   },
   "ENR.CDD.IAC.LIQ": {
    "nom": "Refroidissement liquide",
@@ -1181,7 +1300,11 @@
    "sh": [],
    "bls": [],
    "sources": [],
-   "trou": "TROU partout"
+   "trou": "TROU partout",
+   "mots_veille": [
+    "refroidissement liquide",
+    "liquid cooling"
+   ]
   },
   "ENR.CDD.*.REF": {
    "nom": "Refroidissement",
@@ -1197,7 +1320,11 @@
     "eurostat",
     "bls"
    ],
-   "trou": "Pas de code propre"
+   "trou": "Pas de code propre",
+   "mots_veille": [
+    "refroidissement",
+    "cooling"
+   ]
   },
   "ENR.CDD.HYP": {
    "nom": "Hyperscale",
@@ -1211,7 +1338,11 @@
     "eia",
     "canadabuys"
    ],
-   "trou": "TROU : MW par site au Canada"
+   "trou": "TROU : MW par site au Canada",
+   "mots_veille": [
+    "centre de données",
+    "data centre"
+   ]
   },
   "ENR.CDD.IAC": {
    "nom": "Campus IA",
@@ -1225,7 +1356,11 @@
     "eia",
     "seao"
    ],
-   "trou": "TROU : MW par site"
+   "trou": "TROU : MW par site",
+   "mots_veille": [
+    "centre de données",
+    "data centre"
+   ]
   },
   "ENR.CDD.COL": {
    "nom": "Colocation",
@@ -1236,7 +1371,11 @@
     "census_us",
     "eia"
    ],
-   "trou": "TROU : MW par site"
+   "trou": "TROU : MW par site",
+   "mots_veille": [
+    "centre de données",
+    "data centre"
+   ]
   }
  }
 }

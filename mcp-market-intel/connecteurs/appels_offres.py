@@ -6,7 +6,7 @@ qui achète quoi, où et pour quand.
                trouvés par l'API du catalogue Données Québec.
 spec (pour une série) = {"source": "canadabuys" | "seao", "mots": ["transformateur", "transformer"]}
 La série compte, par mois, les avis publiés dont le titre ou la description contient un des mots."""
-import csv, io, unicodedata
+import csv, io, re, unicodedata
 from ._http import appel
 ID, NOM, HOTE = "appels_offres", "CanadaBuys et SEAO (appels d'offres publics)", "canadabuys.canada.ca, www.donneesquebec.ca"
 CB = "https://canadabuys.canada.ca/opendata/pub/"
@@ -57,8 +57,9 @@ def _seao(url):
 
 
 def _filtre(avis, mots):
-    m = [_plat(x) for x in (mots if isinstance(mots, list) else mots.split(","))]
-    return [a for a in avis if any(x.strip() and x.strip() in _plat(a.get("_texte") or a["titre"] + " " + a["description"]) for x in m)]
+    """Un mot compte s'il commence un mot du texte (« thermopompe » trouve « thermopompes », pas « retransformer »)."""
+    m = [re.compile(r"\b" + re.escape(_plat(x).strip())) for x in (mots if isinstance(mots, list) else mots.split(",")) if x.strip()]
+    return [a for a in avis if any(r.search(_plat(a.get("_texte") or a["titre"] + " " + a["description"])) for r in m)]
 
 
 def avis(mots, source="canadabuys", n=20):
@@ -105,5 +106,10 @@ def serie(spec, code_geo, n):
     for a in _filtre(lignes, spec["mots"]):
         if a["publication"]:
             mois[a["publication"][:7]] = mois.get(a["publication"][:7], 0) + 1
+    if mois:                             # un mois sans avis compte zéro, pour ne pas fausser la tendance
+        a, m = map(int, min(mois).split("-"))
+        while f"{a}-{m:02d}" < max(mois):
+            mois.setdefault(f"{a}-{m:02d}", 0)
+            a, m = (a + 1, 1) if m == 12 else (a, m + 1)
     pts = [{"periode": k, "valeur": v} for k, v in sorted(mois.items())][-int(n):]
     return {"points": pts, "ref": f'{spec.get("source", "canadabuys")}:{"|".join(spec["mots"])}', "url": url} if pts else None

@@ -144,20 +144,31 @@ def _texte(url):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)).strip()
 
 
+def _plat(t):
+    import unicodedata
+    return unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+
+
 def _decouvrir(cat, mots_par_segment):
-    """Cherche dans les catalogues ouverts des jeux qui ne sont pas encore dans le catalogue, avec leur licence."""
+    """Cherche dans les catalogues ouverts des jeux qui ne sont pas encore dans le catalogue, avec leur licence.
+    Un jeu n'est retenu que si un des mots de veille du segment est dans son titre (évite les faux positifs)."""
     connus = {s.get("url_licence") for s in cat["sources"].values()} | set(cat.get("decouvertes", {}))
     trouves = {}
+    deja_vus = set()
     for seg, mots in mots_par_segment.items():
+        requete = " OR ".join(f'"{m}"' for m in mots)
         for nom, api in CATALOGUES_OUVERTS.items():
+            if (nom, requete) in deja_vus:
+                continue
+            deja_vus.add((nom, requete))
             try:
-                rep = json.loads(_texte_brut(api + "?" + urllib.parse.urlencode({"q": mots, "rows": 10})))
+                rep = json.loads(_texte_brut(api + "?" + urllib.parse.urlencode({"q": requete, "rows": 20})))
             except Exception as e:
                 trouves.setdefault("_erreurs", []).append(f"{nom} : {type(e).__name__}")
                 continue
             for p in rep.get("result", {}).get("results", []):
                 cle = f'{nom}:{p.get("name")}'
-                if cle in connus or cle in trouves:
+                if cle in connus or cle in trouves or not any(_plat(m) in _plat(p.get("title")) for m in mots):
                     continue
                 lic = (p.get("license_id") or "").lower()
                 trouves[cle] = {"titre": p.get("title"), "catalogue": nom, "licence": p.get("license_title") or lic,
@@ -197,7 +208,7 @@ def veille(ecrire: bool = False) -> dict:
         if i in etat and etat[i] != h:
             changees.append({"id": i, "url": s["url_licence"], "revente_actuelle": s["revente"],
                              "a_faire": "relire la licence : la page a changé depuis la dernière veille"})
-    mots = {code: g["nom"] for code, g in cat["segments"].items() if g["sh"] or g["trou"]}
+    mots = {code: g["mots_veille"] for code, g in cat["segments"].items() if g.get("mots_veille")}
     decouvertes = _decouvrir(cat, mots)
     erreurs = decouvertes.pop("_erreurs", [])
     res = {"date": aujourd_hui.isoformat(), "licences_changees": changees, "licences_injoignables": injoignables,
