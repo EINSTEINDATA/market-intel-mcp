@@ -51,11 +51,11 @@ def _annee(m49, sh, flux, an, partenaire="0"):
     return appel(q).get("data") or []
 
 def serie(spec, code_geo, n):
-    """spec = {"sh": "4703", "flux": "X"} ; une valeur annuelle (USD) par année, vers le monde entier."""
+    """spec = {"sh": "4703", "flux": "X"} ; une valeur annuelle (USD) par année, vers le monde entier (15 ans au plus)."""
     m49, sh, flux = code_m49(code_geo), spec["sh"], spec.get("flux", "X")
     an = datetime.date.today().year - 1
     pts, vides = [], 0
-    while len(pts) < min(int(n), 6) and vides < 2 and an > 2000:
+    while len(pts) < min(int(n), 15) and vides < 2 and an > 2000:
         d = [r for r in _annee(m49, sh, flux, an) if r.get("motCode") in (0, None) and r.get("customsCode") in ("C00", None)]
         if d:
             pts.append({"periode": str(an), "valeur": float(d[0]["primaryValue"])})
