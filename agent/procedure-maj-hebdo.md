@@ -48,6 +48,8 @@ Après l'étape 5b (séries publiées) et avant l'assembleur : `python3 -I agent
 ## Prévision à l'article (marchés qui ont `ventes-articles/config.json`, aujourd'hui CVC)
 Après `prevision.py` et avant l'assembleur : `python3 -I agent/prevision_articles.py CVC`. Il lit `ventes-articles/prive/` (export ERP réel : `ventes.csv` + `catalogue.csv`, ignoré par git) ou, à défaut, `exemple/` (fictif, régénéré par `agent/exemple_ventes_articles.py`). Il utilise `historique-long.json` pour la tendance publique de chaque famille (`moteurs_familles` dans config.json). Avec des données réelles, l'assembleur écrit `_dashboard/articles-prive.json` (ignoré par git) : ne jamais copier ces chiffres dans un fichier publié. Si les en-têtes de l'ERP diffèrent, les indiquer dans `colonnes` de config.json. Dans le compte rendu : articles à commander, surstocks, et les familles dont la prévision s'écarte de la tendance publique.
 
+Après `prevision.py` et avant l'assembleur : `MI_BASE=$PWD/ python3 -I agent/modele_segment.py --collecter` (recharge les séries de chaque segment de `segments_porteurs` dans `<dossier>/historique-segments.json` : 12 ans mensuels, 15 ans annuels pour Comtrade ; ~6 min à cause du débit de Comtrade, qui peut renvoyer 429 : relancer, il complète). Sans `--collecter`, il réutilise l'historique gardé (~40 s pour tous les marchés). Réglages facultatifs dans la fiche : `modelisation` (`horizon_mois`, `horizon_ans`, `origines_test`, `origines_selection`, `niveau_fourchette`, `geo`). Dans le compte rendu : les segments dont le modèle retenu a changé et ceux où plus aucun modèle ne bat le naïf.
+
 ## Règles
 - Chaque chiffre a une URL source. Aucune estimation présentée comme un fait.
 - Ne pas modifier la structure (niveaux, codes) sans l'accord de JAY.

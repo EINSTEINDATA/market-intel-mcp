@@ -206,7 +206,7 @@ footer{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding:0 max(
 const SH={CVC:'Chauffage et CVAC',DME:'Distribution électrique',CDD:'Centres de données',SOL:'Solaire et stockage',PAP:'Pâtes et papier'};
 const MK0={CVC:'#22e1ff',DME:'#9dff3a',CDD:'#a78bfa',SOL:'#ffd23f',PAP:'#ff6bd6'},PAL=['#22e1ff','#9dff3a','#ffd23f','#ff6bd6','#a78bfa','#ff9f43','#2ee6a8'];
 let MK={};
-const TABS=[['apercu','Aperçu','comprendre'],['segments','Segments','comprendre'],['series','Séries officielles','comprendre'],['signaux','Signaux','comprendre'],['acteurs','Acteurs','comprendre'],['pistes','Pistes d’action','agir'],['prix','Prix','agir'],['prevision','Prévision','prevoir'],['articles','Articles','prevoir'],['fiabilite','Fiabilité','prevoir'],['formation','Formation','apprendre']];
+const TABS=[['apercu','Aperçu','comprendre'],['segments','Segments','comprendre'],['series','Séries officielles','comprendre'],['signaux','Signaux','comprendre'],['acteurs','Acteurs','comprendre'],['pistes','Pistes d’action','agir'],['prix','Prix','agir'],['prevision','Prévision','prevoir'],['modeles','Modèles par segment','prevoir'],['articles','Articles','prevoir'],['fiabilite','Fiabilité','prevoir'],['formation','Formation','apprendre']];
 const GR=[['comprendre','Comprendre','<path d="M3 12h4l3-8 4 16 3-8h4"/>'],['agir','Agir','<path d="M12 2 4 14h7l-1 8 8-12h-7z"/>'],['prevoir','Prévoir','<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>'],['apprendre','Apprendre','<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>']];
 const grp=t=>(TABS.find(x=>x[0]===t)||[])[2]||'comprendre';
 const GEO={CA:'Canada','CA-QC':'Québec','CA-ON':'Ontario','CA-BC':'Colombie-Britannique','CA-AB':'Alberta','CA-QC-MTL':'Montréal','CA-QC-QUE':'Québec (RMR)','CA-ON-TOR':'Toronto',US:'États-Unis',FR:'France',DE:'Allemagne',ES:'Espagne',FI:'Finlande',SE:'Suède'};
@@ -578,7 +578,238 @@ function fiabilite(){
   (mo.length?'<section class="card" style="margin-top:14px"><h2>Moteur de prévision vs naïf</h2><p class="sub">Test rétrospectif sur 18 mois jamais vus au moment de choisir le modèle, horizons 1 à 6 mois. Détail dans l’onglet Prévision.</p><div class="scroll"><table class="stack"><thead><tr><th>Série</th><th>Géo</th><th>Modèle retenu</th><th>Erreur moyenne</th><th>Naïf</th><th>Gain</th><th>Fourchette tenue</th></tr></thead><tbody>'+
   mo.map(r=>'<tr><td>'+E(r.libelle)+'</td><td>'+E(GEO[r.geo]||r.geo)+'</td><td>'+E(r.modele)+'</td><td>'+nf(1).format(r.erreur_moy)+' %</td><td>'+nf(1).format(r.erreur_naif)+' %</td><td class="'+(r.bat_le_naif?'up':'dn')+'">'+(r.bat_le_naif?r.gain_vs_naif_pct+' %':'aucun')+'</td><td class="'+(r.couverture>=70&&r.couverture<=92?'up':'dn')+'">'+E(r.couverture)+' %</td></tr>').join('')+'</tbody></table></div></section>':'');
 }
-const V={apercu,segments,series,signaux,acteurs,pistes,prix,prevision,articles,formation,fiabilite};
+/* Moteur de choix de modèle, version navigateur (même logique que agent/modele_segment.py). Les données déposées restent sur le poste. */
+const ME=(()=>{
+const mean=a=>a.length?a.reduce((s,x)=>s+x,0)/a.length:0,vr=a=>{const m=mean(a);return a.length?a.reduce((s,x)=>s+(x-m)**2,0)/a.length:0};
+const q=(a,p)=>{const s=a.slice().sort((x,y)=>x-y);if(!s.length)return 0;const k=(s.length-1)*p,i=Math.floor(k);return i+1>=s.length?s[i]:s[i]+(s[i+1]-s[i])*(k-i)};
+const slope=y=>{const n=y.length,tm=(n-1)/2,m=mean(y);let a=0,d=0;y.forEach((v,t)=>{a+=(t-tm)*(v-m);d+=(t-tm)**2});return d?a/d:0};
+const LIB={naif:'Naïf',saisonnier:'Naïf saisonnier',derive:'Dérive',moy:'Moyenne mobile',ses:'Lissage exponentiel simple',holt:'Holt amorti',hw:'Holt-Winters amorti',theta:'Thêta désaisonnalisé',croston:'Croston SBA',combinaison:'Combinaison des 3 meilleurs'};
+function dec(y,m=12){const n=y.length,T=Array(n).fill(null);for(let t=m/2;t<n-m/2;t++){const w=y.slice(t-m/2,t+m/2+1);T[t]=(w.slice(1,-1).reduce((s,x)=>s+x,0)+(w[0]+w[w.length-1])/2)/m}
+  const e=Array.from({length:m},()=>[]);for(let t=0;t<n;t++)if(T[t]!=null)e[t%m].push(y[t]-T[t]);let idx=e.map(mean);const c=mean(idx);idx=idx.map(i=>i-c);return{T,idx}}
+function profil(y,M,z){const n=y.length,p={n,zeros:Math.round(z*100),fs:null,ft:0};
+  if(M&&n>=36){const{T,idx}=dec(y),ok=[...y.keys()].filter(t=>T[t]!=null),R=ok.map(t=>y[t]-T[t]-idx[t%12]),r=vr(R),sr=vr(ok.map((t,i)=>idx[t%12]+R[i])),tr=vr(ok.map((t,i)=>T[t]+R[i]));p.fs=sr?Math.max(0,1-r/sr):0;p.ft=tr?Math.max(0,1-r/tr):0}
+  else{const b=slope(y),m=mean(y),v=vr(y);p.ft=v?Math.max(0,1-vr(y.map((x,t)=>m+b*(t-(n-1)/2)-x))/v):0}
+  p.regime=z>=.3?'intermittente':(!M||n<36)?'courte':(p.fs>=.5&&p.ft>=.5)?'saisonnière avec tendance':p.fs>=.5?'saisonnière':p.ft>=.5?'tendancielle':'bruitée';return p}
+function admis(p,M){const a=['naif'],x=[],f=v=>v.toFixed(2).replace('.',','),R=(m,ok,why)=>ok?a.push(m):x.push({m,why});
+  if(p.regime==='intermittente'){a.push('croston','moy');['saisonnier','derive','ses','holt','hw','theta'].forEach(m=>x.push({m,why:p.zeros+' % de périodes à zéro'}));return{a,x}}
+  const n=p.n,fs=p.fs||0,ft=p.ft;
+  R('saisonnier',M&&n>=24&&fs>=.3,!M?'pas de saison en annuel':n<24?'moins de 24 mois':'saison faible ('+f(fs)+')');
+  R('derive',ft>=.3,'pas de pente régulière ('+f(ft)+')');a.push('moy');
+  R('ses',n>=8,'moins de 8 points');R('holt',n>=8&&ft>=.2,n<8?'moins de 8 points':'tendance faible ('+f(ft)+')');
+  R('hw',M&&n>=66&&fs>=.3,n<66?'il faut 5 ans et demi d’historique (4 ans pour l’estimer + 18 mois de test)':'saison faible ('+f(fs)+')');R('theta',M&&n>=54,'il faut 4 ans et demi d’historique (3 ans + 18 mois de test)');
+  x.push({m:'croston',why:'aucune période à zéro'});return{a,x}}
+const sesF=(x,a)=>{let l=x[0],s=0;for(let i=1;i<x.length;i++){s+=(x[i]-l)**2;l+=a*(x[i]-l)}return[l,s]};
+const ses=(x,H)=>{let b=null;for(const a of[.1,.2,.3,.5,.7,.9]){const r=sesF(x,a);if(!b||r[1]<b[1])b=r}return Array(H).fill(b[0])};
+const holtF=(x,a,b,ph)=>{let l=x[0],tr=x[1]-x[0],s=0;for(let i=1;i<x.length;i++){const f=l+ph*tr;s+=(x[i]-f)**2;const ln=a*x[i]+(1-a)*f;tr=b*(ln-l)+(1-b)*ph*tr;l=ln}return[l,tr,s]};
+function holt(x,H){let B=null,g;for(const a of[.2,.4,.7,.9])for(const b of[.05,.15,.3])for(const p of[.8,.9,.98]){const r=holtF(x,a,b,p);if(!B||r[2]<B[2]){B=r;g=p}}
+  return Array.from({length:H},(_,h)=>{let s=0;for(let i=1;i<=h+1;i++)s+=g**i;return B[0]+B[1]*s})}
+function hwF(x,a,b,g,ph){const m=12;let l=mean(x.slice(0,m)),tr=(mean(x.slice(m,2*m))-l)/m,s=x.slice(0,m).map(v=>v-l),e=0;
+  for(let t=m;t<x.length;t++){const f=l+ph*tr+s[t%m];e+=(x[t]-f)**2;const ln=a*(x[t]-s[t%m])+(1-a)*(l+ph*tr);tr=b*(ln-l)+(1-b)*ph*tr;s[t%m]=g*(x[t]-ln)+(1-g)*s[t%m];l=ln}return{l,tr,s,e,ph}}
+function hw(x,H){let B=null;for(const a of[.2,.5,.8])for(const b of[.02,.1])for(const g of[.05,.2])for(const p of[.9,.98]){const r=hwF(x,a,b,g,p);if(!B||r.e<B.e)B=r}
+  const n=x.length;return Array.from({length:H},(_,h)=>{let s=0;for(let i=1;i<=h+1;i++)s+=B.ph**i;return B.l+B.tr*s+B.s[(n+h)%12]})}
+function theta(x,H){const{idx}=dec(x),n=x.length,sa=x.map((v,t)=>v-idx[t%12]),b0=ses(sa,1)[0],b=slope(sa);return Array.from({length:H},(_,h)=>b0+.5*b*(h+1)+idx[(n+h)%12])}
+function croston(x,H){let z=null,p=null,k=1;const a=.1;for(const v of x){if(v>0){z=z==null?v:z+a*(v-z);p=p==null?k:p+a*(k-p);k=1}else k++}return Array(H).fill(z==null?0:(1-a/2)*z/p)}
+function prev(m,x,H,M){const n=x.length;
+  if(m==='naif')return Array(H).fill(x[n-1]);if(m==='saisonnier')return Array.from({length:H},(_,h)=>x[n-12+h%12]);
+  if(m==='derive'){const b=(x[n-1]-x[0])/(n-1);return Array.from({length:H},(_,h)=>x[n-1]+b*(h+1))}
+  if(m==='moy')return Array(H).fill(mean(x.slice(-(M?6:3))));if(m==='ses')return ses(x,H);if(m==='holt')return holt(x,H);
+  if(m==='hw')return hw(x,H);if(m==='theta')return theta(x,H);if(m==='croston')return croston(x,H)}
+/* vals : valeurs (>=0) ; M : mensuel ? ; renvoie le profil, les modèles admis/écartés, le concours, le modèle retenu et la prévision */
+function choisir(vals,M=true,H=M?6:2){
+  const n=vals.length,z=vals.filter(v=>v<=0).length/n,lg=z===0,y=lg?vals.map(Math.log):vals.slice(),lv=lg?Math.exp:v=>v,p=profil(y,M,z);
+  if(n<(M?18:6))return{profil:p,erreur:n+' périodes seulement : il en faut au moins '+(M?18:6)+' pour tester un modèle.'};
+  let{a,x}=admis(p,M);const mini=M?(a.includes('hw')?48:a.includes('theta')?36:12):6,O=M?42:n-1-mini;
+  const org=[];for(let t=Math.max(mini,n-1-O);t<n-1;t++)org.push(t);const S=Math.min(M?Math.min(24,Math.round(org.length*.6)):Math.max(2,Math.round(org.length*.6)),Math.max(1,org.length-2));
+  const sel=new Set(org.slice(0,S)),val=new Set(org.slice(S)),P={};a.forEach(m=>P[m]=new Map());
+  for(const t of org){const xs=y.slice(0,t+1);for(const m of a){const f=prev(m,xs,H,M);for(let h=1;h<=H;h++)if(t+h<n)P[m].set(t+'|'+h,f[h-1])}}
+  const sc=(m,O)=>{let u=0,d=0;for(const[k,f]of P[m]){const[t,h]=k.split('|').map(Number);if(O.has(t)){u+=Math.abs(lv(y[t+h])-lv(f));d+=Math.abs(lv(y[t+h]))}}return d?u/d*100:null};
+  const ss={};a.forEach(m=>ss[m]=sc(m,sel));const tops=a.filter(m=>m!=='naif').sort((u,v)=>ss[u]-ss[v]).slice(0,3);
+  if(tops.length>=2){P.combinaison=new Map();for(const k of P.naif.keys())P.combinaison.set(k,mean(tops.map(m=>P[m].get(k))));a=a.concat('combinaison');ss.combinaison=sc('combinaison',sel)}
+  const tab=a.map(m=>({m,lib:LIB[m],sel:ss[m],val:sc(m,val)})),T=Object.fromEntries(tab.map(r=>[r.m,r]));
+  const g=a.reduce((b,m)=>T[m].sel<T[b].sel?m:b,'naif'),bat=g!=='naif'&&T[g].val<T.naif.val,ret=bat?g:(p.regime==='intermittente'?'croston':'naif');/* en intermittent, le naïf prévoit souvent zéro : on garde la moyenne de Croston */
+  const f=ret==='combinaison'?tops.map(m=>prev(m,y,H,M)).reduce((s,r)=>s.map((v,i)=>v+r[i]/tops.length),Array(H).fill(0)):prev(ret,y,H,M);
+  const out=f.map((v,i)=>{const e=[];for(const[k,w]of P[ret]){const[t,h]=k.split('|').map(Number);if(h===i+1)e.push(Math.abs(y[t+h]-w))}const qq=q(e,.8);
+    return lg?{v:lv(v),b:lv(v-qq),h:lv(v+qq)}:{v,b:Math.max(0,v-qq),h:v+qq}});
+  const cov=(()=>{let n2=0,ins=0;for(const[k,w]of P[ret]){const[t,h]=k.split('|').map(Number);if(!val.has(t))continue;const kn=[];for(const[k2,w2]of P[ret]){const[t2,h2]=k2.split('|').map(Number);if(h2===h&&t2+h2<=t)kn.push(Math.abs(y[t2+h2]-w2))}if(kn.length>=8){n2++;ins+=Math.abs(y[t+h]-w)<=q(kn,.8)}}return n2?{pct:Math.round(ins/n2*100),n:n2}:null})();
+  const trim=m=>{if(!M||H<3)return null;let u=0,d=0;for(const t of val){if(t+3>=n)continue;let r=0,f=0;for(let h=1;h<=3;h++){r+=lv(y[t+h]);f+=lv(P[m].get(t+'|'+h))}u+=Math.abs(r-f);d+=Math.abs(r)}return d?u/d*100:null};
+  const bt=new Map();for(const[k,w]of P[ret]){const t=+k.split('|')[0];if(val.has(t))bt.set(k,lv(w))}
+  return{profil:p,admis:a.filter(m=>m!=='combinaison'),ecartes:x.map(e=>({...e,lib:LIB[e.m]})),tab,gagnant:g,retenu:ret,lib:LIB[ret],bat,
+    gain:T.naif.val&&bat?Math.round((1-T[ret].val/T.naif.val)*100):null,err:T[ret].val,errNaif:T.naif.val,tests:val.size,tops,prev:out,cov,trim:trim(ret),trimNaif:trim('naif'),bt}}
+return{choisir,LIB}})();
+/* Données d'entreprise : dépôt (glisser-déposer, Excel, CSV, copier-coller), choix du modèle par segment dans le navigateur */
+let UP=null,UPR=null;
+const upNorm=h=>String(h||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+const upPer=s=>{s=String(s??'').trim();if(/^\d{5}(\.\d+)?$/.test(s)){const d=new Date(Date.UTC(1899,11,30)+parseFloat(s)*864e5);return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')}
+  let m=s.match(/^(\d{4})[-\/.](\d{1,2})/);if(m)return m[1]+'-'+m[2].padStart(2,'0');m=s.match(/^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})/);if(m)return m[3]+'-'+m[2].padStart(2,'0');m=s.match(/^(\d{1,2})[-\/.](\d{4})$/);if(m)return m[2]+'-'+m[1].padStart(2,'0');m=s.match(/^(\d{4})(\d{2})$/);return m&&+m[2]<=12?m[1]+'-'+m[2]:null};
+const upNum=(src,s)=>{s=String(s??'').replace(/[\s$€\u00a0]/g,'');if(src.dec===',')s=s.replace(/\./g,'').replace(',','.');return parseFloat(s)};
+/* statut d'une soumission : G gagnée, P perdue ou fermée, O en cours, null inconnu */
+const upStat=v=>{v=upNorm(v);if(/^(oui|yes|y|gagn|won|win|accept|command|signe|1$|true|vrai)/.test(v))return'G';if(/^(non|no$|n$|perd|lost|refus|ferm|annul|expir|0$|false|faux|abandon)/.test(v))return'P';if(/^(en cours|ouvert|open|pending|attente|soumis|envoy|actif|nouveau|new|a venir|potentiel|prospect|possible|probable|pipeline)/.test(v)||v==='')return'O';return null};
+function upText(txt){
+  const L=txt.replace(/^\uFEFF/,'').split(/\r?\n/).filter(l=>l.trim());if(L.length<2)throw new Error('il faut une ligne d’en-têtes et au moins une ligne de données');
+  const d=L[0].includes('\t')?'\t':(L[0].match(/;/g)||[]).length>(L[0].match(/,/g)||[]).length?';':',';
+  const sp=l=>{const o=[];let c='',iq=false;for(const ch of l){if(ch==='"')iq=!iq;else if(ch===d&&!iq){o.push(c);c=''}else c+=ch}o.push(c);return o.map(s=>s.trim())};
+  return{rows:L.map(sp),dec:d===';'||d==='\t'?',':'.'}}
+async function upXlsx(buf){
+  const u8=new Uint8Array(buf),dv=new DataView(buf);let e=u8.length-22;while(e>=0&&dv.getUint32(e,true)!==0x06054b50)e--;if(e<0)throw new Error('fichier Excel illisible');
+  const nb=dv.getUint16(e+10,true);let o=dv.getUint32(e+16,true);const F={};
+  for(let i=0;i<nb;i++){const meth=dv.getUint16(o+10,true),cs=dv.getUint32(o+20,true),nl=dv.getUint16(o+28,true),xl=dv.getUint16(o+30,true),cl=dv.getUint16(o+32,true),lo=dv.getUint32(o+42,true);
+    F[new TextDecoder().decode(u8.subarray(o+46,o+46+nl))]={meth,cs,lo};o+=46+nl+xl+cl}
+  const rd=async n=>{const f=F[n];if(!f)return null;const ln=dv.getUint16(f.lo+26,true),lx=dv.getUint16(f.lo+28,true),raw=u8.subarray(f.lo+30+ln+lx,f.lo+30+ln+lx+f.cs);
+    if(f.meth===0)return new TextDecoder().decode(raw);return await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text()};
+  const X=s=>new DOMParser().parseFromString(s,'application/xml'),ss=[],sst=await rd('xl/sharedStrings.xml');
+  if(sst)X(sst).querySelectorAll('si').forEach(si=>ss.push([...si.querySelectorAll('t')].map(t=>t.textContent).join('')));
+  const sh=Object.keys(F).filter(n=>/^xl\/worksheets\/sheet\d+\.xml$/.test(n)).sort((a,b)=>parseInt(a.match(/\d+/))-parseInt(b.match(/\d+/)));
+  let best=null;for(const n of sh.slice(0,6)){const doc=X(await rd(n)),rows=[];doc.querySelectorAll('sheetData row').forEach(r=>{const row=[];r.querySelectorAll('c').forEach(c=>{const col=c.getAttribute('r').replace(/\d+/g,'').split('').reduce((s,ch)=>s*26+ch.charCodeAt(0)-64,0)-1,t=c.getAttribute('t'),v=c.querySelector('v');
+      row[col]=t==='s'?ss[+v.textContent]:t==='inlineStr'?(c.querySelector('t')||{}).textContent:v?v.textContent:''});rows.push(Array.from(row,x=>x??''))});
+    if(!best||rows.length>best.length)best=rows}
+  if(!best||best.length<2)throw new Error('aucune feuille avec des données');
+  return{rows:best,dec:'.'}}
+function upGuess(H,rows){const f=ks=>{for(const k of ks){const i=H.findIndex(h=>k[0]==='*'?h.includes(k.slice(1)):h===k||h.startsWith(k));if(i>=0)return i}return-1};
+  const sample=(rows||[]).slice(1,1500);let s=-1,best=0;
+  H.forEach((h,i)=>{if(!/(statut|status|gagn|won|etape|stage|resultat|issue)/.test(h))return;const v=sample.map(r=>upStat(r[i])),ok=v.filter(x=>x==='G'||x==='P').length/(v.length||1);if(ok>best&&v.some(x=>x==='G')){best=ok;s=i}});
+  return{p:f(['periode','period','date','mois','month','annee-mois']),g:f(['segment','famille','family','categorie','category','pilier','gamme','article','sku','item','produit','product']),v:f(['ventes_cad','ventes','montant','sales','revenue','chiffre','ca','valeur','value','quantite','qty','quantity','unites','prix']),
+    s:best>=.5?s:-1,n:f(['*soum','devis','quote','no commande','commande','order','projet','project'])}}
+function upSeries(src,map){
+  const H=src.rows[0].map(upNorm),{p:ip,g:ig,v:iv}=map;if(ip<0||iv<0)throw new Error('choisis la colonne de période et la colonne de valeur ci-dessous');
+  const per=upPer,num=x=>upNum(src,x),gs=map.s>=0;
+  const agg={},P=new Set();let lus=0,rej=0;
+  for(const c of src.rows.slice(1)){const p=per(c[ip]??''),v=num(c[iv]??'');if(!p||isNaN(v)){rej++;continue}if(gs&&upStat(c[map.s])!=='G')continue;lus++;const g=ig>=0?(String(c[ig]||'').trim()||'(vide)'):'Total';P.add(p);(agg[g]=agg[g]||{})[p]=(agg[g][p]||0)+v}
+  if(!P.size)throw new Error('aucune ligne lisible avec ces colonnes');
+  const ps=[...P].sort(),all=[];for(let p=ps[0];p<=ps.at(-1);){all.push(p);let[a,m]=p.split('-').map(Number);m++;if(m>12){m=1;a++}p=a+'-'+String(m).padStart(2,'0')}
+  let S=Object.entries(agg).map(([g,o])=>({g,vals:all.map(p=>o[p]||0)})).sort((a,b)=>b.vals.reduce((s,x)=>s+x,0)-a.vals.reduce((s,x)=>s+x,0));
+  const autres=S.slice(24);S=S.slice(0,24);if(autres.length)S.push({g:'Autres ('+autres.length+')',vals:all.map((_,i)=>autres.reduce((s,x)=>s+x.vals[i],0))});
+  if(S.length>1)S.unshift({g:'Total',vals:all.map((_,i)=>S.reduce((s,x)=>s+x.vals[i],0)),tot:true});
+  return{periodes:all,series:S,lus,rej,H,map}}
+function upRun(src,nom,map){
+  UPR={src,nom,seuil:UPR&&UPR.src===src?UPR.seuil:null,vie:UPR&&UPR.src===src?UPR.vie:null};const H=src.rows[0].map(upNorm),m=map||upGuess(H,src.rows);let data;
+  try{data=upSeries(src,m)}catch(e){UP={nom,H,map:m,err:e.message};modeles();trN(main);return}
+  const t0=performance.now();
+  data.series.forEach(s=>{s.r=ME.choisir(s.vals,true);s.traj=[];const n=s.vals.length;
+    for(let k=18;k<n;k+=6){const r=ME.choisir(s.vals.slice(0,k),true);s.traj.push({p:data.periodes[k-1],m:r.erreur?'—':r.retenu,reg:r.profil.regime})}
+    s.traj.push({p:data.periodes[n-1],m:s.r.erreur?'—':s.r.retenu,reg:s.r.profil.regime})});
+  const split=m.s>=0||m.n>=0||data.lus>data.series.length*data.periodes.length*1.5;
+  const proj=split?upProjRun(data,src,m,UPR.seuil):null;
+  UP={...data,nom,proj,ms:Math.round(performance.now()-t0)};modeles();trN(main)}
+function upHTML(){
+  const fl=[['1','Dépôt','Glisse ton fichier Excel ou CSV, ou colle tes cellules. Lu dans ton navigateur : rien n’est envoyé.'],['2','Diagnostic','Pour chaque segment : saison, tendance, volatilité, mois à zéro, longueur.'],['3','Concours','Seuls les modèles adaptés au profil concourent, testés sur tes propres mois passés.'],['4','Prévision','Le gagnant prévoit 6 mois avec une fourchette à 80 %, dont on vérifie qu’elle tient.']];
+  let h='<section class="card" style="margin-top:14px;border-color:'+MK[M]+'"><div class="hd"><h2>Tes ventes, tout secteur : le modèle s’adapte à chaque segment</h2><span class="tag">Reste sur ton poste</span></div>'+
+  '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0">'+fl.map(f=>'<div style="border:1px solid var(--ln);border-radius:12px;padding:10px"><b style="color:'+MK[M]+'">'+f[0]+'. '+E(f[1])+'</b><p class="sub" style="margin:4px 0 0">'+E(f[2])+'</p></div>').join('')+'</div>'+
+  '<label id="updz" style="display:block;border:2px dashed '+MK[M]+';border-radius:14px;padding:22px;text-align:center;cursor:pointer;margin:8px 0"><b>Glisse ici ton fichier Excel (.xlsx) ou CSV</b><br><span class="sub">ou clique pour le choisir · n’importe quel secteur, n’importe quel export</span><input type="file" id="upf" accept=".csv,.txt,.xlsx,.tsv" hidden></label>'+
+  '<details style="margin:6px 0"><summary class="sub" style="cursor:pointer">Ou colle directement des cellules copiées depuis Excel</summary><textarea id="upt" rows="5" style="width:100%;margin-top:6px;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:10px;padding:8px;font:13px ui-monospace,monospace" placeholder="periode	segment	ventes&#10;2023-01	Plinthes	12500"></textarea><button type="button" class="btn" id="upgo">Lancer</button></details>'+
+  '<div class="filters"><button type="button" class="btn" id="upx">Essayer avec un exemple</button><button type="button" class="btn" id="upm0">Voir le format attendu</button>'+(UP?'<button type="button" class="btn" id="upc">Effacer</button>':'')+'</div>'+
+  '<p class="sub">Il suffit de 3 colonnes : une période (mois ou date), un segment (famille, gamme, catégorie… facultatif) et une valeur (ventes, montant ou quantité). Une ligne par vente ou déjà totalisée par mois : le moteur additionne. Ventes par projets : ajoute le statut de la soumission (gagnée, perdue, en cours) et son numéro pour obtenir les taux de gain et le carnet pondéré. Idéal : 4 ans et demi d’historique ou plus.</p><div id="upm"></div>';
+  if(UP&&UP.H){const H=UP.H,sel=(k,lab,opt)=>'<label class="sub" style="display:inline-flex;gap:6px;align-items:center;margin-right:12px">'+lab+' <select data-um="'+k+'" style="background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:4px">'+(opt?'<option value="-1">'+(k==='g'?'(aucune : total seulement)':'(aucune)')+'</option>':'')+H.map((x,i)=>'<option value="'+i+'"'+(UP.map[k]===i?' selected':'')+'>'+E(x||'colonne '+(i+1))+'</option>').join('')+'</select></label>';
+    h+='<p style="margin:10px 0 4px"><b>'+E(UP.nom)+'</b> · colonnes lues :</p><div>'+sel('p','Période')+sel('g','Segment',true)+sel('v','Valeur')+sel('s','Statut (gagnée / perdue)',true)+sel('n','N° de soumission ou commande',true)+'</div>'}
+  if(UP&&UP.err)h+='<p class="dn" style="margin:8px 0">'+E(UP.err)+'</p>';
+  if(UP&&UP.series){
+    const sg=v=>v==null?'—':(v>0?'+':'')+nf(1).format(v)+' %',sum=a=>a.reduce((s,x)=>s+x,0),money=v=>v>=1e6?nf(2).format(v/1e6)+' M':v>=1e3?nf(0).format(v/1e3)+' k':nf(0).format(v),pc=v=>v==null?'—':nf(1).format(v)+' %';
+    const ok=UP.series.filter(s=>!s.r.erreur),cv=ok.filter(s=>s.r.cov),cov=cv.length?Math.round(cv.reduce((a,s)=>a+s.r.cov.pct*s.r.cov.n,0)/cv.reduce((a,s)=>a+s.r.cov.n,0)):null,tot=UP.series.find(s=>s.tot)||ok[0];
+    h+='<p class="sub" style="margin-top:6px">'+UP.lus+' lignes lues'+(UP.rej?' ('+UP.rej+' ignorées : période ou valeur illisible)':'')+' · '+UP.series.length+' séries · '+E(per(UP.periodes[0]))+' à '+E(per(UP.periodes.at(-1)))+' ('+UP.periodes.length+' mois) · calculé en '+nf(1).format(UP.ms/1000)+' s</p>'+
+    (UP.periodes.length<54?'<p style="margin:6px 0;color:#ffd23f">'+UP.periodes.length+' mois d’historique : les modèles saisonniers les plus puissants (thêta, Holt-Winters) demandent 4 ans et demi à 5 ans et demi. Ajoute des années si tu les as : l’erreur baisse.</p>':'')+
+    (tot&&!tot.r.erreur?'<div class="grid kpis" style="margin:10px 0"><div class="card kpi"><div class="l">Erreur au mois, '+E(tot.g)+'</div><div class="v">'+pc(tot.r.err)+'</div><div class="n">Naïf : '+pc(tot.r.errNaif)+'</div></div><div class="card kpi"><div class="l">Erreur au trimestre</div><div class="v">'+pc(tot.r.trim)+'</div><div class="n">Naïf : '+pc(tot.r.trimNaif)+' · les écarts d’un mois à l’autre s’annulent</div></div><div class="card kpi"><div class="l">La fourchette à 80 % tient</div><div class="v '+(cov!=null&&cov>=70&&cov<=92?'up':'dn')+'">'+(cov==null?'—':cov+'<small>% du temps</small>')+'</div><div class="n">Cible 80 % : vérifié sur tes mois passés, tous segments</div></div></div>':'')+
+    upProjHTML()+'<div class="scroll"><table class="stack"><thead><tr><th>Segment</th><th>Profil</th><th>Modèle retenu</th><th>Erreur mois / trimestre</th><th>Fourchette tenue</th><th>6 prochains mois</th><th>Trajectoire du choix (mois disponibles →)</th></tr></thead><tbody>'+
+    UP.series.map(s=>{const r=s.r;if(r.erreur)return'<tr><td><b>'+E(s.g)+'</b></td><td colspan="6" class="fl">'+E(r.erreur)+'</td></tr>';
+      const p6=sum(r.prev.map(x=>x.v)),d6=s.vals.length>=12?sum(s.vals.slice(-12,-6)):sum(s.vals.slice(-6)),ref=s.vals.length>=12?' vs mêmes mois l’an dernier':' vs 6 derniers';
+      return'<tr><td><b>'+E(s.g)+'</b>'+(s.tot?'<br><small>tous segments</small>':'')+'</td><td><span class="chip fl" title="saison '+(r.profil.fs==null?'—':nf(2).format(r.profil.fs))+' · tendance '+nf(2).format(r.profil.ft)+'">'+E(r.profil.regime)+'</span></td><td>'+E(r.lib)+(r.retenu==='combinaison'?'<br><small>'+r.tops.map(m=>E(ME.LIB[m])).join(', ')+'</small>':'')+'<br><small class="'+(r.bat?'up':'fl')+'">'+(r.bat?r.gain+' % mieux que le naïf':'naïf gardé')+'</small></td><td>'+pc(r.err)+' / '+pc(r.trim)+'<br><small>naïf '+pc(r.errNaif)+'</small></td><td class="'+(r.cov&&r.cov.pct>=70&&r.cov.pct<=92?'up':'fl')+'">'+(r.cov?r.cov.pct+' %<br><small>'+r.cov.n+' tests</small>':'—')+'</td><td>'+E(money(p6))+'<br><small class="'+cls(d6?p6/d6-1:null)+'">'+sg(d6?(p6/d6-1)*100:null)+E(ref)+'</small></td><td>'+
+      s.traj.map((t,i)=>{const ch=i&&t.m!==s.traj[i-1].m;return'<span class="chip '+(ch?'up':'fl')+'" style="margin:2px" title="'+E(per(t.p))+' · '+E(t.reg)+'">'+E((ME.LIB[t.m]||t.m).split(' ')[0])+'</span>'}).join('')+'</td></tr>'}).join('')+
+    '</tbody></table></div><p class="sub">Erreur : écart moyen prévu vs réel sur des mois jamais vus. Fourchette tenue : part des fois où le réel est tombé dans la fourchette à 80 % (bien calibrée entre 70 et 92 %). Trajectoire : modèle qui aurait été retenu tous les 6 mois à mesure que les données arrivaient ; en vert quand il change.</p>';
+  }
+  return h+'</section>'}
+function upBind(){
+  const m=document.getElementById('upm');if(!m)return;const err=e=>{m.innerHTML='<p class="dn" style="margin:6px 0">Lecture impossible : '+E(e.message)+'</p>'},busy=()=>{m.innerHTML='<p class="sub">Lecture et calcul en cours…</p>'};
+  const go=(p,nom)=>{busy();setTimeout(()=>p.then(src=>upRun(src,nom)).catch(err),20)};
+  const file=x=>{if(!x)return;go(/\.xlsx$/i.test(x.name)?x.arrayBuffer().then(upXlsx):/\.xls$/i.test(x.name)?Promise.reject(new Error('ancien format .xls : enregistre-le en .xlsx ou en CSV')):x.text().then(upText),x.name)};
+  const f=document.getElementById('upf');f.addEventListener('change',()=>file(f.files[0]));
+  const dz=document.getElementById('updz');['dragenter','dragover'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.style.background='color-mix(in srgb,'+MK[M]+' 12%,transparent)'}));
+  ['dragleave','drop'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.style.background=''}));dz.addEventListener('drop',e=>file(e.dataTransfer.files[0]));
+  document.getElementById('upgo').addEventListener('click',()=>{const t=document.getElementById('upt').value;go(Promise.resolve().then(()=>upText(t)),'Cellules collées')});
+  document.getElementById('upx').addEventListener('click',()=>go(fetch('data/ventes-exemple.csv').then(r=>{if(!r.ok)throw new Error('exemple absent');return r.text()}).then(upText),'Exemple fictif : fabricant de chauffage, 10 familles'));
+  document.getElementById('upm0').addEventListener('click',()=>{const d=document.querySelector('#upt').closest('details');d.open=true;document.getElementById('upt').value='periode\tsegment\tventes\tstatut\tno_soumission\n2022-01\tFamille A\t12500\tgagnée\tS-1001\n2022-01\tFamille B\t8300\tperdue\tS-1002\n2022-02\tFamille A\t11800\ten cours\tS-1003';document.getElementById('upt').focus()});
+  const vi=document.getElementById('upvie');if(vi)vi.addEventListener('change',()=>{UPR.vie=Math.max(1,+vi.value||6);upRun(UPR.src,UPR.nom,UP.map)});
+  const se=document.getElementById('upseuil');if(se)se.addEventListener('change',()=>{UPR.seuil=+se.value||null;upRun(UPR.src,UPR.nom,UP.map)});
+  document.querySelectorAll('[data-um]').forEach(s=>s.addEventListener('change',()=>{const mp={...UP.map,[s.dataset.um]:+s.value};upRun(UPR.src,UPR.nom,mp)}));
+  const c=document.getElementById('upc');if(c)c.addEventListener('click',()=>{UP=null;UPR=null;modeles();trN(main)})}
+/* Ventes par projets : séparer les grosses commandes ponctuelles des ventes courantes, taux de gain, carnet de soumissions pondéré */
+function upProj(src,map,periodes,segs,seuil){
+  const H=src.rows[0],rows=src.rows.slice(1),gs=map.s>=0,qk=(c,i)=>map.n>=0&&String(c[map.n]??'').trim()?String(c[map.n]).trim():'L'+i;
+  const Q={};rows.forEach((c,i)=>{const p=upPer(c[map.p]),v=upNum(src,c[map.v]);if(!p||isNaN(v))return;const k=qk(c,i),st=gs?upStat(c[map.s]):'G',g=map.g>=0?(String(c[map.g]||'').trim()||'(vide)'):'Total';
+    const q=Q[k]=Q[k]||{v:0,st,p,seg:{}};q.v+=v;q.seg[g]=(q.seg[g]||0)+v;if(p>q.p)q.p=p;if(st==='G')q.st='G'});
+  const qs=Object.values(Q),won=qs.filter(q=>q.st==='G').map(q=>q.v).sort((a,b)=>a-b);if(won.length<10)return{erreur:'moins de 10 commandes gagnées : pas assez pour séparer les grosses commandes'};
+  const pq=p=>won[Math.min(won.length-1,Math.floor(p*won.length))],auto=pq(.95),S=seuil>0?seuil:auto,big=q=>q.v>=S;
+  const idx=Object.fromEntries(periodes.map((p,i)=>[p,i])),keep=new Set(segs),C={},P={},n=periodes.length;
+  const add=(o,g,i,v)=>{(o[g]=o[g]||Array(n).fill(0))[i]+=v};
+  for(const q of qs){if(q.st!=='G'||!(q.p in idx))continue;for(const[g0,v]of Object.entries(q.seg)){const g=keep.has(g0)?g0:segs.find(x=>x.startsWith('Autres'))||g0;const o=big(q)?P:C;add(o,g,idx[q.p],v);add(o,'Total',idx[q.p],v)}}
+  // taux de gain (en dollars) sur les soumissions fermées des 12 derniers mois de données
+  const last=periodes[Math.max(0,n-12)],tx={};
+  if(gs){for(const q of qs){if(q.p<last||q.st==='O'||q.st==null)continue;const t=big(q)?'grand':'courant',g=Object.entries(q.seg).sort((a,b)=>b[1]-a[1])[0][0];
+      for(const k of[t,g+'|'+t]){const o=tx[k]=tx[k]||{g:0,f:0,n:0};o.f+=q.v;o.n++;if(q.st==='G')o.g+=q.v}}}
+  const rate=(g,t)=>{const o=tx[g+'|'+t]&&tx[g+'|'+t].n>=5?tx[g+'|'+t]:tx[t];return o&&o.f?o.g/o.f:null};
+  const vie=UPR&&UPR.vie||6,dv=periodes[Math.max(0,n-vie)],dm=periodes[Math.max(0,n-vie-12)];let carnet={n:0,v:0,att:0,vie,vieux:0,R:{}};
+  if(gs){/* transformation finale : sur les cohortes mûres (soumises il y a vie à vie+12 mois), dollars gagnés ÷ tous les dollars soumis,
+       y compris ceux restés ouverts ou soumis à plusieurs entrepreneurs pour le même projet */
+    const R={};for(const q of qs){if(q.p<dm||q.p>=dv)continue;const t=big(q)?'grand':'courant';for(const k of[t,'tout']){const o=R[k]=R[k]||{g:0,f:0};o.f+=q.v;if(q.st==='G')o.g+=q.v}}
+    carnet.R=R;const rr=t=>(R[t]&&R[t].f?R[t]:R.tout)||{g:0,f:1},C={};
+    for(const q of qs){if(q.p<dv){if(q.st==='O')carnet.vieux++;continue}const t=big(q)?'grand':'courant',o=C[t]=C[t]||{v:0,w:0};o.v+=q.v;if(q.st==='G')o.w+=q.v;if(q.st==='O'){carnet.n++;carnet.v+=q.v}}
+    for(const[t,o]of Object.entries(C)){const r=rr(t);carnet.att+=Math.max(0,o.v*r.g/r.f-o.w)}}
+  const tot=a=>a?a.reduce((s,x)=>s+x,0):0,partG=tot(P.Total)/(tot(P.Total)+tot(C.Total)||1);
+  return{seuil:S,auto,nGrandes:qs.filter(q=>q.st==='G'&&big(q)).length,nGagnees:won.length,partG,C,P,tx,rate,carnet,gs,parSoum:map.n>=0}}
+function upProjRun(data,src,map,seuil){
+  const pr=upProj(src,map,data.periodes,data.series.map(s=>s.g),seuil);if(pr.erreur)return pr;
+  const zero=Array(data.periodes.length).fill(0);pr.lignes=[];
+  for(const s of data.series){const c=pr.C[s.g]||zero,p=pr.P[s.g]||zero,rc=ME.choisir(c,true),rp=ME.choisir(p,true);
+    let ed=null,es=null;if(!s.r.erreur&&!rc.erreur&&!rp.erreur){let u1=0,u2=0,d=0;for(const[k,f]of s.r.bt){if(!rc.bt.has(k)||!rp.bt.has(k))continue;const[t,h]=k.split('|').map(Number),a=s.vals[t+h];u1+=Math.abs(a-f);u2+=Math.abs(a-rc.bt.get(k)-rp.bt.get(k));d+=Math.abs(a)}if(d){ed=u1/d*100;es=u2/d*100}}
+    const f6=r=>r.erreur?null:r.prev.reduce((a,x)=>a+x.v,0);pr.lignes.push({g:s.g,tot:s.tot,rc,rp,ed,es,c6:f6(rc),p6:f6(rp),tc:pr.rate(s.g,'courant'),tg:pr.rate(s.g,'grand')})}
+  return pr}
+function upProjHTML(){
+  const pr=UP.proj;if(!pr)return'';const pc=v=>v==null?'—':nf(1).format(v)+' %',money=v=>v==null?'—':v>=1e6?nf(2).format(v/1e6)+' M':v>=1e3?nf(0).format(v/1e3)+' k':nf(0).format(v);
+  let h='<section class="card" style="margin:14px 0"><div class="hd"><h2>Ventes par projets : grosses commandes et soumissions</h2><span class="tag">'+(pr.gs?'statut des soumissions lu':'sans statut')+'</span></div>';
+  if(pr.erreur)return h+'<p class="sub">'+E(pr.erreur)+'</p></section>';
+  const T=pr.lignes.find(l=>l.tot)||pr.lignes[0];
+  h+='<p class="sub">Une grosse commande ponctuelle n’obéit pas au même rythme que les ventes courantes : on prévoit chaque part avec son propre modèle, puis on additionne. Grosse commande = '+(pr.parSoum?'soumission':'ligne')+' d’au moins <input id="upseuil" type="number" min="0" step="1000" value="'+Math.round(pr.seuil)+'" style="width:9em;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:3px 6px"> $ (auto : les 5 % plus grosses, '+E(money(pr.auto))+').</p>'+
+  '<div class="grid kpis" style="margin:10px 0"><div class="card kpi"><div class="l">Part des grosses commandes</div><div class="v">'+nf(0).format(pr.partG*100)+'<small>% des ventes</small></div><div class="n">'+pr.nGrandes+' grosses sur '+pr.nGagnees+' commandes gagnées</div></div>'+
+  '<div class="card kpi"><div class="l">Erreur au mois : total prévu d’un bloc → en deux parts</div><div class="v '+(T&&T.es!=null&&T.es<T.ed?'up':'dn')+'">'+(T&&T.ed!=null?pc(T.ed)+' → '+pc(T.es):'—')+'</div><div class="n">Mêmes mois de test. '+(T&&T.es!=null?(T.es<T.ed?'Séparer aide : '+nf(0).format((1-T.es/T.ed)*100)+' % d’erreur en moins':'Séparer n’aide pas sur ces données : garder la prévision d’un bloc'):'')+'</div></div>'+
+  (pr.gs?'<div class="card kpi"><div class="l">Taux de gain, 12 derniers mois</div><div class="v">'+pc(pr.tx.courant&&pr.tx.courant.f?pr.tx.courant.g/pr.tx.courant.f*100:null)+'<small>courantes</small></div><div class="n">Grosses : '+pc(pr.tx.grand&&pr.tx.grand.f?pr.tx.grand.g/pr.tx.grand.f*100:null)+' · en dollars soumis</div></div>':'')+'</div>'+
+  (pr.gs?'<p style="margin:6px 0">'+(pr.carnet.n?'<b>Carnet de soumissions en cours</b> (soumises dans les <input id="upvie" type="number" min="1" max="36" value="'+pr.carnet.vie+'" style="width:4em;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:3px 6px"> derniers mois'+(pr.carnet.vieux?' ; '+pr.carnet.vieux+' plus anciennes encore ouvertes sont jugées mortes':'')+') : '+pr.carnet.n+' soumissions encore ouvertes, '+E(money(pr.carnet.v))+' $. Taux de transformation final mesuré sur les soumissions d’il y a '+pr.carnet.vie+' à '+(pr.carnet.vie+12)+' mois : '+pc(pr.carnet.R.courant&&pr.carnet.R.courant.f?pr.carnet.R.courant.g/pr.carnet.R.courant.f*100:null)+' des dollars soumis (courantes), '+pc(pr.carnet.R.grand&&pr.carnet.R.grand.f?pr.carnet.R.grand.g/pr.carnet.R.grand.f*100:null)+' (grosses), en comptant celles jamais fermées. Appliqué aux soumissions récentes, moins ce qui est déjà gagné : <b>'+E(money(pr.carnet.att))+' $ de ventes encore attendues</b>. C’est la meilleure prévision des grosses commandes à court terme.':'<b>Aucune soumission en cours</b> dans le fichier (toutes sont gagnées ou perdues) : les grosses commandes sont prévues par leur propre modèle. Ajoute les soumissions ouvertes pour obtenir le carnet pondéré par la probabilité de gain.')+'</p>':'<p class="sub">Ajoute une colonne de statut (gagnée, perdue, en cours) pour obtenir les taux de gain et le carnet pondéré.</p>')+
+  '<div class="scroll"><table class="stack"><thead><tr><th>Segment</th><th>Ventes courantes : modèle</th><th>Grosses commandes : modèle</th><th>Erreur d’un bloc → en deux parts</th>'+(pr.gs?'<th>Taux de gain courant / gros</th>':'')+'<th>6 prochains mois (courant + gros)</th></tr></thead><tbody>'+
+  pr.lignes.map(l=>'<tr><td><b>'+E(l.g)+'</b></td><td>'+(l.rc.erreur?'—':E(l.rc.lib)+'<br><small>'+E(l.rc.profil.regime)+'</small>')+'</td><td>'+(l.rp.erreur?'—':E(l.rp.lib)+'<br><small>'+E(l.rp.profil.regime)+'</small>')+'</td><td class="'+(l.es!=null&&l.es<l.ed?'up':'fl')+'">'+(l.ed==null?'—':pc(l.ed)+' → '+pc(l.es))+'</td>'+(pr.gs?'<td>'+pc(l.tc==null?null:l.tc*100)+' / '+pc(l.tg==null?null:l.tg*100)+'</td>':'')+'<td>'+E(money(l.c6))+' + '+E(money(l.p6))+'</td></tr>').join('')+
+  '</tbody></table></div><p class="sub">Taux de gain : dollars gagnés ÷ dollars soumis sur les soumissions fermées des 12 derniers mois, par segment s’il y en a au moins 5, sinon toutes tailles confondues. Une soumission sans statut ou « en cours » est comptée dans le carnet.</p></section>';
+  return h}
+function modeles(){
+  const R=(D.modeles||[]).find(r=>r.marche===M);
+  if(!R){main.innerHTML=heroH('Le bon modèle pour chaque segment','Pas encore d’analyse des séries publiques pour ce marché. Tu peux déjà déposer tes propres ventes.')+upHTML();upBind();return}
+  const all=R.segments.flatMap(s=>s.series.map(x=>({...x,seg:s}))),ok=all.filter(x=>!x.erreur),bat=ok.filter(x=>x.bat_le_naif);
+  const gains=bat.map(x=>x.gain_vs_naif_pct).sort((a,b)=>a-b),med=gains.length?gains[Math.floor(gains.length/2)]:null;
+  const cnt={};ok.forEach(x=>cnt[x.modele_retenu]=(cnt[x.modele_retenu]||0)+1);
+  const key=x=>x.seg.segment+'|'+x.concept,cur=ok.find(x=>key(x)===st('ms_'+M,''))||ok.find(x=>x.concept===x.seg.serie_pilote)||ok[0];
+  const sg=v=>v==null?'—':(v>0?'+':'')+nf(1).format(v)+' %',f2=v=>v==null?'—':nf(2).format(v);
+  const RG={'saisonnière avec tendance':'up','saisonnière':'up','tendancielle':'up','bruitée':'fl','courte':'fl','intermittente':'dn'};
+  const short=m=>((cur&&cur.modeles.find(z=>z.modele===m))||{}).libelle||m;
+  let h=heroH('Le bon modèle pour chaque segment','Chaque série est d’abord diagnostiquée (saison, tendance, volatilité, longueur, mois à zéro). Seuls les modèles adaptés à ce profil concourent ; le gagnant doit battre le modèle naïf sur des périodes qu’il n’a jamais vues.')+upHTML()+
+  '<h2 style="margin:22px 0 8px">Séries publiques du marché</h2><div class="grid kpis">'+
+  '<div class="card kpi"><div class="l">Séries de segments analysées</div><div class="v">'+ok.length+'<small>sur '+all.length+'</small></div><div class="n">'+R.segments.length+' segments · '+ok.filter(x=>x.frequence==='M').length+' mensuelles, '+ok.filter(x=>x.frequence==='A').length+' annuelles</div></div>'+
+  '<div class="card kpi"><div class="l">Un modèle bat le naïf</div><div class="v up">'+bat.length+'<small>sur '+ok.length+'</small></div><div class="n">Ailleurs on garde le naïf : c’est honnête, pas un échec</div></div>'+
+  '<div class="card kpi"><div class="l">Gain médian de précision</div><div class="v">'+(med==null?'—':med+'<small>%</small>')+'</div><div class="n">Modèles retenus : '+Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([m,n])=>E(m)+' ×'+n).join(' · ')+'</div></div></div>'+
+  '<section class="card" style="margin-top:14px"><h2>Le modèle choisi, segment par segment</h2><p class="sub">Clique une ligne pour voir le diagnostic et le concours. ★ = série pilote du segment (la mieux mesurée).</p><div class="scroll"><table class="stack"><thead><tr><th>Segment</th><th>Série</th><th>Profil</th><th>Modèle retenu</th><th>Erreur test</th><th>Vs naïf</th><th>Prochaines périodes</th></tr></thead><tbody>'+
+  all.map(x=>x.erreur?'<tr><td>'+E(x.seg.nom)+'</td><td>'+E(x.libelle||x.concept)+'</td><td colspan="5" class="fl">'+E(x.erreur)+'</td></tr>':
+    '<tr data-ms="'+E(key(x))+'" style="cursor:pointer'+(x===cur?';background:color-mix(in srgb,'+MK[M]+' 12%,transparent)':'')+'"><td><b>'+E(x.seg.nom)+'</b>'+(x.seg.verdict?'<br><small>'+E(x.seg.verdict)+'</small>':'')+'</td><td>'+(x.concept===x.seg.serie_pilote?'★ ':'')+E(x.libelle)+'<br><small>'+E(x.agence)+' · '+(x.frequence==='M'?'mensuelle':'annuelle')+'</small></td><td><span class="chip '+(RG[x.profil.regime]||'fl')+'">'+E(x.profil.regime)+'</span></td><td>'+E(x.modele_retenu_libelle.split(' (')[0])+'</td><td>'+nf(1).format(x.erreur_validation)+' %</td><td class="'+(x.bat_le_naif?'up':'fl')+'">'+(x.bat_le_naif?x.gain_vs_naif_pct+' % mieux':'naïf gardé')+'</td><td class="'+cls(x.vs_dernieres_periodes_pct)+'">'+sg(x.vs_dernieres_periodes_pct)+'</td></tr>').join('')+
+  '</tbody></table></div><p class="sub">Prochaines périodes : cumul prévu ('+(cur&&cur.frequence==='A'?'2 ans':'6 mois')+') contre le cumul des dernières périodes connues.</p></section>';
+  if(cur){
+    const p=cur.profil,mx=Math.max(...cur.modeles.map(m=>m.erreur_validation||0));
+    h+='<div class="grid two" style="margin-top:14px"><section class="card"><div class="hd"><h2>'+E(cur.seg.nom)+' · '+E(cur.libelle)+'</h2><span class="tag">'+E(cur.modele_retenu_libelle)+'</span></div><p class="sub">Trait plein : réel ('+E(cur.agence)+'). Pointillé : prévision. Zone : fourchette à 80 %. Fiabilité '+E(cur.fiabilite)+'.</p><div class="ch" id="msch"></div><p style="color:#c4cddd;margin:10px 0 0">'+E(cur.lecture)+'</p><p class="sub">Source : '+(U(cur.source)?'<a href="'+U(cur.source)+'">'+E(host(cur.source))+'</a>':E(cur.agence))+' · '+E(cur.periodes)+'</p></section>'+
+    '<section class="card"><h2>Le diagnostic de la série</h2><p class="sub">C’est ce profil qui décide quels modèles ont le droit de concourir.</p>'+
+    [['Fréquence et longueur',p.frequence+', '+p.n+(cur.frequence==='M'?' mois':' ans')],['Force de la saison',p.force_saison==null?'sans objet':f2(p.force_saison),'0 = aucune, 1 = la saison explique tout'],['Force de la tendance',f2(p.force_tendance),'0 = aucune, 1 = la tendance explique tout'],['Volatilité d’une période à l’autre',p.volatilite_pct==null?'—':nf(1).format(p.volatilite_pct)+' %'],['Croissance sur un an',sg(p.croissance_recente_pct)],['Périodes à zéro',p.part_zeros_pct+' %'],['Régime',p.regime]].map(r=>'<div class="row"><div><b>'+E(r[0])+'</b>'+(r[2]?'<p>'+E(r[2])+'</p>':'')+'</div><span class="chip fl">'+E(r[1])+'</span></div>').join('')+'</section></div>'+
+    '<div class="grid two" style="margin-top:14px"><section class="card"><h2>Le concours des modèles admis</h2><p class="sub">Erreur pondérée sur '+cur.origines.validation+' origines de test, horizons 1 à '+cur.horizon+'. Plus court = meilleur.</p>'+
+    cur.modeles.slice().sort((a,b)=>a.erreur_validation-b.erreur_validation).map(m=>'<div class="hb" style="cursor:default;grid-template-columns:minmax(0,13em) minmax(4em,1fr) 4em"><span class="k">'+E(m.libelle.split(' (')[0])+(m.modele===cur.modele_retenu?' ✓':'')+'</span><span class="tr"><i style="left:0;width:'+(m.erreur_validation/mx*100)+'%;background:'+(m.modele===cur.modele_retenu?MK[M]:m.modele==='naif'?'#ff6b6b':'#3a4560')+'"></i></span><span class="n">'+nf(1).format(m.erreur_validation)+' %</span></div>').join('')+
+    '<p class="sub" style="margin-top:8px">Gagnant de la sélection : '+E(short(cur.gagnant_selection).split(' (')[0])+(cur.combinaison_de.length?' · combinaison = '+cur.combinaison_de.map(m=>E(short(m).split(' (')[0])).join(', '):'')+'.</p></section>'+
+    '<section class="card"><h2>Modèles écartés d’office</h2><p class="sub">Inadaptés à ce profil : ils n’ont pas concouru.</p>'+(cur.ecartes.length?cur.ecartes.map(e=>'<div class="row"><div><b>'+E(e.libelle.split(' (')[0])+'</b><p>'+E(e.raison)+'</p></div><span class="chip dn">écarté</span></div>').join(''):'<p class="empty">Aucun.</p>')+'</section></div>'+
+    '<section class="card" style="margin-top:14px"><h2>Période par période</h2><div class="scroll"><table class="stack"><thead><tr><th>Période</th><th>Prévu</th><th>Bas (80 %)</th><th>Haut (80 %)</th></tr></thead><tbody>'+
+    cur.previsions.map(d=>'<tr><td>'+E(per(d.periode))+'</td><td>'+E(sv(d.valeur,cur.unite).join(' '))+'</td><td>'+E(sv(d.bas,cur.unite).join(' '))+'</td><td>'+E(sv(d.haut,cur.unite).join(' '))+'</td></tr>').join('')+'</tbody></table></div><p class="sub">'+E(R.methode)+' Généré le '+E(R.genere_le)+'.</p></section>';
+  }
+  main.innerHTML=h;upBind();
+  if(cur)fchart(document.getElementById('msch'),cur.recent,cur.previsions,cur.unite,MK[M]);
+  document.querySelectorAll('[data-ms]').forEach(b=>b.addEventListener('click',()=>{ss('ms_'+M,b.dataset.ms);modeles();trN(main)}));
+}
+const V={apercu,segments,series,signaux,acteurs,pistes,prix,prevision,modeles,articles,formation,fiabilite};
 const NAV=()=>{const ts=TABS.map(t=>t[0]).filter(t=>t in V),i=ts.indexOf(T);return[ts[i-1],ts[i+1]]};
 let PQ='';
 function render(){
@@ -632,7 +863,7 @@ document.addEventListener('keydown',e=>{
   else if(e.key==='['||e.key===']'){const t=NAV()[e.key==='['?0:1];if(t)location.hash=href(t)}
 });
 
-Promise.all(FILES.map(f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(f);return r.json()})).concat((VIT?Promise.reject():fetch('data/articles-prive.json')).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('data/articles.json').then(r=>r.ok?r.json():[])).catch(()=>[]))).then(a=>{FILES.forEach((f,i)=>D[f]=a[i]);D.articles=a[FILES.length]||[];if(!D.marches.some(m=>m.code===M))M=D.marches[0].code;D.marches.forEach((m,i)=>MK[m.code]=MK0[m.code]||PAL[i%PAL.length]);render()}).catch(e=>{main.innerHTML='<p class="empty">Les données n’ont pas pu être chargées ('+E(e.message)+').</p>'});
+Promise.all(FILES.map(f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw new Error(f);return r.json()})).concat((VIT?Promise.reject():fetch('data/articles-prive.json')).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('data/articles.json').then(r=>r.ok?r.json():[])).catch(()=>[]))).then(a=>{FILES.forEach((f,i)=>D[f]=a[i]);D.articles=a[FILES.length]||[];if(!D.marches.some(m=>m.code===M))M=D.marches[0].code;D.marches.forEach((m,i)=>MK[m.code]=MK0[m.code]||PAL[i%PAL.length]);render();fetch('data/modeles.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(x=>{D.modeles=x;if(T==='modeles')render()})}).catch(e=>{main.innerHTML='<p class="empty">Les données n’ont pas pu être chargées ('+E(e.message)+').</p>'});
 }
 </script>
 </body>
