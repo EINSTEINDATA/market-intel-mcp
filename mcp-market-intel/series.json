@@ -208,7 +208,9 @@
   "mises_en_chantier": {
    "libelle": "Logements mis en chantier (centres de 10 000 hab. et plus)",
    "marches": [
-    "CVC"
+    "CVC",
+    "DME",
+    "SOL"
    ],
    "classification": {
     "scian": "2361",
@@ -491,6 +493,286 @@
     "nace": "C17.11",
     "citi": "1701",
     "sh": "470329"
+   }
+  },
+  "mises_en_chantier_dtaa": {
+   "libelle": "Mises en chantier, désaisonnalisées au taux annuel (milliers)",
+   "marches": [
+    "CVC",
+    "DME",
+    "SOL"
+   ],
+   "classification": {
+    "scian": "2361",
+    "naics": "2361",
+    "nace": "F41"
+   }
+  },
+  "mises_en_chantier_collectifs": {
+   "libelle": "Mises en chantier de logements collectifs, taux annuel (milliers)",
+   "marches": [
+    "CVC",
+    "DME"
+   ],
+   "classification": {
+    "scian": "236116",
+    "naics": "236116",
+    "nace": "F41"
+   }
+  },
+  "ventes_elec_commerciales": {
+   "libelle": "Ventes d'électricité au secteur commercial (dont centres de données)",
+   "marches": [
+    "CDD",
+    "DME"
+   ],
+   "classification": {
+    "naics": "2211"
+   }
+  },
+  "ventes_elec_industrielles": {
+   "libelle": "Ventes d'électricité au secteur industriel",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "naics": "2211"
+   }
+  },
+  "demande_electricite": {
+   "libelle": "Demande d'électricité",
+   "marches": [
+    "DME",
+    "SOL",
+    "CDD"
+   ]
+  },
+  "appels_offres_dme": {
+   "libelle": "Appels d'offres publics publiés (nombre par mois)",
+   "marches": [
+    "DME"
+   ]
+  },
+  "appels_offres_cvc": {
+   "libelle": "Appels d'offres publics publiés (nombre par mois)",
+   "marches": [
+    "CVC"
+   ]
+  },
+  "appels_offres_sol": {
+   "libelle": "Appels d'offres publics publiés (nombre par mois)",
+   "marches": [
+    "SOL"
+   ]
+  },
+  "appels_offres_cdd": {
+   "libelle": "Appels d'offres publics publiés (nombre par mois)",
+   "marches": [
+    "CDD"
+   ]
+  },
+  "appels_offres_pap": {
+   "libelle": "Appels d'offres publics publiés (nombre par mois)",
+   "marches": [
+    "PAP"
+   ]
+  },
+  "prix_production_us_transformateurs_de_puissance_et_de_distr": {
+   "libelle": "Prix à la production aux États-Unis : transformateurs de puissance et de distribution",
+   "marches": [
+    "DME"
+   ]
+  },
+  "importations_sh8535": {
+   "libelle": "Importations, appareillage (SH 8535)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "sh": "8535"
+   }
+  },
+  "prix_production_us_appareillage_et_tableaux_de_distribution": {
+   "libelle": "Prix à la production aux États-Unis : appareillage et tableaux de distribution",
+   "marches": [
+    "DME"
+   ]
+  },
+  "prix_production_us_autre_equipement_electrique_dont_aliment": {
+   "libelle": "Prix à la production aux États-Unis : autre équipement électrique, dont alimentation sans coupure",
+   "marches": [
+    "DME"
+   ]
+  },
+  "prix_production_us_fils_et_cables_d_energie": {
+   "libelle": "Prix à la production aux États-Unis : fils et câbles d'énergie",
+   "marches": [
+    "DME"
+   ]
+  },
+  "importations_sh8539": {
+   "libelle": "Importations, éclairage commercial (SH 8539)",
+   "marches": [
+    "DME"
+   ],
+   "classification": {
+    "sh": "8539"
+   }
+  },
+  "prix_production_us_luminaires_commerciaux_et_industriels": {
+   "libelle": "Prix à la production aux États-Unis : luminaires commerciaux et industriels",
+   "marches": [
+    "DME"
+   ]
+  },
+  "prix_production_us_equipement_de_climatisation_refrigeratio": {
+   "libelle": "Prix à la production aux États-Unis : équipement de climatisation, réfrigération et chauffage à air pulsé",
+   "marches": [
+    "CVC"
+   ]
+  },
+  "prix_production_us_commandes_automatiques_de_l_environnemen": {
+   "libelle": "Prix à la production aux États-Unis : commandes automatiques de l'environnement",
+   "marches": [
+    "CVC"
+   ]
+  },
+  "importations_sh841581": {
+   "libelle": "Importations, thermopompes résidentielles et mini-splits (SH 841581)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "sh": "841581"
+   }
+  },
+  "importations_sh841582": {
+   "libelle": "Importations, thermopompes résidentielles et mini-splits (SH 841582)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "sh": "841582"
+   }
+  },
+  "importations_sh851629": {
+   "libelle": "Importations, chauffage électrique (plinthes, convecteurs) (SH 851629)",
+   "marches": [
+    "CVC"
+   ],
+   "classification": {
+    "sh": "851629"
+   }
+  },
+  "prix_production_us_equipement_de_chauffage_sauf_fournaises_": {
+   "libelle": "Prix à la production aux États-Unis : équipement de chauffage sauf fournaises à air chaud",
+   "marches": [
+    "CVC"
+   ]
+  },
+  "prix_production_us_semi_conducteurs_dont_cellules_solaires": {
+   "libelle": "Prix à la production aux États-Unis : semi-conducteurs, dont cellules solaires",
+   "marches": [
+    "SOL"
+   ]
+  },
+  "prix_production_us_batteries_d_accumulateurs": {
+   "libelle": "Prix à la production aux États-Unis : batteries d'accumulateurs",
+   "marches": [
+    "SOL"
+   ]
+  },
+  "importations_sh4819": {
+   "libelle": "Importations, emballage (SH 4819)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "sh": "4819"
+   }
+  },
+  "importations_sh4804": {
+   "libelle": "Importations, emballage (SH 4804)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "sh": "4804"
+   }
+  },
+  "prix_production_us_boites_en_carton_ondule": {
+   "libelle": "Prix à la production aux États-Unis : boîtes en carton ondulé",
+   "marches": [
+    "PAP"
+   ]
+  },
+  "importations_sh4818": {
+   "libelle": "Importations, papiers hygiéniques (SH 4818)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "sh": "4818"
+   }
+  },
+  "importations_sh4803": {
+   "libelle": "Importations, papiers hygiéniques (SH 4803)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "sh": "4803"
+   }
+  },
+  "prix_production_us_produits_hygieniques_en_papier": {
+   "libelle": "Prix à la production aux États-Unis : produits hygiéniques en papier",
+   "marches": [
+    "PAP"
+   ]
+  },
+  "importations_sh4801": {
+   "libelle": "Importations, papiers d'impression (SH 4801)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "sh": "4801"
+   }
+  },
+  "importations_sh4802": {
+   "libelle": "Importations, papiers d'impression (SH 4802)",
+   "marches": [
+    "PAP"
+   ],
+   "classification": {
+    "sh": "4802"
+   }
+  },
+  "prix_production_us_usines_de_papier_sauf_papier_journal": {
+   "libelle": "Prix à la production aux États-Unis : usines de papier sauf papier journal",
+   "marches": [
+    "PAP"
+   ]
+  },
+  "prix_production_us_pate_de_bois": {
+   "libelle": "Prix à la production aux États-Unis : pâte de bois",
+   "marches": [
+    "PAP"
+   ]
+  },
+  "prix_production_us_moteurs_et_generatrices": {
+   "libelle": "Prix à la production aux États-Unis : moteurs et génératrices",
+   "marches": [
+    "CDD"
+   ]
+  },
+  "importations_sh8471": {
+   "libelle": "Importations, hyperscale (SH 8471)",
+   "marches": [
+    "CDD"
+   ],
+   "classification": {
+    "sh": "8471"
    }
   }
  },
@@ -1179,6 +1461,658 @@
    "statut": "testé"
   },
   {
+   "concept": "mises_en_chantier_dtaa",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 34100156,
+   "coord_modele": "{g}.1.0.0.0.0.0.0.0.0",
+   "unite": "milliers",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 7,
+    "CA-QC-MTL": 8,
+    "CA-QC-QUE": 22,
+    "CA-ON": 9,
+    "CA-ON-TOR": 10,
+    "CA-AB": 14,
+    "CA-BC": 15,
+    "CA-NB": 6,
+    "CA-NS": 5
+   },
+   "statut": "testé",
+   "agence_origine": "Société canadienne d'hypothèques et de logement (SCHL)"
+  },
+  {
+   "concept": "mises_en_chantier_collectifs",
+   "pays": "CA",
+   "connecteur": "statcan",
+   "pid": 34100156,
+   "coord_modele": "{g}.3.0.0.0.0.0.0.0.0",
+   "unite": "milliers",
+   "geo": {
+    "CA": 1,
+    "CA-QC": 7,
+    "CA-QC-MTL": 8,
+    "CA-ON": 9,
+    "CA-ON-TOR": 10,
+    "CA-AB": 14,
+    "CA-BC": 15,
+    "CA-NB": 6,
+    "CA-NS": 5
+   },
+   "statut": "testé",
+   "agence_origine": "Société canadienne d'hypothèques et de logement (SCHL)"
+  },
+  {
+   "concept": "ventes_elec_commerciales",
+   "pays": "US",
+   "connecteur": "eia",
+   "route": "electricity/retail-sales",
+   "donnee": "sales",
+   "facettes": {
+    "sectorid": "COM"
+   },
+   "geo_facette": "stateid",
+   "unite": "GWh",
+   "geo": {
+    "US": "US",
+    "US-TX": "TX",
+    "US-VA": "VA",
+    "US-CA": "CA",
+    "US-NY": "NY",
+    "US-AZ": "AZ",
+    "US-GA": "GA",
+    "US-OH": "OH"
+   },
+   "statut": "à tester (clé EIA_API_KEY)"
+  },
+  {
+   "concept": "ventes_elec_industrielles",
+   "pays": "US",
+   "connecteur": "eia",
+   "route": "electricity/retail-sales",
+   "donnee": "sales",
+   "facettes": {
+    "sectorid": "IND"
+   },
+   "geo_facette": "stateid",
+   "unite": "GWh",
+   "geo": {
+    "US": "US",
+    "US-TX": "TX",
+    "US-VA": "VA",
+    "US-CA": "CA",
+    "US-NY": "NY",
+    "US-AZ": "AZ",
+    "US-GA": "GA",
+    "US-OH": "OH"
+   },
+   "statut": "à tester (clé EIA_API_KEY)"
+  },
+  {
+   "concept": "production_solaire",
+   "pays": "US",
+   "connecteur": "eia",
+   "route": "electricity/electric-power-operational-data",
+   "donnee": "generation",
+   "facettes": {
+    "fueltypeid": "SUN",
+    "sectorid": "99"
+   },
+   "geo_facette": "location",
+   "unite": "GWh",
+   "geo": {
+    "US": "US",
+    "US-TX": "TX",
+    "US-VA": "VA",
+    "US-CA": "CA",
+    "US-NY": "NY",
+    "US-AZ": "AZ",
+    "US-GA": "GA",
+    "US-OH": "OH"
+   },
+   "statut": "à tester (clé EIA_API_KEY)"
+  },
+  {
+   "concept": "production_solaire",
+   "pays": "*",
+   "connecteur": "ember",
+   "jeu": "electricity-generation",
+   "frequence": "monthly",
+   "serie": "Solar",
+   "champ": "generation_twh",
+   "unite": "TWh",
+   "geo": "ISO2",
+   "statut": "à tester (clé EMBER_API_KEY)"
+  },
+  {
+   "concept": "production_totale",
+   "pays": "*",
+   "connecteur": "ember",
+   "jeu": "electricity-generation",
+   "frequence": "monthly",
+   "serie": "Total generation",
+   "champ": "generation_twh",
+   "unite": "TWh",
+   "geo": "ISO2",
+   "statut": "à tester (clé EMBER_API_KEY)"
+  },
+  {
+   "concept": "demande_electricite",
+   "pays": "*",
+   "connecteur": "ember",
+   "jeu": "electricity-demand",
+   "frequence": "monthly",
+   "champ": "demand_twh",
+   "unite": "TWh",
+   "geo": "ISO2",
+   "statut": "à tester (clé EMBER_API_KEY)"
+  },
+  {
+   "concept": "appels_offres_dme",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "canadabuys",
+   "mots": [
+    "transformateur",
+    "transformer",
+    "appareillage",
+    "switchgear",
+    "poste électrique",
+    "substation"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA": "CA"
+   },
+   "statut": "testé",
+   "agence_origine": "CanadaBuys (Services publics et Approvisionnement Canada)"
+  },
+  {
+   "concept": "appels_offres_dme",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "seao",
+   "mots": [
+    "transformateur",
+    "transformer",
+    "appareillage",
+    "switchgear",
+    "poste électrique",
+    "substation"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA-QC": "CA-QC"
+   },
+   "statut": "testé",
+   "agence_origine": "SEAO (Secrétariat du Conseil du trésor du Québec)"
+  },
+  {
+   "concept": "appels_offres_cvc",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "canadabuys",
+   "mots": [
+    "thermopompe",
+    "heat pump",
+    "cvac",
+    "hvac",
+    "chauffage",
+    "ventilation",
+    "climatisation"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA": "CA"
+   },
+   "statut": "testé",
+   "agence_origine": "CanadaBuys (Services publics et Approvisionnement Canada)"
+  },
+  {
+   "concept": "appels_offres_cvc",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "seao",
+   "mots": [
+    "thermopompe",
+    "heat pump",
+    "cvac",
+    "hvac",
+    "chauffage",
+    "ventilation",
+    "climatisation"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA-QC": "CA-QC"
+   },
+   "statut": "testé",
+   "agence_origine": "SEAO (Secrétariat du Conseil du trésor du Québec)"
+  },
+  {
+   "concept": "appels_offres_sol",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "canadabuys",
+   "mots": [
+    "solaire",
+    "solar",
+    "photovolta",
+    "stockage d'énergie",
+    "battery storage"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA": "CA"
+   },
+   "statut": "testé",
+   "agence_origine": "CanadaBuys (Services publics et Approvisionnement Canada)"
+  },
+  {
+   "concept": "appels_offres_sol",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "seao",
+   "mots": [
+    "solaire",
+    "solar",
+    "photovolta",
+    "stockage d'énergie",
+    "battery storage"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA-QC": "CA-QC"
+   },
+   "statut": "testé",
+   "agence_origine": "SEAO (Secrétariat du Conseil du trésor du Québec)"
+  },
+  {
+   "concept": "appels_offres_cdd",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "canadabuys",
+   "mots": [
+    "centre de données",
+    "centres de données",
+    "data centre",
+    "data center"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA": "CA"
+   },
+   "statut": "testé",
+   "agence_origine": "CanadaBuys (Services publics et Approvisionnement Canada)"
+  },
+  {
+   "concept": "appels_offres_cdd",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "seao",
+   "mots": [
+    "centre de données",
+    "centres de données",
+    "data centre",
+    "data center"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA-QC": "CA-QC"
+   },
+   "statut": "testé",
+   "agence_origine": "SEAO (Secrétariat du Conseil du trésor du Québec)"
+  },
+  {
+   "concept": "appels_offres_pap",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "canadabuys",
+   "mots": [
+    "papier",
+    "paper",
+    "carton",
+    "cardboard"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA": "CA"
+   },
+   "statut": "testé",
+   "agence_origine": "CanadaBuys (Services publics et Approvisionnement Canada)"
+  },
+  {
+   "concept": "appels_offres_pap",
+   "pays": "CA",
+   "connecteur": "appels_offres",
+   "source": "seao",
+   "mots": [
+    "papier",
+    "paper",
+    "carton",
+    "cardboard"
+   ],
+   "unite": "avis",
+   "geo": {
+    "CA-QC": "CA-QC"
+   },
+   "statut": "testé",
+   "agence_origine": "SEAO (Secrétariat du Conseil du trésor du Québec)"
+  },
+  {
+   "concept": "prix_production_us_transformateurs_de_puissance_et_de_distr",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU335311335311",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.DME.*.TRF"
+  },
+  {
+   "concept": "importations_sh8535",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "8535",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "ENR.DME.*.APP"
+  },
+  {
+   "concept": "prix_production_us_appareillage_et_tableaux_de_distribution",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU335313335313",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.DME.*.APP"
+  },
+  {
+   "concept": "prix_production_us_autre_equipement_electrique_dont_aliment",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU335999335999",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.DME.CDD.ASI"
+  },
+  {
+   "concept": "prix_production_us_fils_et_cables_d_energie",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU335929335929",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.DME.*.CMT"
+  },
+  {
+   "concept": "importations_sh8539",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "8539",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "ENR.DME.COM.ECL"
+  },
+  {
+   "concept": "prix_production_us_luminaires_commerciaux_et_industriels",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU335132335132",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.DME.COM.ECL"
+  },
+  {
+   "concept": "prix_production_us_equipement_de_climatisation_refrigeratio",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU333415333415",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.CVC.*"
+  },
+  {
+   "concept": "prix_production_us_commandes_automatiques_de_l_environnemen",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU334512334512",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "à tester (limite quotidienne BLS atteinte)",
+   "segment": "ENR.CVC.*.CTL"
+  },
+  {
+   "concept": "importations_sh841581",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "841581",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "ENR.CVC.RES.MSP"
+  },
+  {
+   "concept": "importations_sh841582",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "841582",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "ENR.CVC.RES.MSP"
+  },
+  {
+   "concept": "importations_sh851629",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "851629",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "ENR.CVC.*.RSI"
+  },
+  {
+   "concept": "prix_production_us_equipement_de_chauffage_sauf_fournaises_",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU333414333414",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.CVC.*.RSI"
+  },
+  {
+   "concept": "prix_production_us_semi_conducteurs_dont_cellules_solaires",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU334413334413",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.SOL.*.PAN"
+  },
+  {
+   "concept": "prix_production_us_batteries_d_accumulateurs",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU335911335911",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "à tester (limite quotidienne BLS atteinte)",
+   "segment": "ENR.SOL.*.BAT"
+  },
+  {
+   "concept": "importations_sh4819",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "4819",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "FOR.PAP.EMB"
+  },
+  {
+   "concept": "importations_sh4804",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "4804",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "FOR.PAP.EMB"
+  },
+  {
+   "concept": "prix_production_us_boites_en_carton_ondule",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU322211322211",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "FOR.PAP.EMB"
+  },
+  {
+   "concept": "importations_sh4818",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "4818",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "FOR.PAP.HYG"
+  },
+  {
+   "concept": "importations_sh4803",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "4803",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "FOR.PAP.HYG"
+  },
+  {
+   "concept": "prix_production_us_produits_hygieniques_en_papier",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU322291322291",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "FOR.PAP.HYG"
+  },
+  {
+   "concept": "importations_sh4801",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "4801",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "FOR.PAP.IMP"
+  },
+  {
+   "concept": "importations_sh4802",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "4802",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "FOR.PAP.IMP"
+  },
+  {
+   "concept": "prix_production_us_usines_de_papier_sauf_papier_journal",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU322121322121",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "à tester (limite quotidienne BLS atteinte)",
+   "segment": "FOR.PAP.IMP"
+  },
+  {
+   "concept": "prix_production_us_pate_de_bois",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "WPU0911",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "FOR.PAP.EXP"
+  },
+  {
+   "concept": "prix_production_us_moteurs_et_generatrices",
+   "pays": "US",
+   "connecteur": "bls",
+   "serie": "PCU335312335312",
+   "unite": "indice",
+   "geo": {
+    "US": "US"
+   },
+   "statut": "testé",
+   "segment": "ENR.CDD.*.GEN"
+  },
+  {
+   "concept": "importations_sh8471",
+   "pays": "*",
+   "connecteur": "comtrade",
+   "sh": "8471",
+   "flux": "M",
+   "unite": "$US",
+   "geo": "ISO2",
+   "statut": "branché par le catalogue, à tester",
+   "segment": "ENR.CDD.HYP"
+  },
+  {
    "concept": "part_renouvelable_elec",
    "pays": "*",
    "connecteur": "banque_mondiale",
@@ -1369,7 +2303,8 @@
     "CA-AB": 19,
     "CA-BC": 20
    },
-   "statut": "testé"
+   "statut": "testé",
+   "agence_origine": "Société canadienne d'hypothèques et de logement (SCHL)"
   },
   {
    "concept": "ipc_electricite",

@@ -22,8 +22,24 @@ Repli : un concept sans source nationale pour un pays est servi par la Banque mo
 | comtrade | ONU Comtrade (API publique preview) | ~200 pays, commerce par produit (SH), annuel, $US | non | testé en direct (Brésil, Chine, Chili, Inde, Mexique) |
 | ibge | IBGE (Brésil) | Brésil et États (CNAE 2.0), mensuel | non | testé en direct (PIM-PF, agrégat 8888) |
 | eccc | Environnement Canada (MSC GeoMet) | Stations climatologiques, quotidien agrégé en mois (degrés-jours de chauffage) | non | testé en direct (Montréal, Québec, Toronto) ; l'API coupe parfois la connexion, le connecteur réessaie |
+| statcan (SCHL) | Société canadienne d'hypothèques et de logement, par les tableaux StatCan 34-10-0156 et 34-10-0143 | Mises en chantier, Canada, provinces, RMR, mensuel | non | testé en direct ; la source citée est la SCHL, comme l'exige sa licence |
+| eia | U.S. Energy Information Administration | Ventes d'électricité par État et secteur, production solaire, mensuel | oui, gratuite (EIA_API_KEY) | écrit, à tester en direct (hôte api.eia.gov à autoriser) |
+| bls | U.S. Bureau of Labor Statistics | Indices des prix à la production (transformateurs, CVAC, câbles, papier, pâte...), mensuel | facultative (BLS_API_KEY) | écrit, à tester en direct (hôte api.bls.gov à autoriser) |
+| ember | Ember | Électricité mondiale par source, 88 pays en mensuel | oui, gratuite (EMBER_API_KEY) | écrit, à tester en direct (hôte api.ember-energy.org à autoriser) |
+| appels_offres | CanadaBuys et SEAO | Appels d'offres publics fédéraux et québécois | non | écrit, à tester en direct (hôtes canadabuys.canada.ca et www.donneesquebec.ca à autoriser) |
 
-## Les 12 outils exposés à Claude
+## Veille des bases gratuites et droit de revente (catalogue.py)
+sources-catalogue.json garde la veille mondiale : 45 sources (licence, droit de revente, API, fraîcheur) et les 38 segments de l'app
+(codes SH, séries de prix BLS, sources, trou qui reste). **Garde-fou** : un connecteur n'est servi que si sa licence permet la revente
+(« oui » ou « conditionnelle ») ; Hydro-Québec, le Registre des entreprises du Québec, l'OMC, ENTSO-E, PeeringDB, OpenCorporates, etc.
+restent signalés, jamais branchés.
+- `python3 catalogue.py --couverture [MARCHÉ]` : couverture segment par segment.
+- `python3 catalogue.py --brancher ENR.DME.*.TRF [ecrire]` : branche les sources revendables d'un segment (commerce mondial par code SH, prix BLS).
+- `python3 catalogue.py --veille [ecrire]` : relit les pages de licence (signale celles qui changent), signale les licences vieilles de plus de 180 jours,
+  et cherche de nouveaux jeux ouverts pour chaque segment dans Gouvernement ouvert Canada et Données Québec, classés selon leur licence.
+  Avec `ecrire`, les jeux trouvés entrent au catalogue avec le statut « découverte » ; les brancher demande toujours un accord.
+
+## Les 17 outils exposés à Claude
 | Outil | Ce qu'il fait |
 |---|---|
 | sources_disponibles | Agences branchées et fiches pays |
@@ -37,7 +53,12 @@ Repli : un concept sans source nationale pour un pays est servi par la Banque mo
 | ajouter_segment(marche, nom, scian, pays_europe, ecrire) | Ajoute un segment : trouve et teste seul les séries StatCan (Canada, provinces) et Eurostat |
 | historique(concept, geo, n) | Historique long (jusqu'à 12 ans) d'un concept pour une géo : sert au moteur de prévision |
 | lire_donnees(marche, type, filtre) | Lit les données de l'app (signaux, acteurs, pistes, prevision...) pour répondre aux questions |
-| questions_types() | 10 exemples de questions et les outils à utiliser |
+| appels_offres(mots, source) | Appels d'offres publics récents (CanadaBuys ou SEAO) qui contiennent un des mots |
+| catalogue_sources(marche, segment, revente) | Veille mondiale : licence, revente, API, fraîcheur, état de chaque source |
+| couverture_segments(marche) | Pour chaque segment : sources branchées, candidates et trou qui reste |
+| brancher_segment(segment, ecrire) | Branche les sources revendables d'un segment |
+| veille_sources(ecrire) | Licences qui ont changé et nouveaux jeux ouverts trouvés |
+| questions_types() | 16 exemples de questions et les outils à utiliser |
 
 ## Ajouter un segment au besoin
 Donne un nom et un code SCIAN. Exemple : `python3 server.py --segment PAP "Papiers tissu" 322291` montre ce qui serait ajouté ; ajoute `ecrire` pour l'enregistrer. Le lien SCIAN → NAICS → NACE vient de classifications.json (préfixe le plus long). Pour le commerce de gros et de détail, la série américaine est ajoutée aussi (US Census) ; pour la fabrication, le code NAICS est enregistré mais l'US Census ne publie pas de série mensuelle détaillée.
