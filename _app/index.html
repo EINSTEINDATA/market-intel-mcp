@@ -664,11 +664,11 @@ async function upXlsx(buf){
     if(!best||rows.length>best.length)best=rows}
   if(!best||best.length<2)throw new Error('aucune feuille avec des données');
   return{rows:best,dec:'.'}}
-function upGuess(H,rows){const f=ks=>{for(const k of ks){const i=H.findIndex(h=>h===k||h.startsWith(k));if(i>=0)return i}return-1};
+function upGuess(H,rows){const f=ks=>{for(const k of ks){const i=H.findIndex(h=>k[0]==='*'?h.includes(k.slice(1)):h===k||h.startsWith(k));if(i>=0)return i}return-1};
   const sample=(rows||[]).slice(1,1500);let s=-1,best=0;
   H.forEach((h,i)=>{if(!/(statut|status|gagn|won|etape|stage|resultat|issue)/.test(h))return;const v=sample.map(r=>upStat(r[i])),ok=v.filter(x=>x==='G'||x==='P').length/(v.length||1);if(ok>best&&v.some(x=>x==='G')){best=ok;s=i}});
-  return{p:f(['periode','period','date','mois','month','annee-mois']),g:f(['segment','famille','family','categorie','category','pilier','gamme','article','sku','item','produit','product']),v:f(['ventes_cad','ventes','montant','prixventecdn','sales','revenue','chiffre','ca','valeur','value','quantite','qty','quantity','unites']),
-    s:best>=.5?s:-1,n:f(['nosoum','idsoum','no soum','soumission','no_soum','devis','quote','no commande','commande','order','projet','nomprojet','project'])}}
+  return{p:f(['periode','period','date','mois','month','annee-mois']),g:f(['segment','famille','family','categorie','category','pilier','gamme','article','sku','item','produit','product']),v:f(['ventes_cad','ventes','montant','sales','revenue','chiffre','ca','valeur','value','quantite','qty','quantity','unites','prix']),
+    s:best>=.5?s:-1,n:f(['*soum','devis','quote','no commande','commande','order','projet','project'])}}
 function upSeries(src,map){
   const H=src.rows[0].map(upNorm),{p:ip,g:ig,v:iv}=map;if(ip<0||iv<0)throw new Error('choisis la colonne de période et la colonne de valeur ci-dessous');
   const per=upPer,num=x=>upNum(src,x),gs=map.s>=0;
