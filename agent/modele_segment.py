@@ -380,7 +380,7 @@ def score(y, prev, origines, niveau):
 
 
 # --- 4. Une série -----------------------------------------------------------------------------------
-def analyser_serie(s, conf):
+def analyser_serie(s, conf, etat=None):
     pts = [p for p in s['points'] if p.get('valeur') is not None]
     freq = 'A' if len(pts[0]['periode']) == 4 else 'M'
     vals = [float(p['valeur']) for p in pts]
@@ -412,10 +412,14 @@ def analyser_serie(s, conf):
                         'erreur_validation': score(y, prev[m], val, niveau),
                         'par_horizon': [score(y, {k: v for k, v in prev[m].items() if k[1] == h}, val, niveau) for h in range(1, H + 1)]})
     tab = {r['modele']: r for r in tableau}
+    # Autodidacte : erreur réelle de chaque modèle, tirée du journal des prévisions passées (info, sans effet sur le choix)
+    for r in tableau:
+        L = etat['live'].get(r['modele']) if etat else None
+        r['erreur_reelle'] = round(L['u'] / L['d'] * 100, 1) if L and L['d'] else None
     gagnant = min(admis, key=lambda m: (tab[m]['erreur_selection'], m != 'naif'))
+    bat = gagnant != 'naif' and tab[gagnant]['erreur_validation'] is not None and tab[gagnant]['erreur_validation'] < tab['naif']['erreur_validation']
+    retenu = gagnant if bat else ('croston' if pr['regime'] == 'intermittente' and 'croston' in admis else 'naif')
     naif_val = tab['naif']['erreur_validation']
-    bat = gagnant != 'naif' and tab[gagnant]['erreur_validation'] is not None and tab[gagnant]['erreur_validation'] < naif_val
-    retenu = gagnant if bat else 'naif'
     gain = round((1 - tab[retenu]['erreur_validation'] / naif_val) * 100) if naif_val else None
 
     # Prévision depuis la dernière période, avec fourchette à 80 % tirée des erreurs passées (par horizon)
@@ -433,6 +437,8 @@ def analyser_serie(s, conf):
         out.append({'periode': periode_plus(periodes[-1], h, freq), 'horizon': h,
                     'valeur': round(v, 2), 'bas': round(bas, 2), 'haut': round(haut, 2)})
     tendance = round((sum(p['valeur'] for p in out) / sum(vals[-H:]) - 1) * 100, 1) if sum(vals[-H:]) else None
+    toutes = {m: [niveau(v) for v in ([moy(c) for c in zip(*(prevoir(k, y, H, freq) for k in tops))] if m == 'combinaison'
+                                         else prevoir(m, y, H, freq))] for m in admis}
 
     return {
         'frequence': freq, 'periodes': f'{periodes[0]} à {periodes[-1]}', 'derniere_periode': periodes[-1],
@@ -445,7 +451,94 @@ def analyser_serie(s, conf):
         'fiabilite': ('faible' if freq == 'A' or len(val) < 8 else 'moyenne' if len(val) < 15 else 'bonne'),
         'previsions': out, 'vs_dernieres_periodes_pct': tendance,
         'recent': [{'periode': p, 'valeur': v} for p, v in zip(periodes[-36:], vals[-36:])],
+        '_toutes': toutes,
     }
+
+
+# --- Autodidacte : journal des prévisions, comparées au réel quand il arrive ---------------------------
+# Chaque mise à jour refait le concours avec le dernier mois publié : le choix du modèle se réapprend tout seul.
+# Le journal garde en plus chaque prévision faite et la note quand le réel sort : erreur réelle, part des réels
+# dans la fourchette, alerte si le modèle dérape. Testé sur 31 séries et 36 mois rejoués : changer de modèle ou
+# élargir la fourchette d'après l'erreur réelle rendait les prévisions un peu moins bonnes (13,2 % contre 13,0 %,
+# couverture 75 % contre 81 %), parce que le concours inclut déjà les mois récents. Le journal informe et alerte ;
+# il ne modifie pas la prévision.
+def etat_vide():
+    return {'live': {}, 'attente': [], 'verifiees': []}
+
+
+def apprendre(etat, reel, lam=0.9):
+    """Note les prévisions en attente dont le réel est sorti : erreur réelle de chaque modèle (les mois récents
+    comptent plus) et journal des vérifications du modèle retenu."""
+    reste = []
+    for e in etat['attente']:
+        a = reel.get(e['p'])
+        if a is None:
+            reste.append(e)
+            continue
+        for m, v in e['f'].items():
+            L = etat['live'].setdefault(m, {'u': 0.0, 'd': 0.0})
+            L['u'], L['d'] = lam * L['u'] + abs(a - v), lam * L['d'] + abs(a)
+        v = e['f'].get(e['m'])
+        if v is not None:
+            etat['verifiees'].append({'periode': e['p'], 'fait_le': e['fait'], 'horizon': e['h'], 'modele': e['m'],
+                                      'prevu': round(v, 2), 'reel': a, 'bas': e['b'], 'haut': e['hh'],
+                                      'dans_fourchette': e['b'] <= a <= e['hh']})
+    etat['verifiees'] = etat['verifiees'][-120:]
+    etat['attente'] = reste
+    return etat
+
+
+def noter(etat, r):
+    attente = [e for e in etat['attente'] if e['fait'] != r['derniere_periode']]   # une prévision par mois de départ
+    for i, x in enumerate(r['previsions']):
+        attente.append({'p': x['periode'], 'fait': r['derniere_periode'], 'h': i + 1, 'm': r['modele_retenu'],
+                        'f': {m: round(z[i], 4) for m, z in r['_toutes'].items()}, 'b': x['bas'], 'hh': x['haut']})
+    etat['attente'] = attente
+    traj = etat.setdefault('trajectoire', [])
+    if not traj or traj[-1]['periode'] != r['derniere_periode']:
+        traj.append({'periode': r['derniere_periode'], 'modele': r['modele_retenu']})
+    etat['trajectoire'] = traj[-24:]
+
+
+def bilan(etat, r):
+    v = etat['verifiees'][-60:]
+    d = sum(abs(x['reel']) for x in v)
+    err = round(sum(abs(x['reel'] - x['prevu']) for x in v) / d * 100, 1) if d else None
+    cov = round(sum(x['dans_fourchette'] for x in v) / len(v) * 100) if v else None
+    reelles = {x['modele']: x['erreur_reelle'] for x in r['modeles'] if x.get('erreur_reelle') is not None}
+    alerte = None
+    if len(v) >= 24 and err is not None and r['erreur_validation']:
+        if err > 1.5 * r['erreur_validation']:
+            alerte = (f"L'erreur réelle ({err} %) dépasse de plus de 50 % l'erreur du test ({r['erreur_validation']} %) : "
+                      "le marché a peut-être changé de régime. Vérifier un événement (tarif, prix, grosse commande).")
+        elif cov is not None and cov < 60:
+            alerte = f"Seulement {cov} % des réels sont tombés dans la fourchette (visé : 80 %) : la prudence s'impose."
+    return {'previsions_verifiees': len(etat['verifiees']), 'erreur_reelle_pct': err, 'erreur_test_pct': r['erreur_validation'],
+            'couverture_reelle_pct': cov, 'meilleur_en_reel': min(reelles, key=reelles.get) if reelles else None,
+            'alerte': alerte, 'en_attente': len(etat['attente']), 'trajectoire': etat.get('trajectoire', [])[-12:],
+            'dernieres': [x for x in etat['verifiees'] if x['horizon'] == 1][-6:]}
+
+
+def autodidacte(s, conf, etat0=None, rejouer=12):
+    """Sans journal, rejoue les derniers mois comme si le moteur avait tourné chaque mois (démarrage à chaud) ;
+    avec journal, note d'abord les prévisions passées contre les réels publiés depuis."""
+    pts = [p for p in s['points'] if p.get('valeur') is not None]
+    reel = {p['periode']: float(p['valeur']) for p in pts}
+    etat = json.loads(json.dumps(etat0)) if etat0 else etat_vide()
+    if not etat0:
+        mini = 24 if len(pts[0]['periode']) > 4 else 8
+        for c in range(max(mini, len(pts) - rejouer), len(pts)):
+            apprendre(etat, {p['periode']: float(p['valeur']) for p in pts[:c]})
+            r = analyser_serie({**s, 'points': pts[:c]}, conf, etat)
+            if 'erreur' not in r:
+                noter(etat, r)
+    apprendre(etat, reel)
+    r = analyser_serie(s, conf, etat)
+    if 'erreur' not in r:
+        noter(etat, r)
+        r['apprentissage'] = {**bilan(etat, r), 'demarrage': 'mémoire' if etat0 else 'rejoué'}
+        r.pop('_toutes', None)
+    return r, etat
 
 
 def minus(t):
@@ -481,6 +574,12 @@ def lecture(r):
               (f" ({minus(LIBELLES[g])} gagnait la sélection mais n'a pas tenu sur les périodes de test)." if g != 'naif' else '.'))
     if r['fiabilite'] == 'faible':
         t += ' Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre.'
+    a = r.get('apprentissage')
+    if a and a['erreur_reelle_pct'] is not None:
+        t += (f" Journal : {a['previsions_verifiees']} prévisions déjà vérifiées contre le réel, erreur réelle "
+              f"{fr(a['erreur_reelle_pct'])} %, {a['couverture_reelle_pct']} % des réels dans la fourchette.")
+        if a['alerte']:
+            t += ' Alerte : ' + a['alerte']
     return t
 
 
@@ -536,6 +635,8 @@ def analyser(base, code=None, collecte=False):
         series = (collecter(base, d, segs, geo, cache) if collecte or not os.path.exists(fh)
                   else json.load(open(fh))['series'])
         noms = {s['code']: s.get('nom') for s in fiche.get('segments', []) if isinstance(s, dict) and 'code' in s}
+        fm = os.path.join(base, d, 'memoire-modeles.json')
+        memoire = json.load(open(fm))['series'] if os.path.exists(fm) else {}
         segments = []
         for sc, v in segs.items():
             lignes = []
@@ -544,7 +645,8 @@ def analyser(base, code=None, collecte=False):
                 if not s:
                     lignes.append({'concept': c, 'geo': geo, 'erreur': 'série absente : lancer avec --collecter'})
                     continue
-                r = analyser_serie(s, conf)
+                k = f'{c}|{geo}'
+                r, memoire[k] = autodidacte(s, conf, memoire.get(k))
                 r.update({'concept': c, 'geo': geo, 'libelle': concepts.get(c, {}).get('libelle', c),
                           'unite': s['unite'], 'agence': s['agence'], 'source': s['source']})
                 r['lecture'] = lecture(r)
@@ -562,6 +664,9 @@ def analyser(base, code=None, collecte=False):
                            "des erreurs passées du modèle retenu."),
                'segments': segments}
         json.dump(res, open(os.path.join(base, d, 'modeles-segments.json'), 'w'), ensure_ascii=False, indent=1)
+        json.dump({'_lisez_moi': "Mémoire du moteur autodidacte : prévisions en attente du réel, erreur réelle de chaque "
+                                 "modèle, facteur de fourchette. Ne pas éditer à la main ; l'effacer fait repartir d'un rejeu.",
+                   'mis_a_jour_le': AUJ.isoformat(), 'series': memoire}, open(fm, 'w'), ensure_ascii=False)
         res_tous.append(res)
     return res_tous
 

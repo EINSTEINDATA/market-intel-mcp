@@ -101,7 +101,8 @@
        "par_horizon": [
         3.1,
         4.1
-       ]
+       ],
+       "erreur_reelle": 8.2
       },
       {
        "modele": "derive",
@@ -111,7 +112,8 @@
        "par_horizon": [
         3.2,
         4.8
-       ]
+       ],
+       "erreur_reelle": 7.6
       },
       {
        "modele": "moy",
@@ -121,7 +123,8 @@
        "par_horizon": [
         11.2,
         15.5
-       ]
+       ],
+       "erreur_reelle": 14.7
       },
       {
        "modele": "ses",
@@ -131,7 +134,8 @@
        "par_horizon": [
         3.7,
         5.3
-       ]
+       ],
+       "erreur_reelle": 9.3
       },
       {
        "modele": "holt",
@@ -141,7 +145,8 @@
        "par_horizon": [
         6.0,
         8.9
-       ]
+       ],
+       "erreur_reelle": 10.6
       },
       {
        "modele": "combinaison",
@@ -151,7 +156,8 @@
        "par_horizon": [
         3.6,
         3.4
-       ]
+       ],
+       "erreur_reelle": 8.2
       }
      ],
      "gagnant_selection": "derive",
@@ -247,13 +253,125 @@
        "valeur": 1981677462.028
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 13,
+      "erreur_reelle_pct": 8.7,
+      "erreur_test_pct": 3.5,
+      "couverture_reelle_pct": 54,
+      "meilleur_en_reel": "derive",
+      "alerte": null,
+      "en_attente": 3,
+      "trajectoire": [
+       {
+        "periode": "2018",
+        "modele": "naif"
+       },
+       {
+        "periode": "2019",
+        "modele": "derive"
+       },
+       {
+        "periode": "2020",
+        "modele": "naif"
+       },
+       {
+        "periode": "2021",
+        "modele": "derive"
+       },
+       {
+        "periode": "2022",
+        "modele": "derive"
+       },
+       {
+        "periode": "2023",
+        "modele": "derive"
+       },
+       {
+        "periode": "2024",
+        "modele": "derive"
+       },
+       {
+        "periode": "2025",
+        "modele": "naif"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2020",
+        "fait_le": "2019",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 1449777623.05,
+        "reel": 1303826552.064,
+        "bas": 1358765552.48,
+        "haut": 1546885812.98,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2021",
+        "fait_le": "2020",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 1303826552.06,
+        "reel": 1559969645.27,
+        "bas": 1201937305.39,
+        "haut": 1414353036.75,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2022",
+        "fait_le": "2021",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 1611753154.4,
+        "reel": 1812759624.201,
+        "bas": 1416877412.88,
+        "haut": 1833431888.38,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2023",
+        "fait_le": "2022",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 1893052918.33,
+        "reel": 1943873730.67,
+        "bas": 1667902836.61,
+        "haut": 2148595993.1,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2024",
+        "fait_le": "2023",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 2034460959.54,
+        "reel": 1936893878.037,
+        "bas": 1808871306.07,
+        "haut": 2288184561.27,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2025",
+        "fait_le": "2024",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 2019506827.36,
+        "reel": 1981677462.028,
+        "bas": 1799681527.52,
+        "haut": 2266183079.27,
+        "dans_fourchette": true
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "importations_onduleurs",
      "geo": "CA",
      "libelle": "Importations de convertisseurs statiques, dont les ASI (SH 850440)",
      "unite": "$US",
      "agence": "ONU Comtrade",
      "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
-     "lecture": "Série annuelle de 15 ans, courte (tendance 0,86). 5 modèles admis, 5 écartés. Aucun modèle ne bat le naïf en test : on garde le naïf (dérive (prolonge la pente moyenne de tout l'historique) gagnait la sélection mais n'a pas tenu sur les périodes de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+     "lecture": "Série annuelle de 15 ans, courte (tendance 0,86). 5 modèles admis, 5 écartés. Aucun modèle ne bat le naïf en test : on garde le naïf (dérive (prolonge la pente moyenne de tout l'historique) gagnait la sélection mais n'a pas tenu sur les périodes de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre. Journal : 13 prévisions déjà vérifiées contre le réel, erreur réelle 8,7 %, 54 % des réels dans la fourchette."
     }
    ]
   },
@@ -326,7 +444,8 @@
        "par_horizon": [
         43.2,
         48.3
-       ]
+       ],
+       "erreur_reelle": 44.3
       },
       {
        "modele": "derive",
@@ -336,7 +455,8 @@
        "par_horizon": [
         47.2,
         35.8
-       ]
+       ],
+       "erreur_reelle": 37.7
       },
       {
        "modele": "moy",
@@ -346,7 +466,8 @@
        "par_horizon": [
         46.1,
         63.3
-       ]
+       ],
+       "erreur_reelle": 52.8
       },
       {
        "modele": "ses",
@@ -356,7 +477,8 @@
        "par_horizon": [
         41.6,
         50.2
-       ]
+       ],
+       "erreur_reelle": 44.4
       },
       {
        "modele": "holt",
@@ -366,7 +488,8 @@
        "par_horizon": [
         50.9,
         31.6
-       ]
+       ],
+       "erreur_reelle": 42.1
       },
       {
        "modele": "combinaison",
@@ -376,7 +499,8 @@
        "par_horizon": [
         46.2,
         31.4
-       ]
+       ],
+       "erreur_reelle": 38.5
       }
      ],
      "gagnant_selection": "derive",
@@ -468,13 +592,121 @@
        "valeur": 1539873933.224
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 11,
+      "erreur_reelle_pct": 39.6,
+      "erreur_test_pct": 42.3,
+      "couverture_reelle_pct": 27,
+      "meilleur_en_reel": "derive",
+      "alerte": null,
+      "en_attente": 3,
+      "trajectoire": [
+       {
+        "periode": "2019",
+        "modele": "naif"
+       },
+       {
+        "periode": "2020",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2021",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2022",
+        "modele": "derive"
+       },
+       {
+        "periode": "2023",
+        "modele": "derive"
+       },
+       {
+        "periode": "2024",
+        "modele": "derive"
+       },
+       {
+        "periode": "2025",
+        "modele": "derive"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2020",
+        "fait_le": "2019",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 273394775.75,
+        "reel": 386733480.619,
+        "bas": 257986911.07,
+        "haut": 289722851.03,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2021",
+        "fait_le": "2020",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 428190214.54,
+        "reel": 592137641.781,
+        "bas": 352516646.05,
+        "haut": 520108374.68,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2022",
+        "fait_le": "2021",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 652935500.95,
+        "reel": 798158617.606,
+        "bas": 491257486.14,
+        "haut": 867823453.96,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2023",
+        "fait_le": "2022",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 1060506022.7,
+        "reel": 1153708977.321,
+        "bas": 878956883.56,
+        "haut": 1279554259.39,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2024",
+        "fait_le": "2023",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 1544706391.7,
+        "reel": 2233194179.157,
+        "bas": 1297299733.15,
+        "haut": 1839295712.15,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2025",
+        "fait_le": "2024",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 3083302989.92,
+        "reel": 1539873933.224,
+        "bas": 2456126767.54,
+        "haut": 3870629746.51,
+        "dans_fourchette": false
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "importations_batteries_lithium",
      "geo": "CA",
      "libelle": "Importations de batteries lithium-ion (SH 850760)",
      "unite": "$US",
      "agence": "ONU Comtrade",
      "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124&Partners=0",
-     "lecture": "Série annuelle de 14 ans, courte (tendance 0,97). 5 modèles admis, 5 écartés. Retenu : dérive (prolonge la pente moyenne de tout l'historique), car la série suit une pente régulière depuis longtemps. Erreur en test 42,3 % contre 45,4 % pour le naïf (7 % plus précis, 3 origines de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+     "lecture": "Série annuelle de 14 ans, courte (tendance 0,97). 5 modèles admis, 5 écartés. Retenu : dérive (prolonge la pente moyenne de tout l'historique), car la série suit une pente régulière depuis longtemps. Erreur en test 42,3 % contre 45,4 % pour le naïf (7 % plus précis, 3 origines de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre. Journal : 11 prévisions déjà vérifiées contre le réel, erreur réelle 39,6 %, 27 % des réels dans la fourchette."
     },
     {
      "frequence": "M",
@@ -535,7 +767,8 @@
         23.7,
         21.0,
         20.0
-       ]
+       ],
+       "erreur_reelle": 21.9
       },
       {
        "modele": "derive",
@@ -549,7 +782,8 @@
         23.9,
         21.2,
         20.0
-       ]
+       ],
+       "erreur_reelle": 21.9
       },
       {
        "modele": "moy",
@@ -563,7 +797,8 @@
         16.8,
         15.0,
         15.0
-       ]
+       ],
+       "erreur_reelle": 21.7
       },
       {
        "modele": "ses",
@@ -577,7 +812,8 @@
         18.4,
         16.1,
         15.9
-       ]
+       ],
+       "erreur_reelle": 20.8
       },
       {
        "modele": "holt",
@@ -591,7 +827,8 @@
         21.5,
         17.8,
         17.7
-       ]
+       ],
+       "erreur_reelle": 20.3
       },
       {
        "modele": "theta",
@@ -605,7 +842,8 @@
         22.1,
         20.4,
         19.1
-       ]
+       ],
+       "erreur_reelle": 26.0
       },
       {
        "modele": "ar",
@@ -619,7 +857,8 @@
         25.5,
         25.4,
         21.7
-       ]
+       ],
+       "erreur_reelle": 25.2
       },
       {
        "modele": "combinaison",
@@ -633,7 +872,8 @@
         18.7,
         16.1,
         16.0
-       ]
+       ],
+       "erreur_reelle": 20.7
       }
      ],
      "gagnant_selection": "ses",
@@ -841,13 +1081,141 @@
        "valeur": 4574.0
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 57,
+      "erreur_reelle_pct": 17.8,
+      "erreur_test_pct": 16.2,
+      "couverture_reelle_pct": 68,
+      "meilleur_en_reel": "holt",
+      "alerte": null,
+      "en_attente": 21,
+      "trajectoire": [
+       {
+        "periode": "2025-11",
+        "modele": "moy"
+       },
+       {
+        "periode": "2025-12",
+        "modele": "moy"
+       },
+       {
+        "periode": "2026-01",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-02",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-03",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-04",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-05",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-06",
+        "modele": "ses"
+       },
+       {
+        "periode": "2026-07",
+        "modele": "ses"
+       },
+       {
+        "periode": "2026-08",
+        "modele": "ses"
+       },
+       {
+        "periode": "2026-09",
+        "modele": "ses"
+       },
+       {
+        "periode": "2026-10",
+        "modele": "ses"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2026-05",
+        "fait_le": "2026-04",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 5637.15,
+        "reel": 6221.0,
+        "bas": 4478.68,
+        "haut": 7095.26,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-06",
+        "fait_le": "2026-05",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 5774.75,
+        "reel": 4751.0,
+        "bas": 4680.18,
+        "haut": 7125.32,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-07",
+        "fait_le": "2026-06",
+        "horizon": 1,
+        "modele": "ses",
+        "prevu": 5567.39,
+        "reel": 4225.0,
+        "bas": 4473.85,
+        "haut": 6928.23,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2026-08",
+        "fait_le": "2026-07",
+        "horizon": 1,
+        "modele": "ses",
+        "prevu": 5125.12,
+        "reel": 5113.0,
+        "bas": 4118.45,
+        "haut": 6377.85,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-09",
+        "fait_le": "2026-08",
+        "horizon": 1,
+        "modele": "ses",
+        "prevu": 5121.48,
+        "reel": 4027.0,
+        "bas": 4115.53,
+        "haut": 6373.32,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2026-10",
+        "fait_le": "2026-09",
+        "horizon": 1,
+        "modele": "ses",
+        "prevu": 4765.09,
+        "reel": 4574.0,
+        "bas": 3804.75,
+        "haut": 5967.84,
+        "dans_fourchette": true
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "seg_batteries_et_piles",
      "geo": "CA",
      "libelle": "Batteries et piles",
      "unite": "k$",
      "agence": "Statistique Canada",
      "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
-     "lecture": "Série mensuelle de 136 mois, tendancielle (saison 0,10, tendance 0,52). 7 modèles admis, 3 écartés. Retenu : lissage exponentiel simple, car le niveau bouge lentement, sans tendance ni saison exploitables. Erreur en test 16,2 % contre 19,1 % pour le naïf (15 % plus précis, 18 origines de test)."
+     "lecture": "Série mensuelle de 136 mois, tendancielle (saison 0,10, tendance 0,52). 7 modèles admis, 3 écartés. Retenu : lissage exponentiel simple, car le niveau bouge lentement, sans tendance ni saison exploitables. Erreur en test 16,2 % contre 19,1 % pour le naïf (15 % plus précis, 18 origines de test). Journal : 57 prévisions déjà vérifiées contre le réel, erreur réelle 17,8 %, 68 % des réels dans la fourchette."
     }
    ]
   }

@@ -72,7 +72,8 @@
        "par_horizon": [
         36.7,
         63.7
-       ]
+       ],
+       "erreur_reelle": 35.4
       },
       {
        "modele": "derive",
@@ -82,7 +83,8 @@
        "par_horizon": [
         29.9,
         50.3
-       ]
+       ],
+       "erreur_reelle": 31.4
       },
       {
        "modele": "moy",
@@ -92,7 +94,8 @@
        "par_horizon": [
         48.8,
         66.6
-       ]
+       ],
+       "erreur_reelle": 39.0
       },
       {
        "modele": "ses",
@@ -102,7 +105,8 @@
        "par_horizon": [
         45.2,
         72.9
-       ]
+       ],
+       "erreur_reelle": 39.8
       },
       {
        "modele": "holt",
@@ -112,7 +116,8 @@
        "par_horizon": [
         45.5,
         71.8
-       ]
+       ],
+       "erreur_reelle": 39.9
       },
       {
        "modele": "combinaison",
@@ -122,7 +127,8 @@
        "par_horizon": [
         40.1,
         61.7
-       ]
+       ],
+       "erreur_reelle": 35.8
       }
      ],
      "gagnant_selection": "moy",
@@ -218,13 +224,125 @@
        "valeur": 246897836.884
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 13,
+      "erreur_reelle_pct": 43.4,
+      "erreur_test_pct": 47.1,
+      "couverture_reelle_pct": 31,
+      "meilleur_en_reel": "derive",
+      "alerte": null,
+      "en_attente": 3,
+      "trajectoire": [
+       {
+        "periode": "2018",
+        "modele": "naif"
+       },
+       {
+        "periode": "2019",
+        "modele": "naif"
+       },
+       {
+        "periode": "2020",
+        "modele": "derive"
+       },
+       {
+        "periode": "2021",
+        "modele": "naif"
+       },
+       {
+        "periode": "2022",
+        "modele": "naif"
+       },
+       {
+        "periode": "2023",
+        "modele": "moy"
+       },
+       {
+        "periode": "2024",
+        "modele": "moy"
+       },
+       {
+        "periode": "2025",
+        "modele": "naif"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2020",
+        "fait_le": "2019",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 526122538.43,
+        "reel": 371006571.019,
+        "bas": 453238129.47,
+        "haut": 610727358.18,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2021",
+        "fait_le": "2020",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 344277925.16,
+        "reel": 436169493.241,
+        "bas": 268623244.92,
+        "haut": 441239885.2,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2022",
+        "fait_le": "2021",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 436169493.24,
+        "reel": 545507023.501,
+        "bas": 340896642.91,
+        "haut": 558068936.12,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2023",
+        "fait_le": "2022",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 545507023.5,
+        "reel": 298746890.993,
+        "bas": 425346866.39,
+        "haut": 699612331.02,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2024",
+        "fait_le": "2023",
+        "horizon": 1,
+        "modele": "moy",
+        "prevu": 414240931.04,
+        "reel": 268947586.753,
+        "bas": 277935480.98,
+        "haut": 617393462.5,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2025",
+        "fait_le": "2024",
+        "horizon": 1,
+        "modele": "moy",
+        "prevu": 352579559.54,
+        "reel": 246897836.884,
+        "bas": 230423644.55,
+        "haut": 539494746.94,
+        "dans_fourchette": true
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "exportations_pate_feuillus",
      "geo": "CA",
      "libelle": "Exportations de pâte kraft blanchie de feuillus (SH 470329)",
      "unite": "$US",
      "agence": "ONU Comtrade",
      "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=470329&Reporters=124&Partners=0",
-     "lecture": "Série annuelle de 15 ans, courte (tendance 0,68). 5 modèles admis, 5 écartés. Aucun modèle ne bat le naïf en test : on garde le naïf (moyenne mobile des dernières périodes gagnait la sélection mais n'a pas tenu sur les périodes de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+     "lecture": "Série annuelle de 15 ans, courte (tendance 0,68). 5 modèles admis, 5 écartés. Aucun modèle ne bat le naïf en test : on garde le naïf (moyenne mobile des dernières périodes gagnait la sélection mais n'a pas tenu sur les périodes de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre. Journal : 13 prévisions déjà vérifiées contre le réel, erreur réelle 43,4 %, 31 % des réels dans la fourchette."
     }
    ]
   },
@@ -293,7 +411,8 @@
         8.6,
         8.9,
         9.9
-       ]
+       ],
+       "erreur_reelle": 3.9
       },
       {
        "modele": "derive",
@@ -307,7 +426,8 @@
         7.6,
         9.2,
         9.2
-       ]
+       ],
+       "erreur_reelle": 3.5
       },
       {
        "modele": "moy",
@@ -321,7 +441,8 @@
         8.2,
         8.3,
         8.2
-       ]
+       ],
+       "erreur_reelle": 7.2
       },
       {
        "modele": "ses",
@@ -335,7 +456,8 @@
         8.7,
         9.0,
         9.7
-       ]
+       ],
+       "erreur_reelle": 4.6
       },
       {
        "modele": "holt",
@@ -349,7 +471,8 @@
         8.5,
         8.9,
         10.0
-       ]
+       ],
+       "erreur_reelle": 3.8
       },
       {
        "modele": "theta",
@@ -363,7 +486,8 @@
         7.7,
         8.1,
         8.4
-       ]
+       ],
+       "erreur_reelle": 4.6
       },
       {
        "modele": "ar",
@@ -377,7 +501,8 @@
         7.8,
         8.3,
         8.3
-       ]
+       ],
+       "erreur_reelle": 4.3
       },
       {
        "modele": "combinaison",
@@ -391,7 +516,8 @@
         8.1,
         8.4,
         9.7
-       ]
+       ],
+       "erreur_reelle": 5.0
       }
      ],
      "gagnant_selection": "combinaison",
@@ -599,13 +725,141 @@
        "valeur": 336897.0
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 57,
+      "erreur_reelle_pct": 8.6,
+      "erreur_test_pct": 7.1,
+      "couverture_reelle_pct": 47,
+      "meilleur_en_reel": "derive",
+      "alerte": "Seulement 47 % des réels sont tombés dans la fourchette (visé : 80 %) : la prudence s'impose.",
+      "en_attente": 21,
+      "trajectoire": [
+       {
+        "periode": "2025-11",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2025-12",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-01",
+        "modele": "naif"
+       },
+       {
+        "periode": "2026-02",
+        "modele": "naif"
+       },
+       {
+        "periode": "2026-03",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-04",
+        "modele": "moy"
+       },
+       {
+        "periode": "2026-05",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-06",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-07",
+        "modele": "ses"
+       },
+       {
+        "periode": "2026-08",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-09",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-10",
+        "modele": "combinaison"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2026-05",
+        "fait_le": "2026-04",
+        "horizon": 1,
+        "modele": "moy",
+        "prevu": 297284.93,
+        "reel": 339139.0,
+        "bas": 278205.98,
+        "haut": 317672.29,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2026-06",
+        "fait_le": "2026-05",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 320492.1,
+        "reel": 325768.0,
+        "bas": 296223.29,
+        "haut": 346749.19,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-07",
+        "fait_le": "2026-06",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 322866.59,
+        "reel": 345238.0,
+        "bas": 299293.84,
+        "haut": 348295.95,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-08",
+        "fait_le": "2026-07",
+        "horizon": 1,
+        "modele": "ses",
+        "prevu": 334841.2,
+        "reel": 335873.0,
+        "bas": 310505.24,
+        "haut": 361084.51,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-09",
+        "fait_le": "2026-08",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 334110.79,
+        "reel": 342732.0,
+        "bas": 312681.96,
+        "haut": 357008.18,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-10",
+        "fait_le": "2026-09",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 338441.65,
+        "reel": 336897.0,
+        "bas": 317694.36,
+        "haut": 360543.85,
+        "dans_fourchette": true
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "seg_produits_hygieniques_en_papier",
      "geo": "CA",
      "libelle": "Produits hygiéniques en papier",
      "unite": "k$",
      "agence": "Statistique Canada",
      "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
-     "lecture": "Série mensuelle de 144 mois, tendancielle (saison 0,20, tendance 0,96). 7 modèles admis, 3 écartés. Retenu : combinaison des trois meilleurs modèles (lissage exponentiel simple, holt amorti, dérive), car aucun modèle ne domine : leur moyenne réduit le risque de se tromper. Erreur en test 7,1 % contre 7,5 % pour le naïf (5 % plus précis, 18 origines de test)."
+     "lecture": "Série mensuelle de 144 mois, tendancielle (saison 0,20, tendance 0,96). 7 modèles admis, 3 écartés. Retenu : combinaison des trois meilleurs modèles (lissage exponentiel simple, holt amorti, dérive), car aucun modèle ne domine : leur moyenne réduit le risque de se tromper. Erreur en test 7,1 % contre 7,5 % pour le naïf (5 % plus précis, 18 origines de test). Journal : 57 prévisions déjà vérifiées contre le réel, erreur réelle 8,6 %, 47 % des réels dans la fourchette. Alerte : Seulement 47 % des réels sont tombés dans la fourchette (visé : 80 %) : la prudence s'impose."
     }
    ]
   }

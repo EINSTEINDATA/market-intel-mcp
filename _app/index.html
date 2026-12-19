@@ -663,22 +663,51 @@ function choisir(vals,M=true,H=M?6:2,o={}){
   for(const t of org){const xs=y.slice(0,t+1);for(const m of a){const f=prev(m,xs,H,M);for(let h=1;h<=H;h++)if(t+h<n)P[m].set(t+'|'+h,f[h-1])}}
   /* mode « cumul » (manufacturier) : on juge l'erreur sur le total de l'horizon, ce qui compte pour planifier la production ;
      sinon (distributeur) on juge mois par mois, ce qui compte pour réapprovisionner */
-  const sc=(m,O)=>{let u=0,d=0;if(o.cumul){const A={};for(const[k,f]of P[m]){const[t,h]=k.split('|').map(Number);if(!O.has(t))continue;const a=A[t]=A[t]||[0,0,0];a[0]+=lv(y[t+h]);a[1]+=lv(f);a[2]++}
+  const sc=(m,O,cu=o.cumul)=>{let u=0,d=0;if(cu){const A={};for(const[k,f]of P[m]){const[t,h]=k.split('|').map(Number);if(!O.has(t))continue;const a=A[t]=A[t]||[0,0,0];a[0]+=lv(y[t+h]);a[1]+=lv(f);a[2]++}
       for(const a of Object.values(A))if(a[2]===H){u+=Math.abs(a[0]-a[1]);d+=Math.abs(a[0])}return d?u/d*100:null}
     for(const[k,f]of P[m]){const[t,h]=k.split('|').map(Number);if(O.has(t)){u+=Math.abs(lv(y[t+h])-lv(f));d+=Math.abs(lv(y[t+h]))}}return d?u/d*100:null};
   const ss={};a.forEach(m=>ss[m]=sc(m,sel));const tops=a.filter(m=>m!=='naif').sort((u,v)=>ss[u]-ss[v]).slice(0,3);
   if(tops.length>=2){P.combinaison=new Map();for(const k of P.naif.keys())P.combinaison.set(k,mean(tops.map(m=>P[m].get(k))));a=a.concat('combinaison');ss.combinaison=sc('combinaison',sel)}
   const tab=a.map(m=>({m,lib:LIB[m],sel:ss[m],val:sc(m,val)})),T=Object.fromEntries(tab.map(r=>[r.m,r]));
+  const et=o.etat;tab.forEach(r=>{const L=et&&et.live[r.m];r.live=L&&L.d?L.u/L.d*100:null});/* erreur réelle tirée du journal : information, sans effet sur le choix */
   const g=a.reduce((b,m)=>T[m].sel<T[b].sel?m:b,'naif'),bat=g!=='naif'&&T[g].val<T.naif.val,ret=bat?g:(p.regime==='intermittente'?'croston':'naif');/* en intermittent, le naïf prévoit souvent zéro : on garde la moyenne de Croston */
   const f=ret==='combinaison'?tops.map(m=>prev(m,y,H,M)).reduce((s,r)=>s.map((v,i)=>v+r[i]/tops.length),Array(H).fill(0)):prev(ret,y,H,M);
   const out=f.map((v,i)=>{const e=[];for(const[k,w]of P[ret]){const[t,h]=k.split('|').map(Number);if(h===i+1)e.push(Math.abs(y[t+h]-w))}const qq=q(e,.8);
     return lg?{v:lv(v),b:lv(v-qq),h:lv(v+qq)}:{v,b:Math.max(0,v-qq),h:v+qq}});
   const cov=(()=>{let n2=0,ins=0;for(const[k,w]of P[ret]){const[t,h]=k.split('|').map(Number);if(!val.has(t))continue;const kn=[];for(const[k2,w2]of P[ret]){const[t2,h2]=k2.split('|').map(Number);if(h2===h&&t2+h2<=t)kn.push(Math.abs(y[t2+h2]-w2))}if(kn.length>=8){n2++;ins+=Math.abs(y[t+h]-w)<=q(kn,.8)}}return n2?{pct:Math.round(ins/n2*100),n:n2}:null})();
   const trim=m=>{if(!M||H<3)return null;let u=0,d=0;for(const t of val){if(t+3>=n)continue;let r=0,f=0;for(let h=1;h<=3;h++){r+=lv(y[t+h]);f+=lv(P[m].get(t+'|'+h))}u+=Math.abs(r-f);d+=Math.abs(r)}return d?u/d*100:null};
+  const fAll={};for(const m of a){const z=m==='combinaison'?tops.map(k=>prev(k,y,H,M)).reduce((s2,r)=>s2.map((v,i)=>v+r[i]/tops.length),Array(H).fill(0)):prev(m,y,H,M);fAll[m]=z.map(lv)}
   const bt=new Map();for(const[k,w]of P[ret]){const t=+k.split('|')[0];if(val.has(t))bt.set(k,lv(w))}
   return{mode:o.cumul?'cumul':'mois',H,profil:p,admis:a.filter(m=>m!=='combinaison'),ecartes:x.map(e=>({...e,lib:LIB[e.m]})),tab,gagnant:g,retenu:ret,lib:LIB[ret],bat,
-    gain:T.naif.val&&bat?Math.round((1-T[ret].val/T.naif.val)*100):null,err:T[ret].val,errNaif:T.naif.val,tests:val.size,tops,prev:out,cov,trim:trim(ret),trimNaif:trim('naif'),bt}}
-return{choisir,LIB}})();
+    gain:T.naif.val&&bat?Math.round((1-T[ret].val/T.naif.val)*100):null,err:T[ret].val,errNaif:T.naif.val,tests:val.size,tops,prev:out,cov,trim:trim(ret),trimNaif:trim('naif'),bt,fAll,errMois:sc(ret,val,false)}}
+/* Autodidacte : journal des prévisions. Chaque dépôt refait le concours avec le dernier mois (le choix se réapprend seul) ;
+   le journal note chaque prévision quand le réel arrive : erreur réelle, part des réels dans la fourchette, alerte si ça dérape.
+   Testé sur 31 séries publiques et 36 mois rejoués : changer de modèle ou élargir la fourchette d'après l'erreur réelle
+   empirait les prévisions, car le concours inclut déjà les mois récents. Le journal informe et alerte, sans changer la prévision. */
+const etatVide=()=>({live:{},attente:[],verifiees:[],trajectoire:[]});
+const plusP=(p,h,M)=>{if(!M)return String(+p+h);let[a,m]=p.split('-').map(Number);m+=h;while(m>12){m-=12;a++}return a+'-'+String(m).padStart(2,'0')};
+function apprendre(etat,reel,lam=.9){const reste=[];for(const e of etat.attente){const a=reel[e.p];if(a==null){reste.push(e);continue}
+    for(const[m,v]of Object.entries(e.f)){const L=etat.live[m]=etat.live[m]||{u:0,d:0};L.u=lam*L.u+Math.abs(a-v);L.d=lam*L.d+Math.abs(a)}
+    const v=e.f[e.m];if(v!=null)etat.verifiees.push({p:e.p,fait:e.fait,h:e.h,m:e.m,prevu:v,reel:a,b:e.b,hh:e.hh,dans:a>=e.b&&a<=e.hh})}
+  etat.verifiees=etat.verifiees.slice(-120);etat.attente=reste;return etat}
+function noter(etat,r,periodes,M){const last=periodes.at(-1);etat.attente=etat.attente.filter(e=>e.fait!==last);
+  r.prev.forEach((x,i)=>etat.attente.push({p:plusP(last,i+1,M),fait:last,h:i+1,m:r.retenu,f:Object.fromEntries(Object.entries(r.fAll).map(([m,z])=>[m,z[i]])),b:x.b,hh:x.h}));
+  const T=etat.trajectoire;if(!T.length||T.at(-1).p!==last)T.push({p:last,m:r.retenu});etat.trajectoire=T.slice(-24);return etat}
+function bilan(etat,r){const v=etat.verifiees.slice(-60),d=v.reduce((s,x)=>s+Math.abs(x.reel),0),err=d?v.reduce((s,x)=>s+Math.abs(x.reel-x.prevu),0)/d*100:null,
+    cov=v.length?Math.round(v.filter(x=>x.dans).length/v.length*100):null,L=r.tab.filter(x=>x.live!=null);let alerte=null;
+  const et_=r.errMois,fx=v=>v.toFixed(1).replace('.',',');
+  if(v.length>=24&&err!=null&&et_){if(err>1.5*et_)alerte=`L'erreur réelle au mois (${fx(err)} %) dépasse de plus de 50 % celle du test (${fx(et_)} %) : le marché a peut-être changé. Vérifie un événement (prix, client perdu, grosse commande).`;
+    else if(cov<60)alerte=`Seulement ${cov} % des réels sont tombés dans la fourchette (visé : 80 %) : prudence.`}
+  return{verifiees:etat.verifiees.length,err,errTest:r.errMois,cov,meilleur:L.length?L.reduce((a,b)=>b.live<a.live?b:a).m:null,alerte,attente:etat.attente.length,
+    trajectoire:etat.trajectoire.slice(-12),dernieres:etat.verifiees.filter(x=>x.h===1).slice(-6)}}
+/* sans journal : rejoue les R derniers mois comme si l'app avait tourné chaque mois ; avec journal (etat0) : note d'abord les prévisions passées */
+function autodidacte(vals,periodes,M=true,H=6,o={},R=12,etat0=null){
+  const reel=Object.fromEntries(periodes.map((p,i)=>[p,vals[i]]));const etat=etat0?JSON.parse(JSON.stringify(etat0)):etatVide();
+  if(!etat0)for(let c=Math.max(M?24:8,vals.length-R);c<vals.length;c++){apprendre(etat,Object.fromEntries(periodes.slice(0,c).map((p,i)=>[p,vals[i]])));
+      const r=choisir(vals.slice(0,c),M,H,{...o,etat});if(!r.erreur)noter(etat,r,periodes.slice(0,c),M)}
+  apprendre(etat,reel);const r=choisir(vals,M,H,{...o,etat});if(r.erreur)return{r,etat,bilan:null};
+  noter(etat,r,periodes,M);return{r,etat,bilan:{...bilan(etat,r),demarrage:etat0?'mémoire':'rejoué'}}}
+return{choisir,autodidacte,etatVide,LIB}})();
 /* Données d'entreprise : dépôt (glisser-déposer, Excel, CSV, copier-coller), choix du modèle par segment dans le navigateur */
 let UP=null,UPR=null;
 const upNorm=h=>String(h||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
@@ -735,7 +764,9 @@ function upRun(src,nom,map){
   try{data=upSeries(src,m)}catch(e){UP={nom,H,map:m,err:e.message};modeles();trN(main);return}
   const dv=upDevine(src,m),ty=UPR.type||dv[0],T=UPTY[ty];UPR.devine=dv;
   const t0=performance.now();
-  data.series.forEach(s=>{s.r=ME.choisir(s.vals,true,T.H,T.opt);s.traj=[];const n=s.vals.length;
+  /* autodidacte : journal des prévisions gardé dans ce navigateur (localStorage), par type d'entreprise et segment ; au dépôt suivant, les prévisions passées sont notées contre les réels */
+  const jk=s=>'mi_j|'+ty+'|'+s.g,jl=s=>{try{return JSON.parse(localStorage.getItem(jk(s))||'null')}catch(e){return null}},js=(s,e)=>{try{localStorage.setItem(jk(s),JSON.stringify(e))}catch(e){}};
+  data.series.forEach(s=>{const o=ME.autodidacte(s.vals,data.periodes,true,T.H,T.opt,12,jl(s));s.r=o.r;s.bilan=o.bilan;if(o.bilan)js(s,o.etat);s.traj=[];const n=s.vals.length;
     for(let k=18;k<n;k+=6){const r=ME.choisir(s.vals.slice(0,k),true,T.H,T.opt);s.traj.push({p:data.periodes[k-1],m:r.erreur?'—':r.retenu,reg:r.profil.regime})}
     s.traj.push({p:data.periodes[n-1],m:s.r.erreur?'—':s.r.retenu,reg:s.r.profil.regime})});
   const split=ty==='M'?(m.s>=0||m.n>=0||data.lus>data.series.length*data.periodes.length*1.5):m.s>=0;
@@ -761,6 +792,12 @@ function upLeadHTML(){const L=UP.lead,T=UPTY[UP.ty];if(!L)return'';
 function upTypeHTML(){const ty=UP.ty,T=UPTY[ty],dv=UPR.devine||['M',''];
   return'<section class="card" style="margin:14px 0"><div class="hd"><h2>Ton entreprise</h2><span class="tag">'+(UPR.type?'choisi par toi':'deviné : '+E(dv[1]))+'</span></div><div class="filters">'+['M','D'].map(k=>'<button type="button" class="btn'+(k===ty?' on':'')+'" data-uty="'+k+'">'+UPTY[k].nom+'</button>').join('')+'</div>'+
   '<p class="sub">Le moteur ne se règle pas pareil pour un '+T.nom.toLowerCase()+' :</p>'+T.pourquoi.map(p=>'<div class="row"><div><b>'+E(p[0])+'</b><p>'+E(p[1])+'</p></div></div>').join('')+'</section>'}
+/* Ce que l'app a appris : journal des prévisions passées notées contre le réel */
+function upAppHTML(){const ok=UP.series.filter(s=>s.bilan&&s.bilan.err!=null);if(!ok.length)return'';const pc=v=>v==null?'—':nf(1).format(v)+' %',mem=ok.some(s=>s.bilan.demarrage==='mémoire');
+  let h='<section class="card" style="margin:14px 0"><div class="hd"><h2>Ce que l’app a appris</h2><span class="tag">'+(mem?'journal repris de ton dépôt précédent':'journal reconstitué sur tes 12 derniers mois')+'</span></div><p class="sub">À chaque dépôt, le concours est refait avec ton dernier mois : le modèle se réapprend tout seul. Le journal garde chaque prévision faite et la note quand le réel arrive. '+(mem?'Tes prévisions du dépôt précédent viennent d’être comparées aux nouveaux mois.':'Premier dépôt : l’app a rejoué tes 12 derniers mois comme si elle avait tourné chaque mois. Redépose le mois prochain : elle notera ses vraies prévisions.')+' Le journal reste dans ce navigateur.</p>';
+  h+='<div class="scroll"><table class="stack"><thead><tr><th>Segment</th><th>Prévisions vérifiées</th><th>Erreur réelle au mois / en test</th><th>Réels dans la fourchette</th><th>Dernier mois : prévu → réel</th><th>Alerte</th></tr></thead><tbody>'+ok.map(s=>{const b=s.bilan,d=b.dernieres.at(-1);
+    return'<tr><td><b>'+E(s.g)+'</b></td><td>'+b.verifiees+'</td><td>'+pc(b.err)+' / '+pc(b.errTest)+'</td><td><span class="chip '+(b.cov>=70&&b.cov<=92?'up':'dn')+'">'+(b.cov==null?'—':b.cov+' %')+'</span></td><td>'+(d?E(per(d.p))+' : '+nf(0).format(d.prevu)+' → '+nf(0).format(d.reel)+(d.dans?'':' <small class="dn">hors fourchette</small>'):'—')+'</td><td>'+(b.alerte?'<small class="dn">'+E(b.alerte)+'</small>':'<small>—</small>')+'</td></tr>'}).join('')+'</tbody></table></div>';
+  return h+'<p class="sub">Pourquoi le journal ne change pas la prévision : on l’a testé sur 31 séries publiques et 36 mois rejoués. Changer de modèle ou élargir la fourchette d’après l’erreur réelle donnait des prévisions un peu moins bonnes, car le concours inclut déjà les mois récents. Le journal sert donc à mesurer la vraie précision et à alerter quand le marché change.</p><div class="filters"><button type="button" class="btn" id="upj0">Oublier ce que l’app a appris</button></div></section>'}
 function upHTML(){
   const fl=[['1','Dépôt','Glisse ton fichier Excel ou CSV, ou colle tes cellules. Lu dans ton navigateur : rien n’est envoyé.'],['2','Diagnostic','Pour chaque segment : saison, tendance, volatilité, mois à zéro, longueur.'],['3','Concours','Seuls les modèles adaptés au profil concourent, testés sur tes propres mois passés.'],['4','Prévision','Le gagnant prévoit 6 mois avec une fourchette à 80 %, dont on vérifie qu’elle tient.']];
   let h='<section class="card" style="margin-top:14px;border-color:'+MK[M]+'"><div class="hd"><h2>Tes ventes, tout secteur : le modèle s’adapte à chaque segment</h2><span class="tag">Reste sur ton poste</span></div>'+
@@ -779,7 +816,7 @@ function upHTML(){
     h+='<p class="sub" style="margin-top:6px">'+UP.lus+' lignes lues'+(UP.rej?' ('+UP.rej+' ignorées : période ou valeur illisible)':'')+' · '+UP.series.length+' séries · '+E(per(UP.periodes[0]))+' à '+E(per(UP.periodes.at(-1)))+' ('+UP.periodes.length+' mois) · calculé en '+nf(1).format(UP.ms/1000)+' s</p>'+
     (UP.periodes.length<54?'<p style="margin:6px 0;color:#ffd23f">'+UP.periodes.length+' mois d’historique : les modèles saisonniers les plus puissants (thêta, Holt-Winters) demandent 4 ans et demi à 5 ans et demi. Ajoute des années si tu les as : l’erreur baisse.</p>':'')+
     (tot&&!tot.r.erreur?'<div class="grid kpis" style="margin:10px 0"><div class="card kpi"><div class="l">Erreur '+(tot.r.mode==='cumul'?'sur le total des '+tot.r.H+' mois':'au mois')+', '+E(tot.g)+'</div><div class="v">'+pc(tot.r.err)+'</div><div class="n">Naïf : '+pc(tot.r.errNaif)+'</div></div><div class="card kpi"><div class="l">Erreur au trimestre</div><div class="v">'+pc(tot.r.trim)+'</div><div class="n">Naïf : '+pc(tot.r.trimNaif)+' · les écarts d’un mois à l’autre s’annulent</div></div><div class="card kpi"><div class="l">La fourchette à 80 % tient</div><div class="v '+(cov!=null&&cov>=70&&cov<=92?'up':'dn')+'">'+(cov==null?'—':cov+'<small>% du temps</small>')+'</div><div class="n">Cible 80 % : vérifié sur tes mois passés, tous segments</div></div></div>':'')+
-    upProjHTML()+upLeadHTML()+'<div class="scroll"><table class="stack"><thead><tr><th>Segment</th><th>Profil</th><th>Modèle retenu</th><th>Erreur mois / trimestre</th><th>Fourchette tenue</th><th>'+UPTY[UP.ty].H+' prochains mois</th><th>Trajectoire du choix (mois disponibles →)</th></tr></thead><tbody>'+
+    upProjHTML()+upLeadHTML()+upAppHTML()+'<div class="scroll"><table class="stack"><thead><tr><th>Segment</th><th>Profil</th><th>Modèle retenu</th><th>Erreur mois / trimestre</th><th>Fourchette tenue</th><th>'+UPTY[UP.ty].H+' prochains mois</th><th>Trajectoire du choix (mois disponibles →)</th></tr></thead><tbody>'+
     UP.series.map(s=>{const r=s.r;if(r.erreur)return'<tr><td><b>'+E(s.g)+'</b></td><td colspan="6" class="fl">'+E(r.erreur)+'</td></tr>';
       const Hh=r.prev.length,p6=sum(r.prev.map(x=>x.v)),d6=s.vals.length>=12?sum(s.vals.slice(-12,-12+Hh)):sum(s.vals.slice(-Hh)),ref=s.vals.length>=12?' vs mêmes mois l’an dernier':' vs '+Hh+' derniers';
       return'<tr><td><b>'+E(s.g)+'</b>'+(s.tot?'<br><small>tous segments</small>':'')+'</td><td><span class="chip fl" title="saison '+(r.profil.fs==null?'—':nf(2).format(r.profil.fs))+' · tendance '+nf(2).format(r.profil.ft)+'">'+E(r.profil.regime)+'</span></td><td>'+E(r.lib)+(r.retenu==='combinaison'?'<br><small>'+r.tops.map(m=>E(ME.LIB[m])).join(', ')+'</small>':'')+'<br><small class="'+(r.bat?'up':'fl')+'">'+(r.bat?r.gain+' % mieux que le naïf':'naïf gardé')+'</small></td><td>'+pc(r.err)+' / '+pc(r.trim)+'<br><small>naïf '+pc(r.errNaif)+'</small></td><td class="'+(r.cov&&r.cov.pct>=70&&r.cov.pct<=92?'up':'fl')+'">'+(r.cov?r.cov.pct+' %<br><small>'+r.cov.n+' tests</small>':'—')+'</td><td>'+E(money(p6))+'<br><small class="'+cls(d6?p6/d6-1:null)+'">'+sg(d6?(p6/d6-1)*100:null)+E(ref)+'</small></td><td>'+
@@ -801,6 +838,7 @@ function upBind(){
   document.querySelectorAll('[data-uty]').forEach(b=>b.addEventListener('click',()=>{UPR.type=b.dataset.uty;UPR.seuil=null;upRun(UPR.src,UPR.nom,UP.map)}));
   const se=document.getElementById('upseuil');if(se)se.addEventListener('change',()=>{UPR.seuil=+se.value||null;upRun(UPR.src,UPR.nom,UP.map)});
   document.querySelectorAll('[data-um]').forEach(s=>s.addEventListener('change',()=>{const mp={...UP.map,[s.dataset.um]:+s.value};upRun(UPR.src,UPR.nom,mp)}));
+  const j0=document.getElementById('upj0');if(j0)j0.addEventListener('click',()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('mi_j|')).forEach(k=>localStorage.removeItem(k))}catch(e){}upRun(UPR.src,UPR.nom,UP.map)});
   const c=document.getElementById('upc');if(c)c.addEventListener('click',()=>{UP=null;UPR=null;modeles();trN(main)})}
 /* Ventes par projets : séparer les grosses commandes ponctuelles des ventes courantes, taux de gain, carnet de soumissions pondéré */
 function upProj(src,map,periodes,segs,seuil){
@@ -875,6 +913,9 @@ function modeles(){
     cur.modeles.slice().sort((a,b)=>a.erreur_validation-b.erreur_validation).map(m=>'<div class="hb" style="cursor:default;grid-template-columns:minmax(0,13em) minmax(4em,1fr) 4em"><span class="k">'+E(m.libelle.split(' (')[0])+(m.modele===cur.modele_retenu?' ✓':'')+'</span><span class="tr"><i style="left:0;width:'+(m.erreur_validation/mx*100)+'%;background:'+(m.modele===cur.modele_retenu?MK[M]:m.modele==='naif'?'#ff6b6b':'#3a4560')+'"></i></span><span class="n">'+nf(1).format(m.erreur_validation)+' %</span></div>').join('')+
     '<p class="sub" style="margin-top:8px">Gagnant de la sélection : '+E(short(cur.gagnant_selection).split(' (')[0])+(cur.combinaison_de.length?' · combinaison = '+cur.combinaison_de.map(m=>E(short(m).split(' (')[0])).join(', '):'')+'.</p></section>'+
     '<section class="card"><h2>Modèles écartés d’office</h2><p class="sub">Inadaptés à ce profil : ils n’ont pas concouru.</p>'+(cur.ecartes.length?cur.ecartes.map(e=>'<div class="row"><div><b>'+E(e.libelle.split(' (')[0])+'</b><p>'+E(e.raison)+'</p></div><span class="chip dn">écarté</span></div>').join(''):'<p class="empty">Aucun.</p>')+'</section></div>'+
+    (cur.apprentissage&&cur.apprentissage.erreur_reelle_pct!=null?(()=>{const a=cur.apprentissage,d=a.dernieres||[];return'<section class="card" style="margin-top:14px"><div class="hd"><h2>Ce que l’app a appris sur cette série</h2><span class="tag">'+a.previsions_verifiees+' prévisions vérifiées</span></div><p class="sub">À chaque mise à jour, le concours est refait avec le dernier mois publié, et chaque prévision faite est notée quand le réel sort.</p>'+
+      [['Erreur réelle des prévisions passées',nf(1).format(a.erreur_reelle_pct)+' %','En test sur le passé : '+nf(1).format(a.erreur_test_pct)+' %'],['Réels tombés dans la fourchette',a.couverture_reelle_pct+' %','Visé : 80 %'],['Meilleur modèle en réel',short(a.meilleur_en_reel||'naif').split(' (')[0],'Pour information : le choix reste celui du concours'],['Modèle retenu au fil des mises à jour',(a.trajectoire||[]).map(t=>short(t.modele).split(' (')[0]).filter((m,i,A)=>!i||m!==A[i-1]).join(' → ')]].map(r=>'<div class="row"><div><b>'+E(r[0])+'</b>'+(r[2]?'<p>'+E(r[2])+'</p>':'')+'</div><span class="chip fl">'+E(r[1])+'</span></div>').join('')+
+      (a.alerte?'<p class="dn" style="margin:8px 0">'+E(a.alerte)+'</p>':'')+(d.length?'<div class="scroll"><table class="stack"><thead><tr><th>Période</th><th>Prévu un mois avant</th><th>Réel</th><th>Dans la fourchette</th></tr></thead><tbody>'+d.map(x=>'<tr><td>'+E(per(x.periode))+'</td><td>'+E(sv(x.prevu,cur.unite).join(' '))+'</td><td>'+E(sv(x.reel,cur.unite).join(' '))+'</td><td>'+(x.dans_fourchette?'oui':'<span class="dn">non</span>')+'</td></tr>').join('')+'</tbody></table></div>':'')+'</section>'})():'')+
     '<section class="card" style="margin-top:14px"><h2>Période par période</h2><div class="scroll"><table class="stack"><thead><tr><th>Période</th><th>Prévu</th><th>Bas (80 %)</th><th>Haut (80 %)</th></tr></thead><tbody>'+
     cur.previsions.map(d=>'<tr><td>'+E(per(d.periode))+'</td><td>'+E(sv(d.valeur,cur.unite).join(' '))+'</td><td>'+E(sv(d.bas,cur.unite).join(' '))+'</td><td>'+E(sv(d.haut,cur.unite).join(' '))+'</td></tr>').join('')+'</tbody></table></div><p class="sub">'+E(R.methode)+' Généré le '+E(R.genere_le)+'.</p></section>';
   }

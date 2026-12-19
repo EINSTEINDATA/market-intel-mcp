@@ -72,7 +72,8 @@
        "par_horizon": [
         5.3,
         9.1
-       ]
+       ],
+       "erreur_reelle": 8.6
       },
       {
        "modele": "derive",
@@ -82,7 +83,8 @@
        "par_horizon": [
         4.3,
         4.7
-       ]
+       ],
+       "erreur_reelle": 6.7
       },
       {
        "modele": "moy",
@@ -92,7 +94,8 @@
        "par_horizon": [
         9.7,
         15.7
-       ]
+       ],
+       "erreur_reelle": 11.9
       },
       {
        "modele": "ses",
@@ -102,7 +105,8 @@
        "par_horizon": [
         6.3,
         11.5
-       ]
+       ],
+       "erreur_reelle": 9.7
       },
       {
        "modele": "holt",
@@ -112,7 +116,8 @@
        "par_horizon": [
         7.2,
         9.9
-       ]
+       ],
+       "erreur_reelle": 9.2
       },
       {
        "modele": "combinaison",
@@ -122,7 +127,8 @@
        "par_horizon": [
         4.7,
         8.1
-       ]
+       ],
+       "erreur_reelle": 7.9
       }
      ],
      "gagnant_selection": "combinaison",
@@ -218,13 +224,125 @@
        "valeur": 168253678.283
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 13,
+      "erreur_reelle_pct": 9.3,
+      "erreur_test_pct": 6.1,
+      "couverture_reelle_pct": 46,
+      "meilleur_en_reel": "derive",
+      "alerte": null,
+      "en_attente": 3,
+      "trajectoire": [
+       {
+        "periode": "2018",
+        "modele": "naif"
+       },
+       {
+        "periode": "2019",
+        "modele": "derive"
+       },
+       {
+        "periode": "2020",
+        "modele": "naif"
+       },
+       {
+        "periode": "2021",
+        "modele": "naif"
+       },
+       {
+        "periode": "2022",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2023",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2024",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2025",
+        "modele": "combinaison"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2020",
+        "fait_le": "2019",
+        "horizon": 1,
+        "modele": "derive",
+        "prevu": 137594108.22,
+        "reel": 119175149.905,
+        "bas": 125419816.24,
+        "haut": 150950138.37,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2021",
+        "fait_le": "2020",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 119175149.91,
+        "reel": 131306398.43,
+        "bas": 105523702.93,
+        "haut": 134592664.59,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2022",
+        "fait_le": "2021",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 131306398.43,
+        "reel": 150296357.092,
+        "bas": 116772012.59,
+        "haut": 147649851.07,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2023",
+        "fait_le": "2022",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 146672105.37,
+        "reel": 146729597.328,
+        "bas": 128743469.34,
+        "haut": 167097458.25,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2024",
+        "fait_le": "2023",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 147680934.27,
+        "reel": 158399047.383,
+        "bas": 130072035.11,
+        "haut": 167673691.96,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2025",
+        "fait_le": "2024",
+        "horizon": 1,
+        "modele": "combinaison",
+        "prevu": 156847620.46,
+        "reel": 168253678.283,
+        "bas": 139338478.48,
+        "haut": 176556944.73,
+        "dans_fourchette": true
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "importations_thermostats",
      "geo": "CA",
      "libelle": "Importations de thermostats (SH 903210)",
      "unite": "$US",
      "agence": "ONU Comtrade",
      "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=903210&Reporters=124&Partners=0",
-     "lecture": "Série annuelle de 15 ans, courte (tendance 0,82). 5 modèles admis, 5 écartés. Retenu : combinaison des trois meilleurs modèles (dérive, holt amorti, lissage exponentiel simple), car aucun modèle ne domine : leur moyenne réduit le risque de se tromper. Erreur en test 6,1 % contre 6,8 % pour le naïf (10 % plus précis, 3 origines de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+     "lecture": "Série annuelle de 15 ans, courte (tendance 0,82). 5 modèles admis, 5 écartés. Retenu : combinaison des trois meilleurs modèles (dérive, holt amorti, lissage exponentiel simple), car aucun modèle ne domine : leur moyenne réduit le risque de se tromper. Erreur en test 6,1 % contre 6,8 % pour le naïf (10 % plus précis, 3 origines de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre. Journal : 13 prévisions déjà vérifiées contre le réel, erreur réelle 9,3 %, 46 % des réels dans la fourchette."
     },
     {
      "frequence": "M",
@@ -277,7 +395,8 @@
         22.6,
         25.1,
         8.3
-       ]
+       ],
+       "erreur_reelle": 18.8
       },
       {
        "modele": "saisonnier",
@@ -291,7 +410,8 @@
         9.8,
         9.9,
         10.4
-       ]
+       ],
+       "erreur_reelle": 20.5
       },
       {
        "modele": "derive",
@@ -305,7 +425,8 @@
         23.0,
         25.5,
         7.3
-       ]
+       ],
+       "erreur_reelle": 18.7
       },
       {
        "modele": "moy",
@@ -319,7 +440,8 @@
         13.6,
         13.7,
         14.5
-       ]
+       ],
+       "erreur_reelle": 14.7
       },
       {
        "modele": "ses",
@@ -333,7 +455,8 @@
         13.7,
         14.4,
         13.6
-       ]
+       ],
+       "erreur_reelle": 16.9
       },
       {
        "modele": "holt",
@@ -347,7 +470,8 @@
         14.2,
         15.0,
         12.9
-       ]
+       ],
+       "erreur_reelle": 15.2
       },
       {
        "modele": "hw",
@@ -361,7 +485,8 @@
         9.4,
         9.7,
         9.5
-       ]
+       ],
+       "erreur_reelle": 14.8
       },
       {
        "modele": "theta",
@@ -375,7 +500,8 @@
         9.6,
         10.0,
         9.6
-       ]
+       ],
+       "erreur_reelle": 13.7
       },
       {
        "modele": "ar",
@@ -389,7 +515,8 @@
         9.0,
         9.5,
         9.6
-       ]
+       ],
+       "erreur_reelle": 10.1
       },
       {
        "modele": "combinaison",
@@ -403,7 +530,8 @@
         9.3,
         9.7,
         9.4
-       ]
+       ],
+       "erreur_reelle": 12.9
       }
      ],
      "gagnant_selection": "hw",
@@ -611,13 +739,141 @@
        "valeur": 831077.0
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 57,
+      "erreur_reelle_pct": 10.5,
+      "erreur_test_pct": 9.2,
+      "couverture_reelle_pct": 67,
+      "meilleur_en_reel": "ar",
+      "alerte": null,
+      "en_attente": 21,
+      "trajectoire": [
+       {
+        "periode": "2025-11",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2025-12",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-01",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-02",
+        "modele": "combinaison"
+       },
+       {
+        "periode": "2026-03",
+        "modele": "hw"
+       },
+       {
+        "periode": "2026-04",
+        "modele": "hw"
+       },
+       {
+        "periode": "2026-05",
+        "modele": "hw"
+       },
+       {
+        "periode": "2026-06",
+        "modele": "hw"
+       },
+       {
+        "periode": "2026-07",
+        "modele": "hw"
+       },
+       {
+        "periode": "2026-08",
+        "modele": "hw"
+       },
+       {
+        "periode": "2026-09",
+        "modele": "hw"
+       },
+       {
+        "periode": "2026-10",
+        "modele": "hw"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2026-05",
+        "fait_le": "2026-04",
+        "horizon": 1,
+        "modele": "hw",
+        "prevu": 708544.75,
+        "reel": 669620.0,
+        "bas": 637165.94,
+        "haut": 787919.81,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-06",
+        "fait_le": "2026-05",
+        "horizon": 1,
+        "modele": "hw",
+        "prevu": 816011.88,
+        "reel": 965676.0,
+        "bas": 733806.83,
+        "haut": 907426.0,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2026-07",
+        "fait_le": "2026-06",
+        "horizon": 1,
+        "modele": "hw",
+        "prevu": 618139.29,
+        "reel": 672187.0,
+        "bas": 554450.2,
+        "haut": 689144.27,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-08",
+        "fait_le": "2026-07",
+        "horizon": 1,
+        "modele": "hw",
+        "prevu": 723016.72,
+        "reel": 669345.0,
+        "bas": 648521.73,
+        "haut": 806068.86,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2026-09",
+        "fait_le": "2026-08",
+        "horizon": 1,
+        "modele": "hw",
+        "prevu": 847303.84,
+        "reel": 948883.0,
+        "bas": 760003.11,
+        "haut": 944632.71,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2026-10",
+        "fait_le": "2026-09",
+        "horizon": 1,
+        "modele": "hw",
+        "prevu": 682078.8,
+        "reel": 831077.0,
+        "bas": 609561.46,
+        "haut": 763223.27,
+        "dans_fourchette": false
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "seg_thermostats_et_instruments_de_commande",
      "geo": "CA",
      "libelle": "Thermostats et instruments de commande",
      "unite": "k$",
      "agence": "Statistique Canada",
      "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
-     "lecture": "Série mensuelle de 144 mois, saisonnière avec tendance (saison 0,74, tendance 0,74). 9 modèles admis, 1 écarté. Retenu : holt-Winters amorti (niveau + tendance + saison), car saison et tendance sont toutes deux présentes. Erreur en test 9,2 % contre 19,4 % pour le naïf (53 % plus précis, 18 origines de test)."
+     "lecture": "Série mensuelle de 144 mois, saisonnière avec tendance (saison 0,74, tendance 0,74). 9 modèles admis, 1 écarté. Retenu : holt-Winters amorti (niveau + tendance + saison), car saison et tendance sont toutes deux présentes. Erreur en test 9,2 % contre 19,4 % pour le naïf (53 % plus précis, 18 origines de test). Journal : 57 prévisions déjà vérifiées contre le réel, erreur réelle 10,5 %, 67 % des réels dans la fourchette."
     }
    ]
   },
@@ -690,7 +946,8 @@
        "par_horizon": [
         4.1,
         9.3
-       ]
+       ],
+       "erreur_reelle": 9.8
       },
       {
        "modele": "derive",
@@ -700,7 +957,8 @@
        "par_horizon": [
         3.1,
         5.1
-       ]
+       ],
+       "erreur_reelle": 6.6
       },
       {
        "modele": "moy",
@@ -710,7 +968,8 @@
        "par_horizon": [
         12.8,
         19.3
-       ]
+       ],
+       "erreur_reelle": 16.8
       },
       {
        "modele": "ses",
@@ -720,7 +979,8 @@
        "par_horizon": [
         5.0,
         10.3
-       ]
+       ],
+       "erreur_reelle": 10.5
       },
       {
        "modele": "holt",
@@ -730,7 +990,8 @@
        "par_horizon": [
         2.1,
         2.2
-       ]
+       ],
+       "erreur_reelle": 6.7
       },
       {
        "modele": "combinaison",
@@ -740,7 +1001,8 @@
        "par_horizon": [
         1.6,
         1.2
-       ]
+       ],
+       "erreur_reelle": 9.1
       }
      ],
      "gagnant_selection": "derive",
@@ -836,13 +1098,125 @@
        "valeur": 169683547.383
       }
      ],
+     "apprentissage": {
+      "previsions_verifiees": 13,
+      "erreur_reelle_pct": 10.4,
+      "erreur_test_pct": 3.9,
+      "couverture_reelle_pct": 54,
+      "meilleur_en_reel": "derive",
+      "alerte": null,
+      "en_attente": 3,
+      "trajectoire": [
+       {
+        "periode": "2018",
+        "modele": "naif"
+       },
+       {
+        "periode": "2019",
+        "modele": "naif"
+       },
+       {
+        "periode": "2020",
+        "modele": "naif"
+       },
+       {
+        "periode": "2021",
+        "modele": "naif"
+       },
+       {
+        "periode": "2022",
+        "modele": "naif"
+       },
+       {
+        "periode": "2023",
+        "modele": "naif"
+       },
+       {
+        "periode": "2024",
+        "modele": "naif"
+       },
+       {
+        "periode": "2025",
+        "modele": "derive"
+       }
+      ],
+      "dernieres": [
+       {
+        "periode": "2020",
+        "fait_le": "2019",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 105090242.92,
+        "reel": 104470862.873,
+        "bas": 102494647.99,
+        "haut": 107751569.22,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2021",
+        "fait_le": "2020",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 104470862.87,
+        "reel": 128436270.61,
+        "bas": 102347114.23,
+        "haut": 106638680.25,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2022",
+        "fait_le": "2021",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 128436270.61,
+        "reel": 149637669.487,
+        "bas": 116122931.34,
+        "haut": 142055280.71,
+        "dans_fourchette": false
+       },
+       {
+        "periode": "2023",
+        "fait_le": "2022",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 149637669.49,
+        "reel": 153336225.88,
+        "bas": 127063213.71,
+        "haut": 176222775.07,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2024",
+        "fait_le": "2023",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 153336225.88,
+        "reel": 164381068.733,
+        "bas": 131610797.39,
+        "haut": 178647942.51,
+        "dans_fourchette": true
+       },
+       {
+        "periode": "2025",
+        "fait_le": "2024",
+        "horizon": 1,
+        "modele": "naif",
+        "prevu": 164381068.73,
+        "reel": 169683547.383,
+        "bas": 143458998.39,
+        "haut": 188354415.27,
+        "dans_fourchette": true
+       }
+      ],
+      "demarrage": "mémoire"
+     },
      "concept": "importations_chauffe_eau",
      "geo": "CA",
      "libelle": "Importations de chauffe-eau électriques, y compris thermodynamiques (SH 851610)",
      "unite": "$US",
      "agence": "ONU Comtrade",
      "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=851610&Reporters=124&Partners=0",
-     "lecture": "Série annuelle de 15 ans, courte (tendance 0,94). 5 modèles admis, 5 écartés. Retenu : dérive (prolonge la pente moyenne de tout l'historique), car la série suit une pente régulière depuis longtemps. Erreur en test 3,9 % contre 6,2 % pour le naïf (37 % plus précis, 3 origines de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre."
+     "lecture": "Série annuelle de 15 ans, courte (tendance 0,94). 5 modèles admis, 5 écartés. Retenu : dérive (prolonge la pente moyenne de tout l'historique), car la série suit une pente régulière depuis longtemps. Erreur en test 3,9 % contre 6,2 % pour le naïf (37 % plus précis, 3 origines de test). Fiabilité faible : peu de points de test, à lire comme une tendance, pas comme un chiffre. Journal : 13 prévisions déjà vérifiées contre le réel, erreur réelle 10,4 %, 54 % des réels dans la fourchette."
     }
    ]
   }
