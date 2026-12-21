@@ -91,7 +91,7 @@ footer{padding:28px 0 48px;color:var(--mute);font-size:14px}
 
 <header class="hero">
   <div class="hero-txt">
-    <h1>Une structure en 4 niveaux et 6 phases pour passer d'un dashboard à une plateforme de veille</h1>
+    <h1>Une structure en 4 niveaux et 7 phases pour passer d'un dashboard à une plateforme de veille</h1>
     <p class="lede">Chaque marché suivi entre dans la même grille : secteur, marché, vertical, segment. Les agents, les sources et les dashboards s'appuient tous sur cette grille, ce qui permet d'ajouter un nouveau marché sans tout refaire.</p>
     <p class="todo">À décider par toi : valider la liste des verticaux et des segments, puis donner le feu vert à la phase 2 (automatisation).</p>
   </div>
@@ -105,7 +105,7 @@ footer{padding:28px 0 48px;color:var(--mute);font-size:14px}
 </header>
 
 <nav><div class="wrap scroll">
-  <a href="#taxonomie">Taxonomie</a><a href="#exemple">Exemple appliqué</a><a href="#adaptable">Adaptable à tout marché</a><a href="#workflow">Workflow en couloirs</a><a href="#journal">Journal de construction</a><a href="#phases">Les 6 phases</a>
+  <a href="#taxonomie">Taxonomie</a><a href="#exemple">Exemple appliqué</a><a href="#adaptable">Adaptable à tout marché</a><a href="#workflow">Workflow en couloirs</a><a href="#journal">Journal de construction</a><a href="#vendre">Vendre : prévente</a><a href="#phases">Les 7 phases</a>
 </div></nav>
 
 <main>
@@ -240,6 +240,16 @@ footer{padding:28px 0 48px;color:var(--mute);font-size:14px}
   <div class="legend"><span><i></i>Flux principal</span><span><i class="d"></i>Déclencheur ou boucle</span><span><em>P2</em>Phase où l'étape apparaît</span></div>
 </div></section>
 
+<section id="vendre"><div class="wrap">
+  <h2>Vendre sans rien payer d'avance : la prévente fondateur</h2>
+  <p class="sub">Choix de JAY (21 déc. 2026) : aucun frais avant d'avoir des clients et aucune taxe à percevoir soi-même. Les abonnements passent donc par Paddle, un marchand officiel qui revend le service à notre place : environ 5 % + 0,50 $ par paiement, 0 $ par mois, et Paddle perçoit et remet la TPS, la TVQ et les taxes étrangères. On vend d'abord un tarif fondateur par lien de paiement et on donne l'accès à la main ; on automatise seulement si la demande est prouvée.</p>
+  <div class="grid2" style="margin-top:0">
+    <div class="card"><h3>Les 8 étapes</h3><div id="pv-steps"></div></div>
+    <div class="card"><h3>Pourquoi Paddle</h3><div id="pv-why"></div>
+      <p class="sub" style="margin:10px 0 0">Frais vérifiés le 20 déc. 2026 sur paddle.com et stripe.com. Détails, coûts par forfait et pièges : onglet Monétisation du playbook.</p></div>
+  </div>
+</div></section>
+
 <section id="phases"><div class="wrap">
   <h2>Sept phases au service de deux usages : former et prescrire</h2>
   <p class="sub">Usage 1 : qu'un nouvel employé connaisse son marché. Usage 2 : dégager des tendances prescriptives pour l'analyse stratégique et le développement de marchés. Les phases 1 à 4 bâtissent la base de données fiable qui sert les deux ; une phase est terminée quand son critère de fin est atteint, pas quand le code existe.</p>
@@ -344,9 +354,14 @@ const log=[
   ['26. Cinquième marché : centres de données','Ajoute le marché « Centres de données : électricité et refroidissement » (code CDD) : 4 verticaux (hyperscale, colocation, campus IA, entreprises), 7 segments en 2 familles (alimentation, refroidissement), 32 séries publiques (ventes des fabricants StatCan, importations ONU Comtrade dont serveurs, groupes électrogènes et refroidisseurs), 8 acteurs, 9 signaux, 5 pistes et un parcours de formation.','Fiche JSON + concepts dans series.json, aucun changement de code','Usage 2 : un même projet de centre de données nourrit trois marchés (DME, CVC, SOL). Le frein est le réseau, pas la demande : on suit les autorisations avant les annonces','centres-donnees-canada/','P6'],
   ['27. Nouveaux segments CVAC, solaire, pâtes et papier','Ajoute 6 segments de produits mesurés par des données officielles : thermostats et contrôles, chauffe-eau électriques et thermodynamiques (CVAC) ; panneaux, onduleurs, stockage par batteries (solaire, qui n’avait que des types de clients) ; pâte de feuillus et pâte fluff (pâtes et papier), plus les ventes de produits hygiéniques pour le tissu. Chaque segment a son verdict, ses codes SCIAN, NAICS, NACE et SH, et ses séries StatCan ou ONU Comtrade.','Outil ajouter_segment (3 séries StatCan) + 4 concepts Comtrade dans series.json, fiches CVC, SOL, PAP › segments_porteurs','Usage 1 : un nouvel employé voit enfin ce qu’on vend dans chaque marché. Usage 2 : les importations de modules solaires chutent de 38 % en 2025 et la pâte de feuillus a perdu la moitié de sa valeur d’exportation depuis 2022, tandis que les thermostats montent 4 années sur 5','chauffage-cvac-canada/, solaire-stockage-canada/, pates-papier-canada/, mcp-market-intel/series.json','P6'],
   ['28. Le bon modèle pour chaque segment','Pour chaque série qui mesure un segment, diagnostique d’abord son profil (fréquence, longueur, force de la saison et de la tendance, volatilité, mois à zéro), admet seulement les modèles adaptés à ce profil (naïf saisonnier, dérive, lissage simple, Holt amorti, Holt-Winters, thêta, AR, Croston, combinaison) et écarte les autres en disant pourquoi, puis les fait concourir à origine glissante. Le gagnant n’est retenu que s’il bat le naïf sur des périodes jamais vues. Résultat : 21 séries distinctes, un modèle bat le naïf sur 14 (9 des 10 mensuelles) ; Holt-Winters pour les thermostats (53 % plus précis), thêta pour les permis non résidentiels (46 %).','Python de base (agent/modele_segment.py), onglet Modèles par segment','Un seul modèle pour tout serait faux : une vente mensuelle saisonnière, une importation annuelle de 15 points et une demande intermittente n’obéissent pas aux mêmes lois. Le diagnostic rend le choix explicable','agent/modele_segment.py, <marché>/modeles-segments.json, _dashboard/modeles.json','P5'],
+ ['29. Prévente fondateur','Première vente sans investissement : un lien de paiement Paddle au tarif fondateur (30 % pendant 12 mois, 10 premiers clients), une page d\'offre FR/EN avec les politiques exigées, l\'accès donné à la main et un bilan à 30 jours avant d\'automatiser.','Paddle (marchand officiel), domaines sigmaanalytique.ca et sigmaanalytics.ca','Aucun frais fixe avant le premier client, et Paddle gère la TPS, la TVQ et les taxes étrangères. Lemon Squeezy n\'accepte plus de nouveaux vendeurs depuis le 16 nov. 2026','Section « Vendre : prévente » ci-dessous et onglet Monétisation du playbook','P7'],
  ['7. Alerter','Envoie un compte rendu court dans le fil, avec en tête les signaux forts (acquisition, variation de plus de 5 %…).','Message dans le fil + badge « Fort » au dashboard','L\'alerte arrive là où tu travailles déjà, sans outil de plus','Fil du projet','P2']
 ];
 $('log-rows').innerHTML=log.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('');
+const pv=[['1. Bac à sable','Compte Paddle d\'essai (gratuit, aucun vrai paiement) : produits Essentiel et Pro, prix en $ CA, code FONDATEUR à 30 % pendant 12 mois, limité à 10 utilisations.'],['2. Page d\'offre','sigmaanalytique.ca (FR) et sigmaanalytics.ca (EN) en HTTPS : description, prix, conditions, remboursement, confidentialité. Paddle l\'exige pour approuver le domaine.'],['3. Production','Vérification d\'identité et approbation du domaine par Paddle.'],['4. Lien de paiement','Page de paiement hébergée par Paddle, testée avec une carte de test.'],['5. Invitations','10 contacts du réseau, un à un, avec le courriel conforme à la LCAP.'],['6. Accès à la main','Courriel de Paddle à chaque paiement ; JAY ouvre l\'accès privé en moins de 24 h.'],['7. Bilan à 30 jours','Seuil proposé : 3 abonnés payants sur 10. Atteint : on automatise. Sinon : on revoit l\'offre ou le prix.'],['8. Fin du rabais','Avis 30 jours avant le mois 13 ; le prix régulier s\'applique tout seul.']];
+$('pv-steps').innerHTML=pv.map(d=>'<div class="row"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>').join('');
+const pw=[['Coût de départ','0 $ : frais seulement sur les paiements reçus'],['Taxes','Paddle calcule, perçoit et remet ; Sigma reste petit fournisseur sous 30 000 $'],['Lemon Squeezy','Écarté : inscriptions fermées le 16 nov. 2026, fermeture le 31 mars 2027'],['Stripe Managed Payments','Plan B : aussi marchand officiel, mais environ 6,4 % + 0,30 $'],['Hors Paddle','Rapport sur mesure et mise en place Entreprise : facture directe (services humains)']];
+$('pv-why').innerHTML=pw.map(d=>'<div class="row"><b>'+esc(d[0])+'</b><span>'+esc(d[1])+'</span></div>').join('');
 /* swimlane */
 const NS='http://www.w3.org/2000/svg';
 const lanes=['JAY','Orchestrateur (agent principal)','Sous-agents','Sources MCP','Données et historique','Livrables'];
@@ -420,7 +435,7 @@ const ph=[
  ['MCP et données propres','next','Ton serveur MCP branché sur StatCan, ta base Airtable et tes rapports.','Serveur MCP « market-intel-data » + séries officielles','Bâtir un serveur MCP','Serveur multi-pays (4 connecteurs, 10 outils), segments reliés au SCIAN, NAICS et NACE, 72 séries en direct dont les États-Unis (US Census) ; reste Airtable et tes rapports',85],
  ['Formation (usage 1)','next','Parcours nouvel employé par marché : modules courts, glossaire, quiz, liens vers les chiffres du dashboard.','Section Formation du dashboard (DME : 7 modules, 10 termes, 5 questions ; SOL : 4 modules)','Concevoir un parcours d\'apprentissage avec l\'IA','Un nouvel employé réussit le quiz à 80 % après le parcours',40],
  ['Prescriptif et développement (usage 2)','next','Pistes d\'action liées à leurs preuves, comparaisons entre pays et marchés, scénarios, questions en langage naturel.','Section Pistes d\'action + comparaisons multi-pays','Analyse stratégique augmentée par l\'IA','L\'équipe retient au moins 3 pistes par trimestre et les suit',60],
- ['Produit et vitrine','','Rapport client de marque, étude de cas, démo publique, offre de consultation.','Rapport PDF + étude de cas dans le playbook','Transformer une démo en revenu','Premier rapport livré à un client ou prospect',0]
+ ['Produit et vitrine','next','Rapport client de marque, étude de cas, démo publique, offre de consultation, prévente fondateur par lien de paiement Paddle.','Page d\'offre FR/EN + lien de prévente + rapport PDF','Transformer une démo en revenu','Premiers abonnés payants (seuil proposé : 3 sur 10 contacts en 30 jours)',10]
 ];
 $('ph').innerHTML=ph.map((p,i)=>'<div class="ph '+p[1]+'"><div class="ph-n">'+(i+1)+'</div><div class="ph-body"><h3>'+esc(p[0])+(p[1]==='done'?'<span class="tag done">Fait</span>':p[1]==='next'?'<span class="tag next">En cours</span>':'')+'</h3>'+
  '<div><small>Ce qui s\'ajoute</small>'+esc(p[2])+'</div><div><small>Livrable</small>'+esc(p[3])+'</div><div><small>Compétence</small>'+esc(p[4])+'</div><div><small>Critère de fin</small>'+esc(p[5])+'</div>'+
