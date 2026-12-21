@@ -315,7 +315,7 @@
      "parc_tp"
     ],
     "action": "Intégrer le transfert dans les prévisions du résistif (rénovation surtout) et repositionner les plinthes et convecteurs sur l'appoint, la construction neuve et les pièces non desservies.",
-    "suivi": "Livraisons HRAI de thermopompes ; programmes d'aide ; part du résistif dans la construction neuve",
+    "suivi": "Livraisons de thermopompes ; programmes d'aide ; part du résistif dans la construction neuve",
     "par_client": "Clients dont les achats de thermopompes montent pendant que ceux de résistif baissent : vérifier qu'on capte bien le transfert plutôt que de le subir.",
     "code": "ENR.CVC.RES.RSI",
     "horizon": "6-24 mois",
@@ -342,7 +342,7 @@
      "COM.TPC"
     ],
     "action": "Offres groupées thermopompe centrale + chauffage de conduit + contrôle + VRC/VRE pour les entrepreneurs, et liste de vérification à la soumission.",
-    "suivi": "Thermopompes commerciales (HRAI) ; mises en chantier multirésidentielles",
+    "suivi": "Livraisons de thermopompes commerciales ; mises en chantier multirésidentielles",
     "par_client": "Clients qui achètent des thermopompes centrales mais pas de chauffage de conduit, de contrôles ou de VRC/VRE : opportunité de vente croisée.",
     "code": "ENR.CVC.COM.TPC",
     "horizon": "0-12 mois",
@@ -504,6 +504,60 @@
     "libelle": "Radiateurs à accumulation",
     "sh": "851621",
     "flux": "M"
+   }
+  ]
+ },
+ "indices_prix": {
+  "_lisez_moi": "Indices officiels des prix à la sortie de l'usine (agent/indices_prix.py). Revente permise avec mention de la source.",
+  "produits": [
+   {
+    "id": "chauffage",
+    "segment": "RSI",
+    "libelle": "Appareils de chauffage",
+    "libelle_en": "Heating equipment",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 378
+    },
+    "bls": "PCU333414333414"
+   },
+   {
+    "id": "climatisation",
+    "segment": "MSP",
+    "libelle": "Équipement de climatisation, de ventilation et de réfrigération",
+    "libelle_en": "Air conditioning, ventilation and refrigeration equipment",
+    "statcan": {
+     "pid": 18100267,
+     "membre": 212
+    },
+    "bls": "PCU333415333415"
+   },
+   {
+    "id": "ventilateurs",
+    "segment": "VRC",
+    "libelle": "Ventilateurs et purificateurs d’air",
+    "libelle_en": "Fans and air purifiers",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 246
+    }
+   },
+   {
+    "id": "commandes",
+    "segment": "CTL",
+    "libelle": "Thermostats et commandes automatiques",
+    "libelle_en": "Thermostats and automatic controls",
+    "bls": "PCU334512334512"
+   },
+   {
+    "id": "tubes_cuivre",
+    "segment": "TPC",
+    "libelle": "Tuyaux et tubes de cuivre",
+    "libelle_en": "Copper pipe and tube",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 376
+    }
    }
   ]
  }

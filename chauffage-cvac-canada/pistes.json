@@ -23,7 +23,8 @@
   "geo": "CA",
   "horizon": "3-12 mois",
   "marche": "CVC",
-  "statut": "Analyse Claude à valider"
+  "statut": "Analyse Claude à valider",
+  "revente": false
  },
  {
   "priorite": 1,
@@ -49,7 +50,11 @@
   "geo": "CA-QC",
   "horizon": "0-12 mois",
   "marche": "CVC",
-  "statut": "Analyse Claude à valider"
+  "statut": "Analyse Claude à valider",
+  "client": {
+   "preuves": "OHPA fermé le 31 juil. 2026 ; LogisVert bonifié le 29 juin 2026 ; Remise nationale annoncée (canada.ca, oct. 2026)",
+   "suivi": "Lancement du portail fédéral (début 2027) ; annonces LogisVert"
+  }
  },
  {
   "priorite": 2,
@@ -148,6 +153,9 @@
   "geo": "CA",
   "horizon": "3-18 mois",
   "marche": "CVC",
-  "statut": "Analyse Claude à valider"
+  "statut": "Analyse Claude à valider",
+  "client": {
+   "suivi": "Ouverture du portail début 2027 ; ventes de résistif en rénovation"
+  }
  }
 ]

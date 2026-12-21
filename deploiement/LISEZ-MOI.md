@@ -6,46 +6,47 @@ Coût visé : 0 $ par mois tant qu'on reste dans les forfaits gratuits de Cloudf
 **Rien de ceci n'est fait sans l'accord de JAY** : la création du compte Cloudflare, le changement des serveurs de noms
 et l'ajout de l'adresse clients.sigmaanalytique.ca sont à lui (board d'actions, lignes 15 à 17).
 
-## 1. Construire le dossier à mettre en ligne
+## 1. Construire une version par client
+
+Écrire la liste des clients dans `deploiement/clients.json` (ignoré par git ; modèle : `clients.exemple.json`), puis :
 
 ```
 MI_BASE=$PWD/ python3 -I deploiement/construire_site_clients.py
+python3 deploiement/test_site_clients.py
 ```
 
-Le script copie l'app (`_app/index.html`) et les données publiques (`_dashboard/`) dans `dist-clients/`, et s'arrête si un fichier
-privé s'y trouve. Il écarte toujours :
+- `code` : l'adresse du client (`clients.sigmaanalytique.ca/<code>/`). Prendre un code neutre, par exemple `c-7k2m9x`, jamais le nom du client.
+- `forfait` : `essentiel` (exactement 1 marché dans `marches`), `pro` ou `entreprise` (tous les marchés).
+- Aucun courriel dans ce fichier : il va seulement dans Cloudflare Access.
 
-- `articles-prive.json` et tout fichier dont le nom contient « prive » (résultats tirés de données d'entreprise) ;
-- les relevés de prix de Home Depot et de Rona (`prix.json` remplacé par une liste vide) : leurs conditions d'utilisation
-  interdisent l'extraction automatisée et la reproduction des prix.
-
-Les polices (`_app/polices/`) sont copiées avec l'app : la page n'appelle pas Google. Le script s'arrête si elle le fait encore.
-
-`dist-clients/contenu.json` liste ce qui a été copié et écarté : le relire avant chaque mise en ligne.
+Chaque client reçoit `dist-clients/site/<code>/`, avec seulement les données de ses marchés : les autres ne sont pas cachées, elles sont absentes.
+Le script retire aussi les fichiers privés, les chiffres d'EFC et de HRAI, et les mots internes. Il relit tout à la fin et s'arrête s'il en reste.
+`dist-clients/contenu.json` est le rapport : le relire avant chaque mise en ligne.
 
 ## 2. Héberger (Cloudflare Pages)
 
 1. Dans Cloudflare : Workers et Pages, Créer, Pages, « Téléverser des fichiers ».
-2. Nom du projet : `sigma-clients`. Glisser le dossier `dist-clients/`.
-3. Domaines personnalisés : ajouter `clients.sigmaanalytique.ca` (Cloudflare crée l'enregistrement DNS lui-même si le domaine est chez lui).
+2. Nom du projet : `sigma-clients`. Glisser le dossier `dist-clients/site/` (pas `dist-clients/`).
+3. **Avant** d'ajouter le domaine, faire l'étape 3. Ensuite : domaines personnalisés, `clients.sigmaanalytique.ca`.
 
 ## 3. Fermer l'accès (Cloudflare Zero Trust, Access)
 
-1. Zero Trust, Access, Applications, Ajouter, « Self-hosted ».
-2. Domaine de l'application : `clients.sigmaanalytique.ca`, et aussi l'adresse `sigma-clients.pages.dev`
-   (sinon l'app resterait visible par cette adresse).
-3. Méthode de connexion : « One-time PIN » (code reçu par courriel, aucun mot de passe).
-4. Politique « Clients » : action Allow, règle « Emails » avec l'adresse de chaque client payant.
-5. Durée de session : 24 heures.
+Une règle plus précise l'emporte sur une règle plus large, et un dossier sans règle à lui hérite de la règle large
+(https://developers.cloudflare.com/cloudflare-one/access-controls/policies/app-paths/). On ferme donc tout, puis on ouvre un dossier par client.
 
-Ajouter un client = ajouter son courriel à la politique. Un client qui résilie = retirer son courriel à la fin du mois payé.
+1. Application « Tout fermer » : domaine `clients.sigmaanalytique.ca` sans chemin, et aussi `sigma-clients.pages.dev` et `*.sigma-clients.pages.dev`. Politique : Allow, seulement le courriel de JAY.
+2. Une application par client : domaine `clients.sigmaanalytique.ca`, chemin `<code>`. Politique : Allow, règle « Emails » avec les courriels de ce client.
+3. Méthode de connexion : « One-time PIN » (code reçu par courriel). Durée de session : 24 heures.
+
+- Nouveau client : l'ajouter à `clients.json`, reconstruire, remettre en ligne, puis créer son application.
+- Changement de forfait : changer `forfait` et `marches`, reconstruire, remettre en ligne.
+- Résiliation : retirer son application et sa ligne à la fin du mois payé.
 
 ## 4. Vérifier avant d'annoncer
 
-- Ouvrir `https://clients.sigmaanalytique.ca` dans une fenêtre privée : la page de connexion Cloudflare doit apparaître.
-- Même test avec `https://sigma-clients.pages.dev`.
-- Avec un courriel qui n'est pas dans la liste : l'accès doit être refusé.
-- Dans l'app : l'onglet Articles affiche l'exemple fictif, jamais des ventes réelles.
+- `https://clients.sigmaanalytique.ca/<code>/` et `https://sigma-clients.pages.dev/<code>/` dans une fenêtre privée : la page de connexion doit apparaître.
+- `https://clients.sigmaanalytique.ca/<code>/data/statcan.json` : même chose.
+- Avec le courriel d'un client, ouvrir le dossier d'un autre client : l'accès doit être refusé.
 
 ## 5. Loi 25
 

@@ -1,0 +1,1487 @@
+[
+ {
+  "marche": "PAP",
+  "id": "pate",
+  "segment": "NBK",
+  "libelle": "Pâte de bois",
+  "libelle_en": "Wood pulp",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.131",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 102.9,
+  "var_1_mois_pct": 1.2,
+  "var_12_mois_pct": -1.8,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 104.0
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 101.4
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 104.0
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 103.5
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 102.3
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 111.2
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 113.4
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 117.7
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 115.2
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 112.7
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 111.8
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 109.8
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 110.6
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 112.7
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 113.1
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 111.9
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 116.1
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 114.2
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 107.8
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 109.0
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 106.7
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 104.5
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 104.2
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 102.6
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 104.8
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 100.8
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 95.8
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 100.5
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 100.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 101.4
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 99.6
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 99.6
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 101.3
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 99.0
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 100.9
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 101.7
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 102.9
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "pate",
+  "segment": "NBK",
+  "libelle": "Pâte de bois",
+  "libelle_en": "Wood pulp",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "WPU0911",
+  "source": "https://data.bls.gov/timeseries/WPU0911",
+  "periode": "2026-11",
+  "valeur": 225.545,
+  "var_1_mois_pct": -1.3,
+  "var_12_mois_pct": 7.8,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 199.526
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 205.776
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 209.264
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 210.58
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 215.883
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 227.333
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 232.147
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 233.312
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 236.466
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 239.277
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 235.703
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 234.942
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 233.858
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 229.038
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 221.905
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 219.741
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 216.731
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 220.088
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 222.199
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 223.495
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 224.831
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 226.231
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 222.355
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 215.803
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 209.19
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 205.046
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 202.159
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 199.507
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 200.495
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 202.147
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 204.693
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 208.059
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 216.483
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 220.748
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 224.429
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 228.576
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 225.545
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "journal",
+  "segment": "JRN",
+  "libelle": "Papier journal",
+  "libelle_en": "Newsprint",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.132",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 126.7,
+  "var_1_mois_pct": -0.4,
+  "var_12_mois_pct": 15.6,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 120.8
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 117.7
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 109.1
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 108.0
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 106.0
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 107.9
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 107.4
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 108.5
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 107.7
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 107.4
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 108.0
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 112.1
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 113.1
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 113.8
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 115.0
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 114.8
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 112.3
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 108.3
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 107.2
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 105.8
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 105.3
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 106.2
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 106.9
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 108.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 109.6
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 107.9
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 108.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 109.2
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 111.8
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 113.6
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 117.8
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 120.9
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 122.8
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 121.4
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 121.6
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 127.2
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 126.7
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "papier",
+  "segment": "IEC",
+  "libelle": "Papier (sauf le papier journal)",
+  "libelle_en": "Paper (except newsprint)",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.133",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 123.8,
+  "var_1_mois_pct": 1.0,
+  "var_12_mois_pct": -3.9,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 120.5
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 118.1
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 121.3
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 117.3
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 114.8
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 120.1
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 120.2
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 120.7
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 121.7
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 119.8
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 119.7
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 123.4
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 122.9
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 123.0
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 126.2
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 125.6
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 126.5
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 124.1
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 123.0
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 121.4
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 121.6
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 122.9
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 124.1
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 123.9
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 128.8
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 119.9
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 120.1
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 120.0
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 119.8
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 119.0
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 119.1
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 120.1
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 122.6
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 120.8
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 122.0
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 122.6
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 123.8
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "carton",
+  "segment": "CCA",
+  "libelle": "Carton",
+  "libelle_en": "Paperboard",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.134",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 164.9,
+  "var_1_mois_pct": 5.0,
+  "var_12_mois_pct": 26.9,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 109.7
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 107.9
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 108.6
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 111.2
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 110.7
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 114.4
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 115.3
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 117.1
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 120.0
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 119.3
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 119.3
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 120.0
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 123.7
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 122.2
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 125.2
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 125.5
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 127.5
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 131.4
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 132.5
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 131.7
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 128.1
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 127.9
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 127.0
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 127.5
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 129.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 128.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 127.8
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 127.3
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 125.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 125.2
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 129.1
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 134.1
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 142.3
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 143.4
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 145.3
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 157.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 164.9
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "hygiene",
+  "segment": "TIS",
+  "libelle": "Produits hygiéniques en papier",
+  "libelle_en": "Sanitary paper products",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.139",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 133.4,
+  "var_1_mois_pct": -0.2,
+  "var_12_mois_pct": 3.0,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 124.6
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 122.2
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 122.2
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 122.2
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 122.2
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 122.8
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 124.7
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 124.7
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 124.3
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 124.7
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 124.7
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 124.7
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 124.5
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 124.5
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 124.7
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 129.5
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 129.4
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 132.7
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 133.7
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 133.4
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "hygiene",
+  "segment": "TIS",
+  "libelle": "Produits hygiéniques en papier",
+  "libelle_en": "Sanitary paper products",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU322291322291",
+  "source": "https://data.bls.gov/timeseries/PCU322291322291",
+  "periode": "2026-11",
+  "valeur": 138.983,
+  "var_1_mois_pct": 0.1,
+  "var_12_mois_pct": -0.9,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 135.194
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 132.271
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 132.113
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 132.603
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 130.407
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 131.331
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 131.858
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 131.774
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 132.352
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 132.433
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 133.471
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 134.23
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 134.044
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 133.881
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 134.051
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 134.166
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 137.763
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 137.644
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 137.931
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 137.821
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 138.753
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 138.499
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 139.262
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 139.977
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 140.175
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 140.088
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 140.044
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 140.614
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 139.891
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 141.612
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 139.669
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 138.357
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 138.578
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 138.664
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 138.802
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 138.882
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 138.983
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "boites",
+  "segment": "TRA",
+  "libelle": "Boîtes en carton",
+  "libelle_en": "Corrugated and solid fibre boxes",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.387",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 203.6,
+  "var_1_mois_pct": 0.3,
+  "var_12_mois_pct": 10.2,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 142.0
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 141.9
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 141.4
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 154.7
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 154.8
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 155.4
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 155.4
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 156.0
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 167.5
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 167.3
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 167.4
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 167.7
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 167.1
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 167.6
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 168.2
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 168.0
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 168.9
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 183.8
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 184.2
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 184.2
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 184.2
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 184.6
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 184.5
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 184.9
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 184.8
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 185.5
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 185.1
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 184.6
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 184.4
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 197.6
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 198.2
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 198.7
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 201.0
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 201.4
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 201.1
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 203.0
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 203.6
+   }
+  ]
+ },
+ {
+  "marche": "PAP",
+  "id": "boites",
+  "segment": "TRA",
+  "libelle": "Boîtes en carton",
+  "libelle_en": "Corrugated and solid fibre boxes",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU322211322211",
+  "source": "https://data.bls.gov/timeseries/PCU322211322211",
+  "periode": "2026-11",
+  "valeur": 536.277,
+  "var_1_mois_pct": 5.5,
+  "var_12_mois_pct": 15.3,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 422.203
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 423.337
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 419.755
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 418.889
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 420.789
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 424.202
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 427.053
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 427.908
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 427.894
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 434.819
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 438.567
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 442.685
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 442.341
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 444.46
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 447.401
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 447.616
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 448.336
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 454.175
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 459.814
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 461.262
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 464.434
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 465.617
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 464.926
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 464.912
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 464.935
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 464.966
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 465.078
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 465.261
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 464.041
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 463.66
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 474.653
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 481.444
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 491.187
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 501.629
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 506.706
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 508.435
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 536.277
+   }
+  ]
+ }
+]

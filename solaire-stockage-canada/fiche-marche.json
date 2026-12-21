@@ -151,5 +151,54 @@
     "flux": "M"
    }
   ]
+ },
+ "indices_prix": {
+  "_lisez_moi": "Indices officiels des prix à la sortie de l'usine (agent/indices_prix.py). Revente permise avec mention de la source.",
+  "produits": [
+   {
+    "id": "semi_conducteurs",
+    "segment": "PAN",
+    "libelle": "Semi-conducteurs, dont les cellules solaires",
+    "libelle_en": "Semiconductors, including solar cells",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 277
+    },
+    "bls": "PCU334413334413"
+   },
+   {
+    "id": "batteries",
+    "segment": "BAT",
+    "libelle": "Batteries",
+    "libelle_en": "Batteries",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 338
+    },
+    "bls": "PCU335910335910"
+   },
+   {
+    "id": "transformateurs",
+    "segment": "INS",
+    "libelle": "Transformateurs",
+    "libelle_en": "Transformers",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 381
+    },
+    "bls": "PCU335311335311"
+   },
+   {
+    "id": "fils_cables",
+    "segment": "INS",
+    "libelle": "Fils et câbles électriques",
+    "libelle_en": "Electrical wire and cable",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 284
+    },
+    "bls": "PCU335929335929"
+   }
+  ]
  }
 }

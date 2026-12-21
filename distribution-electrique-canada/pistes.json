@@ -28,7 +28,22 @@
   "geo": "CA-ON",
   "horizon": "6-18 mois",
   "marche": "DME",
-  "statut": "Analyse Claude à valider"
+  "statut": "Analyse Claude à valider",
+  "client": {
+   "facteurs": [
+    {
+     "facteur": "Ventes des grossistes ontariens",
+     "poids": "principal",
+     "preuve": "StatCan : +28,5 % sur 12 mois (sept.)"
+    },
+    {
+     "facteur": "Cadre ontarien pour les projets",
+     "poids": "secondaire",
+     "preuve": "Annonce du 7 déc. 2026"
+    }
+   ],
+   "preuves": "StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.) ; cadre ontarien (7 déc. 2026)"
+  }
  },
  {
   "priorite": 1,
@@ -142,7 +157,28 @@
   "geo": "CA",
   "horizon": "0-6 mois",
   "marche": "DME",
-  "statut": "Analyse Claude à valider"
+  "statut": "Analyse Claude à valider",
+  "client": {
+   "pourquoi": "L'indice NEMA baisse, et les prix des fils et câbles sortis d'usine montent.",
+   "facteurs": [
+    {
+     "facteur": "Prix des fils et câbles",
+     "poids": "principal",
+     "preuve": "StatCan : +17,8 % sur un an (nov. 2026)"
+    },
+    {
+     "facteur": "Indice NEMA en baisse",
+     "poids": "secondaire",
+     "preuve": "55,3 actuel, 63,2 à 6 mois"
+    },
+    {
+     "facteur": "Cuivre en baisse (effet contraire)",
+     "poids": "secondaire",
+     "preuve": "-9,6 % sur un mois (11 déc. 2026)"
+    }
+   ],
+   "preuves": "StatCan : prix des fils et câbles +17,8 % sur un an (nov. 2026) ; NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)"
+  }
  },
  {
   "priorite": 1,

@@ -36,12 +36,13 @@ fiabilite.enrichir(merged, points, marches, BASE)
 _spec = importlib.util.spec_from_file_location('inter_piliers', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inter_piliers.py'))
 inter = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(inter)
 merged['pistes'] += inter.generer(BASE, marches, merged)
-# Sous-agent prix : $/W, position dans la catégorie, alertes de baisse
-_spec = importlib.util.spec_from_file_location('prix', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'prix.py'))
-prix = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(prix)
-_lignes, _alertes = prix.analyser(BASE, marches)
-merged['signaux'] += _alertes
-json.dump(_lignes, open(OUT + 'prix.json', 'w'), ensure_ascii=False, indent=1)
+# Indices de prix officiels (lancé à part : python3 -I agent/indices_prix.py, il écrit <marché>/indices-prix.json)
+_ind = []
+for m in marches:
+    f = os.path.join(BASE, m['dossier'], 'indices-prix.json')
+    if os.path.exists(f):
+        _ind += json.load(open(f))
+json.dump(_ind, open(OUT + 'indices_prix.json', 'w'), ensure_ascii=False, indent=1)
 # Prévision à l'article (lancée à part : python3 -I agent/prevision_articles.py). Les données d'exemple vont dans
 # articles.json ; celles d'un vrai export ERP (dossier prive/) dans articles-prive.json, ignoré par git.
 _art = {'exemple': [], 'prive': []}

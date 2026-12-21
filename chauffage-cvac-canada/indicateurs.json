@@ -137,6 +137,16 @@
   "geo": "CA",
   "marche": "CVC",
   "carte": null,
-  "nature": "mesure"
+  "nature": "mesure",
+  "client": {
+   "carte": 3,
+   "libelle": "Importations de thermopompes · 2025",
+   "unite_aff": "M$ US",
+   "fmt": ",.1f",
+   "unite_var": " %",
+   "note": "vs 2024 · Chine 51,5 %, États-Unis 34,7 %",
+   "variation": 31.7,
+   "comparaison": "vs 2024"
+  }
  }
 ]

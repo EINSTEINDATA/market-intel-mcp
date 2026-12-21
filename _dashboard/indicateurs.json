@@ -412,6 +412,16 @@
   "marche": "CVC",
   "carte": null,
   "nature": "mesure",
+  "client": {
+   "carte": 3,
+   "libelle": "Importations de thermopompes · 2025",
+   "unite_aff": "M$ US",
+   "fmt": ",.1f",
+   "unite_var": " %",
+   "note": "vs 2024 · Chine 51,5 %, États-Unis 34,7 %",
+   "variation": 31.7,
+   "comparaison": "vs 2024"
+  },
   "qualite": {
    "score": 73,
    "niveau": "moyenne",
@@ -602,6 +612,39 @@
     "donnée récente (3 mois ou moins)",
     "2 relevés distincts dans l’historique",
     "sondage (opinion déclarée)"
+   ]
+  }
+ },
+ {
+  "id": "ventes_grossistes",
+  "indicateur": "Ventes des grossistes en matériel électrique (SCIAN 4161)",
+  "valeur": 5.19,
+  "unite": "G$ CA",
+  "variation": 8.8,
+  "comparaison": "vs oct. 2025",
+  "periode": "Oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "code": "ENR.DME",
+  "geo": "CA",
+  "marche": "DME",
+  "carte": null,
+  "libelle": "Ventes des grossistes · oct. 2026",
+  "unite_aff": "G$ CA",
+  "fmt": ",.1f",
+  "unite_var": " %",
+  "note": "vs oct. 2025 · Québec 0,84 G$ (-8,8 %)",
+  "nature": "mesure",
+  "client": {
+   "carte": 2
+  },
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
    ]
   }
  },

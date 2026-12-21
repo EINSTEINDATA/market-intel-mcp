@@ -1,0 +1,4 @@
+[
+ {"code": "exemple-essentiel", "forfait": "essentiel", "marches": ["DME"]},
+ {"code": "exemple-pro", "forfait": "pro"}
+]

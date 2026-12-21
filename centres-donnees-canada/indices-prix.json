@@ -1,0 +1,1982 @@
+[
+ {
+  "marche": "CDD",
+  "id": "transformateurs",
+  "segment": "TRF",
+  "libelle": "Transformateurs",
+  "libelle_en": "Transformers",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.381",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 161.1,
+  "var_1_mois_pct": -0.7,
+  "var_12_mois_pct": 2.2,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 138.7
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 138.7
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 153.2
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 153.2
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 153.2
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 152.5
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 152.5
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 152.5
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 152.5
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 152.5
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 152.5
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 152.6
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 152.6
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 152.6
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 152.6
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 152.6
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 152.6
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 154.3
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 154.3
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 154.3
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 154.3
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 154.3
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 154.3
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 157.7
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 157.7
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 157.7
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 157.7
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 157.7
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 157.7
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 160.6
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 160.6
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 160.6
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 160.6
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 160.6
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 160.6
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 162.3
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 161.1
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "transformateurs",
+  "segment": "TRF",
+  "libelle": "Transformateurs",
+  "libelle_en": "Transformers",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU335311335311",
+  "source": "https://data.bls.gov/timeseries/PCU335311335311",
+  "periode": "2026-11",
+  "valeur": 482.724,
+  "var_1_mois_pct": 0.1,
+  "var_12_mois_pct": 5.9,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 419.322
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 425.883
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 428.635
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 428.635
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 430.57
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 426.375
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 426.375
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 428.91
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 429.801
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 429.801
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 429.801
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 432.642
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 432.642
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 432.642
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 433.246
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 433.246
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 437.231
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 438.942
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 438.942
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 438.942
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 440.55
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 440.55
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 440.55
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 458.356
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 455.803
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 455.909
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 455.931
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 455.996
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 455.996
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 454.338
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 456.602
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 456.602
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 474.831
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 477.75
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 477.75
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 482.427
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 482.724
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "appareillage",
+  "segment": "APP",
+  "libelle": "Appareillage et tableaux",
+  "libelle_en": "Switchgear and panels",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.286",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 181.5,
+  "var_1_mois_pct": 0.1,
+  "var_12_mois_pct": 8.5,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 139.9
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 139.6
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 147.1
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 147.3
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 148.3
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 153.1
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 158.3
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 157.9
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 155.8
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 154.7
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 154.8
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 158.7
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 159.8
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 158.8
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 161.2
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 163.3
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 164.8
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 166.2
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 166.1
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 162.5
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 167.1
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 160.7
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 161.7
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 166.0
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 167.3
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 169.0
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 170.1
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 168.9
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 169.2
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 170.8
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 175.9
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 176.4
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 175.7
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 176.4
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 180.8
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 181.3
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 181.5
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "appareillage",
+  "segment": "APP",
+  "libelle": "Appareillage et tableaux",
+  "libelle_en": "Switchgear and panels",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU335313335313",
+  "source": "https://data.bls.gov/timeseries/PCU335313335313",
+  "periode": "2026-11",
+  "valeur": 414.894,
+  "var_1_mois_pct": 0.0,
+  "var_12_mois_pct": 13.9,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 309.728
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 310.443
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 311.946
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 313.998
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 316.965
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 317.606
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 320.53
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 326.51
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 328.515
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 327.148
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 326.823
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 326.087
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 326.065
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 329.584
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 329.641
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 329.04
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 331.694
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 345.783
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 353.325
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 357.307
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 363.725
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 363.074
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 367.021
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 364.494
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 364.347
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 369.205
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 376.63
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 379.565
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 382.22
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 394.279
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 394.814
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 394.815
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 397.287
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 410.083
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 412.073
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 414.879
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 414.894
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "autre_materiel",
+  "segment": "ASI",
+  "libelle": "Autre matériel électrique, dont les ASI",
+  "libelle_en": "Other electrical equipment, including UPS",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU335999335999",
+  "source": "https://data.bls.gov/timeseries/PCU335999335999",
+  "periode": "2026-11",
+  "valeur": 163.057,
+  "var_1_mois_pct": 0.3,
+  "var_12_mois_pct": -2.0,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 160.623
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 160.623
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 159.325
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 159.756
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 159.756
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 159.756
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 159.952
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 160.236
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 160.236
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 160.236
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 160.236
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 160.19
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 160.19
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 160.19
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 160.19
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 162.055
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 162.212
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 163.151
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 165.024
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 165.695
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 166.021
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 166.106
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 166.236
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 166.323
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 166.461
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 166.498
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 166.221
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 166.428
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 159.378
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 159.614
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 160.314
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 163.405
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 162.604
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 162.463
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 162.596
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 162.496
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 163.057
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "moteurs_generatrices",
+  "segment": "GEN",
+  "libelle": "Moteurs et génératrices électriques",
+  "libelle_en": "Electric motors and generators",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.273",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 103.3,
+  "var_1_mois_pct": 0.0,
+  "var_12_mois_pct": -1.0,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 102.8
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 102.8
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 102.8
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 103.1
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 103.1
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 104.3
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 103.3
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 103.3
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "moteurs_generatrices",
+  "segment": "GEN",
+  "libelle": "Moteurs et génératrices électriques",
+  "libelle_en": "Electric motors and generators",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU335312335312",
+  "source": "https://data.bls.gov/timeseries/PCU335312335312",
+  "periode": "2026-11",
+  "valeur": 322.393,
+  "var_1_mois_pct": 1.7,
+  "var_12_mois_pct": 3.7,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 284.885
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 284.91
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 286.07
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 286.096
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 289.668
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 289.677
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 289.745
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 289.717
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 290.901
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 295.374
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 294.044
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 294.059
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 298.365
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 298.4
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 298.762
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 298.868
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 299.304
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 301.144
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 301.974
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 305.047
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 307.603
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 306.239
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 310.829
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 310.762
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 310.809
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 305.884
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 306.108
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 306.391
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 313.951
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 312.134
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 311.741
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 311.848
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 314.078
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 317.143
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 317.047
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 317.099
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 322.393
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "fils_cables",
+  "segment": "CMT",
+  "libelle": "Fils et câbles électriques",
+  "libelle_en": "Electrical wire and cable",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.284",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 208.3,
+  "var_1_mois_pct": -1.4,
+  "var_12_mois_pct": 17.8,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 156.8
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 157.2
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 156.1
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 156.2
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 157.2
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 162.8
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 172.0
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 174.3
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 168.7
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 163.4
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 162.1
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 167.2
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 168.1
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 165.9
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 169.3
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 173.6
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 177.6
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 178.0
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 176.8
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 174.2
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 186.3
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 170.7
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 170.9
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 175.9
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 176.9
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 183.5
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 188.0
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 185.1
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 184.2
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 185.9
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 197.2
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 200.2
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 197.8
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 199.7
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 208.3
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 211.2
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 208.3
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "fils_cables",
+  "segment": "CMT",
+  "libelle": "Fils et câbles électriques",
+  "libelle_en": "Electrical wire and cable",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU335929335929",
+  "source": "https://data.bls.gov/timeseries/PCU335929335929",
+  "periode": "2026-11",
+  "valeur": 364.529,
+  "var_1_mois_pct": -0.1,
+  "var_12_mois_pct": 7.5,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 313.517
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 310.665
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 311.278
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 318.812
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 316.864
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 319.936
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 324.87
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 328.819
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 328.375
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 327.65
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 326.859
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 326.705
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 325.698
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 323.589
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 322.554
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 329.372
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 331.769
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 346.122
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 349.589
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 348.171
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 359.101
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 340.866
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 334.847
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 337.15
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 339.063
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 344.259
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 352.963
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 355.48
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 357.14
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 360.23
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 354.614
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 357.295
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 360.294
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 363.441
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 364.566
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 364.784
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 364.529
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "climatisation",
+  "segment": "REF",
+  "libelle": "Équipement de climatisation, de ventilation et de réfrigération",
+  "libelle_en": "Air conditioning, ventilation and refrigeration equipment",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100267:1.212",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026701",
+  "periode": "2026-11",
+  "valeur": 127.9,
+  "var_1_mois_pct": -0.4,
+  "var_12_mois_pct": 5.2,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 113.4
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 113.5
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 113.6
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 113.6
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 115.6
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 115.7
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 115.8
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 115.8
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 116.1
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 116.1
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 116.0
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 118.0
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 118.0
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 118.2
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 120.0
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 120.0
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 120.1
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 120.7
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 120.9
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 120.8
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 120.7
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 120.7
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 121.3
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 121.3
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 121.6
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 121.6
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 121.7
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 123.1
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 123.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 123.3
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 123.3
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 122.7
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 128.2
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 128.2
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 128.2
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 128.4
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 127.9
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "climatisation",
+  "segment": "REF",
+  "libelle": "Équipement de climatisation, de ventilation et de réfrigération",
+  "libelle_en": "Air conditioning, ventilation and refrigeration equipment",
+  "geo": "US",
+  "agence": "U.S. BLS",
+  "ref": "PCU333415333415",
+  "source": "https://data.bls.gov/timeseries/PCU333415333415",
+  "periode": "2026-11",
+  "valeur": 329.713,
+  "var_1_mois_pct": 0.0,
+  "var_12_mois_pct": 5.6,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 294.138
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 293.21
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 293.147
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 296.365
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 295.596
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 298.977
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 299.41
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 298.584
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 298.638
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 301.861
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 299.466
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 298.774
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 297.607
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 297.145
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 298.002
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 300.129
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 299.601
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 304.006
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 308.169
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 311.838
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 311.288
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 312.596
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 309.828
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 311.97
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 312.29
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 311.87
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 313.036
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 316.782
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 319.543
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 320.385
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 322.936
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 323.114
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 326.193
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 327.983
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 327.402
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 329.713
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 329.713
+   }
+  ]
+ },
+ {
+  "marche": "CDD",
+  "id": "ordinateurs",
+  "segment": null,
+  "libelle": "Ordinateurs et périphériques",
+  "libelle_en": "Computers and peripherals",
+  "geo": "CA",
+  "agence": "Statistique Canada",
+  "ref": "18100266:1.266",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810026601",
+  "periode": "2026-11",
+  "valeur": 156.6,
+  "var_1_mois_pct": 0.5,
+  "var_12_mois_pct": 23.1,
+  "points": [
+   {
+    "periode": "2023-11",
+    "valeur": 111.5
+   },
+   {
+    "periode": "2023-12",
+    "valeur": 109.3
+   },
+   {
+    "periode": "2024-01",
+    "valeur": 109.2
+   },
+   {
+    "periode": "2024-02",
+    "valeur": 109.9
+   },
+   {
+    "periode": "2024-03",
+    "valeur": 110.2
+   },
+   {
+    "periode": "2024-04",
+    "valeur": 111.4
+   },
+   {
+    "periode": "2024-05",
+    "valeur": 110.9
+   },
+   {
+    "periode": "2024-06",
+    "valeur": 111.0
+   },
+   {
+    "periode": "2024-07",
+    "valeur": 111.5
+   },
+   {
+    "periode": "2024-08",
+    "valeur": 110.9
+   },
+   {
+    "periode": "2024-09",
+    "valeur": 109.7
+   },
+   {
+    "periode": "2024-10",
+    "valeur": 111.4
+   },
+   {
+    "periode": "2024-11",
+    "valeur": 113.7
+   },
+   {
+    "periode": "2024-12",
+    "valeur": 115.8
+   },
+   {
+    "periode": "2025-01",
+    "valeur": 117.4
+   },
+   {
+    "periode": "2025-02",
+    "valeur": 121.4
+   },
+   {
+    "periode": "2025-03",
+    "valeur": 122.1
+   },
+   {
+    "periode": "2025-04",
+    "valeur": 119.7
+   },
+   {
+    "periode": "2025-05",
+    "valeur": 120.5
+   },
+   {
+    "periode": "2025-06",
+    "valeur": 118.3
+   },
+   {
+    "periode": "2025-07",
+    "valeur": 119.0
+   },
+   {
+    "periode": "2025-08",
+    "valeur": 123.4
+   },
+   {
+    "periode": "2025-09",
+    "valeur": 123.7
+   },
+   {
+    "periode": "2025-10",
+    "valeur": 126.6
+   },
+   {
+    "periode": "2025-11",
+    "valeur": 127.2
+   },
+   {
+    "periode": "2025-12",
+    "valeur": 125.1
+   },
+   {
+    "periode": "2026-01",
+    "valeur": 130.8
+   },
+   {
+    "periode": "2026-02",
+    "valeur": 130.4
+   },
+   {
+    "periode": "2026-03",
+    "valeur": 131.0
+   },
+   {
+    "periode": "2026-04",
+    "valeur": 131.6
+   },
+   {
+    "periode": "2026-05",
+    "valeur": 133.6
+   },
+   {
+    "periode": "2026-06",
+    "valeur": 148.1
+   },
+   {
+    "periode": "2026-07",
+    "valeur": 155.2
+   },
+   {
+    "periode": "2026-08",
+    "valeur": 153.2
+   },
+   {
+    "periode": "2026-09",
+    "valeur": 153.9
+   },
+   {
+    "periode": "2026-10",
+    "valeur": 155.8
+   },
+   {
+    "periode": "2026-11",
+    "valeur": 156.6
+   }
+  ]
+ }
+]

@@ -299,5 +299,75 @@
     "concept_fabrication": "seg_eclairage"
    }
   ]
+ },
+ "indices_prix": {
+  "_lisez_moi": "Indices officiels des prix à la sortie de l'usine (agent/indices_prix.py). Revente permise avec mention de la source.",
+  "produits": [
+   {
+    "id": "transformateurs",
+    "segment": "TRF",
+    "libelle": "Transformateurs",
+    "libelle_en": "Transformers",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 381
+    },
+    "bls": "PCU335311335311"
+   },
+   {
+    "id": "appareillage",
+    "segment": "APP",
+    "libelle": "Appareillage et tableaux",
+    "libelle_en": "Switchgear and panels",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 286
+    },
+    "bls": "PCU335313335313"
+   },
+   {
+    "id": "fils_cables",
+    "segment": "CAB",
+    "libelle": "Fils et câbles électriques",
+    "libelle_en": "Electrical wire and cable",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 284
+    },
+    "bls": "PCU335929335929"
+   },
+   {
+    "id": "luminaires",
+    "segment": "LUM",
+    "libelle": "Luminaires",
+    "libelle_en": "Light fixtures",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 300
+    },
+    "bls": "PCU335132335132"
+   },
+   {
+    "id": "moteurs_generatrices",
+    "segment": "AUT",
+    "libelle": "Moteurs et génératrices électriques",
+    "libelle_en": "Electric motors and generators",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 273
+    },
+    "bls": "PCU335312335312"
+   },
+   {
+    "id": "cuivre",
+    "segment": "CAB",
+    "libelle": "Cuivre brut",
+    "libelle_en": "Unwrought copper",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 172
+    }
+   }
+  ]
  }
 }

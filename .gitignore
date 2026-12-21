@@ -10,3 +10,6 @@ _dashboard/*-prive.json
 dist-clients/
 # demandes de marché reçues des clients
 demandes/
+
+# vraie liste des clients (codes et forfaits) : jamais sur GitHub
+deploiement/clients.json

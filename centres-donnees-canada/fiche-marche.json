@@ -249,5 +249,82 @@
     "concept_fabrication": "seg_alimentation_sans_coupure"
    }
   ]
+ },
+ "indices_prix": {
+  "_lisez_moi": "Indices officiels des prix à la sortie de l'usine (agent/indices_prix.py). Revente permise avec mention de la source.",
+  "produits": [
+   {
+    "id": "transformateurs",
+    "segment": "TRF",
+    "libelle": "Transformateurs",
+    "libelle_en": "Transformers",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 381
+    },
+    "bls": "PCU335311335311"
+   },
+   {
+    "id": "appareillage",
+    "segment": "APP",
+    "libelle": "Appareillage et tableaux",
+    "libelle_en": "Switchgear and panels",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 286
+    },
+    "bls": "PCU335313335313"
+   },
+   {
+    "id": "autre_materiel",
+    "segment": "ASI",
+    "libelle": "Autre matériel électrique, dont les ASI",
+    "libelle_en": "Other electrical equipment, including UPS",
+    "bls": "PCU335999335999"
+   },
+   {
+    "id": "moteurs_generatrices",
+    "segment": "GEN",
+    "libelle": "Moteurs et génératrices électriques",
+    "libelle_en": "Electric motors and generators",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 273
+    },
+    "bls": "PCU335312335312"
+   },
+   {
+    "id": "fils_cables",
+    "segment": "CMT",
+    "libelle": "Fils et câbles électriques",
+    "libelle_en": "Electrical wire and cable",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 284
+    },
+    "bls": "PCU335929335929"
+   },
+   {
+    "id": "climatisation",
+    "segment": "REF",
+    "libelle": "Équipement de climatisation, de ventilation et de réfrigération",
+    "libelle_en": "Air conditioning, ventilation and refrigeration equipment",
+    "statcan": {
+     "pid": 18100267,
+     "membre": 212
+    },
+    "bls": "PCU333415333415"
+   },
+   {
+    "id": "ordinateurs",
+    "segment": null,
+    "libelle": "Ordinateurs et périphériques",
+    "libelle_en": "Computers and peripherals",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 266
+    }
+   }
+  ]
  }
 }

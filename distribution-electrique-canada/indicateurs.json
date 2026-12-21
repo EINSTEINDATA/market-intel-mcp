@@ -108,5 +108,28 @@
   "marche": "DME",
   "carte": null,
   "nature": "sondage"
+ },
+ {
+  "id": "ventes_grossistes",
+  "indicateur": "Ventes des grossistes en matériel électrique (SCIAN 4161)",
+  "valeur": 5.19,
+  "unite": "G$ CA",
+  "variation": 8.8,
+  "comparaison": "vs oct. 2025",
+  "periode": "Oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
+  "code": "ENR.DME",
+  "geo": "CA",
+  "marche": "DME",
+  "carte": null,
+  "libelle": "Ventes des grossistes · oct. 2026",
+  "unite_aff": "G$ CA",
+  "fmt": ",.1f",
+  "unite_var": " %",
+  "note": "vs oct. 2025 · Québec 0,84 G$ (-8,8 %)",
+  "nature": "mesure",
+  "client": {
+   "carte": 2
+  }
  }
 ]
