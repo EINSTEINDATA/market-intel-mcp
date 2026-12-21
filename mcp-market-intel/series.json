@@ -1524,7 +1524,7 @@
     "US-GA": "GA",
     "US-OH": "OH"
    },
-   "statut": "à tester (clé EIA_API_KEY)"
+   "statut": "testé"
   },
   {
    "concept": "ventes_elec_industrielles",
@@ -1547,7 +1547,7 @@
     "US-GA": "GA",
     "US-OH": "OH"
    },
-   "statut": "à tester (clé EIA_API_KEY)"
+   "statut": "testé"
   },
   {
    "concept": "production_solaire",
@@ -1571,7 +1571,7 @@
     "US-GA": "GA",
     "US-OH": "OH"
    },
-   "statut": "à tester (clé EIA_API_KEY)"
+   "statut": "testé"
   },
   {
    "concept": "production_solaire",
@@ -1583,7 +1583,7 @@
    "champ": "generation_twh",
    "unite": "TWh",
    "geo": "ISO2",
-   "statut": "à tester (clé EMBER_API_KEY)"
+   "statut": "testé"
   },
   {
    "concept": "production_totale",
@@ -1595,7 +1595,7 @@
    "champ": "generation_twh",
    "unite": "TWh",
    "geo": "ISO2",
-   "statut": "à tester (clé EMBER_API_KEY)"
+   "statut": "testé"
   },
   {
    "concept": "demande_electricite",
@@ -1606,7 +1606,7 @@
    "champ": "demand_twh",
    "unite": "TWh",
    "geo": "ISO2",
-   "statut": "à tester (clé EMBER_API_KEY)"
+   "statut": "testé"
   },
   {
    "concept": "appels_offres_dme",
