@@ -19,6 +19,8 @@ privé s'y trouve. Il écarte toujours :
 - les relevés de prix de Home Depot et de Rona (`prix.json` remplacé par une liste vide) : leurs conditions d'utilisation
   interdisent l'extraction automatisée et la reproduction des prix.
 
+Les polices (`_app/polices/`) sont copiées avec l'app : la page n'appelle pas Google. Le script s'arrête si elle le fait encore.
+
 `dist-clients/contenu.json` liste ce qui a été copié et écarté : le relire avant chaque mise en ligne.
 
 ## 2. Héberger (Cloudflare Pages)
