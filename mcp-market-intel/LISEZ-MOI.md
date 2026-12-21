@@ -23,9 +23,9 @@ Repli : un concept sans source nationale pour un pays est servi par la Banque mo
 | ibge | IBGE (Brésil) | Brésil et États (CNAE 2.0), mensuel | non | testé en direct (PIM-PF, agrégat 8888) |
 | eccc | Environnement Canada (MSC GeoMet) | Stations climatologiques, quotidien agrégé en mois (degrés-jours de chauffage) | non | testé en direct (Montréal, Québec, Toronto) ; l'API coupe parfois la connexion, le connecteur réessaie |
 | statcan (SCHL) | Société canadienne d'hypothèques et de logement, par les tableaux StatCan 34-10-0156 et 34-10-0143 | Mises en chantier, Canada, provinces, RMR, mensuel | non | testé en direct ; la source citée est la SCHL, comme l'exige sa licence |
-| eia | U.S. Energy Information Administration | Ventes d'électricité par État et secteur, production solaire, mensuel | oui, gratuite (EIA_API_KEY) | écrit, à tester en direct (hôte api.eia.gov à autoriser) |
+| eia | U.S. Energy Information Administration | Ventes d'électricité par État et secteur, production solaire, mensuel | oui, gratuite (EIA_API_KEY) | testé en direct le 2026-12-21 |
 | bls | U.S. Bureau of Labor Statistics | Indices des prix à la production (transformateurs, CVAC, câbles, papier, pâte...), mensuel | facultative (BLS_API_KEY) | écrit, à tester en direct (hôte api.bls.gov à autoriser) |
-| ember | Ember | Électricité mondiale par source, 88 pays en mensuel | oui, gratuite (EMBER_API_KEY) | écrit, à tester en direct (hôte api.ember-energy.org à autoriser) |
+| ember | Ember | Électricité mondiale par source, 88 pays en mensuel | oui, gratuite (EMBER_API_KEY) | testé en direct le 2026-12-21 |
 | appels_offres | CanadaBuys et SEAO | Appels d'offres publics fédéraux et québécois | non | écrit, à tester en direct (hôtes canadabuys.canada.ca et www.donneesquebec.ca à autoriser) |
 
 ## Veille des bases gratuites et droit de revente (catalogue.py)
