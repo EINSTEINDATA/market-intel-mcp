@@ -84,26 +84,14 @@
   "ajoute_le": "2026-12-15"
  },
  {
-  "date": "2026-07-30",
+  "date": "2025-06-11",
   "type": "Réseau",
-  "signal": "Alberta : plafond de 1 200 MW entièrement alloué, 19 565 MW de demandes",
+  "signal": "Alberta : l'AESO plafonne les nouveaux grands branchements à 1 200 MW d'ici 2028, face à 29 projets et plus de 16 GW de demandes",
   "impact": "Les projets restants doivent apporter leur production : groupes électrogènes et turbines au premier plan",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "source": "https://www.ebmag.com/aeso-establishes-interim-power-limit-to-address-surge-in-data-centre-connection-requests/",
   "code": "ENR.CDD.IAC.GEN",
   "geo": "CA-AB",
   "force": "fort",
-  "marche": "CDD",
-  "ajoute_le": "2026-12-15"
- },
- {
-  "date": "2026-04-29",
-  "type": "Matériel",
-  "signal": "Le marché américain de l'équipement électrique des centres de données passerait de 20 G$ à 65 G$ US d'ici 2030",
-  "impact": "Concurrence directe pour les mêmes transformateurs et le même appareillage que les projets canadiens",
-  "source": "https://www.eenews.net/articles/data-centers-to-triple-us-power-equipment-market-to-65b/",
-  "code": "ENR.CDD.*.TRF",
-  "geo": "US",
-  "force": "normal",
   "marche": "CDD",
   "ajoute_le": "2026-12-15"
  },
@@ -283,18 +271,6 @@
   "source": "https://electricalindustry.ca/latest-articles/pembina-ontario-data-centre-framework-points-canadian-policy-in-a-constructive-direction/",
   "code": "ENR.DME.CDD",
   "geo": "CA-ON",
-  "ajoute_le": "2026-12-12",
-  "force": "normal",
-  "marche": "DME"
- },
- {
-  "date": "2026-12-03",
-  "type": "Confiance",
-  "signal": "Indice NEMA : 55,3 (actuel) et 63,2 (6 mois), en baisse",
-  "impact": "Inflation des matériaux et tarifs douaniers inquiètent",
-  "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
-  "code": "ENR.DME",
-  "geo": "US+CA",
   "ajoute_le": "2026-12-12",
   "force": "normal",
   "marche": "DME"

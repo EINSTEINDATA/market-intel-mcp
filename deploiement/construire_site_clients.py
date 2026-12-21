@@ -10,7 +10,7 @@ Le fichier des clients ne contient aucun courriel : l'accès (quel courriel ouvr
 
 Ce que la version client n'a pas, et le script s'arrête si un contrôle échoue :
   - les fichiers privés : rien dont le nom contient « prive », aucun .xlsx, aucune donnée ERP ;
-  - les chiffres non revendables (EFC, HRAI) : voir agent/version_client.py et agent/non-revendables.json ;
+  - les chiffres non revendables (EFC, HRAI, éditeurs d'études de marché) : voir agent/version_client.py et agent/non-revendables.json ;
   - les prix de détaillants (Home Depot, Rona) ;
   - les mots internes (GitHub, Airtable, dossiers) : dans index.html, /*interne*/ … /*client … client*/ ;
   - les marchés que le client n'a pas achetés.

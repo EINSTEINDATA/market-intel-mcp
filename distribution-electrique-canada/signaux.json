@@ -96,18 +96,6 @@
   "marche": "DME"
  },
  {
-  "date": "2026-12-03",
-  "type": "Confiance",
-  "signal": "Indice NEMA : 55,3 (actuel) et 63,2 (6 mois), en baisse",
-  "impact": "Inflation des matériaux et tarifs douaniers inquiètent",
-  "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
-  "code": "ENR.DME",
-  "geo": "US+CA",
-  "ajoute_le": "2026-12-12",
-  "force": "normal",
-  "marche": "DME"
- },
- {
   "date": "2026-05-12",
   "type": "Fusion-acquisition",
   "signal": "Le PDG de Rexel prévoit d'autres acquisitions",

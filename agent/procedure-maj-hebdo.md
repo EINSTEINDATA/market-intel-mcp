@@ -29,16 +29,16 @@ Après l'étape 5b et avant l'assembleur : `MI_BASE=$PWD/ python3 -I agent/indic
 
 Les prix de magasin (Home Depot, Rona) restent **arrêtés** (décision de JAY, 21 déc. 2026) : leurs conditions interdisent l'extraction automatique et la reproduction. Ne pas relancer sans une entente écrite. Les anciens relevés sont seulement dans l'original privé.
 
-## Chiffres non revendables (EFC, HRAI)
+## Chiffres non revendables (EFC, HRAI, IBISWorld, NEMA, Mordor, Wood Mackenzie, DC Market Insights)
 L'app de JAY les montre ; les versions clients les sautent toutes seules. `agent/non-revendables.json` nomme les organismes, `agent/version_client.py` retire toute ligne qui les cite. À faire quand on écrit un texte qui s'appuie sur eux :
-- ajouter à la ligne un champ `client` avec les champs à remplacer (ex. `"client": {"resume": "…"}`) et des chiffres officiels ; sans ce champ, la ligne disparaît chez le client ;
+- ajouter à la ligne un champ `client` avec les champs à remplacer (ex. `"client": {"resume": "…"}`) et des chiffres officiels ; sans ce champ, la ligne disparaît chez le client. Un segment de `fiche-marche.json › segments_porteurs` suit la même règle, mais il doit toujours avoir sa version `client` ;
 - mettre `"revente": false` si le chiffre est repris sans nommer sa source, et l'ajouter à `chiffres_repris` dans `agent/non-revendables-prive.json` (hors de GitHub).
 Le `resume` de `marche.json` doit toujours avoir sa version client s'il les cite, avec sa traduction dans `client › traductions` : sinon la construction s'arrête. **Mettre à jour les champs `client` en même temps que les autres chiffres.**
 
 ## Envoyer des données vers le GitHub public
-Le dossier privé du projet (`/mnt/project-files/market-intel/`) garde les données **complètes**, avec EFC et HRAI. Le dépôt public n'a que les données nettoyées (décision de JAY, 21 déc. 2026).
+Le dossier privé du projet (`/mnt/project-files/market-intel/`) garde les données **complètes**, avec EFC, HRAI et les éditeurs privés. Le dépôt public n'a que les données nettoyées (décision de JAY, 21 déc. 2026).
 - **Du dossier privé vers GitHub** : copier les dossiers de marché et `agent/non-revendables-prive.json` dans un clone, puis `MI_BASE=$PWD/ python3 -I agent/version_publique.py`. Il retire les lignes non rediffusables, relance l'assembleur et s'arrête s'il en reste. Ensuite seulement, commiter.
-- **De GitHub vers le dossier privé** : copier le code (`agent/`, `_app/`, `deploiement/`, `mcp-market-intel/`, `feuille-de-route/`), **jamais** les dossiers de marché ni `_dashboard/`, sinon l'app de JAY perd ses chiffres EFC et HRAI.
+- **De GitHub vers le dossier privé** : copier le code (`agent/`, `_app/`, `deploiement/`, `mcp-market-intel/`, `feuille-de-route/`), **jamais** les dossiers de marché ni `_dashboard/`, sinon l'app de JAY perd ces chiffres.
 - L'original d'avant le nettoyage : dépôt privé `EINSTEINDATA/market-intel-mcp-original`, branche `original-avant-nettoyage-2026-12-21`.
 
 ## Pistes inter-piliers (gabarits)

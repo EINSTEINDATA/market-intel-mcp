@@ -15,8 +15,8 @@
   "titre": "La taille du marché et son rythme",
   "duree_min": 4,
   "section": "indicateurs",
-  "contenu": "Environ 2,2 GW en exploitation et 3,7 GW en construction au Canada (estimation Mordor 2026). Les inventaires diffèrent beaucoup (822 MW selon DC Market Insights) : on suit donc aussi des mesures dures, comme les importations de serveurs (+52 % en 2025).",
-  "a_retenir": "Quand deux sources se contredisent, on affiche les deux et on suit une mesure officielle.",
+  "contenu": "Il n'existe pas de compte officiel des mégawatts installés au Canada, et les inventaires privés se contredisent. On suit donc des mesures officielles : les importations de serveurs (4,4 G$ US en 2025, +52 %), celles de transformateurs (3,1 G$ US, +7,2 %) et la pointe des centres de données au Québec (190 MW, vers 1 000 MW en 2035).",
+  "a_retenir": "Sans compte officiel, on suit ce qui se mesure : le matériel qui entre au pays et la puissance demandée au réseau.",
   "marche": "CDD"
  },
  {
@@ -45,7 +45,7 @@
   "titre": "Les segments porteurs et les délais",
   "duree_min": 3,
   "section": "segments",
-  "contenu": "Transformateurs (18-36 mois), appareillage moyenne tension (52-80 semaines), ASI (30-48 semaines) : la disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
+  "contenu": "Appareillage moyenne tension (52-80 semaines), ASI (30-48 semaines), et des transformateurs que les usines canadiennes ne livrent pas assez vite : la disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
   "a_retenir": "Dans ce marché, vendre c'est réserver de la capacité d'usine.",
   "marche": "CDD"
  },
