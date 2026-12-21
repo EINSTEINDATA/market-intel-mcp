@@ -8,3 +8,5 @@ _installation/market-intel.zip
 **/ventes-articles/prive/
 _dashboard/*-prive.json
 dist-clients/
+# demandes de marché reçues des clients
+demandes/

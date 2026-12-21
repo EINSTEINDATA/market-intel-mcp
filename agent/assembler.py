@@ -1,6 +1,6 @@
 """Assembleur : fusionne les dossiers de chaque marché en fichiers communs pour le dashboard.
 Usage : python3 -I assembler.py   (écrit dans /mnt/project-files/market-intel/_dashboard/)"""
-import json, os, importlib.util
+import json, os, shutil, importlib.util
 BASE = os.environ.get('MI_BASE', '/mnt/project-files/market-intel/')  # dans un clone du dépôt : MI_BASE=$PWD/
 OUT = BASE + '_dashboard/'
 TYPES = ['indicateurs', 'confiance', 'segments', 'acteurs', 'signaux', 'historique', 'statcan', 'formation', 'pistes']
@@ -65,6 +65,10 @@ json.dump(_radar, open(OUT + 'radar.json', 'w'), ensure_ascii=False, indent=1)
 _mod = [json.load(open(os.path.join(BASE, m['dossier'], 'modeles-segments.json'))) for m in marches
         if os.path.exists(os.path.join(BASE, m['dossier'], 'modeles-segments.json'))]
 json.dump(_mod, open(OUT + 'modeles.json', 'w'), ensure_ascii=False, indent=1)
+# Catalogue des codes SCIAN, pour le formulaire « Demander un marché » de l'app
+_sc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'mcp-market-intel', 'scian-catalogue.json')
+if os.path.exists(_sc):
+    shutil.copyfile(_sc, OUT + 'scian.json')
 json.dump(merged.pop('precision'), open(OUT + 'precision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(merged.pop('prevision'), open(OUT + 'prevision.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(points, open(OUT + 'statcan_points.json', 'w'), ensure_ascii=False, indent=1)

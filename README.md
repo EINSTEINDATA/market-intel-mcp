@@ -28,6 +28,7 @@ avec Claude (agents + MCP).
 | 5j. Autodidacte (journal des prévisions) | À chaque mise à jour, le concours est refait avec le dernier mois : le choix du modèle se réapprend seul. En plus, chaque prévision faite est gardée et notée quand le réel sort : erreur réelle de chaque modèle, part des réels dans la fourchette, trajectoire du modèle retenu, alerte si l'erreur réelle dépasse de 50 % celle du test ou si moins de 60 % des réels tombent dans la fourchette. Sans journal, l'app rejoue les 12 derniers mois pour démarrer. Séries publiques : `<marché>/memoire-modeles.json`. Ventes déposées : journal dans le navigateur (localStorage), comparé au dépôt suivant, bouton « Oublier ». Testé sur 31 séries et 36 mois rejoués : changer de modèle ou élargir la fourchette d'après l'erreur réelle empirait la prévision (13,2 % contre 13,0 % ; couverture 75 % contre 81 %), donc le journal mesure et alerte sans modifier la prévision | `agent/modele_segment.py` (`apprendre`, `noter`, `bilan`, `autodidacte`), `_app/index.html` (`ME.autodidacte`, `upAppHTML`) |
 | 5f. Prévision à l'article | Prévision de chaque article (SKU) sur 6 mois à partir d'un export ERP (CSV) : 6 modèles par article dont la saisonnalité de la famille et la tendance du marché public, ABC, profil de demande, point de commande selon stock et délai. Démo sur données fictives ; les vraies ventes vont dans `ventes-articles/prive/`, ignoré par git | `agent/prevision_articles.py` → `<marché>/ventes-articles/<exemple\|prive>/prevision-articles.json` |
 | 5d. Inter-piliers | Pistes générées à partir de règles de substitution, d'attachement et de portefeuille (CVC) | `agent/inter_piliers.py` |
+| 5k. Marché demandé par un client | Formulaire « Demander un marché » (recherche de codes SCIAN en mots simples, chiffres disponibles affichés tout de suite), puis une commande qui crée le marché et ses segments, après approbation | `_app/index.html` (`demande`), `mcp-market-intel/marches.py` |
 | 6. Usages | Formation (modules, glossaire, quiz), pistes d'action avec preuves, comparaisons entre pays (base 100) | dashboard |
 
 Mise à jour **à la demande** (procédure : `agent/procedure-maj-hebdo.md`). Feuille de route en 7 phases et
@@ -39,6 +40,8 @@ journal de construction : `feuille-de-route/index.html`.
 pip install mcp
 python mcp-market-intel/server.py --test                       # teste les sources en direct
 python mcp-market-intel/server.py --segment PAP "boîtes" 322211 # ajoute un segment relié au SCIAN
+python mcp-market-intel/server.py --demande demande.txt         # aperçu d'un marché demandé (ajouter « BOI ecrire » pour le créer)
+python mcp-market-intel/test_marches.py                         # tests, sans réseau
 ```
 Les données américaines exigent une clé gratuite US Census dans la variable `CENSUS_API_KEY`
 (jamais dans le dépôt). Installation dans Claude Desktop : `_installation/INSTALLER.md`.

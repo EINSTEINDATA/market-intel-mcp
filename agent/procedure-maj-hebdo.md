@@ -54,14 +54,11 @@ Après `prevision.py` et avant l'assembleur : `MI_BASE=$PWD/ python3 -I agent/mo
 - Si une source est inaccessible, le noter dans le compte rendu et continuer.
 
 ## Ajouter un nouveau marché
-1. Créer `/mnt/project-files/market-intel/<dossier>/` avec `marche.json` et `fiche-marche.json` (copier un exemple ; code marché de 3 lettres).
-2. Faire valider par JAY les verticaux et les segments proposés.
-3. Lancer les 3 sous-agents, écrire les fichiers standard (chaque ligne avec `marche`), choisir 4 indicateurs `carte` 1 à 4.
-4. Lancer l'assembleur, téléverser, mettre à jour les datasets, puis republier l'app interactive (étape 6a). Le marché apparaît dans le menu des deux.
-5. Ajouter ses séries StatCan dans `mcp-market-intel/series.json` (trouver le tableau avec l'outil `chercher_tableaux`, la coordonnée avec `metadonnees_tableau`), puis `server.py --export .`.
-
-## Ajouter un segment au besoin (demande de JAY)
-1. Trouver le code SCIAN du segment (outil `concordance` pour vérifier NAICS et NACE).
-2. `python3 -I mcp-market-intel/server.py --segment <MARCHÉ> "<nom>" <SCIAN>` pour voir les séries trouvées, puis la même commande avec `ecrire`.
-3. Si le préfixe SCIAN manque, l'ajouter dans `mcp-market-intel/classifications.json` (préfixe → NAICS, NACE, qualité).
-4. `server.py --export .`, assembleur, téléversement, mise à jour des datasets statcan et statcan_points, republication de l'app (étape 6a). Ajouter au besoin une ligne de segments.json, un acteur, un module de formation et une piste.
+Un client le demande avec le bouton « Demander un marché » de l'app ; JAY reçoit un texte avec une ligne `SIGMA-MARCHE:`.
+1. Coller le texte dans `demandes/<date>.txt` (dossier ignoré par git : ne jamais commiter une demande de client).
+2. Aperçu, rien n'est écrit : `python3 -I mcp-market-intel/server.py --demande demandes/<date>.txt`. Chercher un code manquant avec l'outil `chercher_scian`. Sans demande écrite : outil `creer_marche`.
+3. **Faire approuver par JAY** le code du marché (3 lettres), les segments et les types de clients.
+4. Créer : la même commande suivie de `BOI ecrire`. Elle fait le dossier, les segments (SCIAN, NAICS, NACE), les séries testées, les cartes et une formation de base. En cas d'échec, rien n'est gardé. Codes SH (importations) : champ `sh` d'un segment dans `creer_marche`.
+5. Lancer l'assembleur, puis republier l'app (étape 6a). Le marché apparaît « En préparation ». Tant que ce statut est là, `--export` refait seul segments, cartes et résumé.
+6. Rechercher acteurs, signaux et pistes (étapes 2 à 5), écrire les verdicts de `segments_porteurs`, faire valider par JAY, puis retirer `statut` de `marche.json`.
+Refaire le catalogue des codes une fois par an : `python3 -I mcp-market-intel/server.py --scian`.
