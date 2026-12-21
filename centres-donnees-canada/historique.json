@@ -1,24 +1,6 @@
 [
  {
   "date_maj": "2026-12-15",
-  "id": "capacite_exploitation",
-  "valeur": 2240,
-  "variation": null,
-  "periode": "2026",
-  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
-  "marche": "CDD"
- },
- {
-  "date_maj": "2026-12-15",
-  "id": "capacite_construction",
-  "valeur": 3696,
-  "variation": null,
-  "periode": "2026",
-  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
-  "marche": "CDD"
- },
- {
-  "date_maj": "2026-12-15",
   "id": "pointe_quebec",
   "valeur": 190,
   "variation": null,
@@ -33,15 +15,6 @@
   "variation": 52.0,
   "periode": "2025",
   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=847150&Reporters=124&Partners=0",
-  "marche": "CDD"
- },
- {
-  "date_maj": "2026-12-15",
-  "id": "demandes_alberta",
-  "valeur": 19565,
-  "variation": null,
-  "periode": "2026-07",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
   "marche": "CDD"
  },
  {

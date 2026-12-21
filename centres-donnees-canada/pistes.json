@@ -13,7 +13,7 @@
    {
     "facteur": "Délais du matériel",
     "poids": "principal",
-    "preuve": "Transformateurs 18-36 mois, appareillage 52-80 semaines"
+    "preuve": "Appareillage 52-80 semaines ; importations de transformateurs +7,2 % en 2025"
    },
    {
     "facteur": "Projets visibles",
@@ -21,7 +21,7 @@
     "preuve": "Burlington 20 MW, Cambridge 80 MW"
    }
   ],
-  "preuves": "Legal500 (Bill 158) ; Industrial Sage ; insidehalton.com ; The Star",
+  "preuves": "Legal500 (Bill 158) ; Industrial Sage ; ONU Comtrade SH 8504 ; insidehalton.com ; The Star",
   "action": "Ententes d'allocation avec 2 ou 3 fabricants, offre groupée transformateur + appareillage + ASI réservée aux projets signés, veille du portail d'intake ontarien.",
   "suivi": "Demandes de branchement IESO, importations SH 8504 et 8537",
   "code": "ENR.CDD.COL.TRF",
@@ -65,15 +65,15 @@
    {
     "facteur": "Plafond AESO atteint",
     "poids": "principal",
-    "preuve": "1 200 MW alloués, 19 565 MW demandés"
+    "preuve": "1 200 MW alloués ; 29 projets et plus de 16 GW demandés en juin 2025"
    },
    {
     "facteur": "Projets IA géants",
     "poids": "secondaire",
-    "preuve": "Beacon 1 200 MW à Rocky View"
+    "preuve": "Beacon : pôle IA de 900 acres approuvé à Rocky View"
    }
   ],
-  "preuves": "DC Market Insights ; Mordor (AESO, sept. 2026)",
+  "preuves": "Electrical Business (AESO, juin 2025) ; DiscoverAirdrie (sept. 2025)",
   "action": "Partenariat avec un fabricant de groupes électrogènes et un intégrateur d'appareillage ; présence aux séances de la phase 2 de l'AESO.",
   "suivi": "Importations SH 8502, annonces AESO",
   "code": "ENR.CDD.IAC.GEN",
@@ -125,7 +125,7 @@
     "preuve": "Même canal que le refroidissement par air"
    }
   ],
-  "preuves": "Mordor ; Maple Markets (AIE)",
+  "preuves": "Maple Markets (AIE)",
   "action": "Formation d'une équipe CVAC-électrique, gamme de distribution de liquide (CDU) et raccords, vitrine avec un exploitant québécois.",
   "suivi": "Annonces de campus IA, ventes CVAC (SCIAN 3334)",
   "code": "ENR.CDD.IAC.LIQ",

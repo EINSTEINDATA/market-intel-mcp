@@ -21,16 +21,6 @@
    "source": "https://www.ised-isde.canada.ca/app/ixb/cis/manufacturing-fabrication/32211?lang=fre"
   },
   {
-   "id": "taille_papeteries_canada_2026",
-   "indicateur": "Taille de marché des papeteries (Paper Mills), Canada, estimation IBISWorld",
-   "valeur": 7.3,
-   "unite": "G$ (devise non précisée par la source)",
-   "variation": null,
-   "comparaison": "Tendance annoncée à la baisse ; 44 entreprises, nombre en recul de 2,1 %/an (TCAC 2021-2026)",
-   "periode": "2026",
-   "source": "https://www.ibisworld.com/canada/industry/paper-mills/406/"
-  },
-  {
    "id": "ventes_pate_papier_cb_2025",
    "indicateur": "Ventes manufacturières pâtes et papiers, Colombie-Britannique (hors papier transformé)",
    "valeur": 3.2,

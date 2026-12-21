@@ -67,7 +67,7 @@
   "_lisez_moi": "Verdict par segment (déc. 2026) et séries publiques qui le mesurent (concepts de series.json).",
   "TRF": {
    "verdict": "Très porteur",
-   "pourquoi": "18 à 36 mois de délai, prix jusqu'à +20 % ; chaque campus a son poste de transformation.",
+   "pourquoi": "La demande des centres de données et du réseau dépasse la production locale : les ventes des usines canadiennes reculent (-1,6 % sur un an en oct. 2026, StatCan) alors que les importations montent (+7,2 % en 2025, ONU Comtrade) ; chaque campus a son poste de transformation.",
    "classes": {
     "scian": "335311",
     "naics": "335311",

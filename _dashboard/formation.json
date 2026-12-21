@@ -15,8 +15,8 @@
   "titre": "La taille du marché et son rythme",
   "duree_min": 4,
   "section": "indicateurs",
-  "contenu": "Environ 2,2 GW en exploitation et 3,7 GW en construction au Canada (estimation Mordor 2026). Les inventaires diffèrent beaucoup (822 MW selon DC Market Insights) : on suit donc aussi des mesures dures, comme les importations de serveurs (+52 % en 2025).",
-  "a_retenir": "Quand deux sources se contredisent, on affiche les deux et on suit une mesure officielle.",
+  "contenu": "Il n'existe pas de compte officiel des mégawatts installés au Canada, et les inventaires privés se contredisent. On suit donc des mesures officielles : les importations de serveurs (4,4 G$ US en 2025, +52 %), celles de transformateurs (3,1 G$ US, +7,2 %) et la pointe des centres de données au Québec (190 MW, vers 1 000 MW en 2035).",
+  "a_retenir": "Sans compte officiel, on suit ce qui se mesure : le matériel qui entre au pays et la puissance demandée au réseau.",
   "marche": "CDD"
  },
  {
@@ -45,7 +45,7 @@
   "titre": "Les segments porteurs et les délais",
   "duree_min": 3,
   "section": "segments",
-  "contenu": "Transformateurs (18-36 mois), appareillage moyenne tension (52-80 semaines), ASI (30-48 semaines) : la disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
+  "contenu": "Appareillage moyenne tension (52-80 semaines), ASI (30-48 semaines), et des transformateurs que les usines canadiennes ne livrent pas assez vite : la disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
   "a_retenir": "Dans ce marché, vendre c'est réserver de la capacité d'usine.",
   "marche": "CDD"
  },
@@ -271,8 +271,8 @@
   "ordre": 2,
   "titre": "La taille du marché et son rythme",
   "duree_min": 4,
-  "contenu": "Le marché canadien pèse environ 30,5 G$, en croissance moyenne de 2,6 % par an depuis 2021, soit un marché mûr qui suit la construction et l'investissement industriel. Les ventes mensuelles de StatCan (catégorie qui inclut aussi plomberie et CVC) donnent le pouls à court terme.",
-  "a_retenir": "Croissance lente en moyenne, mais forte selon le vertical et la région : c'est là que se jouent les ventes.",
+  "contenu": "Les grossistes canadiens en matériel électrique ont vendu pour 5,2 G$ en octobre 2026 (StatCan, catégorie qui inclut aussi plomberie et CVC), en hausse de 8,8 % sur un an. C'est un marché mûr, qui suit la construction et l'investissement industriel : ces ventes mensuelles donnent son pouls.",
+  "a_retenir": "La moyenne cache de gros écarts selon le vertical et la région (Québec -8,8 % sur un an) : c'est là que se jouent les ventes.",
   "section": "kpis",
   "marche": "DME"
  },
@@ -303,7 +303,7 @@
   "duree_min": 4,
   "section": "segments",
   "marche": "DME",
-  "contenu": "Transformateurs et appareillage sont les plus porteurs : la demande des centres de données et du réseau dépasse la capacité des usines (transformateurs à 18-36 mois de délai, appareillage moyenne tension à 52-80 semaines). L'alimentation sans coupure et les câbles moyenne tension suivent le même moteur. L'éclairage est mature : la croissance restante est dans les contrôles et la rénovation.",
+  "contenu": "Transformateurs et appareillage sont les plus porteurs : la demande des centres de données et du réseau dépasse la capacité des usines (importations de transformateurs +7,2 % en 2025, appareillage moyenne tension à 52-80 semaines de délai). L'alimentation sans coupure et les câbles moyenne tension suivent le même moteur. L'éclairage est mature : la croissance restante est dans les contrôles et la rénovation.",
   "a_retenir": "Dans un segment en pénurie, on gagne le projet avec la disponibilité, pas avec le prix."
  },
  {
@@ -321,8 +321,8 @@
   "ordre": 7,
   "titre": "Lire les indicateurs avancés",
   "duree_min": 5,
-  "contenu": "Les permis de bâtir annoncent les chantiers de 6 à 18 mois à l'avance. L'indice NEMA mesure la confiance des fabricants. Les ventes des grossistes (StatCan) confirment ce qui se passe réellement. Un mois isolé est bruité : regarde la tendance sur 3 mois et la comparaison avec l'an dernier.",
-  "a_retenir": "Permis = demain, confiance = humeur, ventes = aujourd'hui.",
+  "contenu": "Les permis de bâtir annoncent les chantiers de 6 à 18 mois à l'avance. Les ventes des fabricants (StatCan) montrent ce que les usines livrent, et les ventes des grossistes (StatCan) confirment ce qui se passe réellement. Un mois isolé est bruité : regarde la tendance sur 3 mois et la comparaison avec l'an dernier.",
+  "a_retenir": "Permis = demain, usines = bientôt, grossistes = aujourd'hui.",
   "section": "statcan",
   "marche": "DME"
  },

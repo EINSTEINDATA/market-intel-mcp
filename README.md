@@ -64,7 +64,9 @@ Les pistes d'action sont des analyses générées par IA à valider ; les chiffr
 ## Où est l'original
 
 Le 21 décembre 2026, les chiffres d'Électro-Fédération Canada (EFC) et de HRAI et les anciens prix de Home Depot et
-de Rona ont été retirés de ce dépôt public, parce qu'on n'a pas le droit de les rediffuser. Le reste n'a pas changé.
+de Rona ont été retirés de ce dépôt public, parce qu'on n'a pas le droit de les rediffuser. Les chiffres d'IBISWorld, de NEMA, de Mordor Intelligence, de
+Wood Mackenzie et de DC Market Insights l'ont été ensuite, pour la même raison, et remplacés par des séries officielles
+ou des annonces publiques. Le reste n'a pas changé.
 
 - **Original complet** : dépôt privé `EINSTEINDATA/market-intel-mcp-original` (réservé à JAY). La version d'avant le
   nettoyage y est la branche `original-avant-nettoyage-2026-12-21`.

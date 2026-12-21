@@ -40,6 +40,25 @@ class TestSiteClients(unittest.TestCase):
         self.assertEqual(ligne_client({'a': 'HRAI', 'b': 1, 'client': {'a': 'StatCan', 'b': None}}), {'a': 'StatCan'})
         self.assertIsNone(ligne_client({'a': 'x', 'b': 'HRAI', 'client': {'a': 'StatCan'}}))
         self.assertTrue(cite('voir electrofed.com'))
+        for t in ('IBISWorld 2026', 'Indice NEMA en baisse', 'Mordor ; Maple Markets', 'Wood Mackenzie, avril 2026', 'https://www.dcmarketinsights.com/x'):
+            self.assertTrue(cite(t), t)
+        self.assertFalse(cite('prise NEMA 5-15'))  # norme de prise, pas un chiffre
+
+    def test_segments_de_fiche(self):
+        import version_publique as vp
+        t = Path(tempfile.mkdtemp())
+        (t / 'marche.json').write_text('{"code": "ZZZ"}', encoding='utf-8')
+        fiche = {'sources': ['NEMA'], 'segments_porteurs': {'A': {'pourquoi': 'NEMA 55', 'client': {'pourquoi': 'StatCan'}}}}
+        (t / 'fiche-marche.json').write_text(json.dumps(fiche), encoding='utf-8')
+        (t / '_brut').mkdir()
+        (t / '_brut/c.json').write_text('{"indicateurs": [{"a": "IBISWorld"}, {"a": "StatCan"}]}', encoding='utf-8')
+        vp.nettoyer(str(t))
+        self.assertEqual(json.loads((t / 'fiche-marche.json').read_text()), {'sources': ['NEMA'], 'segments_porteurs': {'A': {'pourquoi': 'StatCan'}}})
+        self.assertEqual(json.loads((t / '_brut/c.json').read_text()), {'indicateurs': [{'a': 'StatCan'}]})
+        fiche['segments_porteurs']['A'].pop('client')
+        (t / 'fiche-marche.json').write_text(json.dumps(fiche), encoding='utf-8')
+        with self.assertRaises(SystemExit):
+            vp.nettoyer(str(t))
 
     def test_chiffre_repris(self):
         ancien = dict(CHIFFRES)

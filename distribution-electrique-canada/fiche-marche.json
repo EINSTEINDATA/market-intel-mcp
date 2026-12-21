@@ -89,7 +89,7 @@
   "_lisez_moi": "Verdict par segment (déc. 2026) et ce qui le mesure. Séries : concepts de series.json. Source de l'analyse : doc « Market Intel : nouveaux segments, audit et plan » (section Segments porteurs).",
   "TRF": {
    "verdict": "Très porteur",
-   "pourquoi": "Pénurie : délais de 18 à 36 mois et prix jusqu'à 20 % plus élevés ; demande des centres de données et du réseau supérieure à la capacité des usines.",
+   "pourquoi": "La demande des centres de données et du réseau dépasse la production locale : les ventes des usines canadiennes reculent (-1,6 % sur un an en oct. 2026, StatCan) alors que les importations montent (+7,2 % en 2025, ONU Comtrade).",
    "classes": {
     "scian": "335311",
     "naics": "335311",
@@ -116,7 +116,7 @@
     "importations_appareillage",
     "permis_non_residentiels"
    ],
-   "a_suivre": "Indice EBCI de la NEMA (États-Unis)"
+   "a_suivre": "Ventes des fabricants (StatCan, SCIAN 335315) et importations SH 8537"
   },
   "ASI": {
    "verdict": "Porteur",
@@ -150,7 +150,7 @@
   },
   "LUM": {
    "verdict": "Mature",
-   "pourquoi": "Le passage aux DEL est presque terminé ; la NEMA note que la vigueur de nov. 2026 vient de la distribution d'énergie plutôt que de l'éclairage.",
+   "pourquoi": "Le passage aux DEL est presque terminé ; les ventes des fabricants canadiens d'éclairage reculent (-2,6 % sur un an en oct. 2026, StatCan).",
    "classes": {
     "scian": "3351",
     "naics": "3351",
@@ -161,7 +161,7 @@
     "seg_eclairage",
     "importations_luminaires"
    ],
-   "a_suivre": "Volet éclairage de l'indice NEMA"
+   "a_suivre": "Ventes SCIAN 3351 et importations SH 9405"
   },
   "ECL": {
    "verdict": "Porteur en niche",

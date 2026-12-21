@@ -1,14 +1,29 @@
 {
- "_lisez_moi": "Organismes dont les chiffres ne peuvent pas être revendus sans licence (décision de JAY, 21 déc. 2026). « motifs » : noms et sites à repérer, dans tous les marchés. Les chiffres repris sans nommer la source sont dans agent/non-revendables-prive.json, qui reste hors de GitHub. Lu par agent/version_client.py.",
+ "_lisez_moi": "Organismes dont les chiffres ne peuvent pas être revendus sans licence ou permission écrite (décisions de JAY, 21 déc. 2026). « motifs » : noms et sites à repérer, dans tous les marchés, y compris les sites de presse qui reprennent ces chiffres. Les chiffres repris sans nommer la source sont dans agent/non-revendables-prive.json, qui reste hors de GitHub. Lu par agent/version_client.py.",
  "organismes": {
   "EFC": "Électro-Fédération Canada",
-  "HRAI": "Heating, Refrigeration and Air Conditioning Institute of Canada"
+  "HRAI": "Heating, Refrigeration and Air Conditioning Institute of Canada",
+  "IBISWorld": "IBISWorld (tailles de marché)",
+  "NEMA": "National Electrical Manufacturers Association (indice de confiance EBCI)",
+  "Mordor": "Mordor Intelligence",
+  "WoodMac": "Wood Mackenzie",
+  "DCMI": "DC Market Insights"
  },
  "motifs": [
   "\\bEFC\\b",
   "ÉFC",
   "lectro-F[ée]d[ée]ration",
   "electrofed",
-  "\\bHRAI\\b"
+  "\\bHRAI\\b",
+  "ibisworld",
+  "\\bNEMA\\b(?!\\s?(\\d{1,2}-\\d{2}|3R|4X|12)\\b)",
+  "\\bEBCI\\b",
+  "inside\\.lighting",
+  "mordor",
+  "wood\\s?mackenzie",
+  "eenews\\.net",
+  "E&E News",
+  "dcmarketinsights",
+  "DC Market Insights"
  ]
 }

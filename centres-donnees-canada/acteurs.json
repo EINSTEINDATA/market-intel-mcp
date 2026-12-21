@@ -2,9 +2,9 @@
  {
   "groupe": "Microsoft",
   "bannieres": "Azure",
-  "presence": "Toronto (Etobicoke, 250 MW en construction), Vaughan, Québec",
-  "fait_recent": "Phase 1 de Vaughan terminée en juillet 2026, équipement et essais jusqu'au début de 2028",
-  "source": "https://www.mordorintelligence.com/industry-reports/canada-data-center-market",
+  "presence": "Toronto (Etobicoke, en construction), Québec",
+  "fait_recent": "Etobicoke : fin du bâtiment prévue à l'automne 2026, équipement et essais jusqu'à l'automne 2027",
+  "source": "https://local.microsoft.com/fr-ca/blog/etobicoke-construction-update/",
   "geo": "CA-ON",
   "code": "ENR.CDD.HYP",
   "marche": "CDD"
@@ -23,8 +23,8 @@
   "groupe": "Vantage Data Centers",
   "bannieres": "QC1, QC2",
   "presence": "Québec (campus QC2, 86 MW)",
-  "fait_recent": "Plus grande installation en exploitation recensée au Canada",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "fait_recent": "500 M$ investis au Québec ; le campus de Québec atteindra 86 MW avec son 4e centre, prévu début 2027",
+  "source": "https://vantage-dc.com/news/vantage-data-centers-invests-500-million-cad-to-drive-economic-growth-sustainability-and-innovation-in-quebec/",
   "geo": "CA-QC-QUE",
   "code": "ENR.CDD.COL",
   "marche": "CDD"
@@ -33,8 +33,8 @@
   "groupe": "eStruxture",
   "bannieres": "MTL, TOR, CAL, VAN",
   "presence": "Montréal, Toronto, Calgary, Vancouver",
-  "fait_recent": "218 MW en exploitation et en projet",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "fait_recent": "CAL-3 près de Calgary : 90 MW, mise sous tension annoncée pour la 2e moitié de 2026",
+  "source": "https://www.estruxture.com/press-releases/estruxture-announces-albertas-largest-data-center-introducing-the-groundbreaking-cal-3-facility",
   "geo": "CA",
   "code": "ENR.CDD.COL",
   "marche": "CDD"
@@ -43,8 +43,8 @@
   "groupe": "Cologix",
   "bannieres": "MTL, TOR, VAN",
   "presence": "Montréal, Toronto, Vancouver",
-  "fait_recent": "136 MW au Canada",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "fait_recent": "22 centres et 94 MW au Canada",
+  "source": "https://cologix.com/resources/blogs/cologix-canada-president-sean-maskell-on-strategic-growth-and-ai-ready-infrastructure/",
   "geo": "CA",
   "code": "ENR.CDD.COL",
   "marche": "CDD"
@@ -52,9 +52,9 @@
  {
   "groupe": "Bell Canada",
   "bannieres": "Bell AI Fabric",
-  "presence": "Colombie-Britannique, Québec",
-  "fait_recent": "314 MW de projets de centres de données IA",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "presence": "Colombie-Britannique, Québec, Saskatchewan",
+  "fait_recent": "Saskatchewan : entente non contraignante pour ajouter jusqu'à 900 MW et atteindre 1,2 GW (sept. 2026)",
+  "source": "https://www.bce.ca/news-and-media/newsroom?article=bell-ai-fabric-to-expand-nation-building-project-in-saskatchewan-with-up-to-900-mw-of-additional-pow",
   "geo": "CA",
   "code": "ENR.CDD.IAC",
   "marche": "CDD"
@@ -63,8 +63,8 @@
   "groupe": "Beacon AI Centers",
   "bannieres": "Indus Data Centre Hub",
   "presence": "Rocky View County (Alberta)",
-  "fait_recent": "Projet de 1 200 MW, en attente d'accès au réseau (phase 2 de l'AESO)",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "fait_recent": "Pôle IA de 900 acres approuvé par le comté en juin 2025",
+  "source": "https://discoverairdrie.com/articles/rocky-view-county-planning-for-future-ai-data-centres",
   "geo": "CA-AB",
   "code": "ENR.CDD.IAC",
   "marche": "CDD"
@@ -73,8 +73,8 @@
   "groupe": "QScale",
   "bannieres": "Q01 Lévis",
   "presence": "Lévis (Québec)",
-  "fait_recent": "60 MW en projet, refroidissement adapté au calcul haute densité",
-  "source": "https://www.dcmarketinsights.com/data/data-centers/canada",
+  "fait_recent": "142 MW réservés à Lévis ; le bâtiment B en ajoute 60, adapté au calcul haute densité",
+  "source": "https://www.qscale.com/news/q01-building-b-60mw-ai-ready-infrastructure",
   "geo": "CA-QC-QUE",
   "code": "ENR.CDD.IAC",
   "marche": "CDD"

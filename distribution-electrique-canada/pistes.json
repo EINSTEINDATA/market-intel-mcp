@@ -112,7 +112,7 @@
   "priorite": 3,
   "type": "Risque",
   "piste": "Prévoir la hausse des coûts des matériaux et des tarifs douaniers",
-  "pourquoi": "L'indice NEMA baisse, et les prix des fils et câbles sortis d'usine montent.",
+  "pourquoi": "Les prix des fils et câbles sortis d'usine montent fortement sur un an.",
   "facteurs": [
    {
     "facteur": "Prix des fils et câbles",
@@ -120,19 +120,14 @@
     "preuve": "StatCan : +17,8 % sur un an (nov. 2026)"
    },
    {
-    "facteur": "Indice NEMA en baisse",
-    "poids": "secondaire",
-    "preuve": "55,3 actuel, 63,2 à 6 mois"
-   },
-   {
     "facteur": "Cuivre en baisse (effet contraire)",
     "poids": "secondaire",
     "preuve": "-9,6 % sur un mois (11 déc. 2026)"
    }
   ],
-  "preuves": "StatCan : prix des fils et câbles +17,8 % sur un an (nov. 2026) ; NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)",
+  "preuves": "StatCan : prix des fils et câbles +17,8 % sur un an (nov. 2026). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)",
   "action": "Clauses d'ajustement de prix sur les soumissions longues, achats anticipés sur les familles exposées (cuivre, acier), sources de rechange.",
-  "suivi": "Indice NEMA ; prix du cuivre",
+  "suivi": "Prix des fils et câbles (StatCan) ; prix du cuivre",
   "code": "ENR.DME.CAB",
   "geo": "CA",
   "horizon": "0-6 mois",
@@ -146,9 +141,9 @@
   "pourquoi": "Les segments les plus porteurs sont aussi ceux où les délais explosent : celui qui a le stock ou la place en usine gagne le projet.",
   "facteurs": [
    {
-    "facteur": "Délais des transformateurs",
+    "facteur": "Production locale de transformateurs qui ne suit pas",
     "poids": "principal",
-    "preuve": "18 à 36 mois, prix jusqu'à +20 % (Wood Mackenzie, avril 2026)"
+    "preuve": "Ventes des usines canadiennes : -1,6 % sur un an en oct. 2026 (StatCan)"
    },
    {
     "facteur": "Délais de l'appareillage moyenne tension",
@@ -161,7 +156,7 @@
     "preuve": "SH 8504 : 3,13 G$ US en 2025, +7 % sur un an (ONU Comtrade)"
    }
   ],
-  "preuves": "Wood Mackenzie via E&E News (29 avril 2026) ; Industrial Sage (délais 2026, données Terrapin) ; ONU Comtrade SH 8504 et 8537 (importations du Canada 2024-2025)",
+  "preuves": "StatCan, SCIAN 335311 (oct. 2026) ; Industrial Sage (délais 2026, données Terrapin) ; ONU Comtrade SH 8504 et 8537 (importations du Canada 2024-2025)",
   "action": "Ententes d'allocation avec 2 ou 3 fabricants, commandes anticipées liées aux projets signés, offre « livrable » mise en avant auprès des entrepreneurs.",
   "suivi": "Ventes des fabricants de transformateurs et d'appareillage (StatCan), importations SH 8504 et 8537, délais annoncés par les fabricants",
   "code": "ENR.DME.*.TRF",
@@ -179,7 +174,7 @@
    {
     "facteur": "Maturité des DEL",
     "poids": "principal",
-    "preuve": "NEMA, déc. 2026 : vigueur tirée par la distribution d'énergie, pas l'éclairage"
+    "preuve": "Ventes des fabricants de matériel d'éclairage : -2,6 % sur un an en oct. 2026 (StatCan)"
    },
    {
     "facteur": "Programmes d'efficacité",
@@ -187,7 +182,7 @@
     "preuve": "Subventions Hydro-Québec et IESO pour les contrôles"
    }
   ],
-  "preuves": "Sondage NEMA (inside.lighting, déc. 2026) ; ventes des fabricants de matériel d'éclairage (StatCan, SCIAN 3351)",
+  "preuves": "Ventes des fabricants de matériel d'éclairage (StatCan, SCIAN 3351) ; importations de luminaires SH 9405 : +1,0 % en 2025 (ONU Comtrade)",
   "action": "Offre de rénovation clé en main (audit, contrôles, subvention) pour les gestionnaires immobiliers commerciaux et institutionnels.",
   "suivi": "Ventes SCIAN 3351, permis non résidentiels, programmes d'efficacité",
   "code": "ENR.DME.COM.ECL",
