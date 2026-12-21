@@ -8,12 +8,54 @@
    "qualite": "large",
    "citi": "01"
   },
+  "111": {
+   "naics": "111",
+   "nace": "A01",
+   "nom": "Cultures agricoles",
+   "qualite": "proche",
+   "citi": "01"
+  },
+  "112": {
+   "naics": "112",
+   "nace": "A01",
+   "nom": "Élevage et aquaculture",
+   "qualite": "large",
+   "citi": "01"
+  },
+  "113": {
+   "naics": "113",
+   "nace": "A02",
+   "nom": "Foresterie et exploitation forestière",
+   "qualite": "proche",
+   "citi": "02"
+  },
+  "114": {
+   "naics": "114",
+   "nace": "A03",
+   "nom": "Pêche, chasse et piégeage",
+   "qualite": "large",
+   "citi": "03"
+  },
   "21": {
    "naics": "21",
    "nace": "B",
    "nom": "Extraction minière, pétrole et gaz",
    "qualite": "proche",
    "citi": "05-09"
+  },
+  "211": {
+   "naics": "211",
+   "nace": "B06",
+   "nom": "Extraction de pétrole et de gaz",
+   "qualite": "proche",
+   "citi": "06"
+  },
+  "213": {
+   "naics": "213",
+   "nace": "B09",
+   "nom": "Soutien à l'extraction minière, pétrolière et gazière",
+   "qualite": "proche",
+   "citi": "09"
   },
   "22": {
    "naics": "22",
@@ -35,6 +77,27 @@
    "nom": "Construction",
    "qualite": "proche",
    "citi": "41-43"
+  },
+  "236": {
+   "naics": "236",
+   "nace": "F41",
+   "nom": "Construction de bâtiments",
+   "qualite": "proche",
+   "citi": "41"
+  },
+  "237": {
+   "naics": "237",
+   "nace": "F42",
+   "nom": "Travaux de génie civil",
+   "qualite": "proche",
+   "citi": "42"
+  },
+  "238": {
+   "naics": "238",
+   "nace": "F43",
+   "nom": "Entrepreneurs spécialisés",
+   "qualite": "proche",
+   "citi": "43"
   },
   "311": {
    "naics": "311",
@@ -225,6 +288,62 @@
    "qualite": "proche",
    "citi": "46"
   },
+  "411": {
+   "naics": "4245",
+   "nace": "G462",
+   "nom": "Grossistes de produits agricoles",
+   "qualite": "proche",
+   "citi": "462"
+  },
+  "412": {
+   "naics": "4247",
+   "nace": "G467",
+   "nom": "Grossistes de pétrole et produits pétroliers",
+   "qualite": "proche",
+   "citi": "466"
+  },
+  "413": {
+   "naics": "4244",
+   "nace": "G463",
+   "nom": "Grossistes d'aliments, boissons et tabac",
+   "qualite": "proche",
+   "citi": "463"
+  },
+  "414": {
+   "naics": "42",
+   "nace": "G464",
+   "nom": "Grossistes d'articles personnels et ménagers",
+   "qualite": "large",
+   "citi": "464"
+  },
+  "4141": {
+   "naics": "4243",
+   "nace": "G464",
+   "nom": "Grossistes de textiles, vêtements et chaussures",
+   "qualite": "proche",
+   "citi": "464"
+  },
+  "4143": {
+   "naics": "4232",
+   "nace": "G464",
+   "nom": "Grossistes d'accessoires de maison",
+   "qualite": "proche",
+   "citi": "464"
+  },
+  "4145": {
+   "naics": "4242",
+   "nace": "G464",
+   "nom": "Grossistes de produits pharmaceutiques et cosmétiques",
+   "qualite": "proche",
+   "citi": "464"
+  },
+  "415": {
+   "naics": "4231",
+   "nace": "G45",
+   "nom": "Grossistes de véhicules et de pièces",
+   "qualite": "proche",
+   "citi": "45"
+  },
   "416": {
    "naics": "4236",
    "nace": "G4669",
@@ -232,10 +351,101 @@
    "qualite": "large",
    "citi": "4659"
   },
+  "4162": {
+   "naics": "4235",
+   "nace": "G467",
+   "nom": "Grossistes de métaux",
+   "qualite": "proche",
+   "citi": "466"
+  },
+  "4163": {
+   "naics": "4233",
+   "nace": "G467",
+   "nom": "Grossistes de bois d'œuvre et de quincaillerie de construction",
+   "qualite": "proche",
+   "citi": "466"
+  },
+  "417": {
+   "naics": "42",
+   "nace": "G466",
+   "nom": "Grossistes de machines et matériel",
+   "qualite": "large",
+   "citi": "465"
+  },
+  "4171": {
+   "naics": "4238",
+   "nace": "G466",
+   "nom": "Grossistes de machines agricoles et de construction",
+   "qualite": "proche",
+   "citi": "465"
+  },
+  "4172": {
+   "naics": "4238",
+   "nace": "G466",
+   "nom": "Grossistes de machines industrielles",
+   "qualite": "proche",
+   "citi": "465"
+  },
+  "4173": {
+   "naics": "4234",
+   "nace": "G465",
+   "nom": "Grossistes d'ordinateurs et de matériel de communication",
+   "qualite": "proche",
+   "citi": "465"
+  },
+  "418": {
+   "naics": "42",
+   "nace": "G467",
+   "nom": "Grossistes de produits divers",
+   "qualite": "large",
+   "citi": "466"
+  },
+  "4182": {
+   "naics": "4241",
+   "nace": "G467",
+   "nom": "Grossistes de papier et fournitures de bureau",
+   "qualite": "proche",
+   "citi": "466"
+  },
+  "4184": {
+   "naics": "4246",
+   "nace": "G467",
+   "nom": "Grossistes de produits chimiques",
+   "qualite": "proche",
+   "citi": "466"
+  },
   "44": {
    "naics": "44",
    "nace": "G47",
    "nom": "Commerce de détail",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "441": {
+   "naics": "441",
+   "nace": "G45",
+   "nom": "Commerce de détail : véhicules et pièces",
+   "qualite": "proche",
+   "citi": "45"
+  },
+  "444": {
+   "naics": "444",
+   "nace": "G47",
+   "nom": "Commerce de détail : matériaux de construction et jardinage",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "445": {
+   "naics": "445",
+   "nace": "G47",
+   "nom": "Commerce de détail : alimentation",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "449": {
+   "naics": "449",
+   "nace": "G47",
+   "nom": "Commerce de détail : meubles, électronique et appareils ménagers",
    "qualite": "proche",
    "citi": "47"
   },
@@ -245,6 +455,447 @@
    "nom": "Commerce de détail",
    "qualite": "proche",
    "citi": "47"
+  },
+  "455": {
+   "naics": "455",
+   "nace": "G47",
+   "nom": "Commerce de détail : marchandises diverses",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "456": {
+   "naics": "456",
+   "nace": "G47",
+   "nom": "Commerce de détail : santé et soins personnels",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "457": {
+   "naics": "457",
+   "nace": "G47",
+   "nom": "Commerce de détail : stations-service",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "458": {
+   "naics": "458",
+   "nace": "G47",
+   "nom": "Commerce de détail : vêtements et accessoires",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "459": {
+   "naics": "459",
+   "nace": "G47",
+   "nom": "Commerce de détail : sport, loisirs et détaillants divers",
+   "qualite": "proche",
+   "citi": "47"
+  },
+  "48": {
+   "naics": "48",
+   "nace": "H",
+   "nom": "Transport",
+   "qualite": "large",
+   "citi": "49-51"
+  },
+  "481": {
+   "naics": "481",
+   "nace": "H51",
+   "nom": "Transport aérien",
+   "qualite": "proche",
+   "citi": "51"
+  },
+  "482": {
+   "naics": "482",
+   "nace": "H49",
+   "nom": "Transport ferroviaire",
+   "qualite": "large",
+   "citi": "49"
+  },
+  "483": {
+   "naics": "483",
+   "nace": "H50",
+   "nom": "Transport par eau",
+   "qualite": "proche",
+   "citi": "50"
+  },
+  "484": {
+   "naics": "484",
+   "nace": "H49",
+   "nom": "Transport par camion",
+   "qualite": "large",
+   "citi": "49"
+  },
+  "485": {
+   "naics": "485",
+   "nace": "H49",
+   "nom": "Transport en commun",
+   "qualite": "large",
+   "citi": "49"
+  },
+  "486": {
+   "naics": "486",
+   "nace": "H49",
+   "nom": "Transport par pipeline",
+   "qualite": "large",
+   "citi": "49"
+  },
+  "488": {
+   "naics": "488",
+   "nace": "H52",
+   "nom": "Soutien au transport",
+   "qualite": "proche",
+   "citi": "52"
+  },
+  "49": {
+   "naics": "49",
+   "nace": "H",
+   "nom": "Messagerie et entreposage",
+   "qualite": "large",
+   "citi": "52-53"
+  },
+  "491": {
+   "naics": "491",
+   "nace": "H53",
+   "nom": "Services postaux",
+   "qualite": "proche",
+   "citi": "53"
+  },
+  "492": {
+   "naics": "492",
+   "nace": "H53",
+   "nom": "Messageries",
+   "qualite": "proche",
+   "citi": "53"
+  },
+  "493": {
+   "naics": "493",
+   "nace": "H52",
+   "nom": "Entreposage",
+   "qualite": "proche",
+   "citi": "52"
+  },
+  "51": {
+   "naics": "51",
+   "nace": "J",
+   "nom": "Information et culture",
+   "qualite": "proche",
+   "citi": "58-63"
+  },
+  "512": {
+   "naics": "512",
+   "nace": "J59",
+   "nom": "Film et enregistrement sonore",
+   "qualite": "proche",
+   "citi": "59"
+  },
+  "513": {
+   "naics": "513",
+   "nace": "J58",
+   "nom": "Édition",
+   "qualite": "proche",
+   "citi": "58"
+  },
+  "516": {
+   "naics": "516",
+   "nace": "J60",
+   "nom": "Radiodiffusion",
+   "qualite": "proche",
+   "citi": "60"
+  },
+  "517": {
+   "naics": "517",
+   "nace": "J61",
+   "nom": "Télécommunications",
+   "qualite": "proche",
+   "citi": "61"
+  },
+  "518": {
+   "naics": "518",
+   "nace": "J63",
+   "nom": "Infrastructure informatique et hébergement",
+   "qualite": "proche",
+   "citi": "63"
+  },
+  "52": {
+   "naics": "52",
+   "nace": "K",
+   "nom": "Finance et assurances",
+   "qualite": "proche",
+   "citi": "64-66"
+  },
+  "522": {
+   "naics": "522",
+   "nace": "K64",
+   "nom": "Intermédiation financière",
+   "qualite": "proche",
+   "citi": "64"
+  },
+  "523": {
+   "naics": "523",
+   "nace": "K66",
+   "nom": "Valeurs mobilières",
+   "qualite": "large",
+   "citi": "66"
+  },
+  "524": {
+   "naics": "524",
+   "nace": "K65",
+   "nom": "Assurances",
+   "qualite": "large",
+   "citi": "65"
+  },
+  "53": {
+   "naics": "53",
+   "nace": "L",
+   "nom": "Immobilier et location",
+   "qualite": "large",
+   "citi": "68"
+  },
+  "531": {
+   "naics": "531",
+   "nace": "L68",
+   "nom": "Services immobiliers",
+   "qualite": "proche",
+   "citi": "68"
+  },
+  "532": {
+   "naics": "532",
+   "nace": "N77",
+   "nom": "Location et location à bail",
+   "qualite": "proche",
+   "citi": "77"
+  },
+  "54": {
+   "naics": "54",
+   "nace": "M",
+   "nom": "Services professionnels, scientifiques et techniques",
+   "qualite": "proche",
+   "citi": "69-75"
+  },
+  "5411": {
+   "naics": "5411",
+   "nace": "M69",
+   "nom": "Services juridiques",
+   "qualite": "proche",
+   "citi": "69"
+  },
+  "5412": {
+   "naics": "5412",
+   "nace": "M69",
+   "nom": "Comptabilité",
+   "qualite": "proche",
+   "citi": "69"
+  },
+  "5413": {
+   "naics": "5413",
+   "nace": "M71",
+   "nom": "Architecture et génie",
+   "qualite": "proche",
+   "citi": "71"
+  },
+  "5415": {
+   "naics": "5415",
+   "nace": "J62",
+   "nom": "Conception de systèmes informatiques",
+   "qualite": "proche",
+   "citi": "62"
+  },
+  "5416": {
+   "naics": "5416",
+   "nace": "M70",
+   "nom": "Conseils en gestion",
+   "qualite": "proche",
+   "citi": "70"
+  },
+  "5417": {
+   "naics": "5417",
+   "nace": "M72",
+   "nom": "Recherche et développement",
+   "qualite": "proche",
+   "citi": "72"
+  },
+  "5418": {
+   "naics": "5418",
+   "nace": "M73",
+   "nom": "Publicité",
+   "qualite": "proche",
+   "citi": "73"
+  },
+  "55": {
+   "naics": "55",
+   "nace": "M70",
+   "nom": "Gestion de sociétés",
+   "qualite": "large",
+   "citi": "70"
+  },
+  "56": {
+   "naics": "56",
+   "nace": "N",
+   "nom": "Services administratifs et gestion des déchets",
+   "qualite": "large",
+   "citi": "77-82"
+  },
+  "5613": {
+   "naics": "5613",
+   "nace": "N78",
+   "nom": "Services d'emploi",
+   "qualite": "proche",
+   "citi": "78"
+  },
+  "5615": {
+   "naics": "5615",
+   "nace": "N79",
+   "nom": "Agences de voyages",
+   "qualite": "proche",
+   "citi": "79"
+  },
+  "5616": {
+   "naics": "5616",
+   "nace": "N80",
+   "nom": "Enquêtes et sécurité",
+   "qualite": "proche",
+   "citi": "80"
+  },
+  "5617": {
+   "naics": "5617",
+   "nace": "N81",
+   "nom": "Services aux bâtiments",
+   "qualite": "proche",
+   "citi": "81"
+  },
+  "562": {
+   "naics": "562",
+   "nace": "E38",
+   "nom": "Gestion des déchets",
+   "qualite": "proche",
+   "citi": "38"
+  },
+  "61": {
+   "naics": "61",
+   "nace": "P85",
+   "nom": "Enseignement",
+   "qualite": "proche",
+   "citi": "85"
+  },
+  "62": {
+   "naics": "62",
+   "nace": "Q",
+   "nom": "Soins de santé et assistance sociale",
+   "qualite": "proche",
+   "citi": "86-88"
+  },
+  "621": {
+   "naics": "621",
+   "nace": "Q86",
+   "nom": "Soins ambulatoires",
+   "qualite": "proche",
+   "citi": "86"
+  },
+  "622": {
+   "naics": "622",
+   "nace": "Q86",
+   "nom": "Hôpitaux",
+   "qualite": "proche",
+   "citi": "86"
+  },
+  "623": {
+   "naics": "623",
+   "nace": "Q87",
+   "nom": "Soins infirmiers et pour bénéficiaires internes",
+   "qualite": "proche",
+   "citi": "87"
+  },
+  "624": {
+   "naics": "624",
+   "nace": "Q88",
+   "nom": "Assistance sociale",
+   "qualite": "proche",
+   "citi": "88"
+  },
+  "71": {
+   "naics": "71",
+   "nace": "R",
+   "nom": "Arts, spectacles et loisirs",
+   "qualite": "proche",
+   "citi": "90-93"
+  },
+  "711": {
+   "naics": "711",
+   "nace": "R90",
+   "nom": "Arts d'interprétation et sports-spectacles",
+   "qualite": "large",
+   "citi": "90"
+  },
+  "712": {
+   "naics": "712",
+   "nace": "R91",
+   "nom": "Patrimoine",
+   "qualite": "proche",
+   "citi": "91"
+  },
+  "713": {
+   "naics": "713",
+   "nace": "R93",
+   "nom": "Divertissement et loisirs",
+   "qualite": "proche",
+   "citi": "93"
+  },
+  "72": {
+   "naics": "72",
+   "nace": "I",
+   "nom": "Hébergement et restauration",
+   "qualite": "proche",
+   "citi": "55-56"
+  },
+  "721": {
+   "naics": "721",
+   "nace": "I55",
+   "nom": "Hébergement",
+   "qualite": "proche",
+   "citi": "55"
+  },
+  "722": {
+   "naics": "722",
+   "nace": "I56",
+   "nom": "Restauration et débits de boissons",
+   "qualite": "proche",
+   "citi": "56"
+  },
+  "81": {
+   "naics": "81",
+   "nace": "S",
+   "nom": "Autres services",
+   "qualite": "large",
+   "citi": "94-96"
+  },
+  "811": {
+   "naics": "811",
+   "nace": "S95",
+   "nom": "Réparation et entretien",
+   "qualite": "large",
+   "citi": "95"
+  },
+  "812": {
+   "naics": "812",
+   "nace": "S96",
+   "nom": "Services personnels",
+   "qualite": "proche",
+   "citi": "96"
+  },
+  "813": {
+   "naics": "813",
+   "nace": "S94",
+   "nom": "Organismes et associations",
+   "qualite": "proche",
+   "citi": "94"
+  },
+  "91": {
+   "naics": "91",
+   "nace": "O84",
+   "nom": "Administrations publiques",
+   "qualite": "proche",
+   "citi": "84"
   }
  },
  "eurostat": {
@@ -303,10 +954,76 @@
    },
    "unite": "indice",
    "libelle": "Chiffre d'affaires (indice 2021 = 100)"
+  },
+  "H": {
+   "dataset": "sts_setu_m",
+   "filtres": {
+    "indic_bt": "NETTUR",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M"
+   },
+   "unite": "indice",
+   "libelle": "Chiffre d'affaires des services (indice 2021 = 100)"
+  },
+  "I": {
+   "dataset": "sts_setu_m",
+   "filtres": {
+    "indic_bt": "NETTUR",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M"
+   },
+   "unite": "indice",
+   "libelle": "Chiffre d'affaires des services (indice 2021 = 100)"
+  },
+  "J": {
+   "dataset": "sts_setu_m",
+   "filtres": {
+    "indic_bt": "NETTUR",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M"
+   },
+   "unite": "indice",
+   "libelle": "Chiffre d'affaires des services (indice 2021 = 100)"
+  },
+  "L": {
+   "dataset": "sts_setu_m",
+   "filtres": {
+    "indic_bt": "NETTUR",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M"
+   },
+   "unite": "indice",
+   "libelle": "Chiffre d'affaires des services (indice 2021 = 100)"
+  },
+  "M": {
+   "dataset": "sts_setu_m",
+   "filtres": {
+    "indic_bt": "NETTUR",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M"
+   },
+   "unite": "indice",
+   "libelle": "Chiffre d'affaires des services (indice 2021 = 100)"
+  },
+  "N": {
+   "dataset": "sts_setu_m",
+   "filtres": {
+    "indic_bt": "NETTUR",
+    "s_adj": "NSA",
+    "unit": "I21",
+    "freq": "M"
+   },
+   "unite": "indice",
+   "libelle": "Chiffre d'affaires des services (indice 2021 = 100)"
   }
  },
  "statcan": {
-  "_note": "Tableaux StatCan mensuels selon le préfixe SCIAN. pos_scian = position de la dimension SCIAN ; coord = modèle avec {g} (géo) et {s} (membre SCIAN). Le membre SCIAN est trouvé automatiquement par son code de classification.",
+  "_note": "Tableaux StatCan mensuels selon le préfixe SCIAN. pos_scian = position de la dimension SCIAN ; coord = modèle avec {g} (géo) et {s} (membre SCIAN). Le membre SCIAN est trouvé automatiquement par son code de classification. « * » = secteurs sans table de ventes (construction, services, mines, agriculture...) : PIB réel mensuel et emploi. suffixe = concept séparé, pour ne jamais mélanger deux unités. min_chiffres = jusqu'où remonter vers un code plus large (3 par défaut). alias = code maison du tableau pour un code SCIAN (ex. 2361 = 23A, construction résidentielle).",
   "31": [
    {
     "pid": 16100047,
@@ -349,6 +1066,301 @@
     "unite": "k$",
     "mesure": "Ventes"
    }
+  ],
+  "44": [
+   {
+    "pid": 20100056,
+    "coord": "{g}.{s}.1.1.0.0.0.0.0.0",
+    "pos_scian": 2,
+    "geo": {
+     "CA": 1,
+     "CA-QC": 6,
+     "CA-ON": 10
+    },
+    "unite": "k$",
+    "mesure": "Ventes"
+   }
+  ],
+  "45": [
+   {
+    "pid": 20100056,
+    "coord": "{g}.{s}.1.1.0.0.0.0.0.0",
+    "pos_scian": 2,
+    "geo": {
+     "CA": 1,
+     "CA-QC": 6,
+     "CA-ON": 10
+    },
+    "unite": "k$",
+    "mesure": "Ventes"
+   }
+  ],
+  "*": [
+   {
+    "pid": 36100434,
+    "coord": "1.1.1.{s}.0.0.0.0.0.0",
+    "pos_scian": 4,
+    "geo": {
+     "CA": 1
+    },
+    "unite": "M$",
+    "mesure": "PIB réel",
+    "min_chiffres": 2,
+    "alias": {
+     "2361": "23A",
+     "2362": "23B",
+     "237": "23X"
+    }
+   },
+   {
+    "pid": 14100201,
+    "coord": "{g}.1.{s}.0.0.0.0.0.0.0",
+    "pos_scian": 3,
+    "geo": {
+     "CA": 1,
+     "CA-QC": 6,
+     "CA-ON": 7,
+     "CA-BC": 11,
+     "CA-AB": 10,
+     "CA-NB": 5,
+     "CA-MB": 8,
+     "CA-SK": 9,
+     "CA-NS": 4
+    },
+    "unite": "personnes",
+    "mesure": "Emploi",
+    "suffixe": "_emploi",
+    "min_chiffres": 2
+   }
   ]
+ },
+ "secteurs": {
+  "_note": "Secteur de l'app selon le plus long préfixe SCIAN du premier segment : code, nom français, nom anglais.",
+  "11": [
+   "AGR",
+   "Agriculture et ressources",
+   "Agriculture and resources"
+  ],
+  "113": [
+   "FOR",
+   "Produits forestiers",
+   "Forest products"
+  ],
+  "321": [
+   "FOR",
+   "Produits forestiers",
+   "Forest products"
+  ],
+  "322": [
+   "FOR",
+   "Produits forestiers",
+   "Forest products"
+  ],
+  "21": [
+   "MIN",
+   "Mines, pétrole et gaz",
+   "Mining, oil and gas"
+  ],
+  "22": [
+   "ENR",
+   "Énergie et électricité",
+   "Energy and power"
+  ],
+  "335": [
+   "ENR",
+   "Énergie et électricité",
+   "Energy and power"
+  ],
+  "23": [
+   "CON",
+   "Construction",
+   "Construction"
+  ],
+  "31": [
+   "FAB",
+   "Fabrication",
+   "Manufacturing"
+  ],
+  "32": [
+   "FAB",
+   "Fabrication",
+   "Manufacturing"
+  ],
+  "33": [
+   "FAB",
+   "Fabrication",
+   "Manufacturing"
+  ],
+  "311": [
+   "ALI",
+   "Aliments et boissons",
+   "Food and beverage"
+  ],
+  "312": [
+   "ALI",
+   "Aliments et boissons",
+   "Food and beverage"
+  ],
+  "41": [
+   "GRO",
+   "Commerce de gros",
+   "Wholesale trade"
+  ],
+  "44": [
+   "DET",
+   "Commerce de détail",
+   "Retail trade"
+  ],
+  "45": [
+   "DET",
+   "Commerce de détail",
+   "Retail trade"
+  ],
+  "48": [
+   "TRA",
+   "Transport et entreposage",
+   "Transportation and warehousing"
+  ],
+  "49": [
+   "TRA",
+   "Transport et entreposage",
+   "Transportation and warehousing"
+  ],
+  "51": [
+   "TIC",
+   "Information et technologies",
+   "Information and technology"
+  ],
+  "52": [
+   "FIN",
+   "Finance et assurances",
+   "Finance and insurance"
+  ],
+  "53": [
+   "IMM",
+   "Immobilier et location",
+   "Real estate and rental"
+  ],
+  "54": [
+   "SER",
+   "Services aux entreprises",
+   "Business services"
+  ],
+  "5415": [
+   "TIC",
+   "Information et technologies",
+   "Information and technology"
+  ],
+  "55": [
+   "SER",
+   "Services aux entreprises",
+   "Business services"
+  ],
+  "56": [
+   "SER",
+   "Services aux entreprises",
+   "Business services"
+  ],
+  "61": [
+   "EDU",
+   "Enseignement",
+   "Education"
+  ],
+  "62": [
+   "SAN",
+   "Santé et services sociaux",
+   "Health and social services"
+  ],
+  "71": [
+   "CUL",
+   "Arts et loisirs",
+   "Arts and recreation"
+  ],
+  "72": [
+   "HEB",
+   "Hébergement et restauration",
+   "Accommodation and food"
+  ],
+  "81": [
+   "SPE",
+   "Services personnels et réparation",
+   "Personal and repair services"
+  ],
+  "91": [
+   "PUB",
+   "Administrations publiques",
+   "Public administration"
+  ]
+ },
+ "synonymes": {
+  "_note": "Mots courants (français et anglais) ajoutés aux noms officiels pour la recherche du formulaire « Demander un marché ». Clé = code SCIAN.",
+  "236": "maison condo logement bâtiment entrepreneur général home builder",
+  "2382": "plomberie plombier électricien chauffage climatisation ventilation plumbing electrician hvac",
+  "2381": "béton toiture charpente fondation roofing concrete framing",
+  "2383": "peinture plancher gypse finition drywall flooring",
+  "237": "route pont aqueduc infrastructure road bridge",
+  "3211": "bois d'oeuvre bois d'œuvre scierie sciage lumber sawmill",
+  "3212": "contreplaqué panneau plywood osb",
+  "3219": "portes fenêtres armoires palettes bois windows doors pallets",
+  "337": "meuble armoire cuisine matelas furniture cabinet",
+  "3323": "acier structure charpente métallique steel",
+  "3329": "robinet robinetterie plomberie valve faucet plumbing fixtures",
+  "3261": "plastique emballage tuyau packaging pipe pvc",
+  "3273": "ciment béton cement concrete",
+  "3255": "peinture colle adhésif paint",
+  "3254": "médicament pharma drug",
+  "3121": "bière vin spiritueux microbrasserie boisson beer wine brewery",
+  "3115": "lait fromage dairy cheese",
+  "3116": "viande abattoir meat",
+  "3118": "pain pâtisserie boulangerie bakery bread",
+  "3363": "pièces d'auto auto parts",
+  "3364": "avion aéronautique aircraft",
+  "3345": "capteur instrument mesure sensor",
+  "3344": "puce semi-conducteur chip",
+  "3391": "dispositif médical dentaire medical device",
+  "3331": "machinerie agricole tracteur farm mining machinery",
+  "3334": "chauffage climatisation thermopompe hvac heat pump",
+  "4161": "grossiste électrique plomberie chauffage electrical plumbing wholesaler",
+  "416": "matériaux de construction building materials",
+  "4171": "machinerie agricole construction machinery",
+  "4172": "machines industrielles outillage industrial",
+  "4173": "ordinateur électronique computer",
+  "414": "pharmaceutique vêtements articles ménagers",
+  "413": "alimentation épicerie food wholesale",
+  "415": "auto camion pièces vehicle parts",
+  "444": "quincaillerie rénovation hardware home improvement",
+  "441": "auto véhicule concessionnaire car dealer",
+  "445": "épicerie alimentation grocery",
+  "456": "pharmacie pharmacy drugstore",
+  "457": "essence station gas",
+  "458": "vêtements chaussures clothing shoes",
+  "484": "camionnage transport routier trucking",
+  "493": "entrepôt logistique warehouse logistics",
+  "492": "livraison colis courier delivery",
+  "5415": "informatique logiciel ti ia consultant it software services",
+  "513": "logiciel éditeur software publisher",
+  "518": "infonuagique hébergement centre de données cloud data centre hosting",
+  "517": "télécom internet cellulaire telecom",
+  "524": "assurance courtier insurance",
+  "531": "immobilier location logement real estate",
+  "5413": "ingénieur architecte génie engineering",
+  "5412": "comptable accounting",
+  "5418": "marketing publicité agence advertising",
+  "5617": "ménage nettoyage entretien paysagement cleaning landscaping",
+  "5616": "sécurité gardiennage security",
+  "562": "déchets recyclage waste recycling",
+  "621": "clinique dentiste médecin physio clinic dentist",
+  "623": "rpa chsld résidence aînés seniors nursing home",
+  "722": "restaurant bar café traiteur",
+  "721": "hôtel camping hotel",
+  "713": "gym golf ski sport fitness",
+  "811": "garage mécanique réparation auto repair",
+  "812": "coiffure esthétique salon hair beauty",
+  "111": "grain légume culture maïs crops",
+  "112": "bétail porc laitier élevage livestock",
+  "113": "forêt coupe logging",
+  "212": "mine or cuivre lithium mining gold",
+  "211": "pétrole gaz oil",
+  "2211": "électricité électrique électricité power electricity"
  }
 }

@@ -5,7 +5,7 @@ agences statistiques officielles, avec un connecteur par source (connecteurs/).
   python server.py --test       appelle les outils et affiche les résultats
   python server.py --export DIR écrit DIR/<dossier marché>/statcan.json pour le dashboard
 """
-import json, re, sys
+import datetime, json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from connecteurs import CONNECTEURS
@@ -149,14 +149,15 @@ def concordance(scian: str) -> dict:
     return {"scian": scian, "naics": naics, "nace": e["nace"], "citi": e.get("citi"), "secteur": e["nom"], "prefixe_utilise": pref,
             "qualite_us": q_us, "qualite_europe": q_eu}
 
-def _membre_scian(pid, pos, scian):
+def _membre_scian(pid, pos, scian, mini=3, alias=None):
     if pid not in _meta_sc:
         o = CONNECTEURS["statcan"].appel(CONNECTEURS["statcan"].API + "getCubeMetadata", "POST", [{"productId": int(pid)}])[0]["object"]
         _meta_sc[pid] = {d["dimensionPositionId"]: d["member"] for d in o["dimension"]}
-    membres = {str(m.get("classificationCode") or ""): m for m in _meta_sc[pid][pos]}
-    for k in range(len(scian), 2, -1):          # code exact, sinon le parent le plus proche
-        if scian[:k] in membres:
-            m = membres[scian[:k]]
+    # un membre peut porter plusieurs codes : « 211,2111 »
+    membres = {c.strip(): m for m in _meta_sc[pid][pos] for c in str(m.get("classificationCode") or "").split(",") if c.strip()}
+    for k in range(len(scian), mini - 1, -1):   # code exact, sinon le parent le plus proche
+        m = membres.get((alias or {}).get(scian[:k], scian[:k]))
+        if m:
             return m["memberId"], scian[:k], m["memberNameFr"]
     return None
 
@@ -164,82 +165,148 @@ def _slug(t):
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "_", t).strip("_")[:40]
 
-def ajouter_segment(marche: str, nom: str, scian: str, pays_europe: list = None, ecrire: bool = False) -> dict:
-    """Ajoute un segment à un marché à partir de son code SCIAN : trouve tout seul le code NAICS et NACE,
-    les séries StatCan (Canada et provinces) et Eurostat (pays européens), les teste, puis (si ecrire=True)
-    les enregistre dans series.json et la fiche du marché. Sans ecrire, montre seulement ce qui serait ajouté."""
-    marche, pays_europe = marche.upper(), pays_europe or ["FR", "DE"]
+def recente(periode, mois=18):
+    """Une série arrêtée (ancien code SCIAN) ne doit pas servir : dernier point de moins de 18 mois."""
+    a = datetime.date.today()
+    p = (periode + "-12")[:7]
+    return (a.year - int(p[:4])) * 12 + a.month - int(p[5:7]) <= mois
+
+def _publiee(connecteur, spec, code):
+    r = CONNECTEURS[connecteur].serie(spec, code, 2)
+    return bool(r) and recente(r["points"][-1]["periode"])
+
+def _secteur_statcan(scian):
+    """Tables StatCan d'un code SCIAN : ventes pour la fabrication et le commerce, PIB et emploi pour le reste."""
+    return CLASS["statcan"].get("31" if scian[:2] in ("31", "32", "33") else scian[:2]) or CLASS["statcan"]["*"]
+
+def _id_concept(marche, nom, scian):
+    """Identifiant du segment. S'il existe déjà avec le même code, il est partagé entre les marchés ; avec un autre code,
+    on ajoute le code du marché pour ne jamais écraser le segment d'un autre."""
+    cid = "seg_" + _slug(nom)
+    c = CONF["concepts"].get(cid)
+    if c and marche not in c["marches"] and (c.get("classification") or {}).get("scian") != scian:
+        cid += "_" + marche.lower()
+    return cid
+
+def _preparer_segment(marche, nom, scian, pays_europe=None):
+    """Trouve et teste les séries d'un segment, sans rien écrire."""
     cc = concordance(scian)
     if "erreur" in cc:
         return cc
-    cid = "seg_" + _slug(nom)
-    series, rapport = [], []
-    secteur = "31" if scian[:2] in ("31", "32", "33") else scian[:2]
-    for t in CLASS["statcan"].get(secteur, []):
-        trouve = _membre_scian(t["pid"], t["pos_scian"], scian)
+    pays_europe = ["FR", "DE"] if pays_europe is None else pays_europe
+    cid = _id_concept(marche, nom, scian)
+    classes = {k: cc[k] for k in ("scian", "naics", "nace")}
+    concepts, series, rapport = {}, [], []
+    def ajoute(spec, suffixe="", mesure=""):
+        c = cid + suffixe
+        concepts.setdefault(c, {"libelle": f"{nom} : {mesure}" if mesure else nom, "marches": [marche], "classification": classes})
+        series.append({"concept": c, **spec})
+    ventes = _secteur_statcan(scian) is not CLASS["statcan"]["*"]
+    for t in _secteur_statcan(scian):
+        trouve = _membre_scian(t["pid"], t["pos_scian"], scian, t.get("min_chiffres", 3), t.get("alias"))
         if not trouve:
             rapport.append(f'StatCan {t["pid"]} : aucun membre pour {scian}'); continue
         mid, code, nom_sc = trouve
-        spec = {"concept": cid, "pays": "CA", "connecteur": "statcan", "pid": t["pid"],
+        spec = {"pays": "CA", "connecteur": "statcan", "pid": t["pid"],
                 "coord_modele": t["coord"].replace("{s}", str(mid)), "unite": t["unite"], "geo": {}, "statut": "testé"}
+        if code != scian:
+            spec["scian_mesure"] = code
         for g, gid in t["geo"].items():
-            if CONNECTEURS["statcan"].serie(spec, gid, 2):
+            if _publiee("statcan", spec, gid):
                 spec["geo"][g] = gid
         if spec["geo"]:
-            series.append(spec)
-        rapport.append(f'StatCan {t["pid"]} : « {nom_sc} » (SCIAN {code}) pour {", ".join(spec["geo"]) or "aucune géo"}')
+            large = f" (plus large : SCIAN {code})" if code != scian else ""
+            ajoute(spec, t.get("suffixe", ""), "" if ventes else t["mesure"] + large)
+        rapport.append(f'StatCan {t["pid"]}, {t["mesure"].lower() if t["mesure"] != "PIB réel" else "PIB réel"} : « {nom_sc} » (SCIAN {code}'
+                       + (", plus large que demandé" if code != scian else "") + f') pour {", ".join(spec["geo"]) or "aucune géo"}')
     e = CLASS["eurostat"].get(cc["nace"][0])
-    if e:
+    if e and pays_europe:
         nace = cc["nace"]
         while nace:
-            spec = {"concept": cid, "pays": "UE", "connecteur": "eurostat", "dataset": e["dataset"],
+            spec = {"pays": "UE", "connecteur": "eurostat", "dataset": e["dataset"],
                     "filtres": dict(e["filtres"], nace_r2=nace), "unite": e["unite"], "geo": {}, "statut": "testé"}
             for p in pays_europe:
                 try:
-                    if CONNECTEURS["eurostat"].serie(spec, p, 2):
+                    if _publiee("eurostat", spec, p):
                         spec["geo"][p] = p
                 except Exception:
                     pass
             if spec["geo"]:
-                series.append(spec)
+                ajoute(spec, "" if ventes else "_europe", "" if ventes else "activité en Europe")
                 rapport.append(f'Eurostat {e["dataset"]} NACE {nace} : {", ".join(spec["geo"])}')
                 break
             nace = nace[:-1] if len(nace) > 3 else (nace[:1] if len(nace) > 1 and nace[:1] != nace else "")
     us = {"42": ("mwts", cc["naics"][:4]), "44": ("marts", cc["naics"][:3]), "45": ("marts", cc["naics"][:3])}.get(cc["naics"][:2])
-    if us:
-        spec = {"concept": cid, "pays": "US", "connecteur": "census_us", "dataset": us[0], "unite": "M$US", "geo": {"US": "US"},
+    if us and len(us[1]) > 2:          # « 42 » ou « 44 » seul = tout le commerce : trop large pour un segment
+        spec = {"pays": "US", "connecteur": "census_us", "dataset": us[0], "unite": "M$US", "geo": {"US": "US"},
                 "filtres": {"category_code": us[1], "data_type_code": "SM", "seasonally_adj": "no", "time_slot_id": "0"}, "statut": "testé"}
         try:
-            ok = CONNECTEURS["census_us"].serie(spec, "US", 2)
-        except Exception as ex:
-            ok, rapport_us = None, str(ex)[:80]
+            ok = _publiee("census_us", spec, "US")
+        except Exception:
+            ok = None
         if ok:
-            series.append(spec)
+            ajoute(spec)
             rapport.append(f'US Census {us[0]} NAICS {us[1]} : US')
         else:
             rapport.append(f'US Census : pas de série pour NAICS {us[1]} ou clé absente')
     else:
         rapport.append(f'États-Unis : NAICS {cc["naics"]} enregistré ; l\'US Census ne publie pas de série mensuelle à ce niveau pour ce secteur')
-    res = {"concept": cid, "concordance": cc, "series": len(series), "rapport": rapport}
-    if ecrire and series:
-        CONF["concepts"][cid] = {"libelle": nom, "marches": [marche],
-                                 "classification": {k: cc[k] for k in ("scian", "naics", "nace")}}
-        CONF["series"] = [s for s in CONF["series"] if s["concept"] != cid]
-        i = next((k for k, s in enumerate(CONF["series"]) if s["connecteur"] == "banque_mondiale"), len(CONF["series"]))
-        CONF["series"][i:i] = series
-        geos = CONF["export"].setdefault(marche, [])
-        for s in series:
-            geos += [g for g in s["geo"] if g not in geos]
+    return {"concept": cid, "concordance": cc, "concepts": concepts, "series": series, "rapport": rapport}
+
+def _enregistrer_segment(conf, marche, p):
+    """Ajoute un segment préparé à la configuration en mémoire. Un concept partagé garde ses autres marchés."""
+    for cid, c in p["concepts"].items():
+        deja = conf["concepts"].get(cid, {}).get("marches", [])
+        conf["concepts"][cid] = {**c, "marches": deja + [m for m in c["marches"] if m not in deja]}
+    conf["series"] = [s for s in conf["series"] if s["concept"] not in p["concepts"]]
+    i = next((k for k, s in enumerate(conf["series"]) if s["connecteur"] == "banque_mondiale"), len(conf["series"]))
+    conf["series"][i:i] = p["series"]
+    geos = conf["export"].setdefault(marche, [])
+    for s in p["series"]:
+        geos += [g for g in s["geo"] if g not in geos]
+
+def ajouter_segment(marche: str, nom: str, scian: str, pays_europe: list = None, ecrire: bool = False) -> dict:
+    """Ajoute un segment à un marché existant à partir de son code SCIAN : trouve tout seul le code NAICS et NACE,
+    les séries StatCan (Canada et provinces) et Eurostat (pays européens), les teste, puis (si ecrire=True)
+    les enregistre dans series.json et la fiche du marché. Sans ecrire, montre seulement ce qui serait ajouté.
+    Pour un marché qui n'existe pas encore : creer_marche."""
+    marche, scian = marche.upper(), str(scian).strip()
+    p = _preparer_segment(marche, nom, scian, pays_europe)
+    if "erreur" in p:
+        return p
+    cc, cid = p["concordance"], p["concept"]
+    res = {"concept": cid, "concordance": cc, "series": len(p["series"]), "rapport": p["rapport"]}
+    if ecrire and p["series"]:
+        _enregistrer_segment(CONF, marche, p)
         (ICI / "series.json").write_text(json.dumps(CONF, ensure_ascii=False, indent=1), encoding="utf-8")
-        for p in ICI.parent.iterdir():
-            mj = p / "marche.json"
-            if mj.exists() and json.loads(mj.read_text())["code"] == marche and (p / "fiche-marche.json").exists():
-                f = json.loads((p / "fiche-marche.json").read_text(encoding="utf-8"))
+        for d in ICI.parent.iterdir():
+            mj = d / "marche.json"
+            if mj.exists() and json.loads(mj.read_text())["code"] == marche and (d / "fiche-marche.json").exists():
+                f = json.loads((d / "fiche-marche.json").read_text(encoding="utf-8"))
                 f.setdefault("segments_classes", {})[cid] = {"nom": nom, **{k: cc[k] for k in ("scian", "naics", "nace")},
                                                             "qualite_europe": cc["qualite_europe"]}
-                (p / "fiche-marche.json").write_text(json.dumps(f, ensure_ascii=False, indent=1), encoding="utf-8")
+                (d / "fiche-marche.json").write_text(json.dumps(f, ensure_ascii=False, indent=1), encoding="utf-8")
         res["ecrit"] = True
     return res
+
+# ---------------- marché demandé par un client ----------------
+import marches as MAR
+
+def chercher_scian(mots: str, n: int = 12) -> list:
+    """Cherche un code d'industrie SCIAN par mots courants, en français ou en anglais (ex. « plomberie », « lumber »),
+    avec NAICS, NACE et les chiffres officiels qui existent. Sert à coder les segments d'un nouveau marché."""
+    return MAR.chercher_scian(mots, n)
+
+def creer_marche(nom: str, segments: list, code: str = "", geos: list = None, clients: list = None,
+                 ecrire: bool = False) -> dict:
+    """Crée un marché qui n'existe pas encore, avec ses segments reliés au SCIAN, au NAICS et à la NACE.
+    segments : liste de {"nom": ..., "scian": ..., "sh": [...] facultatif}. geos : ex. ["CA", "CA-QC", "FR"]. clients : types d'acheteurs.
+    Sans ecrire, montre seulement ce qui serait créé : toujours commencer par là et faire approuver par JAY."""
+    return MAR.creer(sys.modules[__name__], {"nom": nom, "segments": segments, "code": code, "geos": geos, "clients": clients}, ecrire)
+
+def lire_demande(texte: str) -> dict:
+    """Lit une demande de marché reçue d'un client (texte du courriel ou code SIGMA-MARCHE) et rend les paramètres de creer_marche."""
+    return MAR.lire_demande(texte)
 
 # ---------------- questions en langage naturel ----------------
 TYPES_DONNEES = ("marche", "indicateurs", "segments", "acteurs", "signaux", "historique", "statcan", "formation", "pistes", "fiche-marche", "prevision")
@@ -310,6 +377,7 @@ def questions_types() -> list:
      {"question": "Explique-moi ce marché comme à un nouvel employé.", "outils": "lire_donnees(<marché>, formation)"},
      {"question": "Quel est le code NAICS et NACE des boîtes en carton ondulé ?", "outils": "concordance(322211)"},
      {"question": "Ajoute le segment « papiers tissu » au marché PAP.", "outils": "ajouter_segment(PAP, Papiers tissu, 322291, ecrire=True)"},
+     {"question": "Un client veut un marché qui n'est pas dans l'app : le bois d'œuvre.", "outils": "chercher_scian(bois), creer_marche(...) sans ecrire, accord de JAY, puis creer_marche(..., ecrire=True)"},
      {"question": "À qui le Brésil vend-il sa pâte kraft ?", "outils": "commerce_mondial(4703, BR, X)"},
      {"question": "Compare la production de papier du Brésil et du Canada.", "outils": "indicateurs_marche(PAP, BR) et indicateurs_marche(PAP, CA)"},
      {"question": "Qu'est-ce qui a changé depuis la dernière mise à jour ?", "outils": "lire_donnees(<marché>, historique)"},
@@ -319,7 +387,7 @@ def questions_types() -> list:
      {"question": "Quels segments n'ont encore aucune source publique ?", "outils": "couverture_segments() puis champ trou"},
      {"question": "Y a-t-il de nouvelles bases ou des licences qui ont changé ?", "outils": "veille_sources()"}]
 
-OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, lire_donnees, commerce_mondial, historique,
+OUTILS = (sources_disponibles, marches_disponibles, chercher_tableaux, metadonnees_tableau, serie, indicateurs_marche, concordance, ajouter_segment, chercher_scian, lire_demande, creer_marche, lire_donnees, commerce_mondial, historique,
           appels_offres, catalogue_sources, couverture_segments, brancher_segment, veille_sources, questions_types)
 
 def _serveur():
@@ -352,6 +420,7 @@ def _export(dossier, seulement=None):
         if cible:
             (cible / "statcan.json").write_text(json.dumps(ok, ensure_ascii=False, indent=1), encoding="utf-8")
             print(m, "->", cible.name + "/statcan.json", len(ok), "séries")
+            MAR.remplir(cible)            # marché encore « en préparation » : segments, cartes et résumé suivent les chiffres
 
 if __name__ == "__main__":
     if "--test" in sys.argv:
@@ -362,6 +431,15 @@ if __name__ == "__main__":
     elif "--segment" in sys.argv:   # python server.py --segment PAP "Boîtes en carton ondulé" 322211 [ecrire]
         i = sys.argv.index("--segment")
         print(json.dumps(ajouter_segment(sys.argv[i+1], sys.argv[i+2], sys.argv[i+3], ecrire="ecrire" in sys.argv), ensure_ascii=False, indent=1))
+    elif "--demande" in sys.argv:   # python server.py --demande fichier.txt [CODE] [ecrire]
+        i = sys.argv.index("--demande")
+        d = lire_demande(Path(sys.argv[i+1]).read_text(encoding="utf-8"))
+        reste = [a for a in sys.argv[i+2:] if a != "ecrire"]
+        r = d if "erreur" in d else MAR.creer(sys.modules[__name__], {**d, "code": reste[0] if reste else ""}, "ecrire" in sys.argv)
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        sys.exit(1 if "erreur" in r else 0)
+    elif "--scian" in sys.argv:     # refait le catalogue de recherche des codes SCIAN (une fois par an suffit)
+        print(MAR.construire_catalogue(sys.modules[__name__]), "codes ->", MAR.CATALOGUE.name)
     elif "--export" in sys.argv:
         i = sys.argv.index("--export")   # python server.py --export . [MARCHÉ]
         _export(sys.argv[i + 1], sys.argv[i + 2] if len(sys.argv) > i + 2 else None)
