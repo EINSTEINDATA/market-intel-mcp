@@ -61,6 +61,17 @@ Les pistes d'action sont des analyses générées par IA à valider ; les chiffr
 
 ---
 
+## Où est l'original
+
+Le 21 décembre 2026, les chiffres d'Électro-Fédération Canada (EFC) et de HRAI et les anciens prix de Home Depot et
+de Rona ont été retirés de ce dépôt public, parce qu'on n'a pas le droit de les rediffuser. Le reste n'a pas changé.
+
+- **Original complet** : dépôt privé `EINSTEINDATA/market-intel-mcp-original` (réservé à JAY). La version d'avant le
+  nettoyage y porte l'étiquette `original-avant-nettoyage-2026-12-21`.
+- **Copie de secours** : dossier privé du projet, `market-intel-original/2026-12-21/`.
+- **Données complètes à jour** : dossier privé du projet, `market-intel/`. Avant d'envoyer des données ici, lancer
+  `agent/version_publique.py` (voir `agent/procedure-maj-hebdo.md`).
+
 ## English
 
 A market-intelligence app that runs **upstream to downstream**: it pulls data from official statistics

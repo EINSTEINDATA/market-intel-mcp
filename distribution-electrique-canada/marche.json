@@ -4,18 +4,10 @@
  "nom": "Distribution de matériel électrique",
  "titre": "Distribution de matériel électrique au Canada",
  "geo": "CA",
- "resume": "Le marché des grossistes plafonne à 30,5 G$ en 2026 et le solde d'opinion des membres d'Électro-Fédération Canada recule à +33 points au T4 (+49 au T3), même si 79 % prévoient une hausse en 2027 grâce aux centres de données. Les permis de bâtir rebondissent en octobre (+9,0 %, 13,6 G$) ; l'approvisionnement redevient un enjeu et la consolidation se poursuit.",
- "confiance_titre": "Les distributeurs restent optimistes pour leurs ventes",
- "confiance_note": "Part des membres EFC qui prévoient une hausse ou une baisse de leurs ventes annuelles, par sondage trimestriel.",
+ "resume": "Les ventes des grossistes en matériel électrique atteignent 5,2 G$ en octobre 2026, en hausse de 8,8 % sur un an (StatCan). Les permis de bâtir rebondissent en octobre (+9,0 %, 13,6 G$) ; l'approvisionnement redevient un enjeu et la consolidation se poursuit.",
+ "confiance_titre": "",
+ "confiance_note": "",
  "traductions": {
-  "Le marché des grossistes plafonne à 30,5 G$ en 2026 et le solde d'opinion des membres d'Électro-Fédération Canada recule à +33 points au T4 (+49 au T3), même si 79 % prévoient une hausse en 2027 grâce aux centres de données. Les permis de bâtir rebondissent en octobre (+9,0 %, 13,6 G$) ; l'approvisionnement redevient un enjeu et la consolidation se poursuit.": "The wholesale market plateaus at $30.5B in 2026 and Electro-Federation Canada's member balance falls to +33 points in Q4 (+49 in Q3), even though 79% expect growth in 2027 thanks to data centres. Building permits rebound in October (+9.0%, $13.6B); supply is becoming an issue again and consolidation continues."
- },
- "client": {
-  "resume": "Les ventes des grossistes en matériel électrique atteignent 5,2 G$ en octobre 2026, en hausse de 8,8 % sur un an (StatCan). Les permis de bâtir rebondissent en octobre (+9,0 %, 13,6 G$) ; l'approvisionnement redevient un enjeu et la consolidation se poursuit.",
-  "confiance_titre": "",
-  "confiance_note": "",
-  "traductions": {
-   "Les ventes des grossistes en matériel électrique atteignent 5,2 G$ en octobre 2026, en hausse de 8,8 % sur un an (StatCan). Les permis de bâtir rebondissent en octobre (+9,0 %, 13,6 G$) ; l'approvisionnement redevient un enjeu et la consolidation se poursuit.": "Electrical wholesalers' sales reached $5.2B in October 2026, up 8.8% year over year (StatCan). Building permits rebounded in October (+9.0%, $13.6B); supply is becoming an issue again and consolidation continues."
-  }
+  "Les ventes des grossistes en matériel électrique atteignent 5,2 G$ en octobre 2026, en hausse de 8,8 % sur un an (StatCan). Les permis de bâtir rebondissent en octobre (+9,0 %, 13,6 G$) ; l'approvisionnement redevient un enjeu et la consolidation se poursuit.": "Electrical wholesalers' sales reached $5.2B in October 2026, up 8.8% year over year (StatCan). Building permits rebounded in October (+9.0%, $13.6B); supply is becoming an issue again and consolidation continues."
  }
 }

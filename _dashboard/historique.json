@@ -73,15 +73,6 @@
  },
  {
   "date_maj": "2026-12-13",
-  "id": "tp_residentielles",
-  "valeur": 5230,
-  "variation": -47.8,
-  "periode": "T1 2026",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/1st%20%20Quarter%202026-HRAI(1).pdf",
-  "marche": "CVC"
- },
- {
-  "date_maj": "2026-12-13",
   "id": "tarif_hq",
   "valeur": 3.0,
   "variation": null,
@@ -145,15 +136,6 @@
  },
  {
   "date_maj": "2026-12-14",
-  "id": "tp_residentielles",
-  "valeur": 18093,
-  "variation": -31.4,
-  "periode": "Cumul T3 2026",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
-  "marche": "CVC"
- },
- {
-  "date_maj": "2026-12-14",
   "id": "tarif_hq",
   "valeur": 3.0,
   "variation": null,
@@ -217,15 +199,6 @@
  },
  {
   "date_maj": "2026-12-12",
-  "id": "confiance",
-  "valeur": 49,
-  "variation": 9,
-  "periode": "T3 2026",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
-  "marche": "DME"
- },
- {
-  "date_maj": "2026-12-12",
   "id": "permis",
   "valeur": 12.9,
   "variation": -4.1,
@@ -240,15 +213,6 @@
   "variation": -3.0,
   "periode": "Nov. 2026",
   "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
-  "marche": "DME"
- },
- {
-  "date_maj": "2026-12-12",
-  "id": "perspectives2027",
-  "valeur": 82,
-  "variation": null,
-  "periode": "T3 2026",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
   "marche": "DME"
  },
  {
@@ -271,15 +235,6 @@
  },
  {
   "date_maj": "2026-12-14",
-  "id": "confiance",
-  "valeur": 33,
-  "variation": -16,
-  "periode": "T4 2026",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
-  "marche": "DME"
- },
- {
-  "date_maj": "2026-12-14",
   "id": "permis",
   "valeur": 13.6,
   "variation": 9.0,
@@ -294,15 +249,6 @@
   "variation": -3.0,
   "periode": "Nov. 2026",
   "source": "https://inside.lighting/news/26-12/electrical-manufacturers-temper-growth-expectations",
-  "marche": "DME"
- },
- {
-  "date_maj": "2026-12-14",
-  "id": "perspectives2027",
-  "valeur": 79,
-  "variation": null,
-  "periode": "T4 2026",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
   "marche": "DME"
  },
  {

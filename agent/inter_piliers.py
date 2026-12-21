@@ -10,7 +10,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from version_client import cite, lignes_client  # noqa: E402
+from version_client import lignes_client  # noqa: E402
 
 ETIQ = {'substitution': 'Inter-piliers : substitution', 'attachement': 'Inter-piliers : attachement',
         'portefeuille': 'Inter-piliers : portefeuille'}
@@ -87,7 +87,7 @@ def _generer(base, marches, merged):
 
 
 def generer(base, marches, merged):
-    """Les pistes, avec un champ « client » quand leurs preuves contiennent des chiffres non revendables : la même règle,
+    """Les pistes, avec un champ « client » quand leurs preuves ou tendances viennent de données non revendables : la même règle,
     recalculée sans ces chiffres."""
     out = _generer(base, marches, merged)
     propre = {**merged, **{t: lignes_client(merged[t]) for t in ('indicateurs', 'segments')}}
@@ -95,6 +95,6 @@ def generer(base, marches, merged):
     for p in out:
         c = clients[(p['marche'], p['regle'])]
         diff = {k: v for k, v in c.items() if p.get(k) != v}
-        if diff and cite(p, p['marche']):
+        if diff:
             p['client'] = diff
     return out

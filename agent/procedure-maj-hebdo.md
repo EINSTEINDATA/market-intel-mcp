@@ -27,13 +27,19 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 ## Indices de prix (onglet « Indices de prix »)
 Après l'étape 5b et avant l'assembleur : `MI_BASE=$PWD/ python3 -I agent/indices_prix.py` (quelques secondes). Il lit `fiche-marche.json › indices_prix › produits` et écrit `<dossier>/indices-prix.json` : indice des prix des produits industriels de StatCan (Canada) et indice des prix à la production du BLS (États-Unis). La revente est permise avec mention de la source. Le BLS limite les appels par jour sans clé (`BLS_API_KEY`, gratuite) : si la limite est atteinte, le script garde les derniers indices américains relevés et le dit ; relancer le lendemain.
 
-Les prix de magasin (Home Depot, Rona) restent **arrêtés** (décision de JAY, 21 déc. 2026) : leurs conditions interdisent l'extraction automatique et la reproduction. Ne pas relancer sans une entente écrite. `suivi_prix › collecte_active` vaut `false`.
+Les prix de magasin (Home Depot, Rona) restent **arrêtés** (décision de JAY, 21 déc. 2026) : leurs conditions interdisent l'extraction automatique et la reproduction. Ne pas relancer sans une entente écrite. Les anciens relevés sont seulement dans l'original privé.
 
 ## Chiffres non revendables (EFC, HRAI)
 L'app de JAY les montre ; les versions clients les sautent toutes seules. `agent/non-revendables.json` nomme les organismes, `agent/version_client.py` retire toute ligne qui les cite. À faire quand on écrit un texte qui s'appuie sur eux :
 - ajouter à la ligne un champ `client` avec les champs à remplacer (ex. `"client": {"resume": "…"}`) et des chiffres officiels ; sans ce champ, la ligne disparaît chez le client ;
-- mettre `"revente": false` si le chiffre est repris sans nommer sa source, et l'ajouter à `chiffres_repris`.
+- mettre `"revente": false` si le chiffre est repris sans nommer sa source, et l'ajouter à `chiffres_repris` dans `agent/non-revendables-prive.json` (hors de GitHub).
 Le `resume` de `marche.json` doit toujours avoir sa version client s'il les cite, avec sa traduction dans `client › traductions` : sinon la construction s'arrête. **Mettre à jour les champs `client` en même temps que les autres chiffres.**
+
+## Envoyer des données vers le GitHub public
+Le dossier privé du projet (`/mnt/project-files/market-intel/`) garde les données **complètes**, avec EFC et HRAI. Le dépôt public n'a que les données nettoyées (décision de JAY, 21 déc. 2026).
+- **Du dossier privé vers GitHub** : copier les dossiers de marché et `agent/non-revendables-prive.json` dans un clone, puis `MI_BASE=$PWD/ python3 -I agent/version_publique.py`. Il retire les lignes non rediffusables, relance l'assembleur et s'arrête s'il en reste. Ensuite seulement, commiter.
+- **De GitHub vers le dossier privé** : copier le code (`agent/`, `_app/`, `deploiement/`, `mcp-market-intel/`, `feuille-de-route/`), **jamais** les dossiers de marché ni `_dashboard/`, sinon l'app de JAY perd ses chiffres EFC et HRAI.
+- L'original d'avant le nettoyage : dépôt privé `EINSTEINDATA/market-intel-mcp-original`, étiquette `original-avant-nettoyage-2026-12-21`.
 
 ## Pistes inter-piliers (gabarits)
 Les règles vivent dans `fiche-marche.json › inter_piliers › regles` (types `substitution`, `attachement`, `portefeuille`). `agent/inter_piliers.py` (appelé par l'assembleur) en tire une piste par règle à chaque mise à jour, avec les indicateurs et les tendances de segments du moment comme preuves. Ne pas les recopier dans `pistes.json`. Ajouter une règle : `id`, `type`, `de`/`vers` (codes de segments) ou `orientation` (portefeuille), `titre`, `mecanisme`, `indicateurs` (ids), `segments` (ex. `COM.TPC`), `action`, `suivi`, `par_client` (ce qu'on chercherait avec des ventes), `code`, `horizon`, `priorite`.

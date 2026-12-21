@@ -136,33 +136,6 @@
  },
  {
   "priorite": 1,
-  "type": "Croissance",
-  "piste": "Viser les thermopompes commerciales et institutionnelles",
-  "pourquoi": "Le commercial est la seule catégorie en forte croissance en 2026, alors que le résidentiel recule.",
-  "facteurs": [
-   {
-    "facteur": "Croissance des thermopompes commerciales",
-    "poids": "principal",
-    "preuve": "HRAI : +162 % (T1), +67 % (T2), +68 % cumul T3 2026"
-   },
-   {
-    "facteur": "Recul du résidentiel",
-    "poids": "secondaire",
-    "preuve": "HRAI : thermopompes résidentielles -31 % cumul T3 2026"
-   }
-  ],
-  "preuves": "HRAI : thermopompes commerciales +162 % (T1), +67 % (T2) et +68 % en cumul à la fin du T3 2026",
-  "action": "Offre dédiée aux entrepreneurs commerciaux (sélection, soumission, contrôles) et suivi des appels d'offres institutionnels.",
-  "suivi": "Livraisons HRAI chaque trimestre ; permis non résidentiels",
-  "code": "ENR.CVC.COM.TPC",
-  "geo": "CA",
-  "horizon": "3-12 mois",
-  "marche": "CVC",
-  "statut": "Analyse Claude à valider",
-  "revente": false
- },
- {
-  "priorite": 1,
   "type": "Défense",
   "piste": "Accompagner les ménages québécois en combinant LogisVert et la nouvelle Remise nationale fédérale",
   "pourquoi": "Les anciens programmes fédéraux sont fermés, mais Ottawa lance une Remise nationale (2 000 $ à 10 000 $, rétroactive au 1er nov. 2026) et Québec a ajouté plus de 243 M$ à LogisVert.",
@@ -178,18 +151,14 @@
     "preuve": "OHPA fermé le 31 juil. 2026"
    }
   ],
-  "preuves": "OHPA fermé le 31 juil. 2026 ; LogisVert bonifié le 29 juin 2026 ; Remise nationale annoncée (canada.ca, oct. 2026) ; thermopompes résidentielles -31 % en cumul T3 2026",
+  "preuves": "OHPA fermé le 31 juil. 2026 ; LogisVert bonifié le 29 juin 2026 ; Remise nationale annoncée (canada.ca, oct. 2026)",
   "action": "Fiches d'admissibilité LogisVert + Remise nationale pour les entrepreneurs (reçus avec numéro AHRI, liste de produits admissibles), offre groupée thermopompe murale + thermostat intelligent, suivi des multilogements.",
-  "suivi": "Lancement du portail fédéral (début 2027) ; annonces LogisVert ; livraisons HRAI résidentielles",
+  "suivi": "Lancement du portail fédéral (début 2027) ; annonces LogisVert",
   "code": "ENR.CVC.RES.MSP",
   "geo": "CA-QC",
   "horizon": "0-12 mois",
   "marche": "CVC",
-  "statut": "Analyse Claude à valider",
-  "client": {
-   "preuves": "OHPA fermé le 31 juil. 2026 ; LogisVert bonifié le 29 juin 2026 ; Remise nationale annoncée (canada.ca, oct. 2026)",
-   "suivi": "Lancement du portail fédéral (début 2027) ; annonces LogisVert"
-  }
+  "statut": "Analyse Claude à valider"
  },
  {
   "priorite": 2,
@@ -283,15 +252,12 @@
   ],
   "preuves": "canada.ca : Remise nationale pour thermopompes, 2 G$, jusqu'à 820 000 ménages, admissible aux foyers chauffés à l'électricité (plinthes, fournaise), rétroactive au 1er nov. 2026",
   "action": "Positionner le résistif comme appoint et les contrôles comme complément des thermopompes ; vérifier que les produits du groupe (ex. fournaises électriques, contrôles) s'intègrent aux installations admissibles.",
-  "suivi": "Ouverture du portail début 2027 ; livraisons HRAI résidentielles ; ventes de résistif en rénovation",
+  "suivi": "Ouverture du portail début 2027 ; ventes de résistif en rénovation",
   "code": "ENR.CVC.RES.RSI",
   "geo": "CA",
   "horizon": "3-18 mois",
   "marche": "CVC",
-  "statut": "Analyse Claude à valider",
-  "client": {
-   "suivi": "Ouverture du portail début 2027 ; ventes de résistif en rénovation"
-  }
+  "statut": "Analyse Claude à valider"
  },
  {
   "priorite": 1,
@@ -299,11 +265,6 @@
   "piste": "Bâtir une offre dédiée aux centres de données en Ontario et au Québec",
   "pourquoi": "Les centres de données tirent la demande industrielle, l'Ontario publie un cadre pour ces projets et les ventes des grossistes ontariens sont en forte hausse.",
   "facteurs": [
-   {
-    "facteur": "Demande des centres de données",
-    "poids": "principal",
-    "preuve": "Sondages ÉFC T3 et T4"
-   },
    {
     "facteur": "Ventes des grossistes ontariens",
     "poids": "principal",
@@ -315,29 +276,14 @@
     "preuve": "Annonce du 7 déc. 2026"
    }
   ],
-  "preuves": "Sondages ÉFC T3 et T4 (centres de données principal moteur de la demande) ; cadre ontarien (7 déc. 2026) ; StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.)",
+  "preuves": "StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.) ; cadre ontarien (7 déc. 2026)",
   "action": "Équipe projets dédiée (distribution d'énergie, câbles, datacom), entente avec 2 ou 3 entrepreneurs spécialisés, stock de transformateurs et appareillage à long délai.",
   "suivi": "Permis non résidentiels Ontario ; projets de plus de 500 M$ dans les signaux",
   "code": "ENR.DME.CDD.TRF",
   "geo": "CA-ON",
   "horizon": "6-18 mois",
   "marche": "DME",
-  "statut": "Analyse Claude à valider",
-  "client": {
-   "facteurs": [
-    {
-     "facteur": "Ventes des grossistes ontariens",
-     "poids": "principal",
-     "preuve": "StatCan : +28,5 % sur 12 mois (sept.)"
-    },
-    {
-     "facteur": "Cadre ontarien pour les projets",
-     "poids": "secondaire",
-     "preuve": "Annonce du 7 déc. 2026"
-    }
-   ],
-   "preuves": "StatCan : ventes grossistes Ontario +28,5 % sur 12 mois (sept.) ; cadre ontarien (7 déc. 2026)"
-  }
+  "statut": "Analyse Claude à valider"
  },
  {
   "priorite": 1,
@@ -426,12 +372,12 @@
   "priorite": 3,
   "type": "Risque",
   "piste": "Prévoir la hausse des coûts des matériaux et des tarifs douaniers",
-  "pourquoi": "L'indice NEMA baisse et les répondants citent l'inflation des matériaux et les tarifs.",
+  "pourquoi": "L'indice NEMA baisse, et les prix des fils et câbles sortis d'usine montent.",
   "facteurs": [
    {
-    "facteur": "Perturbations d'approvisionnement",
+    "facteur": "Prix des fils et câbles",
     "poids": "principal",
-    "preuve": "ÉFC T4 : 43 % (29 % au T3)"
+    "preuve": "StatCan : +17,8 % sur un an (nov. 2026)"
    },
    {
     "facteur": "Indice NEMA en baisse",
@@ -444,35 +390,14 @@
     "preuve": "-9,6 % sur un mois (11 déc. 2026)"
    }
   ],
-  "preuves": "NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026) ; ÉFC T4 : 43 % signalent des perturbations d'approvisionnement (29 % au T3). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)",
+  "preuves": "StatCan : prix des fils et câbles +17,8 % sur un an (nov. 2026) ; NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)",
   "action": "Clauses d'ajustement de prix sur les soumissions longues, achats anticipés sur les familles exposées (cuivre, acier), sources de rechange.",
   "suivi": "Indice NEMA ; prix du cuivre",
   "code": "ENR.DME.CAB",
   "geo": "CA",
   "horizon": "0-6 mois",
   "marche": "DME",
-  "statut": "Analyse Claude à valider",
-  "client": {
-   "pourquoi": "L'indice NEMA baisse, et les prix des fils et câbles sortis d'usine montent.",
-   "facteurs": [
-    {
-     "facteur": "Prix des fils et câbles",
-     "poids": "principal",
-     "preuve": "StatCan : +17,8 % sur un an (nov. 2026)"
-    },
-    {
-     "facteur": "Indice NEMA en baisse",
-     "poids": "secondaire",
-     "preuve": "55,3 actuel, 63,2 à 6 mois"
-    },
-    {
-     "facteur": "Cuivre en baisse (effet contraire)",
-     "poids": "secondaire",
-     "preuve": "-9,6 % sur un mois (11 déc. 2026)"
-    }
-   ],
-   "preuves": "StatCan : prix des fils et câbles +17,8 % sur un an (nov. 2026) ; NEMA 55,3 (actuel) et 63,2 (6 mois), en baisse (3 déc. 2026). À nuancer : cuivre -9,6 % sur un mois (11 déc. 2026)"
-  }
+  "statut": "Analyse Claude à valider"
  },
  {
   "priorite": 1,
@@ -798,13 +723,8 @@
   "pourquoi": "En rénovation, la thermopompe devient le chauffage principal ; les plinthes et la fournaise passent en appoint, ou disparaissent. Segments touchés : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique).",
   "facteurs": [
    {
-    "facteur": "Livraisons de thermopompes résidentielles (cumul à la fin du T3)",
-    "poids": "principal",
-    "preuve": "18 093 unités (-31,4 % vs cumul T3 2025 (26 369)), Cumul T3 2026"
-   },
-   {
     "facteur": "Thermopompes installées avec aide fédérale depuis 2020",
-    "poids": "secondaire",
+    "poids": "principal",
     "preuve": "286 778 unités, Mars 2026"
    },
    {
@@ -813,7 +733,7 @@
     "preuve": "1 335 000 unités, 2023"
    }
   ],
-  "preuves": "Livraisons de thermopompes résidentielles (cumul à la fin du T3) : 18 093 unités (-31,4 % vs cumul T3 2025 (26 369)), Cumul T3 2026 ; Thermopompes installées avec aide fédérale depuis 2020 : 286 778 unités, Mars 2026 ; Parc de thermopompes au Canada : 1 335 000 unités, 2023",
+  "preuves": "Thermopompes installées avec aide fédérale depuis 2020 : 286 778 unités, Mars 2026 ; Parc de thermopompes au Canada : 1 335 000 unités, 2023",
   "action": "Intégrer le transfert dans les prévisions du résistif (rénovation surtout) et repositionner les plinthes et convecteurs sur l'appoint, la construction neuve et les pièces non desservies.",
   "suivi": "Livraisons de thermopompes ; programmes d'aide ; part du résistif dans la construction neuve",
   "par_client": "Clients dont les achats de thermopompes montent pendant que ceux de résistif baissent : vérifier qu'on capte bien le transfert plutôt que de le subir.",
@@ -823,22 +743,7 @@
   "marche": "CVC",
   "statut": "Analyse Claude à valider",
   "gabarit": "substitution",
-  "regle": "substitution-tp-resistif",
-  "client": {
-   "facteurs": [
-    {
-     "facteur": "Thermopompes installées avec aide fédérale depuis 2020",
-     "poids": "principal",
-     "preuve": "286 778 unités, Mars 2026"
-    },
-    {
-     "facteur": "Parc de thermopompes au Canada",
-     "poids": "secondaire",
-     "preuve": "1 335 000 unités, 2023"
-    }
-   ],
-   "preuves": "Thermopompes installées avec aide fédérale depuis 2020 : 286 778 unités, Mars 2026 ; Parc de thermopompes au Canada : 1 335 000 unités, 2023"
-  }
+  "regle": "substitution-tp-resistif"
  },
  {
   "priorite": 1,
@@ -846,11 +751,6 @@
   "piste": "Attachement : vendre le système complet autour de chaque thermopompe centrale",
   "pourquoi": "Une thermopompe centrale entraîne souvent un chauffage de conduit d'appoint, un contrôle et un VRC/VRE (exigé dans le neuf par le Code national du bâtiment). À proposer avec Thermopompe centrale canalisée : Chauffage de conduit, Contrôles et thermostats programmables, VRC / VRE.",
   "facteurs": [
-   {
-    "facteur": "Thermopompes commerciales en hausse",
-    "poids": "principal",
-    "preuve": "+162 % au T1, +67 % au T2 et +68 % en cumul à la fin du T3 2026"
-   },
    {
     "facteur": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
     "poids": "principal",
@@ -862,7 +762,7 @@
     "preuve": "21 059 logements (+6,3 % vs oct. 2025), Oct. 2026"
    }
   ],
-  "preuves": "Ventes des fabricants d'appareils CVAC (SCIAN 3334) : 790,4 M$ CA (+15,4 % vs oct. 2025), Oct. 2026 ; Logements mis en chantier (centres de 10 000 hab. et plus) : 21 059 logements (+6,3 % vs oct. 2025), Oct. 2026 ; Thermopompes commerciales : en hausse (+162 % au T1, +67 % au T2 et +68 % en cumul à la fin du T3 2026)",
+  "preuves": "Ventes des fabricants d'appareils CVAC (SCIAN 3334) : 790,4 M$ CA (+15,4 % vs oct. 2025), Oct. 2026 ; Logements mis en chantier (centres de 10 000 hab. et plus) : 21 059 logements (+6,3 % vs oct. 2025), Oct. 2026",
   "action": "Offres groupées thermopompe centrale + chauffage de conduit + contrôle + VRC/VRE pour les entrepreneurs, et liste de vérification à la soumission.",
   "suivi": "Livraisons de thermopompes commerciales ; mises en chantier multirésidentielles",
   "par_client": "Clients qui achètent des thermopompes centrales mais pas de chauffage de conduit, de contrôles ou de VRC/VRE : opportunité de vente croisée.",
@@ -872,38 +772,18 @@
   "marche": "CVC",
   "statut": "Analyse Claude à valider",
   "gabarit": "attachement",
-  "regle": "attachement-tpc",
-  "client": {
-   "facteurs": [
-    {
-     "facteur": "Ventes des fabricants d'appareils CVAC (SCIAN 3334)",
-     "poids": "principal",
-     "preuve": "790,4 M$ CA (+15,4 % vs oct. 2025), Oct. 2026"
-    },
-    {
-     "facteur": "Logements mis en chantier (centres de 10 000 hab. et plus)",
-     "poids": "secondaire",
-     "preuve": "21 059 logements (+6,3 % vs oct. 2025), Oct. 2026"
-    }
-   ],
-   "preuves": "Ventes des fabricants d'appareils CVAC (SCIAN 3334) : 790,4 M$ CA (+15,4 % vs oct. 2025), Oct. 2026 ; Logements mis en chantier (centres de 10 000 hab. et plus) : 21 059 logements (+6,3 % vs oct. 2025), Oct. 2026"
-  }
+  "regle": "attachement-tpc"
  },
  {
   "priorite": 2,
   "type": "Inter-piliers : portefeuille",
   "piste": "Portefeuille : orienter inventaire et effort de vente vers les segments en croissance",
-  "pourquoi": "En croissance structurelle : Thermopompe murale (mini-split), Thermopompe centrale canalisée, VRC / VRE, Maison connectée. En déclin : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique). Données publiques par segment manquantes pour : VRC / VRE, Maison connectée, Chauffage de conduit, Air d'appoint, Câble chauffant (plancher, déglaçage, traçage).",
+  "pourquoi": "En croissance structurelle : Thermopompe murale (mini-split), Thermopompe centrale canalisée, VRC / VRE, Maison connectée. En déclin : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique). Données publiques par segment manquantes pour : Thermopompe centrale canalisée, VRC / VRE, Maison connectée, Chauffage de conduit, Air d'appoint, Câble chauffant (plancher, déglaçage, traçage).",
   "facteurs": [
    {
     "facteur": "Thermopompe murale (mini-split)",
     "poids": "principal",
-    "preuve": "croissance attendue ; observé en baisse (Thermopompes résidentielles) : écart avec l’attendu, à expliquer"
-   },
-   {
-    "facteur": "Thermopompe centrale canalisée",
-    "poids": "principal",
-    "preuve": "croissance attendue ; observé en hausse (Thermopompes commerciales)"
+    "preuve": "croissance attendue ; observé en hausse (Thermopompes réversibles)"
    },
    {
     "facteur": "Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs)",
@@ -913,7 +793,7 @@
    {
     "facteur": "Fournaise et chaudière (électrique, gaz, mazout ; hydronique)",
     "poids": "principal",
-    "preuve": "déclin attendu ; observé en baisse (Fournaises résidentielles)"
+    "preuve": "déclin attendu ; observé stable (Fournaises (non électriques)) : écart avec l’attendu, à expliquer"
    },
    {
     "facteur": "Contrôles et thermostats programmables",
@@ -921,7 +801,7 @@
     "preuve": "stable ; observé en hausse (Thermostats et contrôles) : écart avec l’attendu, à expliquer"
    }
   ],
-  "preuves": "Thermopompe murale (mini-split) : croissance attendue ; observé en baisse (Thermopompes résidentielles) : écart avec l’attendu, à expliquer ; Thermopompe centrale canalisée : croissance attendue ; observé en hausse (Thermopompes commerciales) ; Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs) : déclin attendu ; observé stable (Chauffage résistif) : écart avec l’attendu, à expliquer ; Fournaise et chaudière (électrique, gaz, mazout ; hydronique) : déclin attendu ; observé en baisse (Fournaises résidentielles) ; Contrôles et thermostats programmables : stable ; observé en hausse (Thermostats et contrôles) : écart avec l’attendu, à expliquer",
+  "preuves": "Thermopompe murale (mini-split) : croissance attendue ; observé en hausse (Thermopompes réversibles) ; Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs) : déclin attendu ; observé stable (Chauffage résistif) : écart avec l’attendu, à expliquer ; Fournaise et chaudière (électrique, gaz, mazout ; hydronique) : déclin attendu ; observé stable (Fournaises (non électriques)) : écart avec l’attendu, à expliquer ; Contrôles et thermostats programmables : stable ; observé en hausse (Thermostats et contrôles) : écart avec l’attendu, à expliquer",
   "action": "Revoir chaque trimestre la part de l'inventaire et du temps de vente consacrée aux segments en déclin ; former l'équipe sur les segments en croissance.",
   "suivi": "Tendance de chaque segment (onglet Aperçu) ; combler les segments sans donnée publique",
   "par_client": "Part de chaque segment dans les achats de chaque client, comparée à la tendance du marché : un client resté sur les segments en déclin est à risque.",

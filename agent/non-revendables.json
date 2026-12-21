@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Organismes dont les chiffres ne peuvent pas être revendus sans licence (décision de JAY, 21 déc. 2026). « motifs » : noms et sites à repérer, dans tous les marchés. « chiffres_repris » : par marché, valeurs déjà citées dans nos textes sans nommer la source ; en ajouter une quand un texte en reprend une nouvelle. Lu par agent/version_client.py.",
+ "_lisez_moi": "Organismes dont les chiffres ne peuvent pas être revendus sans licence (décision de JAY, 21 déc. 2026). « motifs » : noms et sites à repérer, dans tous les marchés. Les chiffres repris sans nommer la source sont dans agent/non-revendables-prive.json, qui reste hors de GitHub. Lu par agent/version_client.py.",
  "organismes": {
   "EFC": "Électro-Fédération Canada",
   "HRAI": "Heating, Refrigeration and Air Conditioning Institute of Canada"
@@ -10,24 +10,5 @@
   "lectro-F[ée]d[ée]ration",
   "electrofed",
   "\\bHRAI\\b"
- ],
- "chiffres_repris": {
-  "CVC": [
-   "18[\\s\\u00a0\\u202f]?093",
-   "26[\\s\\u00a0\\u202f]?369",
-   "\\b5[\\s\\u00a0\\u202f]?230 unités",
-   "\\+162[\\s\\u00a0\\u202f]?%",
-   "\\+67[\\s\\u00a0\\u202f]?% (au|\\()",
-   "\\+68[\\s\\u00a0\\u202f]?%",
-   "-31(,4)?[\\s\\u00a0\\u202f]?% (en|vs) cumul",
-   "-48[\\s\\u00a0\\u202f]?%",
-   "recul(ent|e)[^.]* de 31[\\s\\u00a0\\u202f]?%"
-  ],
-  "DME": [
-   "\\+33 points",
-   "\\(\\+49 au",
-   "79[\\s\\u00a0\\u202f]?% (prévoient|voient)",
-   "43[\\s\\u00a0\\u202f]?% signalent"
-  ]
- }
+ ]
 }

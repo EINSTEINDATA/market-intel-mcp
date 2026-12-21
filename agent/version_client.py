@@ -11,9 +11,14 @@ import json
 import os
 import re
 
-_F = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'non-revendables.json'), encoding='utf-8'))
+_ICI = os.path.dirname(os.path.abspath(__file__))
+_F = json.load(open(os.path.join(_ICI, 'non-revendables.json'), encoding='utf-8'))
+# Chiffres repris sans nommer leur source : fichier privé, absent du dépôt public (dont les données sont déjà nettoyées).
+_PRIVE = os.path.join(_ICI, 'non-revendables-prive.json')
+LISTE_COMPLETE = os.path.exists(_PRIVE)
+_REPRIS = json.load(open(_PRIVE, encoding='utf-8'))['chiffres_repris'] if LISTE_COMPLETE else {}
 NOMS = re.compile('|'.join(_F['motifs']), re.I)
-CHIFFRES = {m: re.compile('|'.join(c), re.I) for m, c in _F['chiffres_repris'].items()}
+CHIFFRES = {m: re.compile('|'.join(c), re.I) for m, c in _REPRIS.items()}
 
 
 def cite(x, marche=None):

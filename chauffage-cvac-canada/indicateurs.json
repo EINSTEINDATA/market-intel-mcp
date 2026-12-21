@@ -40,26 +40,6 @@
   "nature": "mesure"
  },
  {
-  "id": "tp_residentielles",
-  "indicateur": "Livraisons de thermopompes résidentielles (cumul à la fin du T3)",
-  "valeur": 18093,
-  "unite": "unités",
-  "variation": -31.4,
-  "comparaison": "vs cumul T3 2025 (26 369)",
-  "periode": "Cumul T3 2026",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
-  "code": "ENR.CVC.RES.MSP",
-  "geo": "CA",
-  "marche": "CVC",
-  "carte": 3,
-  "libelle": "Thermopompes résidentielles · cumul T3 2026",
-  "unite_aff": "unités",
-  "fmt": ",d",
-  "unite_var": " %",
-  "note": "vs cumul T3 2025 · thermopompes commerciales +68 %, mini-splits -23 %",
-  "nature": "mesure"
- },
- {
   "id": "tarif_hq",
   "indicateur": "Hausse des tarifs domestiques d'Hydro-Québec",
   "valeur": 3.0,
@@ -129,24 +109,19 @@
   "indicateur": "Importations de thermopompes réversibles (SH 841581)",
   "valeur": 302.1,
   "unite": "M$ US",
-  "variation": null,
-  "comparaison": "Chine 51,5 %, États-Unis 34,7 %",
+  "variation": 31.7,
+  "comparaison": "vs 2024",
   "periode": "2025",
   "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841581&Reporters=124",
   "code": "ENR.CVC.*.MSP",
   "geo": "CA",
   "marche": "CVC",
-  "carte": null,
+  "carte": 3,
   "nature": "mesure",
-  "client": {
-   "carte": 3,
-   "libelle": "Importations de thermopompes · 2025",
-   "unite_aff": "M$ US",
-   "fmt": ",.1f",
-   "unite_var": " %",
-   "note": "vs 2024 · Chine 51,5 %, États-Unis 34,7 %",
-   "variation": 31.7,
-   "comparaison": "vs 2024"
-  }
+  "libelle": "Importations de thermopompes · 2025",
+  "unite_aff": "M$ US",
+  "fmt": ",.1f",
+  "unite_var": " %",
+  "note": "vs 2024 · Chine 51,5 %, États-Unis 34,7 %"
  }
 ]

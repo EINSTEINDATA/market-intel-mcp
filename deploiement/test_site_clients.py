@@ -1,9 +1,9 @@
 """Tests sans réseau des versions clients : python3 deploiement/test_site_clients.py"""
-import json, os, subprocess, sys, tempfile, unittest
+import json, os, re, subprocess, sys, tempfile, unittest
 from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / 'agent'))
-from version_client import cite, ligne_client
+from version_client import CHIFFRES, cite, ligne_client
 
 
 def construire(clients):
@@ -39,8 +39,22 @@ class TestSiteClients(unittest.TestCase):
         self.assertIsNone(ligne_client({'hausse': 60, 'revente': False}))
         self.assertEqual(ligne_client({'a': 'HRAI', 'b': 1, 'client': {'a': 'StatCan', 'b': None}}), {'a': 'StatCan'})
         self.assertIsNone(ligne_client({'a': 'x', 'b': 'HRAI', 'client': {'a': 'StatCan'}}))
-        self.assertTrue(cite('18 093 unités', 'CVC'))
-        self.assertFalse(cite('18 093 unités', 'SOL'))
+        self.assertTrue(cite('voir electrofed.com'))
+
+    def test_chiffre_repris(self):
+        ancien = dict(CHIFFRES)
+        try:
+            CHIFFRES['CVC'] = re.compile('12[ ]?345')  # chiffre fictif : les vrais sont hors du dépôt public
+            self.assertTrue(cite('12 345 unités', 'CVC'))
+            self.assertFalse(cite('12 345 unités', 'SOL'))
+        finally:
+            CHIFFRES.clear()
+            CHIFFRES.update(ancien)
+
+    def test_depot_public(self):
+        r = subprocess.run([sys.executable, '-I', str(RACINE / 'agent/version_publique.py'), '--verifier'],
+                           env={**os.environ, 'MI_BASE': str(RACINE) + '/'}, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
 
 
 if __name__ == '__main__':
