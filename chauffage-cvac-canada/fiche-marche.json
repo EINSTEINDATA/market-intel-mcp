@@ -133,6 +133,8 @@
  ],
  "frequence": "hebdo, lundi",
  "suivi_prix": {
+  "collecte_active": false,
+  "arret": "Collecte arrêtée le 21 déc. 2026 (décision de JAY) : les conditions de Home Depot Canada (usage personnel et non commercial, extraction interdite) et de Rona (art. 2.1.9, 2.1.10 et 9.3 : reproduction des prix, robots et rediffusion interdits) ne permettent pas ce relevé. Ne pas relancer sans une entente écrite avec le détaillant. Remplacement : IPC et IPPI de StatCan, PPI du BLS, $/kg du Radar.",
   "seuil_alerte_pct": -5,
   "regles": [
    "Comparer en $/W (prix ÷ puissance nominale)",
@@ -142,9 +144,9 @@
    "Prix en tablette en ligne, hors taxes et hors promotions de panier"
   ],
   "detaillants": {
-   "Home Depot": "Alexandria home-depot products/search, country=ca, recherche par numéro de modèle",
-   "Rona": "Firecrawl scrape de la page produit (prix dans les métadonnées)",
-   "Canac, Patrick Morin, BMR": "à ajouter (pages JavaScript : Firecrawl)",
+   "Home Depot": "ARRÊTÉ le 21 déc. 2026 : les conditions du site interdisent la collecte",
+   "Rona": "ARRÊTÉ le 21 déc. 2026 : les conditions du site interdisent la collecte",
+   "Canac, Patrick Morin, BMR": "ne pas ajouter sans avoir lu leurs conditions et obtenu une entente écrite",
    "Walmart.ca, Amazon, Wayfair": "bloquent les robots : service payant nécessaire"
   },
   "produits": [
