@@ -24,14 +24,12 @@ Mode actuel : **à la demande**. JAY déclenche la mise à jour en écrivant « 
 7. Lire `data/users/<id>/check` et `runs` du dashboard s'ils existent et corriger une erreur évidente.
 8. **Compte rendu dans le fil** (court, moins de 80 mots) : ce qui a changé (ancienne et nouvelle valeur), nombre de nouveaux signaux, et en tête tout signal `fort` (c'est l'alerte). Si rien n'a changé, le dire en une phrase.
 
-## Sous-agent prix (marchés qui ont `suivi_prix` dans leur fiche, aujourd'hui CVC)
-1. Pour chaque produit de `fiche-marche.json › suivi_prix › produits` et chaque détaillant listé :
-   - Home Depot : Alexandria `home-depot` › `products/search` avec `country: "ca"` et le numéro de modèle (une recherche par marque suffit souvent : `"Stelpro convector 1500W"`, `"Convectair 1500W 240V"`), 5 crédits par appel ;
-   - Rona et autres pages JavaScript : `firecrawl_scrape` de l'URL du produit avec `formats: ["summary"]` (le prix est dans les métadonnées `price`), 1 crédit ;
-   - Walmart.ca, Amazon, Wayfair : ne pas essayer (anti-robots).
-2. Ajouter une ligne par produit et détaillant à `prix.json` : `date`, `produit` (id de la fiche), `detaillant`, `prix`, `devise`, `url`, `collecte`. Ne jamais modifier un relevé passé. Produit introuvable ou en rupture : ne rien ajouter et le noter dans le compte rendu.
-3. L'assembleur (`agent/prix.py`) calcule le $/W, le $/W à 208 V, l'écart à la médiane de la catégorie et la variation depuis le relevé précédent ; une baisse sous `seuil_alerte_pct` (-5 % par défaut) devient un signal « Prix » de force `fort`, donc une alerte en tête du compte rendu.
-4. Ajouter un produit : une entrée dans `suivi_prix › produits` (même catégorie = même type, puissance, tension et thermostat).
+## Sous-agent prix : ARRÊTÉ (21 déc. 2026)
+La collecte des prix Home Depot et Rona est arrêtée (décision de JAY). Leurs conditions d'utilisation interdisent l'extraction automatique et la reproduction des prix (Home Depot Canada : usage personnel et non commercial ; Rona : art. 2.1.9, 2.1.10 et 9.3). Ne pas appeler Alexandria `home-depot` ni Firecrawl sur ces sites, et ne rien ajouter à `prix.json`. `fiche-marche.json › suivi_prix › collecte_active` vaut `false`.
+
+Ce qui reste : `agent/prix.py` sait encore lire les anciens relevés pour l'app privée de JAY, mais le site clients les retire (`deploiement/construire_site_clients.py`). Pour suivre les prix dans l'app vendue, utiliser les indices publics revendables : IPC et IPPI de StatCan, PPI du BLS, et le $/kg du Radar (Comtrade).
+
+Ne relancer une collecte chez un détaillant qu'avec une entente écrite de sa part.
 
 ## Pistes inter-piliers (gabarits)
 Les règles vivent dans `fiche-marche.json › inter_piliers › regles` (types `substitution`, `attachement`, `portefeuille`). `agent/inter_piliers.py` (appelé par l'assembleur) en tire une piste par règle à chaque mise à jour, avec les indicateurs et les tendances de segments du moment comme preuves. Ne pas les recopier dans `pistes.json`. Ajouter une règle : `id`, `type`, `de`/`vers` (codes de segments) ou `orientation` (portefeuille), `titre`, `mecanisme`, `indicateurs` (ids), `segments` (ex. `COM.TPC`), `action`, `suivi`, `par_client` (ce qu'on chercherait avec des ventes), `code`, `horizon`, `priorite`.
