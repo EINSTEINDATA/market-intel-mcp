@@ -6,7 +6,8 @@ Usage : python3 -I deploiement/construire_site_clients.py [dossier_sortie]
 Garde-fous (le script s'arrête au lieu de construire si l'un échoue) :
   - aucun fichier privé : rien dont le nom contient « prive », aucun .xlsx, aucune donnée ERP ;
   - aucun relevé de prix de détaillants (Home Depot, Rona) : leurs conditions interdisent la reproduction des prix ;
-  - l'app ne doit charger articles-prive.json que s'il existe : on vérifie qu'il est absent du dossier final.
+  - l'app ne doit charger articles-prive.json que s'il existe : on vérifie qu'il est absent du dossier final ;
+  - aucun appel à Google Fonts : les polices sont copiées depuis _app/polices/.
 """
 import json, os, re, shutil, sys
 
@@ -29,6 +30,10 @@ def main():
         shutil.rmtree(SORTIE)
     os.makedirs(os.path.join(SORTIE, 'data'))
     shutil.copy(app, os.path.join(SORTIE, 'index.html'))
+    polices = os.path.join(BASE, '_app', 'polices')
+    if os.path.isdir(polices):
+        # Polices hébergées avec l'app : aucun appel à Google
+        shutil.copytree(polices, os.path.join(SORTIE, 'polices'))
     copies, ecartes = [], []
     for f in sorted(os.listdir(donnees)):
         src = os.path.join(donnees, f)
@@ -52,6 +57,8 @@ def main():
         for f in fichiers:
             if INTERDIT.search(f):
                 arreter('fichier privé dans la sortie : ' + os.path.join(racine, f))
+    if re.search(r'fonts\.(googleapis|gstatic)\.com', open(os.path.join(SORTIE, 'index.html'), encoding='utf-8').read()):
+        arreter('index.html appelle encore Google Fonts')
     json.dump({'fichiers': copies, 'ecartes': ecartes}, open(os.path.join(SORTIE, 'contenu.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
     print('Site clients prêt dans', SORTIE)
