@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Organismes dont les chiffres ne peuvent pas être revendus sans licence ou permission écrite (décisions de JAY, 21 déc. 2026). « motifs » : noms et sites à repérer, dans tous les marchés, y compris les sites de presse qui reprennent ces chiffres. Les chiffres repris sans nommer la source sont dans agent/non-revendables-prive.json, qui reste hors de GitHub. Lu par agent/version_client.py.",
+ "_lisez_moi": "Organismes dont les chiffres ne peuvent pas être revendus sans licence ou permission écrite (décisions de JAY, 21 déc. 2026). « motifs » : noms et sites à repérer, dans tous les marchés, y compris les sites de presse qui reprennent ces chiffres. Les chiffres repris sans nommer la source sont dans agent/non-revendables-prive.json, qui reste hors de GitHub. Lu par agent/version_client.py. Règle depuis le 21 déc. 2026 (« retire tout ce qui n'est pas légit ») : un chiffre reste seulement si sa source permet la revente (StatCan, Comtrade, BLS, Banque mondiale, etc.) ou s'il est annoncé par l'organisme ou l'entreprise qui l'a produit. Un fait d'actualité redit dans nos mots, avec le lien, reste permis ; les données, études et prévisions d'un éditeur ou d'une association, non.",
  "organismes": {
   "EFC": "Électro-Fédération Canada",
   "HRAI": "Heating, Refrigeration and Air Conditioning Institute of Canada",
@@ -7,7 +7,19 @@
   "NEMA": "National Electrical Manufacturers Association (indice de confiance EBCI)",
   "Mordor": "Mordor Intelligence",
   "WoodMac": "Wood Mackenzie",
-  "DCMI": "DC Market Insights"
+  "DCMI": "DC Market Insights",
+  "pv magazine": "pv magazine et ESS News (usage non commercial seulement)",
+  "Industrial Sage": "Industrial Sage (usage non commercial seulement)",
+  "CanREA": "Association canadienne de l'énergie renouvelable (aucune condition publiée : permission à demander)",
+  "Annex": "Annex Business Media : Pulp & Paper Canada, Wood Business, Electrical Business (pas vérifié)",
+  "FPAC": "Association des produits forestiers du Canada (pas vérifié)",
+  "Formabois": "Formabois (pas vérifié)",
+  "BNEF": "BloombergNEF",
+  "Fastmarkets": "Fastmarkets RISI (prix de la pâte)",
+  "TTO BMA": "TTO BMA",
+  "AIE": "Agence internationale de l'énergie (licence payante)",
+  "REC": "Régie de l'énergie du Canada, cer-rec.gc.ca (revente seulement avec permission écrite)",
+  "BC Stats": "Gouvernement de la Colombie-Britannique, rapports (pas vérifié)"
  },
  "motifs": [
   "\\bEFC\\b",
@@ -24,6 +36,30 @@
   "eenews\\.net",
   "E&E News",
   "dcmarketinsights",
-  "DC Market Insights"
+  "DC Market Insights",
+  "pv[- ]magazine",
+  "ess-news",
+  "industrial\\s?sage",
+  "\\bCanREA\\b",
+  "renewablesassociation",
+  "pulpandpapercanada",
+  "Pulp (&|and) Paper Canada",
+  "woodbusiness\\.ca",
+  "ebmag\\.com",
+  "\\bElectrical Business\\b",
+  "\\bFPAC\\b",
+  "fpac\\.ca",
+  "formabois",
+  "\\bBNEF\\b",
+  "bloombergnef",
+  "fastmarkets",
+  "\\bRISI\\b",
+  "\\bTTO BMA\\b",
+  "\\bAIE\\b",
+  "iea\\.org",
+  "cer-rec\\.gc\\.ca",
+  "Régie de l['’]énergie du Canada",
+  "www2\\.gov\\.bc\\.ca",
+  "\\bBC Stats\\b"
  ]
 }

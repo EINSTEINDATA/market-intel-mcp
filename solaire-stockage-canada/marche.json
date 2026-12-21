@@ -4,10 +4,10 @@
  "nom": "Solaire et stockage",
  "titre": "Solaire et stockage par batteries au Canada",
  "geo": "CA",
- "resume": "Le Canada compte environ 5,4 GW de solaire et près de 1 GW de stockage, qui a plus que doublé en 2025. Les grands parcs solaires ont peu progressé (57 MW ajoutés), mais le stockage en Ontario et le premier appel d'offres d'Hydro-Québec lancent un nouveau cycle, freiné par les tarifs et la hausse du prix des batteries.",
+ "resume": "Le Canada compte 5,7 GW de solaire (StatCan, 2025), en hausse de 8,3 % sur un an, dont 91 % en Ontario et en Alberta. Le solaire produit moins de 1 % de l'électricité du pays. Le premier appel d'offres d'Hydro-Québec et les contrats de stockage de l'Ontario lancent un nouveau cycle, alors que les importations de modules et de batteries ont reculé en 2025.",
  "confiance_titre": "",
  "confiance_note": "",
  "traductions": {
-  "Le Canada compte environ 5,4 GW de solaire et près de 1 GW de stockage, qui a plus que doublé en 2025. Les grands parcs solaires ont peu progressé (57 MW ajoutés), mais le stockage en Ontario et le premier appel d'offres d'Hydro-Québec lancent un nouveau cycle, freiné par les tarifs et la hausse du prix des batteries.": "Canada has about 5.4 GW of solar and nearly 1 GW of storage, which more than doubled in 2025. Large solar farms barely grew (57 MW added), but storage in Ontario and Hydro-Québec's first tender are launching a new cycle, held back by tariffs and rising battery prices."
+  "Le Canada compte 5,7 GW de solaire (StatCan, 2025), en hausse de 8,3 % sur un an, dont 91 % en Ontario et en Alberta. Le solaire produit moins de 1 % de l'électricité du pays. Le premier appel d'offres d'Hydro-Québec et les contrats de stockage de l'Ontario lancent un nouveau cycle, alors que les importations de modules et de batteries ont reculé en 2025.": "Canada has 5.7 GW of solar (StatCan, 2025), up 8.3% year over year, 91% of it in Ontario and Alberta. Solar generates less than 1% of the country's electricity. Hydro-Québec's first tender and Ontario's storage contracts are launching a new cycle, while imports of modules and batteries fell in 2025."
  }
 }

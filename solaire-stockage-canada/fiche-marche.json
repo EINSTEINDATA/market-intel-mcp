@@ -80,7 +80,7 @@
   "_lisez_moi": "Verdict par segment (déc. 2026) et ce qui le mesure. Séries : concepts de series.json.",
   "PAN": {
    "verdict": "En recul",
-   "pourquoi": "Importations de modules -38 % en 2025 ; peu de grands parcs et fin du programme fédéral résidentiel.",
+   "pourquoi": "Importations de modules -38 % en 2025 (ONU Comtrade), alors que le parc installé augmente de 8,3 % (StatCan).",
    "classes": {
     "scian": "334413",
     "naics": "334413",
@@ -108,7 +108,7 @@
   },
   "BAT": {
    "verdict": "Porteur, signal mitigé",
-   "pourquoi": "Installations en forte hausse (Ontario, appel d'offres d'Hydro-Québec) mais importations de lithium-ion en recul après 2024.",
+   "pourquoi": "Contrats de stockage en Ontario (640 MW attribués en 2026), mais importations de lithium-ion en recul après 2024.",
    "classes": {
     "scian": "335910",
     "naics": "335910",

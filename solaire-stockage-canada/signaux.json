@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-12-11",
-  "type": "Prévision",
-  "signal": "L'AESO prévoit que le gaz couvrira l'essentiel de la hausse de la demande des centres de données en Alberta ; le solaire et le stockage atteindraient chacun environ 3 GW en 2050 (scénario de référence)",
-  "impact": "Croissance plus lente du solaire et du stockage en Alberta que dans l'Est ; marché de l'Ouest à surveiller",
-  "code": "ENR.SOL.SPU",
-  "geo": "CA-AB",
-  "force": "normal",
-  "source": "https://pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050/",
-  "marche": "SOL",
-  "ajoute_le": "2026-12-14"
- },
- {
-  "date": "2026-12-11",
   "type": "Projet",
   "signal": "Neoen Canada propose une batterie de 344 conteneurs près de Port Elgin (comté de Bruce), à 50/50 avec la Nation ojibway de Saugeen ; forte opposition locale, décision de zonage attendue en février 2027",
   "impact": "L'acceptabilité locale devient un risque de calendrier pour les projets de stockage ontariens (mise en service visée fin 2028 ou début 2029)",
@@ -22,18 +10,6 @@
   "source": "https://www.ctvnews.ca/london/article/clock-ticks-down-for-decision-on-bruce-countys-first-large-scale-battery-energy-storage-project/",
   "marche": "SOL",
   "ajoute_le": "2026-12-14"
- },
- {
-  "date": "2026-12-10",
-  "type": "Prix",
-  "signal": "BNEF : le coût des systèmes de stockage ne baisse que de 9 % en 2026, et les blocs-batteries nord-américains augmentent de 16 % à cause des tarifs douaniers",
-  "impact": "Les projets solaire + stockage et les soumissions aux appels d'offres coûtent plus cher",
-  "code": "ENR.SOL.SPU.BAT",
-  "geo": "CA",
-  "force": "normal",
-  "source": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
-  "marche": "SOL",
-  "ajoute_le": "2026-12-12"
  },
  {
   "date": "2026-12-09",
@@ -72,26 +48,14 @@
   "ajoute_le": "2026-12-14"
  },
  {
-  "date": "2026-08-28",
+  "date": "2026-03-24",
   "type": "Politique",
-  "signal": "Tarifs américains de 50 % ; Ottawa réitère l'objectif de doubler le réseau avec de l'énergie propre",
-  "impact": "Pousse les plans nationaux de renouvelables et de transmission, mais rend les prévisions plus incertaines",
-  "code": "ENR.SOL",
-  "geo": "CA",
-  "force": "fort",
-  "source": "https://pv-magazine-usa.com/2026/08/28/canadas-solar-sector-sees-growing-momentum-across-differing-provincial-markets/",
-  "marche": "SOL",
-  "ajoute_le": "2026-12-12"
- },
- {
-  "date": "2026-08-28",
-  "type": "Politique",
-  "signal": "La Colombie-Britannique remplace la mesure nette par un tarif fixe de 0,10 $/kWh ; le Québec offre 1 000 $/kW",
-  "impact": "Le résidentiel se fragmente selon la province ; les systèmes couplés au stockage sont favorisés",
+  "signal": "Colombie-Britannique : la BCUC remplace la mesure nette de BC Hydro par un tarif fixe de 0,10 $/kWh pour les surplus, à partir du 1er juillet 2026",
+  "impact": "Les nouveaux clients gagnent à consommer leur propre production ; les anciens ont 10 ans pour passer au nouveau tarif",
   "code": "ENR.SOL.RES",
-  "geo": "CA",
+  "geo": "CA-BC",
   "force": "normal",
-  "source": "https://pv-magazine-usa.com/2026/08/28/canadas-solar-sector-sees-growing-momentum-across-differing-provincial-markets/",
+  "source": "https://www.globenewswire.com/news-release/2026/03/24/3261699/0/en/bcuc-approves-changes-to-bc-hydro-s-net-metering-program.html",
   "marche": "SOL",
   "ajoute_le": "2026-12-12"
  },
@@ -144,14 +108,14 @@
   "ajoute_le": "2026-12-12"
  },
  {
-  "date": "2026-03-25",
+  "date": "2026-08-14",
   "type": "Fusion-acquisition",
-  "signal": "Brookfield et La Caisse vont racheter Boralex pour environ 9 G$ CA",
-  "impact": "Le plus grand développeur de stockage canadien passe sous contrôle privé",
+  "signal": "Brookfield et La Caisse concluent le rachat de Boralex (37,25 $ par action)",
+  "impact": "Un grand développeur canadien d'éolien, de solaire et de stockage passe sous contrôle privé",
   "code": "ENR.SOL.SPU.BAT",
   "geo": "CA-QC",
   "force": "fort",
-  "source": "https://www.ess-news.com/2026/03/25/brookfield-la-caisse-acquiring-canadas-biggest-bess-developer-in-6-5-billion-deal/",
+  "source": "https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex",
   "marche": "SOL",
   "ajoute_le": "2026-12-12"
  },

@@ -84,11 +84,11 @@
   "ajoute_le": "2026-12-15"
  },
  {
-  "date": "2025-06-11",
+  "date": "2025-06-04",
   "type": "Réseau",
   "signal": "Alberta : l'AESO plafonne les nouveaux grands branchements à 1 200 MW d'ici 2028, face à 29 projets et plus de 16 GW de demandes",
   "impact": "Les projets restants doivent apporter leur production : groupes électrogènes et turbines au premier plan",
-  "source": "https://www.ebmag.com/aeso-establishes-interim-power-limit-to-address-surge-in-data-centre-connection-requests/",
+  "source": "https://www.globenewswire.com/news-release/2025/06/04/3093915/0/en/aeso-announces-interim-approach-to-large-load-connections.html",
   "code": "ENR.CDD.IAC.GEN",
   "geo": "CA-AB",
   "force": "fort",
@@ -130,18 +130,6 @@
   "source": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits.html",
   "marche": "CVC",
   "ajoute_le": "2026-12-14"
- },
- {
-  "date": "2026-08-12",
-  "type": "Marché",
-  "signal": "La Régie de l'énergie du Canada : le parc de thermopompes a presque sextuplé depuis 2000 (1,34 M d'unités en 2023) ; le Québec compte pour 36 % des ajouts",
-  "impact": "Le Québec reste le premier marché des thermopompes, devant la C.-B. et l'Ontario",
-  "code": "ENR.CVC.RES.MSP",
-  "geo": "CA",
-  "force": "normal",
-  "source": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-heat-pump-market-has-grown-nearly-sixfold-since-2000.html",
-  "marche": "CVC",
-  "ajoute_le": "2026-12-13"
  },
  {
   "date": "2026-07-31",
@@ -330,19 +318,19 @@
   "impact": "Domtar sort du marché de la BCTMP et se recentre, tandis que l'usine passe à un acheteur canadien qui promet de maintenir l'exploitation et l'effectif.",
   "geo": "CA-SK",
   "force": "fort",
-  "source": "https://www.woodbusiness.ca/bmi-agrees-to-acquire-meadow-lake-pulp-mill-from-domtar/",
+  "source": "https://www.newswire.ca/news-releases/bmi-group-signs-agreement-to-acquire-meadow-lake-pulp-mill-832689712.html",
   "marche": "PAP",
   "ajoute_le": "2026-12-12",
   "code": "FOR.PAP.NBK"
  },
  {
-  "date": "2026-11-26",
+  "date": "2026-12-03",
   "type": "Investissement",
-  "signal": "TPI a présenté son plan de redémarrage de l'usine de pâte de Témiscaming (Québec), après la fermeture de l'usine RYAM.",
+  "signal": "Témiscaming (Québec) : TPI précise son plan pour relancer le complexe de RYAM, à l'arrêt depuis le 3 octobre. Aucune transaction ni date de redémarrage.",
   "impact": "Un redémarrage éventuel redonnerait de la capacité de pâte au Québec, mais le plan reste à concrétiser.",
   "geo": "CA-QC",
   "force": "fort",
-  "source": "https://www.pulpandpapercanada.com/tpi-shares-plan-to-restart-temiscaming-pulp-mill/",
+  "source": "https://www.lemaitrepapetier.ca/nouvelles/de-l-industrie/temiscaming-tpi-precise-son-plan-de-relance.html",
   "marche": "PAP",
   "ajoute_le": "2026-12-12",
   "code": "FOR.PAP"
@@ -390,7 +378,7 @@
   "impact": "Retire environ 300 000 t de NBSK du marché, au moment où la surcapacité mondiale pèse sur les prix.",
   "geo": "CA-BC",
   "force": "fort",
-  "source": "https://www.pulpandpapercanada.com/canfor-announces-northwood-pulp-mill-closure-cofi-and-forestry-minister-respond/",
+  "source": "https://www.canfor.com/newsroom/2026-07-14/canfor-announces-closure-of-northwood-pulp-mill",
   "marche": "PAP",
   "ajoute_le": "2026-12-12",
   "code": "FOR.PAP.NBK"
@@ -408,30 +396,6 @@
   "code": "FOR.PAP.NBK"
  },
  {
-  "date": "2026-01-23",
-  "type": "Prix",
-  "signal": "Fastmarkets prévoit que la baisse de production canadienne de bois d'oeuvre (environ 1 milliard de pmp) raréfiera les copeaux résiduels, un indicateur de hausses de prix du NBSK.",
-  "impact": "Le coût et la disponibilité de la fibre restent le principal risque pour les producteurs de pâte canadiens en 2026.",
-  "geo": "CA",
-  "force": "normal",
-  "source": "https://www.fastmarkets.com/insights/critical-pulp-industry-insights-2026-outlook-and-supply-trends/",
-  "marche": "PAP",
-  "ajoute_le": "2026-12-12",
-  "code": "FOR.PAP"
- },
- {
-  "date": "2026-12-11",
-  "type": "Prévision",
-  "signal": "L'AESO prévoit que le gaz couvrira l'essentiel de la hausse de la demande des centres de données en Alberta ; le solaire et le stockage atteindraient chacun environ 3 GW en 2050 (scénario de référence)",
-  "impact": "Croissance plus lente du solaire et du stockage en Alberta que dans l'Est ; marché de l'Ouest à surveiller",
-  "code": "ENR.SOL.SPU",
-  "geo": "CA-AB",
-  "force": "normal",
-  "source": "https://pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050/",
-  "marche": "SOL",
-  "ajoute_le": "2026-12-14"
- },
- {
   "date": "2026-12-11",
   "type": "Projet",
   "signal": "Neoen Canada propose une batterie de 344 conteneurs près de Port Elgin (comté de Bruce), à 50/50 avec la Nation ojibway de Saugeen ; forte opposition locale, décision de zonage attendue en février 2027",
@@ -442,18 +406,6 @@
   "source": "https://www.ctvnews.ca/london/article/clock-ticks-down-for-decision-on-bruce-countys-first-large-scale-battery-energy-storage-project/",
   "marche": "SOL",
   "ajoute_le": "2026-12-14"
- },
- {
-  "date": "2026-12-10",
-  "type": "Prix",
-  "signal": "BNEF : le coût des systèmes de stockage ne baisse que de 9 % en 2026, et les blocs-batteries nord-américains augmentent de 16 % à cause des tarifs douaniers",
-  "impact": "Les projets solaire + stockage et les soumissions aux appels d'offres coûtent plus cher",
-  "code": "ENR.SOL.SPU.BAT",
-  "geo": "CA",
-  "force": "normal",
-  "source": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
-  "marche": "SOL",
-  "ajoute_le": "2026-12-12"
  },
  {
   "date": "2026-12-09",
@@ -492,26 +444,14 @@
   "ajoute_le": "2026-12-14"
  },
  {
-  "date": "2026-08-28",
+  "date": "2026-03-24",
   "type": "Politique",
-  "signal": "Tarifs américains de 50 % ; Ottawa réitère l'objectif de doubler le réseau avec de l'énergie propre",
-  "impact": "Pousse les plans nationaux de renouvelables et de transmission, mais rend les prévisions plus incertaines",
-  "code": "ENR.SOL",
-  "geo": "CA",
-  "force": "fort",
-  "source": "https://pv-magazine-usa.com/2026/08/28/canadas-solar-sector-sees-growing-momentum-across-differing-provincial-markets/",
-  "marche": "SOL",
-  "ajoute_le": "2026-12-12"
- },
- {
-  "date": "2026-08-28",
-  "type": "Politique",
-  "signal": "La Colombie-Britannique remplace la mesure nette par un tarif fixe de 0,10 $/kWh ; le Québec offre 1 000 $/kW",
-  "impact": "Le résidentiel se fragmente selon la province ; les systèmes couplés au stockage sont favorisés",
+  "signal": "Colombie-Britannique : la BCUC remplace la mesure nette de BC Hydro par un tarif fixe de 0,10 $/kWh pour les surplus, à partir du 1er juillet 2026",
+  "impact": "Les nouveaux clients gagnent à consommer leur propre production ; les anciens ont 10 ans pour passer au nouveau tarif",
   "code": "ENR.SOL.RES",
-  "geo": "CA",
+  "geo": "CA-BC",
   "force": "normal",
-  "source": "https://pv-magazine-usa.com/2026/08/28/canadas-solar-sector-sees-growing-momentum-across-differing-provincial-markets/",
+  "source": "https://www.globenewswire.com/news-release/2026/03/24/3261699/0/en/bcuc-approves-changes-to-bc-hydro-s-net-metering-program.html",
   "marche": "SOL",
   "ajoute_le": "2026-12-12"
  },
@@ -564,14 +504,14 @@
   "ajoute_le": "2026-12-12"
  },
  {
-  "date": "2026-03-25",
+  "date": "2026-08-14",
   "type": "Fusion-acquisition",
-  "signal": "Brookfield et La Caisse vont racheter Boralex pour environ 9 G$ CA",
-  "impact": "Le plus grand développeur de stockage canadien passe sous contrôle privé",
+  "signal": "Brookfield et La Caisse concluent le rachat de Boralex (37,25 $ par action)",
+  "impact": "Un grand développeur canadien d'éolien, de solaire et de stockage passe sous contrôle privé",
   "code": "ENR.SOL.SPU.BAT",
   "geo": "CA-QC",
   "force": "fort",
-  "source": "https://www.ess-news.com/2026/03/25/brookfield-la-caisse-acquiring-canadas-biggest-bess-developer-in-6-5-billion-deal/",
+  "source": "https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex",
   "marche": "SOL",
   "ajoute_le": "2026-12-12"
  },

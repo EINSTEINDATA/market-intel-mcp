@@ -40,9 +40,11 @@ class TestSiteClients(unittest.TestCase):
         self.assertEqual(ligne_client({'a': 'HRAI', 'b': 1, 'client': {'a': 'StatCan', 'b': None}}), {'a': 'StatCan'})
         self.assertIsNone(ligne_client({'a': 'x', 'b': 'HRAI', 'client': {'a': 'StatCan'}}))
         self.assertTrue(cite('voir electrofed.com'))
-        for t in ('IBISWorld 2026', 'Indice NEMA en baisse', 'Mordor ; Maple Markets', 'Wood Mackenzie, avril 2026', 'https://www.dcmarketinsights.com/x'):
+        for t in ('IBISWorld 2026', 'Indice NEMA en baisse', 'Mordor ; Maple Markets', 'Wood Mackenzie, avril 2026', 'https://www.dcmarketinsights.com/x',
+                  'https://pv-magazine-usa.com/x', 'Industrial Sage 2026', 'prévision CanREA', 'https://www.cer-rec.gc.ca/x', 'selon BNEF', 'https://www.fastmarkets.com/x', 'campus IA (AIE)'):
             self.assertTrue(cite(t), t)
-        self.assertFalse(cite('prise NEMA 5-15'))  # norme de prise, pas un chiffre
+        for t in ('prise NEMA 5-15', "Régie de l'énergie : +3,0 %", 'https://www.regie-energie.qc.ca/x', 'https://www150.statcan.gc.ca/x'):
+            self.assertFalse(cite(t), t)
 
     def test_segments_de_fiche(self):
         import version_publique as vp

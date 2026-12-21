@@ -46,7 +46,7 @@
   "duree_min": 4,
   "section": "segments",
   "marche": "DME",
-  "contenu": "Transformateurs et appareillage sont les plus porteurs : la demande des centres de données et du réseau dépasse la capacité des usines (importations de transformateurs +7,2 % en 2025, appareillage moyenne tension à 52-80 semaines de délai). L'alimentation sans coupure et les câbles moyenne tension suivent le même moteur. L'éclairage est mature : la croissance restante est dans les contrôles et la rénovation.",
+  "contenu": "Transformateurs et appareillage sont les plus porteurs : la demande des centres de données et du réseau grandit plus vite que la production locale (importations de transformateurs +7,2 % et de tableaux de commande +2,4 % en 2025). L'alimentation sans coupure et les câbles moyenne tension suivent le même moteur. L'éclairage est mature : la croissance restante est dans les contrôles et la rénovation.",
   "a_retenir": "Dans un segment en pénurie, on gagne le projet avec la disponibilité, pas avec le prix."
  },
  {
@@ -194,7 +194,7 @@
  {
   "type": "terme",
   "terme": "Appareillage (switchgear)",
-  "definition": "Ensemble de disjoncteurs, sectionneurs et tableaux qui protègent et répartissent l'électricité ; en moyenne tension (5 à 38 kV), délais de plus d'un an en 2026.",
+  "definition": "Ensemble de disjoncteurs, sectionneurs et tableaux qui protègent et répartissent l'électricité ; moyenne tension = 5 à 38 kV.",
   "marche": "DME"
  },
  {

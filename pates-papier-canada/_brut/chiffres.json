@@ -21,26 +21,6 @@
    "source": "https://www.ised-isde.canada.ca/app/ixb/cis/manufacturing-fabrication/32211?lang=fre"
   },
   {
-   "id": "ventes_pate_papier_cb_2025",
-   "indicateur": "Ventes manufacturières pâtes et papiers, Colombie-Britannique (hors papier transformé)",
-   "valeur": 3.2,
-   "unite": "G$ CA",
-   "variation": -15,
-   "comparaison": "vs 3,8 G$ en 2024 (province seulement)",
-   "periode": "2025",
-   "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf"
-  },
-  {
-   "id": "nbsk_chine_net",
-   "indicateur": "Prix NBSK net en Chine (moyenne trimestrielle, selon Mercer)",
-   "valeur": 645,
-   "unite": "$ US/t",
-   "variation": -6.5,
-   "comparaison": "vs 690 $ US/t au T3 2025 ; moyenne 9 mois 663 vs 739",
-   "periode": "T3 2026",
-   "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html"
-  },
-  {
    "id": "nbsk_realisation_mercer",
    "indicateur": "Prix moyen réalisé NBSK de Mercer",
    "valeur": 671,
@@ -49,56 +29,6 @@
    "comparaison": "vs 728 $ US/t au T3 2025",
    "periode": "T3 2026",
    "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html"
-  },
-  {
-   "id": "exports_pate_canada",
-   "indicateur": "Valeur des exportations canadiennes de pâte (CB + reste du Canada, somme du tableau 13)",
-   "valeur": 6.8,
-   "unite": "G$ CA",
-   "variation": -9.3,
-   "comparaison": "vs 7,5 G$ en 2024 (calcul : 2,9+3,9 vs 3,3+4,2) ; baisse attribuée à la demande plus faible en Chine",
-   "periode": "2025",
-   "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf"
-  },
-  {
-   "id": "exports_pate_papier_cb",
-   "indicateur": "Exportations de pâte et papier de la Colombie-Britannique",
-   "valeur": 3.6,
-   "unite": "G$ CA",
-   "variation": -10,
-   "comparaison": "vs 4,0 G$ en 2024 (dont pâte 2,9 G$ = 43 % des exportations canadiennes de pâte)",
-   "periode": "2025",
-   "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf"
-  },
-  {
-   "id": "emploi_secteur_forestier",
-   "indicateur": "Emplois directs du secteur des produits forestiers (bois, pâte et papier confondus)",
-   "valeur": 194040,
-   "unite": "emplois",
-   "variation": null,
-   "comparaison": "Emploi spécifique pâtes et papiers national : Non vérifié",
-   "periode": "décembre 2024",
-   "source": "https://www.fpac.ca/posts/fpac-launches-new-economic-impact-dashboard-showcasing-real-time-value-of-canadas-forest-products-sector"
-  },
-  {
-   "id": "etablissements_322_quebec",
-   "indicateur": "Établissements du secteur fabrication de papier (SCIAN 322) au Québec",
-   "valeur": 178,
-   "unite": "établissements",
-   "variation": null,
-   "comparaison": "Le Québec compte 46,88 % des usines SCIAN 3221 canadiennes",
-   "periode": "décembre 2024",
-   "source": "https://formabois.ca/app/uploads/2026/01/26197-Diagnostic-sous-sectoriel-PP-rapport-final.pdf"
-  },
-  {
-   "id": "capacite_pate_resineux_fermee",
-   "indicateur": "Capacité canadienne de pâte de résineux fermée depuis 2022",
-   "valeur": 4.7,
-   "unite": "Mt",
-   "variation": null,
-   "comparaison": "Plus de fermetures à venir dans l'hémisphère nord (selon TTO BMA)",
-   "periode": "2022-2026",
-   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/"
   },
   {
    "id": "fermeture_canfor_northwood",
@@ -121,30 +51,5 @@
    "source": "https://www.cbc.ca/news/canada/british-columbia/domtar-pulp-mill-closure-crofton-9.7000784"
   }
  ],
- "segments": [
-  {
-   "segment": "Emballage et carton",
-   "tendance": "En hausse",
-   "detail": "Le commerce électronique continue de soutenir le carton d'emballage (conteneurboard), mais la croissance ralentit par rapport aux années récentes.",
-   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/"
-  },
-  {
-   "segment": "Papiers tissu",
-   "tendance": "En hausse",
-   "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne.",
-   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/"
-  },
-  {
-   "segment": "Impression et papier journal",
-   "tendance": "En baisse",
-   "detail": "Le Canada reste premier producteur de papier journal mais la production tend vers zéro; le papier graphique recule depuis les années 2000.",
-   "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/"
-  },
-  {
-   "segment": "Export de pâte vers la Chine",
-   "tendance": "En baisse",
-   "detail": "Valeur des exportations de pâte de la C.-B. en baisse de 10 % en 2025 en raison d'une demande plus faible en Chine; prix NBSK net Chine à 645 $ US/t au T3 2026 (-6,5 % sur un an).",
-   "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf"
-  }
- ]
+ "segments": []
 }

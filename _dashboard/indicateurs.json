@@ -216,62 +216,6 @@
   }
  },
  {
-  "id": "parc_tp",
-  "indicateur": "Parc de thermopompes au Canada",
-  "valeur": 1335000,
-  "unite": "unités",
-  "variation": null,
-  "comparaison": "238 000 en 2000",
-  "periode": "2023",
-  "source": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-heat-pump-market-has-grown-nearly-sixfold-since-2000.html",
-  "code": "ENR.CVC.RES",
-  "geo": "CA",
-  "marche": "CVC",
-  "carte": null,
-  "nature": "estimation",
-  "qualite": {
-   "score": 52,
-   "niveau": "faible",
-   "raisons": [
-    "source officielle (agence statistique, gouvernement ou régulateur)",
-    "donnée ancienne (3 ans)",
-    "un seul relevé, pas encore de tendance",
-    "estimation (modèle ou compilation)"
-   ]
-  },
-  "fourchette": {
-   "bas": 934500.0,
-   "haut": 1735500.0,
-   "niveau": 80,
-   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
-  }
- },
- {
-  "id": "tp_subventionnees",
-  "indicateur": "Thermopompes installées avec aide fédérale depuis 2020",
-  "valeur": 286778,
-  "unite": "unités",
-  "variation": null,
-  "comparaison": "",
-  "periode": "Mars 2026",
-  "source": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/heat-pumps-uptake-glance-0.html",
-  "code": "ENR.CVC.RES",
-  "geo": "CA",
-  "marche": "CVC",
-  "carte": null,
-  "nature": "mesure",
-  "qualite": {
-   "score": 73,
-   "niveau": "moyenne",
-   "raisons": [
-    "source officielle (agence statistique, gouvernement ou régulateur)",
-    "donnée de moins de 12 mois",
-    "un seul relevé, pas encore de tendance",
-    "valeur mesurée"
-   ]
-  }
- },
- {
   "id": "import_radiateurs",
   "indicateur": "Importations de radiateurs électriques (SH 851629)",
   "valeur": 153.6,
@@ -477,102 +421,6 @@
   }
  },
  {
-  "id": "nbsk_chine_net",
-  "indicateur": "Prix net de la pâte NBSK en Chine",
-  "valeur": 645,
-  "unite": "$ US/t",
-  "variation": -6.5,
-  "comparaison": "vs 690 $ US/t au T3 2025 ; moyenne 9 mois 663 vs 739",
-  "periode": "T3 2026",
-  "source": "https://www.globenewswire.com/news-release/2026/11/05/3397162/10647/en/mercer-international-inc-reports-third-quarter-2026-results.html",
-  "carte": 2,
-  "libelle": "Pâte NBSK en Chine · T3 2026",
-  "unite_aff": "$ US/t",
-  "fmt": ",d",
-  "unite_var": " % sur un an",
-  "note": "moyenne sur 9 mois : 663 $ contre 739 $ (selon Mercer)",
-  "code": "FOR.PAP.EXP.NBK",
-  "marche": "PAP",
-  "geo": "CA",
-  "nature": "mesure",
-  "qualite": {
-   "score": 67,
-   "niveau": "moyenne",
-   "raisons": [
-    "rapport d'entreprise ou firme d'analyse (méthode non publique)",
-    "donnée récente (3 mois ou moins)",
-    "un seul relevé, pas encore de tendance",
-    "valeur mesurée"
-   ]
-  }
- },
- {
-  "id": "exports_pate_canada",
-  "indicateur": "Exportations canadiennes de pâte",
-  "valeur": 6.8,
-  "unite": "G$ CA",
-  "variation": -9.3,
-  "comparaison": "vs 7,5 G$ en 2024 (calcul : 2,9+3,9 vs 3,3+4,2) ; baisse attribuée à la demande plus faible en Chine",
-  "periode": "2025",
-  "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
-  "carte": 3,
-  "libelle": "Exportations de pâte · 2025",
-  "unite_aff": "G$",
-  "fmt": ",.1f",
-  "unite_var": " % sur un an",
-  "note": "calcul à partir du rapport BC Stats ; demande chinoise plus faible",
-  "code": "FOR.PAP.EXP",
-  "marche": "PAP",
-  "geo": "CA",
-  "nature": "mesure",
-  "qualite": {
-   "score": 73,
-   "niveau": "moyenne",
-   "raisons": [
-    "source officielle (agence statistique, gouvernement ou régulateur)",
-    "donnée de moins de 12 mois",
-    "un seul relevé, pas encore de tendance",
-    "valeur mesurée"
-   ]
-  }
- },
- {
-  "id": "capacite_pate_resineux_fermee",
-  "indicateur": "Capacité de pâte de résineux fermée au Canada depuis 2022",
-  "valeur": 4.7,
-  "unite": "Mt",
-  "variation": null,
-  "comparaison": "Plus de fermetures à venir dans l'hémisphère nord (selon TTO BMA)",
-  "periode": "2022 à mai 2026",
-  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
-  "carte": 4,
-  "libelle": "Capacité de pâte fermée · depuis 2022",
-  "unite_aff": "Mt",
-  "fmt": ",.1f",
-  "unite_var": "",
-  "note": "chiffre de TTO BMA présenté en mai 2026, donc avant la fermeture de Northwood (300 000 t, juil. 2026) ; Howe Sound, arrêtée en août, a vu son redémarrage annoncé le 1er oct. 2026 ; périmètre exact (Canada seul ou plus large) à confirmer dans l'article",
-  "code": "FOR.PAP.NBK",
-  "marche": "PAP",
-  "geo": "CA",
-  "nature": "estimation",
-  "qualite": {
-   "score": 44,
-   "niveau": "faible",
-   "raisons": [
-    "presse spécialisée ou site secondaire",
-    "donnée de moins de 12 mois",
-    "2 relevés distincts dans l’historique",
-    "estimation (modèle ou compilation)"
-   ]
-  },
-  "fourchette": {
-   "bas": 3.3,
-   "haut": 6.1,
-   "niveau": 80,
-   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
-  }
- },
- {
   "id": "nbsk_realisation_mercer",
   "indicateur": "Prix de vente moyen NBSK de Mercer",
   "valeur": 671,
@@ -585,6 +433,12 @@
   "marche": "PAP",
   "geo": "CA",
   "nature": "mesure",
+  "carte": 2,
+  "libelle": "Prix de vente NBSK de Mercer · T3 2026",
+  "unite_aff": "$ US/t",
+  "fmt": ",d",
+  "unite_var": " % sur un an",
+  "note": "prix moyen obtenu par Mercer, selon ses résultats : 671 $ contre 728 $",
   "qualite": {
    "score": 67,
    "niveau": "moyenne",
@@ -594,60 +448,6 @@
     "un seul relevé, pas encore de tendance",
     "valeur mesurée"
    ]
-  }
- },
- {
-  "id": "etablissements_322_quebec",
-  "indicateur": "Établissements SCIAN 322 au Québec",
-  "valeur": 178,
-  "unite": "établissements",
-  "variation": null,
-  "comparaison": "Le Québec compte 46,88 % des usines SCIAN 3221 canadiennes",
-  "periode": "déc. 2024",
-  "source": "https://formabois.ca/app/uploads/2026/01/26197-Diagnostic-sous-sectoriel-PP-rapport-final.pdf",
-  "geo": "CA-QC",
-  "code": "FOR.PAP",
-  "marche": "PAP",
-  "nature": "mesure",
-  "qualite": {
-   "score": 55,
-   "niveau": "moyenne",
-   "raisons": [
-    "association ou comité sectoriel (données de l'industrie)",
-    "donnée de moins de 24 mois",
-    "un seul relevé, pas encore de tendance",
-    "valeur mesurée"
-   ]
-  }
- },
- {
-  "id": "emploi_secteur_forestier",
-  "indicateur": "Emplois directs du secteur forestier canadien",
-  "valeur": 194040,
-  "unite": "emplois",
-  "variation": null,
-  "comparaison": "Emploi spécifique pâtes et papiers national : Non vérifié",
-  "periode": "déc. 2024",
-  "source": "https://www.fpac.ca/posts/fpac-launches-new-economic-impact-dashboard-showcasing-real-time-value-of-canadas-forest-products-sector",
-  "code": "FOR",
-  "marche": "PAP",
-  "geo": "CA",
-  "nature": "estimation",
-  "qualite": {
-   "score": 49,
-   "niveau": "faible",
-   "raisons": [
-    "association ou comité sectoriel (données de l'industrie)",
-    "donnée de moins de 24 mois",
-    "un seul relevé, pas encore de tendance",
-    "estimation (modèle ou compilation)"
-   ]
-  },
-  "fourchette": {
-   "bas": 135828.0,
-   "haut": 252252.0,
-   "niveau": 80,
-   "methode": "Règle du noyau : ±30 % selon la qualité (faible). Indicative, pas statistique."
   }
  },
  {
@@ -663,6 +463,12 @@
   "geo": "CA",
   "code": "FOR.PAP.TRA",
   "nature": "mesure",
+  "carte": 4,
+  "libelle": "Ventes de la transformation · 12 mois",
+  "unite_aff": "G$",
+  "fmt": ",.1f",
+  "unite_var": " % sur un an (oct.)",
+  "note": "boîtes, contenants, tubes (StatCan, SCIAN 3222)",
   "qualite": {
    "score": 90,
    "niveau": "élevée",
@@ -675,181 +481,274 @@
   }
  },
  {
-  "id": "solaire_cumule_mw",
-  "indicateur": "Capacité solaire cumulée installée au Canada",
-  "valeur": 5400,
+  "id": "exportations_pate_kraft_ind",
+  "indicateur": "Exportations canadiennes de pâte kraft (SH 4703)",
+  "valeur": 3.6,
+  "unite": "G$ US",
+  "variation": -6.2,
+  "comparaison": "vs 2024",
+  "periode": "2025",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=124&Partners=0",
+  "libelle": "Exportations de pâte kraft · 2025",
+  "unite_aff": "G$ US",
+  "fmt": ",.1f",
+  "unite_var": " % sur un an",
+  "note": "vs 2024 · la Chine en achète 44 % (ONU Comtrade)",
+  "nature": "mesure",
+  "carte": 3,
+  "code": "FOR.PAP.EXP",
+  "geo": "CA",
+  "marche": "PAP",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "id": "puissance_solaire_statcan",
+  "indicateur": "Puissance solaire installée au Canada",
+  "valeur": 5729,
   "unite": "MW",
-  "variation": null,
-  "comparaison": "plus de 5 GW selon CanREA, environ 5,4 GW selon pv magazine",
-  "periode": "fin 2025",
-  "source": "https://pv-magazine-usa.com/2026/02/10/canada-adds-only-57-mw-of-utility-scale-solar-in-2025/",
-  "carte": 1,
-  "libelle": "Solaire installé · fin 2025",
+  "variation": 8.3,
+  "comparaison": "vs 2024 (5 288 MW)",
+  "periode": "2025",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510002201",
+  "libelle": "Solaire installé · 2025",
   "unite_aff": "MW",
   "fmt": ",d",
-  "unite_var": "",
-  "note": "environ 5,4 GW au total, dont seulement 57 MW de grands parcs ajoutés en 2025",
-  "marche": "SOL",
+  "unite_var": " % sur un an",
+  "note": "StatCan ; comprend les petits systèmes de moins de 100 kW depuis 2024",
+  "nature": "mesure",
+  "carte": 1,
   "code": "ENR.SOL",
   "geo": "CA",
+  "marche": "SOL",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "id": "production_solaire_12m",
+  "indicateur": "Production d'électricité solaire, 12 derniers mois",
+  "valeur": 5.9,
+  "unite": "TWh",
+  "variation": -0.1,
+  "comparaison": "vs les 12 mois précédents",
+  "periode": "oct. 2025 à sept. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510001501",
+  "libelle": "Production solaire · 12 mois",
+  "unite_aff": "TWh",
+  "fmt": ",.1f",
+  "unite_var": " % sur un an",
+  "note": "0,9 % de toute l'électricité produite au pays (StatCan)",
   "nature": "mesure",
+  "carte": 2,
+  "code": "ENR.SOL",
+  "geo": "CA",
+  "marche": "SOL",
+  "qualite": {
+   "score": 85,
+   "niveau": "élevée",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée récente (3 mois ou moins)",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "id": "importations_modules_ind",
+  "indicateur": "Importations canadiennes de modules photovoltaïques (SH 854143)",
+  "valeur": 89,
+  "unite": "M$ US",
+  "variation": -37.7,
+  "comparaison": "vs 2024",
+  "periode": "2025",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=854143&Reporters=124&Partners=0",
+  "libelle": "Importations de modules · 2025",
+  "unite_aff": "M$ US",
+  "fmt": ",d",
+  "unite_var": " %",
+  "note": "vs 2024 · 385 M$ US en 2023 (ONU Comtrade)",
+  "nature": "mesure",
+  "carte": 3,
+  "code": "ENR.SOL",
+  "geo": "CA",
+  "marche": "SOL",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "id": "importations_batteries_ind",
+  "indicateur": "Importations canadiennes de batteries lithium-ion (SH 850760)",
+  "valeur": 1.5,
+  "unite": "G$ US",
+  "variation": -31.0,
+  "comparaison": "vs 2024",
+  "periode": "2025",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850760&Reporters=124&Partners=0",
+  "libelle": "Importations de batteries lithium-ion · 2025",
+  "unite_aff": "G$ US",
+  "fmt": ",.1f",
+  "unite_var": " %",
+  "note": "vs 2024 · comprend les batteries de véhicules (ONU Comtrade)",
+  "nature": "mesure",
+  "carte": 4,
+  "code": "ENR.SOL",
+  "geo": "CA",
+  "marche": "SOL",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "geo": "CA-ON",
+  "id": "puissance_solaire_on",
+  "indicateur": "Puissance solaire installée en Ontario",
+  "valeur": 2886,
+  "unite": "MW",
+  "variation": 1.0,
+  "comparaison": "2 857 MW en 2024",
+  "periode": "2025",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510002201",
+  "nature": "mesure",
+  "carte": null,
+  "code": "ENR.SOL",
+  "marche": "SOL",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "geo": "CA-AB",
+  "id": "puissance_solaire_ab",
+  "indicateur": "Puissance solaire installée en Alberta",
+  "valeur": 2348,
+  "unite": "MW",
+  "variation": 15.1,
+  "comparaison": "2 041 MW en 2024",
+  "periode": "2025",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510002201",
+  "nature": "mesure",
+  "carte": null,
+  "code": "ENR.SOL",
+  "marche": "SOL",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "geo": "CA-QC",
+  "id": "puissance_solaire_qc",
+  "indicateur": "Puissance solaire installée au Québec",
+  "valeur": 16,
+  "unite": "MW",
+  "variation": null,
+  "comparaison": "16 MW en 2024",
+  "periode": "2025",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2510002201",
+  "nature": "mesure",
+  "carte": null,
+  "code": "ENR.SOL",
+  "marche": "SOL",
+  "qualite": {
+   "score": 73,
+   "niveau": "moyenne",
+   "raisons": [
+    "source officielle (agence statistique, gouvernement ou régulateur)",
+    "donnée de moins de 12 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "geo": "CA-ON",
+  "id": "stockage_lt2",
+  "indicateur": "Stockage par batteries attribué par l'IESO (appel LT2)",
+  "valeur": 640,
+  "unite": "MW",
+  "variation": null,
+  "comparaison": "contrats de 20 ans ; plus de 3 500 MW visés d'ici 2030",
+  "periode": "juin 2026",
+  "source": "https://ieso.ca/Sector-Participants/IESO-News/2026/06/June-18---Long-Term-2-Capacity-Stream-Results-Announced",
+  "nature": "mesure",
+  "carte": null,
+  "code": "ENR.SOL",
+  "marche": "SOL",
+  "qualite": {
+   "score": 52,
+   "niveau": "faible",
+   "raisons": [
+    "presse spécialisée ou site secondaire",
+    "donnée de moins de 6 mois",
+    "un seul relevé, pas encore de tendance",
+    "valeur mesurée"
+   ]
+  }
+ },
+ {
+  "geo": "CA-QC",
+  "id": "ao_solaire_hq",
+  "indicateur": "Offres reçues à l'appel d'offres solaire d'Hydro-Québec",
+  "valeur": 481,
+  "unite": "MW",
+  "variation": null,
+  "comparaison": "60 offres pour une cible de 300 MW",
+  "periode": "avril 2026",
+  "source": "https://news.hydroquebec.com/news/press-releases/all-quebec/hydro-quebec-first-solar-farm-tender-call-projects-received-totalling-nearly-500.html",
+  "nature": "mesure",
+  "carte": null,
+  "code": "ENR.SOL",
+  "marche": "SOL",
   "qualite": {
    "score": 45,
    "niveau": "faible",
    "raisons": [
     "presse spécialisée ou site secondaire",
-    "donnée de moins de 12 mois",
-    "un seul relevé, pas encore de tendance",
-    "valeur mesurée"
-   ]
-  }
- },
- {
-  "id": "stockage_installe_mw",
-  "indicateur": "Capacité de stockage par batteries installée au Canada",
-  "valeur": 1000,
-  "unite": "MW",
-  "variation": null,
-  "comparaison": "« près de 1 GW », plus que doublée en 2025",
-  "periode": "2025",
-  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
-  "carte": 2,
-  "libelle": "Stockage par batteries · 2025",
-  "unite_aff": "MW (≈)",
-  "fmt": ",d",
-  "unite_var": "",
-  "note": "plus que doublé en 2025, dont 502 MW ajoutés en Ontario",
-  "marche": "SOL",
-  "code": "ENR.SOL",
-  "geo": "CA",
-  "nature": "mesure",
-  "qualite": {
-   "score": 63,
-   "niveau": "moyenne",
-   "raisons": [
-    "association ou comité sectoriel (données de l'industrie)",
-    "donnée de moins de 12 mois",
-    "un seul relevé, pas encore de tendance",
-    "valeur mesurée"
-   ]
-  }
- },
- {
-  "id": "part_renouvelable_demande",
-  "indicateur": "Part de la demande d'électricité couverte par l'éolien, le solaire et le stockage",
-  "valeur": 9.7,
-  "unite": "%",
-  "variation": null,
-  "comparaison": "prévision CanREA : jusqu'à 29 % en 2035",
-  "periode": "2025",
-  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
-  "carte": 3,
-  "libelle": "Part éolien + solaire + stockage · 2025",
-  "unite_aff": "% de la demande",
-  "fmt": ",.1f",
-  "unite_var": "",
-  "note": "prévision CanREA : jusqu'à 29 % en 2035",
-  "marche": "SOL",
-  "code": "ENR.SOL",
-  "geo": "CA",
-  "nature": "estimation",
-  "qualite": {
-   "score": 57,
-   "niveau": "moyenne",
-   "raisons": [
-    "association ou comité sectoriel (données de l'industrie)",
-    "donnée de moins de 12 mois",
-    "un seul relevé, pas encore de tendance",
-    "estimation (modèle ou compilation)"
-   ]
-  },
-  "fourchette": {
-   "bas": 7.8,
-   "haut": 11.6,
-   "niveau": 80,
-   "methode": "Règle du noyau : ±20 % selon la qualité (moyenne). Indicative, pas statistique."
-  }
- },
- {
-  "id": "solaire_prevision_2035",
-  "indicateur": "Nouveau solaire prévu d'ici 2035 (borne haute CanREA)",
-  "valeur": 26,
-  "unite": "GW",
-  "variation": null,
-  "comparaison": "fourchette de 17 à 26 GW",
-  "periode": "2026-2035",
-  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
-  "carte": 4,
-  "libelle": "Nouveau solaire prévu d'ici 2035",
-  "unite_aff": "GW (max.)",
-  "fmt": ",d",
-  "unite_var": "",
-  "note": "fourchette CanREA de 17 à 26 GW, soit 3 à 5 fois le parc actuel",
-  "marche": "SOL",
-  "code": "ENR.SOL",
-  "geo": "CA",
-  "nature": "prevision",
-  "qualite": {
-   "score": 67,
-   "niveau": "moyenne",
-   "raisons": [
-    "association ou comité sectoriel (données de l'industrie)",
-    "donnée récente (3 mois ou moins)",
-    "un seul relevé, pas encore de tendance",
-    "prévision"
-   ]
-  },
-  "fourchette": {
-   "bas": 21.0,
-   "haut": 31.0,
-   "niveau": 80,
-   "methode": "Règle du noyau : ±20 % selon la qualité (moyenne). Indicative, pas statistique."
-  }
- },
- {
-  "id": "solaire_ajout_utility_2025",
-  "indicateur": "Ajouts de solaire à grande échelle en 2025",
-  "valeur": 57,
-  "unite": "MW",
-  "variation": null,
-  "comparaison": "environ 750 MW en construction",
-  "periode": "2025",
-  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
-  "carte": null,
-  "marche": "SOL",
-  "code": "ENR.SOL",
-  "geo": "CA",
-  "nature": "mesure",
-  "qualite": {
-   "score": 63,
-   "niveau": "moyenne",
-   "raisons": [
-    "association ou comité sectoriel (données de l'industrie)",
-    "donnée de moins de 12 mois",
-    "un seul relevé, pas encore de tendance",
-    "valeur mesurée"
-   ]
-  }
- },
- {
-  "id": "stockage_ajout_2025",
-  "indicateur": "Stockage ajouté en 2025 (Ontario 502 MW + Alberta 8 MW)",
-  "valeur": 510,
-  "unite": "MW",
-  "variation": null,
-  "comparaison": "",
-  "periode": "2025",
-  "source": "https://renewablesassociation.ca/news-release-the-stage-is-set-for-the-future-of-canadas-wind-solar-and-energy-storage-industry/",
-  "carte": null,
-  "marche": "SOL",
-  "code": "ENR.SOL",
-  "geo": "CA",
-  "nature": "mesure",
-  "qualite": {
-   "score": 63,
-   "niveau": "moyenne",
-   "raisons": [
-    "association ou comité sectoriel (données de l'industrie)",
     "donnée de moins de 12 mois",
     "un seul relevé, pas encore de tendance",
     "valeur mesurée"

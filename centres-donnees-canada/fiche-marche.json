@@ -81,7 +81,7 @@
   },
   "APP": {
    "verdict": "Très porteur",
-   "pourquoi": "Appareillage 15 kV à 52-80 semaines de délai.",
+   "pourquoi": "Porteur : les importations de tableaux et pupitres de commande montent encore (+2,4 % en 2025 à 2,52 G$ US, ONU Comtrade) et les ventes des fabricants canadiens d'appareillage aussi (+4,4 % sur un an en oct. 2026, StatCan).",
    "classes": {
     "scian": "335315",
     "naics": "335313",
@@ -95,7 +95,7 @@
   },
   "ASI": {
    "verdict": "Très porteur",
-   "pourquoi": "Onduleurs de 500 à 1 500 kVA à 30-48 semaines ; la densité IA multiplie la puissance par baie.",
+   "pourquoi": "La densité IA multiplie la puissance par baie ; importations de convertisseurs statiques +2,3 % en 2025 (ONU Comtrade).",
    "classes": {
     "scian": "335999",
     "naics": "335999",

@@ -42,10 +42,10 @@
  {
   "type": "module",
   "ordre": 5,
-  "titre": "Les segments porteurs et les délais",
+  "titre": "Les segments porteurs",
   "duree_min": 3,
   "section": "segments",
-  "contenu": "Appareillage moyenne tension (52-80 semaines), ASI (30-48 semaines), et des transformateurs que les usines canadiennes ne livrent pas assez vite : la disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
+  "contenu": "Transformateurs, appareillage moyenne tension et ASI : les usines canadiennes ne livrent pas assez vite et les importations montent. La disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
   "a_retenir": "Dans ce marché, vendre c'est réserver de la capacité d'usine.",
   "marche": "CDD"
  },
@@ -185,7 +185,7 @@
   "ordre": 4,
   "titre": "Où en est le Canada",
   "duree_min": 4,
-  "contenu": "Environ 1,34 million de thermopompes en 2023, dont 83 % dans des maisons unifamiliales. Le Québec a fait 36 % des ajouts depuis 2000. Les anciennes subventions fédérales ont pris fin en 2026. Une nouvelle Remise nationale fédérale (2 000 $ à 10 000 $) est rétroactive aux installations depuis le 1er nov. 2026.",
+  "contenu": "Le Canada a importé pour 302 M$ US de thermopompes réversibles en 2025, dont la moitié de Chine (ONU Comtrade). Les ventes des fabricants canadiens d'appareils CVAC montent de 15 % sur un an en octobre 2026 (StatCan). Les anciennes subventions fédérales ont pris fin en 2026 ; une nouvelle Remise nationale fédérale (2 000 $ à 10 000 $) est rétroactive aux installations depuis le 1er nov. 2026.",
   "a_retenir": "Le marché résidentiel des thermopompes dépend fortement des programmes d'aide.",
   "section": "kpis",
   "marche": "CVC"
@@ -228,19 +228,6 @@
   "type": "terme",
   "terme": "$/W",
   "definition": "Prix divisé par la puissance en watts : permet de comparer des appareils résistifs de tailles différentes.",
-  "marche": "CVC"
- },
- {
-  "type": "quiz",
-  "ordre": 1,
-  "question": "Quelle province a fait le plus d'ajouts de thermopompes depuis 2000 ?",
-  "choix": [
-   "Ontario",
-   "Québec",
-   "Colombie-Britannique"
-  ],
-  "bonne": 1,
-  "explication": "36 % des ajouts entre 2000 et 2023 (Régie de l'énergie du Canada).",
   "marche": "CVC"
  },
  {
@@ -303,7 +290,7 @@
   "duree_min": 4,
   "section": "segments",
   "marche": "DME",
-  "contenu": "Transformateurs et appareillage sont les plus porteurs : la demande des centres de données et du réseau dépasse la capacité des usines (importations de transformateurs +7,2 % en 2025, appareillage moyenne tension à 52-80 semaines de délai). L'alimentation sans coupure et les câbles moyenne tension suivent le même moteur. L'éclairage est mature : la croissance restante est dans les contrôles et la rénovation.",
+  "contenu": "Transformateurs et appareillage sont les plus porteurs : la demande des centres de données et du réseau grandit plus vite que la production locale (importations de transformateurs +7,2 % et de tableaux de commande +2,4 % en 2025). L'alimentation sans coupure et les câbles moyenne tension suivent le même moteur. L'éclairage est mature : la croissance restante est dans les contrôles et la rénovation.",
   "a_retenir": "Dans un segment en pénurie, on gagne le projet avec la disponibilité, pas avec le prix."
  },
  {
@@ -451,7 +438,7 @@
  {
   "type": "terme",
   "terme": "Appareillage (switchgear)",
-  "definition": "Ensemble de disjoncteurs, sectionneurs et tableaux qui protègent et répartissent l'électricité ; en moyenne tension (5 à 38 kV), délais de plus d'un an en 2026.",
+  "definition": "Ensemble de disjoncteurs, sectionneurs et tableaux qui protègent et répartissent l'électricité ; moyenne tension = 5 à 38 kV.",
   "marche": "DME"
  },
  {
@@ -507,7 +494,7 @@
   "ordre": 2,
   "titre": "La taille du marché et son poids régional",
   "duree_min": 4,
-  "contenu": "L'industrie du papier (SCIAN 322) vend environ 29,7 G$ par an au Canada selon StatCan. Le Québec en fait environ le tiers (10,4 G$) et compte près de la moitié des usines de pâte, papier et carton. La Colombie-Britannique est le cœur de la pâte kraft de résineux exportée.",
+  "contenu": "L'industrie du papier (SCIAN 322) vend environ 29,7 G$ par an au Canada selon StatCan. Le Québec en fait environ le tiers (10,4 G$). La Colombie-Britannique est le cœur de la pâte kraft de résineux exportée.",
   "a_retenir": "Québec = papier, carton et tissu ; Colombie-Britannique = pâte d'exportation.",
   "section": "kpis",
   "marche": "PAP"
@@ -517,7 +504,7 @@
   "ordre": 3,
   "titre": "Qui achète : les 6 verticaux",
   "duree_min": 5,
-  "contenu": "Transformateurs d'emballage (boîtes, sacs), fabricants de papiers tissu et d'hygiène, imprimeurs et éditeurs, commerce de détail et en ligne, agroalimentaire, et acheteurs étrangers de pâte (Chine d'abord). L'emballage et le tissu progressent ; l'impression et le papier journal reculent depuis des années.",
+  "contenu": "Transformateurs d'emballage (boîtes, sacs), fabricants de papiers tissu et d'hygiène, imprimeurs et éditeurs, commerce de détail et en ligne, agroalimentaire, et acheteurs étrangers de pâte (Chine d'abord). L'emballage et le tissu résistent le mieux ; l'impression et le papier journal reculent depuis des années.",
   "a_retenir": "Le commerce en ligne et l'hygiène tirent la demande ; le papier graphique est un marché en déclin structurel.",
   "section": "segments",
   "marche": "PAP"
@@ -547,7 +534,7 @@
   "ordre": 6,
   "titre": "Pourquoi les usines ferment",
   "duree_min": 5,
-  "contenu": "Selon TTO BMA (mai 2026), l'offre de pâte de résineux a reculé de 4,7 Mt depuis 2022 (dont Crofton, 2025). Depuis, Northwood a fermé (juil. 2026) ; Howe Sound, arrêtée en août, a vu son redémarrage annoncé en octobre avec l'aide de la province. Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
+  "contenu": "Plusieurs usines de pâte ont fermé : Crofton (déc. 2025), puis Northwood (annoncée en juil. 2026). Howe Sound, arrêtée en août, a vu son redémarrage annoncé en octobre avec l'aide de la province. Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
   "a_retenir": "Une fermeture de scierie peut annoncer une fermeture de papetière quelques mois plus tard.",
   "section": "signaux",
   "marche": "PAP"
@@ -639,7 +626,7 @@
  {
   "type": "quiz",
   "ordre": 3,
-  "question": "Quels segments progressent ?",
+  "question": "Quels segments résistent le mieux ?",
   "choix": [
    "Impression et papier journal",
    "Emballage et tissu",
@@ -725,8 +712,8 @@
   "ordre": 2,
   "titre": "Où en est le Canada",
   "duree_min": 4,
-  "contenu": "Environ 5 400 MW de solaire et près de 1 GW de stockage installés. Le solaire reste petit à l'échelle du pays : le Québec produit très peu de solaire, l'Ontario et l'Alberta mènent. La prévision vise 26 GW de solaire en 2035.",
-  "a_retenir": "Petit marché aujourd'hui, croissance forte attendue, portée par les appels d'offres.",
+  "contenu": "Le Canada compte 5 729 MW de solaire en 2025 (StatCan), surtout en Ontario (2 886 MW) et en Alberta (2 348 MW). Le Québec n'en a que 16 MW. Le solaire a produit 5,9 TWh en 12 mois, soit 0,9 % de l'électricité du pays. Pour le stockage, il n'existe pas de compte officiel national : on suit les contrats de l'Ontario (640 MW attribués en 2026).",
+  "a_retenir": "Petit marché aujourd'hui, concentré en Ontario et en Alberta ; la suite dépend des appels d'offres.",
   "section": "kpis",
   "marche": "SOL"
  },
@@ -745,7 +732,7 @@
   "ordre": 4,
   "titre": "Les risques à surveiller",
   "duree_min": 4,
-  "contenu": "Tarifs américains et contenu canadien exigé pour les crédits d'impôt ; coût des batteries qui ne baisse presque plus en Amérique du Nord ; délais de raccordement au réseau.",
+  "contenu": "Contenu canadien qui pourrait être exigé pour les crédits d'impôt ; tarifs douaniers sur l'équipement ; opposition locale aux grandes batteries ; délais de raccordement au réseau.",
   "a_retenir": "La politique commerciale peut changer la rentabilité d'un projet du jour au lendemain.",
   "section": "signaux",
   "marche": "SOL"
@@ -810,7 +797,7 @@
    "Le taux de change seulement"
   ],
   "bonne": 0,
-  "explication": "BNEF note +16 % sur les blocs-batteries nord-américains à cause des tarifs.",
+  "explication": "Les droits de douane sur les batteries importées font monter le coût des projets.",
   "marche": "SOL"
  }
 ]

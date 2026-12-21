@@ -42,10 +42,10 @@
  {
   "type": "module",
   "ordre": 5,
-  "titre": "Les segments porteurs et les délais",
+  "titre": "Les segments porteurs",
   "duree_min": 3,
   "section": "segments",
-  "contenu": "Appareillage moyenne tension (52-80 semaines), ASI (30-48 semaines), et des transformateurs que les usines canadiennes ne livrent pas assez vite : la disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
+  "contenu": "Transformateurs, appareillage moyenne tension et ASI : les usines canadiennes ne livrent pas assez vite et les importations montent. La disponibilité gagne le projet. Le refroidissement passe de l'air au liquide dans les campus IA.",
   "a_retenir": "Dans ce marché, vendre c'est réserver de la capacité d'usine.",
   "marche": "CDD"
  },

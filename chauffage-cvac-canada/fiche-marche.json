@@ -151,7 +151,8 @@
     "indicateurs": [
      "tp_residentielles",
      "tp_subventionnees",
-     "parc_tp"
+     "parc_tp",
+     "import_tp"
     ],
     "action": "Intégrer le transfert dans les prévisions du résistif (rénovation surtout) et repositionner les plinthes et convecteurs sur l'appoint, la construction neuve et les pièces non desservies.",
     "suivi": "Livraisons de thermopompes ; programmes d'aide ; part du résistif dans la construction neuve",

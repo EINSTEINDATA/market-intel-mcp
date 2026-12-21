@@ -20,7 +20,7 @@ python3 deploiement/test_site_clients.py
 - Aucun courriel dans ce fichier : il va seulement dans Cloudflare Access.
 
 Chaque client reçoit `dist-clients/site/<code>/`, avec seulement les données de ses marchés : les autres ne sont pas cachées, elles sont absentes.
-Le script retire aussi les fichiers privés, les chiffres des organismes nommés dans `agent/non-revendables.json` (EFC, HRAI, IBISWorld, NEMA, Mordor, Wood Mackenzie, DC Market Insights), et les mots internes. Il relit tout à la fin et s'arrête s'il en reste.
+Le script retire aussi les fichiers privés, les chiffres des organismes nommés dans `agent/non-revendables.json`, et les mots internes. Il relit tout à la fin et s'arrête s'il en reste.
 `dist-clients/contenu.json` est le rapport : le relire avant chaque mise en ligne.
 
 ## 2. Héberger (Cloudflare Pages)
