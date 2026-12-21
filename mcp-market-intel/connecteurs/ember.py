@@ -13,7 +13,7 @@ ISO3 = {"CA": "CAN", "US": "USA", "MX": "MEX", "BR": "BRA", "CL": "CHL", "AR": "
         "FR": "FRA", "DE": "DEU", "ES": "ESP", "IT": "ITA", "GB": "GBR", "SE": "SWE", "FI": "FIN", "NO": "NOR", "PL": "POL",
         "NL": "NLD", "CN": "CHN", "IN": "IND", "JP": "JPN", "KR": "KOR", "ID": "IDN", "VN": "VNM", "TH": "THA", "PH": "PHL",
         "MY": "MYS", "AU": "AUS", "NZ": "NZL", "ZA": "ZAF", "EG": "EGY", "MA": "MAR", "NG": "NGA", "KE": "KEN",
-        "SA": "SAU", "AE": "ARE", "TR": "TUR", "IL": "ISR"}
+        "SA": "SAU", "AE": "ARE", "TR": "TUR", "IL": "ISR", "IE": "IRL", "SG": "SGP", "DK": "DNK", "BE": "BEL"}
 
 
 def _cle():
