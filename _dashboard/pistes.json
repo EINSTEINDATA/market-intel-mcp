@@ -3,7 +3,7 @@
   "priorite": 1,
   "type": "Croissance",
   "piste": "Offrir un « paquet électrique » livrable pour les centres de 10 à 50 MW en Ontario",
-  "pourquoi": "Le nouveau cadre ontarien laisse passer ces projets sans approbation ministérielle ; ce qui les retarde, c'est le matériel à long délai.",
+  "pourquoi": "Le nouveau cadre ontarien laisse passer ces projets sans approbation ministérielle ; celui qui a le matériel électrique disponible prend le projet.",
   "facteurs": [
    {
     "facteur": "Cadre ontarien (10 à 50 MW sans approbation)",
@@ -11,9 +11,9 @@
     "preuve": "Projet de loi 158 et guide du 30 nov. 2026"
    },
    {
-    "facteur": "Délais du matériel",
+    "facteur": "Matériel de plus en plus importé",
     "poids": "principal",
-    "preuve": "Appareillage 52-80 semaines ; importations de transformateurs +7,2 % en 2025"
+    "preuve": "Importations de transformateurs +7,2 % et de tableaux de commande +2,4 % en 2025"
    },
    {
     "facteur": "Projets visibles",
@@ -21,7 +21,7 @@
     "preuve": "Burlington 20 MW, Cambridge 80 MW"
    }
   ],
-  "preuves": "Legal500 (Bill 158) ; Industrial Sage ; ONU Comtrade SH 8504 ; insidehalton.com ; The Star",
+  "preuves": "Legal500 (Bill 158) ; ONU Comtrade SH 8504 et 8537 ; insidehalton.com ; The Star",
   "action": "Ententes d'allocation avec 2 ou 3 fabricants, offre groupée transformateur + appareillage + ASI réservée aux projets signés, veille du portail d'intake ontarien.",
   "suivi": "Demandes de branchement IESO, importations SH 8504 et 8537",
   "code": "ENR.CDD.COL.TRF",
@@ -73,7 +73,7 @@
     "preuve": "Beacon : pôle IA de 900 acres approuvé à Rocky View"
    }
   ],
-  "preuves": "Electrical Business (AESO, juin 2025) ; DiscoverAirdrie (sept. 2025)",
+  "preuves": "AESO (communiqué du 4 juin 2025) ; DiscoverAirdrie (sept. 2025)",
   "action": "Partenariat avec un fabricant de groupes électrogènes et un intégrateur d'appareillage ; présence aux séances de la phase 2 de l'AESO.",
   "suivi": "Importations SH 8502, annonces AESO",
   "code": "ENR.CDD.IAC.GEN",
@@ -115,9 +115,9 @@
   "pourquoi": "Les campus IA dépassent les limites de l'air ; le savoir-faire manque chez les distributeurs.",
   "facteurs": [
    {
-    "facteur": "Densité des baies IA",
+    "facteur": "Arrivée des serveurs IA",
     "poids": "principal",
-    "preuve": "Campus IA de plus de 100 MW (AIE)"
+    "preuve": "Importations de serveurs +52 % en 2025 (ONU Comtrade)"
    },
    {
     "facteur": "Lien avec le marché CVC",
@@ -125,7 +125,7 @@
     "preuve": "Même canal que le refroidissement par air"
    }
   ],
-  "preuves": "Maple Markets (AIE)",
+  "preuves": "ONU Comtrade SH 847150 (2025)",
   "action": "Formation d'une équipe CVAC-électrique, gamme de distribution de liquide (CDU) et raccords, vitrine avec un exploitant québécois.",
   "suivi": "Annonces de campus IA, ventes CVAC (SCIAN 3334)",
   "code": "ENR.CDD.IAC.LIQ",
@@ -346,20 +346,20 @@
   "priorite": 2,
   "type": "Croissance",
   "piste": "Se positionner sur l'électrification et le réseau (services publics)",
-  "pourquoi": "La demande d'électricité pourrait plus que doubler en 25 ans, ce qui entraîne des investissements massifs en réseau.",
+  "pourquoi": "Les services publics achètent déjà : nouveaux parcs renouvelables au Québec, postes de transformation devancés en Ontario. Chaque projet tire du matériel moyenne tension.",
   "facteurs": [
    {
-    "facteur": "Hausse de la demande d'électricité",
+    "facteur": "Appel d'offres d'Hydro-Québec",
     "poids": "principal",
-    "preuve": "Signal du 28 nov. 2025"
+    "preuve": "Solaire : 60 offres pour 481 MW (avril 2026)"
    },
    {
-    "facteur": "Appels d'offres d'Hydro-Québec",
+    "facteur": "Postes de transformation en Ontario",
     "poids": "secondaire",
-    "preuve": "Marché SOL"
+    "preuve": "Cambridge : poste de 40 M$ devancé à 2028"
    }
   ],
-  "preuves": "Signal du 28 nov. 2025 (demande d'électricité) ; appels d'offres Hydro-Québec (marché SOL)",
+  "preuves": "Hydro-Québec (appel d'offres solaire, marché SOL) ; The Star (nov. 2026, marché CDD)",
   "action": "Offre services publics (câble moyenne tension, appareillage), qualification fournisseur auprès d'Hydro-Québec et des distributeurs ontariens.",
   "suivi": "Appels d'offres des services publics dans les signaux",
   "code": "ENR.DME.SPU.APP",
@@ -398,7 +398,7 @@
   "priorite": 1,
   "type": "Risque",
   "piste": "Sécuriser l'approvisionnement en transformateurs, appareillage et ASI avant les projets",
-  "pourquoi": "Les segments les plus porteurs sont aussi ceux où les délais explosent : celui qui a le stock ou la place en usine gagne le projet.",
+  "pourquoi": "La demande de ces équipements monte et la production locale ne suit pas : celui qui a le stock ou la place en usine gagne le projet.",
   "facteurs": [
    {
     "facteur": "Production locale de transformateurs qui ne suit pas",
@@ -406,17 +406,17 @@
     "preuve": "Ventes des usines canadiennes : -1,6 % sur un an en oct. 2026 (StatCan)"
    },
    {
-    "facteur": "Délais de l'appareillage moyenne tension",
+    "facteur": "Importations canadiennes de transformateurs",
     "poids": "principal",
-    "preuve": "52 à 80 semaines contre ~24 avant la pandémie (Industrial Sage, 2026)"
+    "preuve": "SH 8504 : 3,13 G$ US en 2025, +7 % sur un an (ONU Comtrade)"
    },
    {
-    "facteur": "Importations canadiennes de transformateurs",
+    "facteur": "Importations d'appareillage",
     "poids": "secondaire",
-    "preuve": "SH 8504 : 3,13 G$ US en 2025, +7 % sur un an (ONU Comtrade)"
+    "preuve": "SH 8537 : 2,52 G$ US en 2025, +2,4 % sur un an (ONU Comtrade)"
    }
   ],
-  "preuves": "StatCan, SCIAN 335311 (oct. 2026) ; Industrial Sage (délais 2026, données Terrapin) ; ONU Comtrade SH 8504 et 8537 (importations du Canada 2024-2025)",
+  "preuves": "StatCan, SCIAN 335311 (oct. 2026) ; ONU Comtrade SH 8504 et 8537 (importations du Canada 2024-2025)",
   "action": "Ententes d'allocation avec 2 ou 3 fabricants, commandes anticipées liées aux projets signés, offre « livrable » mise en avant auprès des entrepreneurs.",
   "suivi": "Ventes des fabricants de transformateurs et d'appareillage (StatCan), importations SH 8504 et 8537, délais annoncés par les fabricants",
   "code": "ENR.DME.*.TRF",
@@ -468,7 +468,7 @@
     "preuve": "Kruger : 333 M$ à Trois-Rivières"
    }
   ],
-  "preuves": "StatCan : ventes SCIAN 322 au Québec +15,7 % sur un an (sept. 2026) ; segments emballage et tissu en hausse ; Kruger investit 333 M$ dans les non-tissés à Trois-Rivières",
+  "preuves": "StatCan : ventes SCIAN 322 au Québec +15,7 % sur un an (sept. 2026) ; produits hygiéniques en papier +2,9 % sur un an (oct. 2026) ; Kruger investit 333 M$ dans les non-tissés à Trois-Rivières",
   "action": "Cibler les transformateurs d'emballage et les fabricants de tissu (Kruger, Cascades, Irving) : offres d'intrants, de services ou d'équipements liés à ces lignes.",
   "suivi": "Ventes SCIAN 322 au Québec chaque mois",
   "code": "FOR.PAP.EMB.CCA",
@@ -489,9 +489,9 @@
     "preuve": "Northwood (juil. 2026), Crofton (déc. 2025)"
    },
    {
-    "facteur": "Prix NBSK en baisse",
+    "facteur": "Prix de la pâte en baisse",
     "poids": "principal",
-    "preuve": "645 $ US/t en Chine (-6,5 %)"
+    "preuve": "Prix de vente NBSK de Mercer : 671 $ US/t au T3 2026 (-8 %)"
    },
    {
     "facteur": "Ventes des usines de pâte C.-B.",
@@ -499,9 +499,9 @@
     "preuve": "-9,4 % sur un an"
    }
   ],
-  "preuves": "Northwood fermée (juil. 2026), Crofton (déc. 2025), Howe Sound arrêtée en août puis redémarrage annoncé le 1er oct. 2026 avec appui provincial ; NBSK Chine 645 $ US/t (-6,5 %) ; ventes des usines de pâte C.-B. -9,4 % sur un an",
+  "preuves": "Northwood fermée (juil. 2026), Crofton (déc. 2025), Howe Sound arrêtée en août puis redémarrage annoncé le 1er oct. 2026 avec appui provincial ; prix de vente NBSK de Mercer 671 $ US/t (-8 %) ; ventes des usines de pâte C.-B. -9,4 % sur un an",
   "action": "Réduire l'exposition aux comptes de pâte de la C.-B. (crédit, contrats longs) ; repérer les usines les plus fragiles (Mercer en recapitalisation, Atlas).",
-  "suivi": "Prix NBSK trimestriel ; signaux de fermeture ; ventes des usines de pâte C.-B.",
+  "suivi": "Résultats trimestriels des producteurs ; signaux de fermeture ; ventes des usines de pâte C.-B.",
   "code": "FOR.PAP.NBK",
   "geo": "CA-BC",
   "horizon": "0-12 mois",
@@ -544,14 +544,9 @@
     "facteur": "Droits compensateurs américains",
     "poids": "principal",
     "preuve": "Federal Register, 19 oct. 2026"
-   },
-   {
-    "facteur": "Baisse prévue du sciage, donc de la fibre",
-    "poids": "secondaire",
-    "preuve": "Prévision Fastmarkets"
    }
   ],
-  "preuves": "Résultats finaux des droits compensateurs (Federal Register, 19 oct. 2026) ; prévision Fastmarkets de baisse du sciage",
+  "preuves": "Résultats finaux des droits compensateurs (Federal Register, 19 oct. 2026)",
   "action": "Diversifier les débouchés hors États-Unis et sécuriser l'approvisionnement en fibre (copeaux, recyclé).",
   "suivi": "Décisions américaines sur les produits forestiers",
   "code": "FOR.PAP.EXP",
@@ -663,25 +658,20 @@
   "priorite": 2,
   "type": "Risque",
   "piste": "Sécuriser la chaîne d'approvisionnement face aux tarifs et au contenu canadien",
-  "pourquoi": "Tarifs américains de 50 %, consultation sur le contenu canadien et blocs-batteries plus chers.",
+  "pourquoi": "Ottawa pourrait exiger du contenu canadien pour les crédits d'impôt, et les importations de modules et de batteries reculent déjà : mieux vaut qualifier ses fournisseurs avant les prochains contrats.",
   "facteurs": [
    {
-    "facteur": "Tarifs américains de 50 %",
-    "poids": "principal",
-    "preuve": "Signal du 28 août 2026"
-   },
-   {
     "facteur": "Contenu canadien",
-    "poids": "secondaire",
-    "preuve": "Consultation (13 févr. 2026)"
+    "poids": "principal",
+    "preuve": "Consultation fédérale (13 févr. 2026)"
    },
    {
-    "facteur": "Coût des blocs-batteries",
+    "facteur": "Importations en recul",
     "poids": "secondaire",
-    "preuve": "Signal du 10 déc. 2026"
+    "preuve": "Modules -37,7 %, batteries lithium-ion -31 % en 2025 (ONU Comtrade)"
    }
   ],
-  "preuves": "Signaux du 28 août, du 13 févr. et du 10 déc. 2026",
+  "preuves": "Consultation d'Ottawa (13 févr. 2026) ; ONU Comtrade SH 854143 et 850760 (2025)",
   "action": "Qualifier des fournisseurs canadiens ou hors États-Unis ; clauses de prix.",
   "suivi": "Décision d'Ottawa sur le contenu canadien",
   "code": "ENR.SOL",
@@ -694,7 +684,7 @@
   "priorite": 3,
   "type": "Développement de marché",
   "piste": "Surveiller la propriété des producteurs après le rachat de Boralex",
-  "pourquoi": "Brookfield et La Caisse ont conclu le rachat de Boralex (environ 9 G$) le 14 août 2026 : les politiques d'achat peuvent changer.",
+  "pourquoi": "Brookfield et La Caisse ont conclu le rachat de Boralex le 14 août 2026 : les politiques d'achat peuvent changer.",
   "facteurs": [
    {
     "facteur": "Changement de propriétaire de Boralex",
@@ -702,7 +692,7 @@
     "preuve": "Rachat par Brookfield et La Caisse, clôturé le 14 août 2026"
    }
   ],
-  "preuves": "Signal fort du 25 mars 2026 ; clôture confirmée par Brookfield le 14 août 2026 (https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex)",
+  "preuves": "Clôture confirmée par Brookfield le 14 août 2026",
   "action": "Cartographier les nouveaux décideurs et revoir les comptes clés.",
   "suivi": "Nouvelles orientations d'achat de Boralex sous Brookfield et La Caisse",
   "code": "ENR.SOL",
@@ -718,17 +708,12 @@
   "pourquoi": "En rénovation, la thermopompe devient le chauffage principal ; les plinthes et la fournaise passent en appoint, ou disparaissent. Segments touchés : Chauffage résistif (plinthes, convecteurs, ventilo-convecteurs), Fournaise et chaudière (électrique, gaz, mazout ; hydronique).",
   "facteurs": [
    {
-    "facteur": "Thermopompes installées avec aide fédérale depuis 2020",
+    "facteur": "Importations de thermopompes réversibles (SH 841581)",
     "poids": "principal",
-    "preuve": "286 778 unités, Mars 2026"
-   },
-   {
-    "facteur": "Parc de thermopompes au Canada",
-    "poids": "secondaire",
-    "preuve": "1 335 000 unités, 2023"
+    "preuve": "302,1 M$ US (+31,7 % vs 2024), 2025"
    }
   ],
-  "preuves": "Thermopompes installées avec aide fédérale depuis 2020 : 286 778 unités, Mars 2026 ; Parc de thermopompes au Canada : 1 335 000 unités, 2023",
+  "preuves": "Importations de thermopompes réversibles (SH 841581) : 302,1 M$ US (+31,7 % vs 2024), 2025",
   "action": "Intégrer le transfert dans les prévisions du résistif (rénovation surtout) et repositionner les plinthes et convecteurs sur l'appoint, la construction neuve et les pièces non desservies.",
   "suivi": "Livraisons de thermopompes ; programmes d'aide ; part du résistif dans la construction neuve",
   "par_client": "Clients dont les achats de thermopompes montent pendant que ceux de résistif baissent : vérifier qu'on capte bien le transfert plutôt que de le subir.",

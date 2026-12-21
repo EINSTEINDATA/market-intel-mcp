@@ -104,7 +104,7 @@
   },
   "APP": {
    "verdict": "Très porteur",
-   "pourquoi": "Appareillage 15 kV : 52 à 80 semaines de délai contre environ 24 avant la pandémie ; centres de données, stockage, réseau et réindustrialisation tirent la même demande.",
+   "pourquoi": "Porteur : les importations de tableaux et pupitres de commande montent encore (+2,4 % en 2025 à 2,52 G$ US, ONU Comtrade) et les ventes des fabricants canadiens d'appareillage aussi (+4,4 % sur un an en oct. 2026, StatCan).",
    "classes": {
     "scian": "335315 (Canada ; 335313-335314 aux É.-U.)",
     "naics": "335313, 335314",
@@ -120,7 +120,7 @@
   },
   "ASI": {
    "verdict": "Porteur",
-   "pourquoi": "Même moteur que les centres de données ; onduleurs de 500 à 1 500 kVA à 30-48 semaines de délai.",
+   "pourquoi": "Porteur : même moteur que les centres de données. Importations de convertisseurs statiques, dont les ASI, +2,3 % en 2025 à 1,98 G$ US (ONU Comtrade).",
    "classes": {
     "scian": "335999",
     "naics": "335999",

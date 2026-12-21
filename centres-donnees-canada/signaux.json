@@ -84,11 +84,11 @@
   "ajoute_le": "2026-12-15"
  },
  {
-  "date": "2025-06-11",
+  "date": "2025-06-04",
   "type": "Réseau",
   "signal": "Alberta : l'AESO plafonne les nouveaux grands branchements à 1 200 MW d'ici 2028, face à 29 projets et plus de 16 GW de demandes",
   "impact": "Les projets restants doivent apporter leur production : groupes électrogènes et turbines au premier plan",
-  "source": "https://www.ebmag.com/aeso-establishes-interim-power-limit-to-address-surge-in-data-centre-connection-requests/",
+  "source": "https://www.globenewswire.com/news-release/2025/06/04/3093915/0/en/aeso-announces-interim-approach-to-large-load-connections.html",
   "code": "ENR.CDD.IAC.GEN",
   "geo": "CA-AB",
   "force": "fort",

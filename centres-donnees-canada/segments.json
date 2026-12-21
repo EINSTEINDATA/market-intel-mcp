@@ -2,8 +2,8 @@
  {
   "segment": "Transformateurs et appareillage",
   "tendance": "En hausse",
-  "detail": "Très porteur : appareillage 15 kV à 52-80 semaines de délai. Les usines canadiennes de transformateurs ne suivent pas (-1,6 % sur un an en oct. 2026, StatCan) et les importations montent (+7,2 % en 2025, ONU Comtrade)",
-  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "detail": "Très porteur : les usines canadiennes de transformateurs ne suivent pas (-1,6 % sur un an en oct. 2026, StatCan) et les importations montent (transformateurs +7,2 %, tableaux de commande +2,4 % en 2025, ONU Comtrade)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8504&Reporters=124&Partners=0",
   "code": "ENR.CDD.*.TRF",
   "niveau": "segment",
   "geo": "CA",
@@ -12,8 +12,8 @@
  {
   "segment": "Alimentation sans coupure",
   "tendance": "En hausse",
-  "detail": "Onduleurs de 500 à 1 500 kVA à 30-48 semaines de délai ; la densité des baies IA augmente la puissance par salle",
-  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "detail": "La densité des baies IA augmente la puissance par salle. Importations de convertisseurs statiques, dont les ASI, +2,3 % en 2025 à 1,98 G$ US (ONU Comtrade)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
   "code": "ENR.CDD.*.ASI",
   "niveau": "segment",
   "geo": "CA",

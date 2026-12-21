@@ -16,7 +16,7 @@
     "preuve": "Kruger : 333 M$ à Trois-Rivières"
    }
   ],
-  "preuves": "StatCan : ventes SCIAN 322 au Québec +15,7 % sur un an (sept. 2026) ; segments emballage et tissu en hausse ; Kruger investit 333 M$ dans les non-tissés à Trois-Rivières",
+  "preuves": "StatCan : ventes SCIAN 322 au Québec +15,7 % sur un an (sept. 2026) ; produits hygiéniques en papier +2,9 % sur un an (oct. 2026) ; Kruger investit 333 M$ dans les non-tissés à Trois-Rivières",
   "action": "Cibler les transformateurs d'emballage et les fabricants de tissu (Kruger, Cascades, Irving) : offres d'intrants, de services ou d'équipements liés à ces lignes.",
   "suivi": "Ventes SCIAN 322 au Québec chaque mois",
   "code": "FOR.PAP.EMB.CCA",
@@ -37,9 +37,9 @@
     "preuve": "Northwood (juil. 2026), Crofton (déc. 2025)"
    },
    {
-    "facteur": "Prix NBSK en baisse",
+    "facteur": "Prix de la pâte en baisse",
     "poids": "principal",
-    "preuve": "645 $ US/t en Chine (-6,5 %)"
+    "preuve": "Prix de vente NBSK de Mercer : 671 $ US/t au T3 2026 (-8 %)"
    },
    {
     "facteur": "Ventes des usines de pâte C.-B.",
@@ -47,9 +47,9 @@
     "preuve": "-9,4 % sur un an"
    }
   ],
-  "preuves": "Northwood fermée (juil. 2026), Crofton (déc. 2025), Howe Sound arrêtée en août puis redémarrage annoncé le 1er oct. 2026 avec appui provincial ; NBSK Chine 645 $ US/t (-6,5 %) ; ventes des usines de pâte C.-B. -9,4 % sur un an",
+  "preuves": "Northwood fermée (juil. 2026), Crofton (déc. 2025), Howe Sound arrêtée en août puis redémarrage annoncé le 1er oct. 2026 avec appui provincial ; prix de vente NBSK de Mercer 671 $ US/t (-8 %) ; ventes des usines de pâte C.-B. -9,4 % sur un an",
   "action": "Réduire l'exposition aux comptes de pâte de la C.-B. (crédit, contrats longs) ; repérer les usines les plus fragiles (Mercer en recapitalisation, Atlas).",
-  "suivi": "Prix NBSK trimestriel ; signaux de fermeture ; ventes des usines de pâte C.-B.",
+  "suivi": "Résultats trimestriels des producteurs ; signaux de fermeture ; ventes des usines de pâte C.-B.",
   "code": "FOR.PAP.NBK",
   "geo": "CA-BC",
   "horizon": "0-12 mois",
@@ -92,14 +92,9 @@
     "facteur": "Droits compensateurs américains",
     "poids": "principal",
     "preuve": "Federal Register, 19 oct. 2026"
-   },
-   {
-    "facteur": "Baisse prévue du sciage, donc de la fibre",
-    "poids": "secondaire",
-    "preuve": "Prévision Fastmarkets"
    }
   ],
-  "preuves": "Résultats finaux des droits compensateurs (Federal Register, 19 oct. 2026) ; prévision Fastmarkets de baisse du sciage",
+  "preuves": "Résultats finaux des droits compensateurs (Federal Register, 19 oct. 2026)",
   "action": "Diversifier les débouchés hors États-Unis et sécuriser l'approvisionnement en fibre (copeaux, recyclé).",
   "suivi": "Décisions américaines sur les produits forestiers",
   "code": "FOR.PAP.EXP",

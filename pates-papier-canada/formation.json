@@ -14,7 +14,7 @@
   "ordre": 2,
   "titre": "La taille du marché et son poids régional",
   "duree_min": 4,
-  "contenu": "L'industrie du papier (SCIAN 322) vend environ 29,7 G$ par an au Canada selon StatCan. Le Québec en fait environ le tiers (10,4 G$) et compte près de la moitié des usines de pâte, papier et carton. La Colombie-Britannique est le cœur de la pâte kraft de résineux exportée.",
+  "contenu": "L'industrie du papier (SCIAN 322) vend environ 29,7 G$ par an au Canada selon StatCan. Le Québec en fait environ le tiers (10,4 G$). La Colombie-Britannique est le cœur de la pâte kraft de résineux exportée.",
   "a_retenir": "Québec = papier, carton et tissu ; Colombie-Britannique = pâte d'exportation.",
   "section": "kpis",
   "marche": "PAP"
@@ -24,7 +24,7 @@
   "ordre": 3,
   "titre": "Qui achète : les 6 verticaux",
   "duree_min": 5,
-  "contenu": "Transformateurs d'emballage (boîtes, sacs), fabricants de papiers tissu et d'hygiène, imprimeurs et éditeurs, commerce de détail et en ligne, agroalimentaire, et acheteurs étrangers de pâte (Chine d'abord). L'emballage et le tissu progressent ; l'impression et le papier journal reculent depuis des années.",
+  "contenu": "Transformateurs d'emballage (boîtes, sacs), fabricants de papiers tissu et d'hygiène, imprimeurs et éditeurs, commerce de détail et en ligne, agroalimentaire, et acheteurs étrangers de pâte (Chine d'abord). L'emballage et le tissu résistent le mieux ; l'impression et le papier journal reculent depuis des années.",
   "a_retenir": "Le commerce en ligne et l'hygiène tirent la demande ; le papier graphique est un marché en déclin structurel.",
   "section": "segments",
   "marche": "PAP"
@@ -54,7 +54,7 @@
   "ordre": 6,
   "titre": "Pourquoi les usines ferment",
   "duree_min": 5,
-  "contenu": "Selon TTO BMA (mai 2026), l'offre de pâte de résineux a reculé de 4,7 Mt depuis 2022 (dont Crofton, 2025). Depuis, Northwood a fermé (juil. 2026) ; Howe Sound, arrêtée en août, a vu son redémarrage annoncé en octobre avec l'aide de la province. Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
+  "contenu": "Plusieurs usines de pâte ont fermé : Crofton (déc. 2025), puis Northwood (annoncée en juil. 2026). Howe Sound, arrêtée en août, a vu son redémarrage annoncé en octobre avec l'aide de la province. Les causes se cumulent : fibre rare et chère, prix de la pâte bas à cause de la surcapacité mondiale (Brésil, Chine), demande chinoise plus faible, droits américains sur le bois d'œuvre qui affaiblissent les scieries.",
   "a_retenir": "Une fermeture de scierie peut annoncer une fermeture de papetière quelques mois plus tard.",
   "section": "signaux",
   "marche": "PAP"
@@ -146,7 +146,7 @@
  {
   "type": "quiz",
   "ordre": 3,
-  "question": "Quels segments progressent ?",
+  "question": "Quels segments résistent le mieux ?",
   "choix": [
    "Impression et papier journal",
    "Emballage et tissu",

@@ -1,9 +1,9 @@
 [
  {
   "segment": "Emballage et carton",
-  "tendance": "En hausse",
-  "detail": "Le commerce électronique continue de soutenir le carton d'emballage (conteneurboard), mais la croissance ralentit par rapport aux années récentes.",
-  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "tendance": "Stable",
+  "detail": "Les fabricants canadiens de contenants en carton vendent 619 M$ en oct. 2026, au même niveau qu'il y a un an (-0,1 %) : l'Ontario monte de 4,0 %, le Québec baisse de 2,4 % (StatCan, SCIAN 32221)",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "marche": "PAP",
   "geo": "CA",
   "code": "FOR.PAP.EMB",
@@ -12,8 +12,8 @@
  {
   "segment": "Papiers tissu",
   "tendance": "En hausse",
-  "detail": "Le tissu est le plus grand débouché mondial de la pâte et les grands fabricants (ex. Kimberly-Clark) dépendent de la NBSK canadienne. Les ventes des fabricants canadiens de produits hygiéniques en papier tiennent : 337 M$ en oct. 2026, +2,9 % sur un an (Ontario +9,9 %, StatCan SCIAN 322291).",
-  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "detail": "Les ventes des fabricants canadiens de produits hygiéniques en papier tiennent : 337 M$ en oct. 2026, +2,9 % sur un an, et +9,9 % en Ontario (StatCan, SCIAN 322291)",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1610004701",
   "marche": "PAP",
   "geo": "CA",
   "code": "FOR.PAP.HYG",
@@ -22,8 +22,8 @@
  {
   "segment": "Impression et papier journal",
   "tendance": "En baisse",
-  "detail": "Le Canada reste premier producteur de papier journal mais la production tend vers zéro; le papier graphique recule depuis les années 2000.",
-  "source": "https://www.pulpandpapercanada.com/the-outlook-for-pulp-and-paper-in-a-changing-global-climate/",
+  "detail": "Exportations canadiennes de papier journal -19 % en 2025 à 897 M$ US, contre 1,4 G$ US en 2022. Papiers d'impression et d'écriture non couchés -11 % à 1,2 G$ US (ONU Comtrade)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4801&Reporters=124&Partners=0",
   "marche": "PAP",
   "geo": "CA",
   "code": "FOR.PAP.IMP",
@@ -31,9 +31,9 @@
  },
  {
   "segment": "Export de pâte vers la Chine",
-  "tendance": "En baisse",
-  "detail": "Valeur des exportations de pâte de la C.-B. en baisse de 10 % en 2025 en raison d'une demande plus faible en Chine; prix NBSK net Chine à 645 $ US/t au T3 2026 (-6,5 % sur un an).",
-  "source": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/economic-state/2025_economic_state_of_the_bc_forest_sector.pdf",
+  "tendance": "Stable",
+  "detail": "Exportations canadiennes de pâte kraft vers la Chine -1,7 % en 2025 à 1,6 G$ US. Vers le monde entier : -6,2 % à 3,6 G$ US (ONU Comtrade)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=4703&Reporters=124&Partners=156",
   "marche": "PAP",
   "geo": "CA",
   "code": "FOR.PAP.EXP",

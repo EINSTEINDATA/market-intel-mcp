@@ -14,8 +14,8 @@
   "ordre": 2,
   "titre": "Où en est le Canada",
   "duree_min": 4,
-  "contenu": "Environ 5 400 MW de solaire et près de 1 GW de stockage installés. Le solaire reste petit à l'échelle du pays : le Québec produit très peu de solaire, l'Ontario et l'Alberta mènent. La prévision vise 26 GW de solaire en 2035.",
-  "a_retenir": "Petit marché aujourd'hui, croissance forte attendue, portée par les appels d'offres.",
+  "contenu": "Le Canada compte 5 729 MW de solaire en 2025 (StatCan), surtout en Ontario (2 886 MW) et en Alberta (2 348 MW). Le Québec n'en a que 16 MW. Le solaire a produit 5,9 TWh en 12 mois, soit 0,9 % de l'électricité du pays. Pour le stockage, il n'existe pas de compte officiel national : on suit les contrats de l'Ontario (640 MW attribués en 2026).",
+  "a_retenir": "Petit marché aujourd'hui, concentré en Ontario et en Alberta ; la suite dépend des appels d'offres.",
   "section": "kpis",
   "marche": "SOL"
  },
@@ -34,7 +34,7 @@
   "ordre": 4,
   "titre": "Les risques à surveiller",
   "duree_min": 4,
-  "contenu": "Tarifs américains et contenu canadien exigé pour les crédits d'impôt ; coût des batteries qui ne baisse presque plus en Amérique du Nord ; délais de raccordement au réseau.",
+  "contenu": "Contenu canadien qui pourrait être exigé pour les crédits d'impôt ; tarifs douaniers sur l'équipement ; opposition locale aux grandes batteries ; délais de raccordement au réseau.",
   "a_retenir": "La politique commerciale peut changer la rentabilité d'un projet du jour au lendemain.",
   "section": "signaux",
   "marche": "SOL"
@@ -99,7 +99,7 @@
    "Le taux de change seulement"
   ],
   "bonne": 0,
-  "explication": "BNEF note +16 % sur les blocs-batteries nord-américains à cause des tarifs.",
+  "explication": "Les droits de douane sur les batteries importées font monter le coût des projets.",
   "marche": "SOL"
  }
 ]

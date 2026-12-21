@@ -30,19 +30,19 @@
   "impact": "Domtar sort du marché de la BCTMP et se recentre, tandis que l'usine passe à un acheteur canadien qui promet de maintenir l'exploitation et l'effectif.",
   "geo": "CA-SK",
   "force": "fort",
-  "source": "https://www.woodbusiness.ca/bmi-agrees-to-acquire-meadow-lake-pulp-mill-from-domtar/",
+  "source": "https://www.newswire.ca/news-releases/bmi-group-signs-agreement-to-acquire-meadow-lake-pulp-mill-832689712.html",
   "marche": "PAP",
   "ajoute_le": "2026-12-12",
   "code": "FOR.PAP.NBK"
  },
  {
-  "date": "2026-11-26",
+  "date": "2026-12-03",
   "type": "Investissement",
-  "signal": "TPI a présenté son plan de redémarrage de l'usine de pâte de Témiscaming (Québec), après la fermeture de l'usine RYAM.",
+  "signal": "Témiscaming (Québec) : TPI précise son plan pour relancer le complexe de RYAM, à l'arrêt depuis le 3 octobre. Aucune transaction ni date de redémarrage.",
   "impact": "Un redémarrage éventuel redonnerait de la capacité de pâte au Québec, mais le plan reste à concrétiser.",
   "geo": "CA-QC",
   "force": "fort",
-  "source": "https://www.pulpandpapercanada.com/tpi-shares-plan-to-restart-temiscaming-pulp-mill/",
+  "source": "https://www.lemaitrepapetier.ca/nouvelles/de-l-industrie/temiscaming-tpi-precise-son-plan-de-relance.html",
   "marche": "PAP",
   "ajoute_le": "2026-12-12",
   "code": "FOR.PAP"
@@ -90,7 +90,7 @@
   "impact": "Retire environ 300 000 t de NBSK du marché, au moment où la surcapacité mondiale pèse sur les prix.",
   "geo": "CA-BC",
   "force": "fort",
-  "source": "https://www.pulpandpapercanada.com/canfor-announces-northwood-pulp-mill-closure-cofi-and-forestry-minister-respond/",
+  "source": "https://www.canfor.com/newsroom/2026-07-14/canfor-announces-closure-of-northwood-pulp-mill",
   "marche": "PAP",
   "ajoute_le": "2026-12-12",
   "code": "FOR.PAP.NBK"
@@ -106,17 +106,5 @@
   "marche": "PAP",
   "ajoute_le": "2026-12-12",
   "code": "FOR.PAP.NBK"
- },
- {
-  "date": "2026-01-23",
-  "type": "Prix",
-  "signal": "Fastmarkets prévoit que la baisse de production canadienne de bois d'oeuvre (environ 1 milliard de pmp) raréfiera les copeaux résiduels, un indicateur de hausses de prix du NBSK.",
-  "impact": "Le coût et la disponibilité de la fibre restent le principal risque pour les producteurs de pâte canadiens en 2026.",
-  "geo": "CA",
-  "force": "normal",
-  "source": "https://www.fastmarkets.com/insights/critical-pulp-industry-insights-2026-outlook-and-supply-trends/",
-  "marche": "PAP",
-  "ajoute_le": "2026-12-12",
-  "code": "FOR.PAP"
  }
 ]

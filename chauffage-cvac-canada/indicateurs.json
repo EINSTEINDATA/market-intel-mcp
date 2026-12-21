@@ -60,36 +60,6 @@
   "nature": "mesure"
  },
  {
-  "id": "parc_tp",
-  "indicateur": "Parc de thermopompes au Canada",
-  "valeur": 1335000,
-  "unite": "unités",
-  "variation": null,
-  "comparaison": "238 000 en 2000",
-  "periode": "2023",
-  "source": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-heat-pump-market-has-grown-nearly-sixfold-since-2000.html",
-  "code": "ENR.CVC.RES",
-  "geo": "CA",
-  "marche": "CVC",
-  "carte": null,
-  "nature": "estimation"
- },
- {
-  "id": "tp_subventionnees",
-  "indicateur": "Thermopompes installées avec aide fédérale depuis 2020",
-  "valeur": 286778,
-  "unite": "unités",
-  "variation": null,
-  "comparaison": "",
-  "periode": "Mars 2026",
-  "source": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/heat-pumps-uptake-glance-0.html",
-  "code": "ENR.CVC.RES",
-  "geo": "CA",
-  "marche": "CVC",
-  "carte": null,
-  "nature": "mesure"
- },
- {
   "id": "import_radiateurs",
   "indicateur": "Importations de radiateurs électriques (SH 851629)",
   "valeur": 153.6,

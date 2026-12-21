@@ -28,24 +28,6 @@
  },
  {
   "date_maj": "2026-12-13",
-  "id": "parc_tp",
-  "valeur": 1335000,
-  "variation": null,
-  "periode": "2023",
-  "source": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-heat-pump-market-has-grown-nearly-sixfold-since-2000.html",
-  "marche": "CVC"
- },
- {
-  "date_maj": "2026-12-13",
-  "id": "tp_subventionnees",
-  "valeur": 286778,
-  "variation": null,
-  "periode": "Mars 2026",
-  "source": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/heat-pumps-uptake-glance-0.html",
-  "marche": "CVC"
- },
- {
-  "date_maj": "2026-12-13",
   "id": "import_radiateurs",
   "valeur": 153.6,
   "variation": null,
@@ -87,24 +69,6 @@
   "variation": null,
   "periode": "1er avril 2026",
   "source": "https://www.regie-energie.qc.ca/storage/app/media/la-regie/publications-documentations-conference-colloques/communiques-de-presse/2026/20260407-cp-tarifs-electricite-hq-la-regie-fait-le-point.pdf",
-  "marche": "CVC"
- },
- {
-  "date_maj": "2026-12-14",
-  "id": "parc_tp",
-  "valeur": 1335000,
-  "variation": null,
-  "periode": "2023",
-  "source": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-heat-pump-market-has-grown-nearly-sixfold-since-2000.html",
-  "marche": "CVC"
- },
- {
-  "date_maj": "2026-12-14",
-  "id": "tp_subventionnees",
-  "valeur": 286778,
-  "variation": null,
-  "periode": "Mars 2026",
-  "source": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/heat-pumps-uptake-glance-0.html",
   "marche": "CVC"
  },
  {

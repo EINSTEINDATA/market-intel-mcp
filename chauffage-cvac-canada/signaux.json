@@ -36,18 +36,6 @@
   "ajoute_le": "2026-12-14"
  },
  {
-  "date": "2026-08-12",
-  "type": "Marché",
-  "signal": "La Régie de l'énergie du Canada : le parc de thermopompes a presque sextuplé depuis 2000 (1,34 M d'unités en 2023) ; le Québec compte pour 36 % des ajouts",
-  "impact": "Le Québec reste le premier marché des thermopompes, devant la C.-B. et l'Ontario",
-  "code": "ENR.CVC.RES.MSP",
-  "geo": "CA",
-  "force": "normal",
-  "source": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-heat-pump-market-has-grown-nearly-sixfold-since-2000.html",
-  "marche": "CVC",
-  "ajoute_le": "2026-12-13"
- },
- {
   "date": "2026-07-31",
   "type": "Politique",
   "signal": "Fin des demandes au programme fédéral Oil to Heat Pump Affordability (QC, AB, MB, SK, T.N.-O.)",

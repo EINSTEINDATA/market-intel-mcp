@@ -50,25 +50,20 @@
   "priorite": 2,
   "type": "Risque",
   "piste": "Sécuriser la chaîne d'approvisionnement face aux tarifs et au contenu canadien",
-  "pourquoi": "Tarifs américains de 50 %, consultation sur le contenu canadien et blocs-batteries plus chers.",
+  "pourquoi": "Ottawa pourrait exiger du contenu canadien pour les crédits d'impôt, et les importations de modules et de batteries reculent déjà : mieux vaut qualifier ses fournisseurs avant les prochains contrats.",
   "facteurs": [
    {
-    "facteur": "Tarifs américains de 50 %",
-    "poids": "principal",
-    "preuve": "Signal du 28 août 2026"
-   },
-   {
     "facteur": "Contenu canadien",
-    "poids": "secondaire",
-    "preuve": "Consultation (13 févr. 2026)"
+    "poids": "principal",
+    "preuve": "Consultation fédérale (13 févr. 2026)"
    },
    {
-    "facteur": "Coût des blocs-batteries",
+    "facteur": "Importations en recul",
     "poids": "secondaire",
-    "preuve": "Signal du 10 déc. 2026"
+    "preuve": "Modules -37,7 %, batteries lithium-ion -31 % en 2025 (ONU Comtrade)"
    }
   ],
-  "preuves": "Signaux du 28 août, du 13 févr. et du 10 déc. 2026",
+  "preuves": "Consultation d'Ottawa (13 févr. 2026) ; ONU Comtrade SH 854143 et 850760 (2025)",
   "action": "Qualifier des fournisseurs canadiens ou hors États-Unis ; clauses de prix.",
   "suivi": "Décision d'Ottawa sur le contenu canadien",
   "code": "ENR.SOL",
@@ -81,7 +76,7 @@
   "priorite": 3,
   "type": "Développement de marché",
   "piste": "Surveiller la propriété des producteurs après le rachat de Boralex",
-  "pourquoi": "Brookfield et La Caisse ont conclu le rachat de Boralex (environ 9 G$) le 14 août 2026 : les politiques d'achat peuvent changer.",
+  "pourquoi": "Brookfield et La Caisse ont conclu le rachat de Boralex le 14 août 2026 : les politiques d'achat peuvent changer.",
   "facteurs": [
    {
     "facteur": "Changement de propriétaire de Boralex",
@@ -89,7 +84,7 @@
     "preuve": "Rachat par Brookfield et La Caisse, clôturé le 14 août 2026"
    }
   ],
-  "preuves": "Signal fort du 25 mars 2026 ; clôture confirmée par Brookfield le 14 août 2026 (https://bep.brookfield.com/press-releases/bep/brookfield-and-la-caisse-complete-acquisition-boralex)",
+  "preuves": "Clôture confirmée par Brookfield le 14 août 2026",
   "action": "Cartographier les nouveaux décideurs et revoir les comptes clés.",
   "suivi": "Nouvelles orientations d'achat de Boralex sous Brookfield et La Caisse",
   "code": "ENR.SOL",

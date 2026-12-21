@@ -12,8 +12,8 @@
  {
   "segment": "Appareillage et tableaux",
   "tendance": "En hausse",
-  "detail": "Très porteur : appareillage 15 kV à 52-80 semaines de délai contre environ 24 avant la pandémie (centres de données, stockage, réseau). Ventes des fabricants canadiens d'appareillage +4,4 % sur un an (oct. 2026, StatCan)",
-  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "detail": "Porteur : les importations de tableaux et pupitres de commande montent encore (+2,4 % en 2025 à 2,52 G$ US, ONU Comtrade) et les ventes des fabricants canadiens d'appareillage aussi (+4,4 % sur un an en oct. 2026, StatCan)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=8537&Reporters=124&Partners=0",
   "code": "ENR.DME.*.APP",
   "geo": "CA",
   "marche": "DME",
@@ -22,8 +22,8 @@
  {
   "segment": "Alimentation sans coupure (ASI)",
   "tendance": "En hausse",
-  "detail": "Porteur : onduleurs de 500 à 1 500 kVA à 30-48 semaines de délai, même moteur que les centres de données",
-  "source": "https://www.industrialsage.com/switchgear-lead-times-2026/",
+  "detail": "Porteur : même moteur que les centres de données. Importations de convertisseurs statiques, dont les ASI, +2,3 % en 2025 à 1,98 G$ US (ONU Comtrade)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=850440&Reporters=124&Partners=0",
   "code": "ENR.DME.CDD.ASI",
   "geo": "CA",
   "marche": "DME",
