@@ -39,7 +39,7 @@ Le `resume` de `marche.json` doit toujours avoir sa version client s'il les cite
 Le dossier privé du projet (`/mnt/project-files/market-intel/`) garde les données **complètes**, avec EFC et HRAI. Le dépôt public n'a que les données nettoyées (décision de JAY, 21 déc. 2026).
 - **Du dossier privé vers GitHub** : copier les dossiers de marché et `agent/non-revendables-prive.json` dans un clone, puis `MI_BASE=$PWD/ python3 -I agent/version_publique.py`. Il retire les lignes non rediffusables, relance l'assembleur et s'arrête s'il en reste. Ensuite seulement, commiter.
 - **De GitHub vers le dossier privé** : copier le code (`agent/`, `_app/`, `deploiement/`, `mcp-market-intel/`, `feuille-de-route/`), **jamais** les dossiers de marché ni `_dashboard/`, sinon l'app de JAY perd ses chiffres EFC et HRAI.
-- L'original d'avant le nettoyage : dépôt privé `EINSTEINDATA/market-intel-mcp-original`, étiquette `original-avant-nettoyage-2026-12-21`.
+- L'original d'avant le nettoyage : dépôt privé `EINSTEINDATA/market-intel-mcp-original`, branche `original-avant-nettoyage-2026-12-21`.
 
 ## Pistes inter-piliers (gabarits)
 Les règles vivent dans `fiche-marche.json › inter_piliers › regles` (types `substitution`, `attachement`, `portefeuille`). `agent/inter_piliers.py` (appelé par l'assembleur) en tire une piste par règle à chaque mise à jour, avec les indicateurs et les tendances de segments du moment comme preuves. Ne pas les recopier dans `pistes.json`. Ajouter une règle : `id`, `type`, `de`/`vers` (codes de segments) ou `orientation` (portefeuille), `titre`, `mecanisme`, `indicateurs` (ids), `segments` (ex. `COM.TPC`), `action`, `suivi`, `par_client` (ce qu'on chercherait avec des ventes), `code`, `horizon`, `priorite`.
