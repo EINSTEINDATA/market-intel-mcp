@@ -19,7 +19,7 @@ avec Claude (agents + MCP).
 | 4. Fiches de marché | Un dossier par marché : indicateurs, segments, acteurs, signaux, historique, formation, pistes | `distribution-electrique-canada/`, `solaire-stockage-canada/`, `pates-papier-canada/`, `chauffage-cvac-canada/`, `centres-donnees-canada/` |
 | 5. Assemblage | Fusion des fiches en jeux de données du dashboard | `agent/assembler.py` → `_dashboard/` |
 | 5b. Fiabilité | Score de qualité (0 à 100) sur chaque chiffre, fourchettes à 80 %, explication des pistes par facteur, historique de précision (modèle naïf testé, prévisions suivies) | `agent/fiabilite.py` → `_dashboard/precision.json` |
-| 5c. Prix | Prix en tablette des détaillants, $/W, écart à la médiane de la catégorie, alerte à -5 % (CVC) | `agent/prix.py`, `chauffage-cvac-canada/prix.json` |
+| 5c. Indices de prix | Indices officiels des prix à la sortie de l'usine (StatCan, U.S. BLS), variation sur un mois et un an, courbe de 3 ans | `agent/indices_prix.py`, `<marché>/indices-prix.json` |
 | 5e. Prévision | Moteur de prévision à 6 mois sur séries publiques : 5 modèles testés à origine glissante, retenu seulement s'il bat le naïf, fourchette à 80 % vérifiée (CVC : 38 % plus précis que le naïf au Canada, 39 % au Québec) | `agent/prevision.py` → `<marché>/prevision.json` |
 | 5f. Modèle par segment | Pour chaque série d'un segment : diagnostic (saison, tendance, volatilité, longueur, zéros), seuls les modèles adaptés concourent (naïf saisonnier, dérive, lissage simple, Holt amorti, Holt-Winters, thêta, AR, Croston, combinaison), retenu seulement s'il bat le naïf en test. 9 séries mensuelles sur 10 battent le naïf (thermostats : Holt-Winters, 53 % plus précis) | `agent/modele_segment.py` → `<marché>/modeles-segments.json` → onglet Modèles par segment |
 | 5g. Tes données en direct | Dans l'onglet Modèles par segment, une entreprise de tout secteur glisse son export de ventes (Excel .xlsx lu directement, CSV ou cellules collées ; colonnes détectées puis modifiables) : le même moteur, porté en JavaScript, diagnostique chaque segment, fait concourir les modèles admis et prévoit 6 mois, dans le navigateur (rien n'est envoyé). La trajectoire montre le modèle qui aurait été retenu tous les 6 mois à mesure que les données arrivent | `_app/index.html` (objet `ME`), exemple `_dashboard/ventes-exemple.csv` |
@@ -60,6 +60,17 @@ Ex. : `commerce_mondial(4703, BR, X)` montre que la Chine achète 45 % de la pâ
 Les pistes d'action sont des analyses générées par IA à valider ; les chiffres viennent des sources citées.
 
 ---
+
+## Où est l'original
+
+Le 21 décembre 2026, les chiffres d'Électro-Fédération Canada (EFC) et de HRAI et les anciens prix de Home Depot et
+de Rona ont été retirés de ce dépôt public, parce qu'on n'a pas le droit de les rediffuser. Le reste n'a pas changé.
+
+- **Original complet** : dépôt privé `EINSTEINDATA/market-intel-mcp-original` (réservé à JAY). La version d'avant le
+  nettoyage y est la branche `original-avant-nettoyage-2026-12-21`.
+- **Copie de secours** : dossier privé du projet, `market-intel-original/2026-12-21/`.
+- **Données complètes à jour** : dossier privé du projet, `market-intel/`. Avant d'envoyer des données ici, lancer
+  `agent/version_publique.py` (voir `agent/procedure-maj-hebdo.md`).
 
 ## English
 

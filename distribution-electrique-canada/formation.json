@@ -64,7 +64,7 @@
   "ordre": 7,
   "titre": "Lire les indicateurs avancés",
   "duree_min": 5,
-  "contenu": "Les permis de bâtir annoncent les chantiers de 6 à 18 mois à l'avance. Le sondage trimestriel d'ÉFC et l'indice NEMA mesurent la confiance des fabricants et distributeurs. Les ventes des grossistes (StatCan) confirment ce qui se passe réellement. Un mois isolé est bruité : regarde la tendance sur 3 mois et la comparaison avec l'an dernier.",
+  "contenu": "Les permis de bâtir annoncent les chantiers de 6 à 18 mois à l'avance. L'indice NEMA mesure la confiance des fabricants. Les ventes des grossistes (StatCan) confirment ce qui se passe réellement. Un mois isolé est bruité : regarde la tendance sur 3 mois et la comparaison avec l'an dernier.",
   "a_retenir": "Permis = demain, confiance = humeur, ventes = aujourd'hui.",
   "section": "statcan",
   "marche": "DME"
@@ -176,19 +176,6 @@
   ],
   "bonne": 1,
   "explication": "Rexel Canada exploite Westburne et Nedco.",
-  "marche": "DME"
- },
- {
-  "type": "quiz",
-  "ordre": 4,
-  "question": "Quel vertical tire la demande industrielle en ce moment ?",
-  "choix": [
-   "Les centres de données",
-   "Le résidentiel",
-   "Le commerce de détail"
-  ],
-  "bonne": 0,
-  "explication": "Les répondants ÉFC citent les centres de données en tête.",
   "marche": "DME"
  },
  {

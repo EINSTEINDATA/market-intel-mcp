@@ -60,18 +60,6 @@
   "ajoute_le": "2026-12-13"
  },
  {
-  "date": "2026-07-27",
-  "type": "Marché",
-  "signal": "HRAI T2 2026 : livraisons en baisse dans la plupart des catégories, sauf les thermopompes commerciales (+67 %)",
-  "impact": "Le commercial soutient le marché pendant que le résidentiel ralentit",
-  "code": "ENR.CVC.COM.TPC",
-  "geo": "CA",
-  "force": "fort",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/2nd%20Quarter%202026-HRAI.pdf",
-  "marche": "CVC",
-  "ajoute_le": "2026-12-13"
- },
- {
   "date": "2026-06-29",
   "type": "Politique",
   "signal": "Québec et Hydro-Québec ajoutent plus de 243 M$ à LogisVert pour les ménages à revenu modeste (thermopompes murales fournies sans frais)",
@@ -80,18 +68,6 @@
   "geo": "CA-QC",
   "force": "fort",
   "source": "https://www.quebec.ca/nouvelles/actualites/details/efficacite-energetique-un-meilleur-acces-aux-thermopompes-et-a-des-travaux-en-efficacite-energetique-pour-les-quebecois-a-revenu-modeste-71490",
-  "marche": "CVC",
-  "ajoute_le": "2026-12-13"
- },
- {
-  "date": "2026-04-29",
-  "type": "Marché",
-  "signal": "HRAI T1 2026 : thermopompes résidentielles -48 %, thermopompes commerciales +162 %",
-  "impact": "Chute du résidentiel après la fin de la subvention Maisons plus vertes",
-  "code": "ENR.CVC.RES.MSP",
-  "geo": "CA",
-  "force": "fort",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/1st%20%20Quarter%202026-HRAI(1).pdf",
   "marche": "CVC",
   "ajoute_le": "2026-12-13"
  },

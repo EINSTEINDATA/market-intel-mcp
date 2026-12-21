@@ -7,6 +7,10 @@ ventes branchées. Appelé par assembler.py.
 """
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from version_client import lignes_client  # noqa: E402
 
 ETIQ = {'substitution': 'Inter-piliers : substitution', 'attachement': 'Inter-piliers : attachement',
         'portefeuille': 'Inter-piliers : portefeuille'}
@@ -26,7 +30,7 @@ def preuve_ind(r, nom=True):
     return v + f", {r.get('periode')}"
 
 
-def generer(base, marches, merged):
+def _generer(base, marches, merged):
     out = []
     for m in marches:
         fiche = json.load(open(os.path.join(base, m['dossier'], 'fiche-marche.json')))
@@ -79,4 +83,18 @@ def generer(base, marches, merged):
                         'geo': m.get('geo', 'CA'),
                         'horizon': g.get('horizon'), 'marche': m['code'], 'statut': 'Analyse Claude à valider',
                         'gabarit': g['type'], 'regle': g['id']})
+    return out
+
+
+def generer(base, marches, merged):
+    """Les pistes, avec un champ « client » quand leurs preuves ou tendances viennent de données non revendables : la même règle,
+    recalculée sans ces chiffres."""
+    out = _generer(base, marches, merged)
+    propre = {**merged, **{t: lignes_client(merged[t]) for t in ('indicateurs', 'segments')}}
+    clients = {(p['marche'], p['regle']): p for p in _generer(base, marches, propre)}
+    for p in out:
+        c = clients[(p['marche'], p['regle'])]
+        diff = {k: v for k, v in c.items() if p.get(k) != v}
+        if diff:
+            p['client'] = diff
     return out

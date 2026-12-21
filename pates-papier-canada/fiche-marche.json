@@ -175,5 +175,73 @@
     "concept_fabrication": "ventes_fabrication_papier"
    }
   ]
+ },
+ "indices_prix": {
+  "_lisez_moi": "Indices officiels des prix à la sortie de l'usine (agent/indices_prix.py). Revente permise avec mention de la source.",
+  "produits": [
+   {
+    "id": "pate",
+    "segment": "NBK",
+    "libelle": "Pâte de bois",
+    "libelle_en": "Wood pulp",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 131
+    },
+    "bls": "WPU0911"
+   },
+   {
+    "id": "journal",
+    "segment": "JRN",
+    "libelle": "Papier journal",
+    "libelle_en": "Newsprint",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 132
+    }
+   },
+   {
+    "id": "papier",
+    "segment": "IEC",
+    "libelle": "Papier (sauf le papier journal)",
+    "libelle_en": "Paper (except newsprint)",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 133
+    }
+   },
+   {
+    "id": "carton",
+    "segment": "CCA",
+    "libelle": "Carton",
+    "libelle_en": "Paperboard",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 134
+    }
+   },
+   {
+    "id": "hygiene",
+    "segment": "TIS",
+    "libelle": "Produits hygiéniques en papier",
+    "libelle_en": "Sanitary paper products",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 139
+    },
+    "bls": "PCU322291322291"
+   },
+   {
+    "id": "boites",
+    "segment": "TRA",
+    "libelle": "Boîtes en carton",
+    "libelle_en": "Corrugated and solid fibre boxes",
+    "statcan": {
+     "pid": 18100266,
+     "membre": 387
+    },
+    "bls": "PCU322211322211"
+   }
+  ]
  }
 }

@@ -168,18 +168,6 @@
   "ajoute_le": "2026-12-13"
  },
  {
-  "date": "2026-07-27",
-  "type": "Marché",
-  "signal": "HRAI T2 2026 : livraisons en baisse dans la plupart des catégories, sauf les thermopompes commerciales (+67 %)",
-  "impact": "Le commercial soutient le marché pendant que le résidentiel ralentit",
-  "code": "ENR.CVC.COM.TPC",
-  "geo": "CA",
-  "force": "fort",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/2nd%20Quarter%202026-HRAI.pdf",
-  "marche": "CVC",
-  "ajoute_le": "2026-12-13"
- },
- {
   "date": "2026-06-29",
   "type": "Politique",
   "signal": "Québec et Hydro-Québec ajoutent plus de 243 M$ à LogisVert pour les ménages à revenu modeste (thermopompes murales fournies sans frais)",
@@ -188,18 +176,6 @@
   "geo": "CA-QC",
   "force": "fort",
   "source": "https://www.quebec.ca/nouvelles/actualites/details/efficacite-energetique-un-meilleur-acces-aux-thermopompes-et-a-des-travaux-en-efficacite-energetique-pour-les-quebecois-a-revenu-modeste-71490",
-  "marche": "CVC",
-  "ajoute_le": "2026-12-13"
- },
- {
-  "date": "2026-04-29",
-  "type": "Marché",
-  "signal": "HRAI T1 2026 : thermopompes résidentielles -48 %, thermopompes commerciales +162 %",
-  "impact": "Chute du résidentiel après la fin de la subvention Maisons plus vertes",
-  "code": "ENR.CVC.RES.MSP",
-  "geo": "CA",
-  "force": "fort",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/1st%20%20Quarter%202026-HRAI(1).pdf",
   "marche": "CVC",
   "ajoute_le": "2026-12-13"
  },
@@ -324,30 +300,6 @@
   "marche": "DME"
  },
  {
-  "date": "2026-10-19",
-  "type": "Confiance",
-  "signal": "Sondage EFC T4 : solde +33 (vs +49), 79 % voient 2027 en hausse",
-  "impact": "Confiance en repli ; 43 % signalent des problèmes d'approvisionnement (29 % au T3)",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
-  "code": "ENR.DME",
-  "geo": "CA",
-  "force": "fort",
-  "marche": "DME",
-  "ajoute_le": "2026-12-14"
- },
- {
-  "date": "2026-07-14",
-  "type": "Confiance",
-  "signal": "Sondage EFC T3 : solde +49, 82 % voient 2027 en hausse",
-  "impact": "Croissance modérée portée par les centres de données",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/08/Q3-2026-EFC-Business-Confidence-Survey.pdf",
-  "code": "ENR.DME",
-  "geo": "CA",
-  "ajoute_le": "2026-12-12",
-  "force": "normal",
-  "marche": "DME"
- },
- {
   "date": "2026-05-12",
   "type": "Fusion-acquisition",
   "signal": "Le PDG de Rexel prévoit d'autres acquisitions",
@@ -355,18 +307,6 @@
   "source": "https://www.bloomberg.com/news/articles/2026-05-12/rexel-ceo-sees-more-deals-in-wake-of-revere-acquistion-in-us",
   "code": "ENR.DME",
   "geo": "US",
-  "ajoute_le": "2026-12-12",
-  "force": "normal",
-  "marche": "DME"
- },
- {
-  "date": "2025-11-28",
-  "type": "Demande",
-  "signal": "La demande d'électricité pourrait plus que doubler en 25 ans",
-  "impact": "Investissements massifs en réseau et électrification",
-  "source": "https://electricalindustry.ca/latest-articles/shifting-economic-landscape-efc-forecast-webinar/",
-  "code": "ENR.*",
-  "geo": "CA",
   "ajoute_le": "2026-12-12",
   "force": "normal",
   "marche": "DME"

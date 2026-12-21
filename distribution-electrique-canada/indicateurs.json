@@ -35,26 +35,6 @@
   "nature": "estimation"
  },
  {
-  "id": "confiance",
-  "indicateur": "Solde d'opinion EFC (ventes FY2026)",
-  "valeur": 33,
-  "unite": "points",
-  "variation": -16,
-  "comparaison": "vs T3 2026 (+49)",
-  "periode": "T4 2026",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
-  "code": "ENR.DME",
-  "geo": "CA",
-  "marche": "DME",
-  "carte": 2,
-  "libelle": "Solde d'opinion EFC · T4 2026",
-  "unite_aff": "points",
-  "fmt": "+d",
-  "unite_var": " pts",
-  "note": "vs T3 2026 · 79 % prévoient une hausse en 2027",
-  "nature": "sondage"
- },
- {
   "id": "permis",
   "indicateur": "Permis de bâtir au Canada",
   "valeur": 13.6,
@@ -95,18 +75,23 @@
   "nature": "sondage"
  },
  {
-  "id": "perspectives2027",
-  "indicateur": "Membres EFC qui prévoient une hausse des ventes en 2027",
-  "valeur": 79,
-  "unite": "%",
-  "variation": null,
-  "comparaison": "",
-  "periode": "T4 2026",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
+  "id": "ventes_grossistes",
+  "indicateur": "Ventes des grossistes en matériel électrique (SCIAN 4161)",
+  "valeur": 5.19,
+  "unite": "G$ CA",
+  "variation": 8.8,
+  "comparaison": "vs oct. 2025",
+  "periode": "Oct. 2026",
+  "source": "https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=2010007401",
   "code": "ENR.DME",
   "geo": "CA",
   "marche": "DME",
-  "carte": null,
-  "nature": "sondage"
+  "carte": 2,
+  "libelle": "Ventes des grossistes · oct. 2026",
+  "unite_aff": "G$ CA",
+  "fmt": ",.1f",
+  "unite_var": " %",
+  "note": "vs oct. 2025 · Québec 0,84 G$ (-8,8 %)",
+  "nature": "mesure"
  }
 ]

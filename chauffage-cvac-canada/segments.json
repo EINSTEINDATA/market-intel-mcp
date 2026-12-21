@@ -20,30 +20,20 @@
   "niveau": "segment"
  },
  {
-  "segment": "Thermopompes résidentielles",
-  "tendance": "En baisse",
-  "detail": "Livraisons -31 % en cumul à la fin du T3 2026 (-48 % au T1), mini-splits -23 % ; la nouvelle Remise nationale fédérale (rétroactive au 1er nov. 2026) devrait soutenir 2027",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
+  "segment": "Thermopompes réversibles",
+  "tendance": "En hausse",
+  "detail": "Importations +31,7 % en 2025, à 302 M$ US contre 229 M$ US en 2024 (ONU Comtrade, SH 841581) ; la nouvelle Remise nationale fédérale (rétroactive au 1er nov. 2026) devrait soutenir 2027",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=841581&Reporters=124&Partners=0",
   "code": "ENR.CVC.RES.MSP",
   "geo": "CA",
   "marche": "CVC",
   "niveau": "segment"
  },
  {
-  "segment": "Thermopompes commerciales",
-  "tendance": "En hausse",
-  "detail": "+162 % au T1, +67 % au T2 et +68 % en cumul à la fin du T3 2026",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
-  "code": "ENR.CVC.COM.TPC",
-  "geo": "CA",
-  "marche": "CVC",
-  "niveau": "segment"
- },
- {
-  "segment": "Fournaises résidentielles",
-  "tendance": "En baisse",
-  "detail": "-6 % en cumul à la fin du T3 2026, mais +9 % au T3 seul",
-  "source": "https://www.hrai.ca/uploads/userfiles/files/3rd%20Quarter%202026%20-HRAI.pdf",
+  "segment": "Fournaises (non électriques)",
+  "tendance": "Stable",
+  "detail": "Importations d'appareils à air chaud -2,8 % en 2025, à 462 M$ US contre 476 M$ US en 2024 (ONU Comtrade, SH 732290)",
+  "source": "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=732290&Reporters=124&Partners=0",
   "code": "ENR.CVC.RES.FRN",
   "geo": "CA",
   "marche": "CVC",

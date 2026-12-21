@@ -6,5 +6,8 @@
  "geo": "CA",
  "resume": "Le Canada compte environ 5,4 GW de solaire et près de 1 GW de stockage, qui a plus que doublé en 2025. Les grands parcs solaires ont peu progressé (57 MW ajoutés), mais le stockage en Ontario et le premier appel d'offres d'Hydro-Québec lancent un nouveau cycle, freiné par les tarifs et la hausse du prix des batteries.",
  "confiance_titre": "",
- "confiance_note": ""
+ "confiance_note": "",
+ "traductions": {
+  "Le Canada compte environ 5,4 GW de solaire et près de 1 GW de stockage, qui a plus que doublé en 2025. Les grands parcs solaires ont peu progressé (57 MW ajoutés), mais le stockage en Ontario et le premier appel d'offres d'Hydro-Québec lancent un nouveau cycle, freiné par les tarifs et la hausse du prix des batteries.": "Canada has about 5.4 GW of solar and nearly 1 GW of storage, which more than doubled in 2025. Large solar farms barely grew (57 MW added), but storage in Ontario and Hydro-Québec's first tender are launching a new cycle, held back by tariffs and rising battery prices."
+ }
 }

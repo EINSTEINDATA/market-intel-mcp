@@ -1,0 +1,14 @@
+{
+ "_lisez_moi": "Organismes dont les chiffres ne peuvent pas être revendus sans licence (décision de JAY, 21 déc. 2026). « motifs » : noms et sites à repérer, dans tous les marchés. Les chiffres repris sans nommer la source sont dans agent/non-revendables-prive.json, qui reste hors de GitHub. Lu par agent/version_client.py.",
+ "organismes": {
+  "EFC": "Électro-Fédération Canada",
+  "HRAI": "Heating, Refrigeration and Air Conditioning Institute of Canada"
+ },
+ "motifs": [
+  "\\bEFC\\b",
+  "ÉFC",
+  "lectro-F[ée]d[ée]ration",
+  "electrofed",
+  "\\bHRAI\\b"
+ ]
+}

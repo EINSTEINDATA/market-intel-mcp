@@ -70,16 +70,6 @@
   "niveau": "vertical"
  },
  {
-  "segment": "Commercial",
-  "tendance": "Stable",
-  "detail": "Demande moins forte qu'au T3 selon les membres ÉFC (sondage T4)",
-  "source": "https://www.electrofed.com/wp-content/uploads/2026/10/Q4-2026-EFC-Business-Confidence-Survey-1.pdf",
-  "code": "ENR.DME.COM",
-  "geo": "CA",
-  "marche": "DME",
-  "niveau": "vertical"
- },
- {
   "segment": "Institutionnel",
   "tendance": "Stable",
   "detail": "Demande stable, mais permis institutionnels -11,0 % en oct. (Québec -113,4 M$, Ontario -94,1 M$)",
